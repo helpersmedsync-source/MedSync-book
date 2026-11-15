@@ -510,6 +510,57 @@ button.lxsec.lock{opacity:.5}button.lxsec.lock .go{color:#9aa1b1}
 }
 .lxgrp{margin-bottom:16px}
 .lxgrp>b{display:block;font:700 11.5px var(--f-head);letter-spacing:.14em;text-transform:uppercase;color:#6b7488;border-left:4px solid var(--c);padding-left:8px;margin:0 0 8px}
+
+/* ---------- study plan ---------- */
+.tstrip .tplan{background:linear-gradient(135deg,rgba(110,200,160,.24),rgba(110,200,160,.07));box-shadow:inset 0 0 0 1.5px rgba(126,214,172,.45)}
+.tstrip .tplan:hover{background:linear-gradient(135deg,rgba(110,200,160,.34),rgba(110,200,160,.13))}
+.tstrip .tplan svg{color:#7ed6ac}
+#plan{position:fixed;inset:0;z-index:45;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#eef1f6;color:#1d2433}
+#plan[hidden]{display:none}
+.pseg{margin:0;background:rgba(255,255,255,.12)}
+.pseg button{padding:6px 13px;font-size:12.5px;color:#f4efe6;border:0;background:none;border-radius:99px;font-family:var(--f-head);font-weight:600}
+.pseg button.on{background:#ffc928;color:var(--navy)}
+.phead{display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:space-between;margin-bottom:12px}
+.phead>div:first-child{flex:1;min-width:230px}
+.phead small{font:700 11px var(--f-head);letter-spacing:.18em;text-transform:uppercase;color:#6b7488}
+.phead h1{font:700 clamp(23px,4vw,32px)/1.15 var(--f-head);color:var(--navy);margin:6px 0 6px}
+.phead p{margin:0;color:#4a556b;font-size:14.5px}
+.pring .t-ring .big{font-size:22px}.pring .t-ring .sm{font-size:10px}
+.pstart{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#fff;border-radius:12px;padding:10px 14px;margin-bottom:16px;box-shadow:0 2px 8px rgba(11,31,69,.07)}
+.pstart label{display:flex;align-items:center;gap:9px;font:700 13px var(--f-head);color:var(--navy)}
+.pstart input{border:1.5px solid #d8dde7;border-radius:8px;padding:6px 9px;font:14px var(--f-body);color:#1d2433;background:#fff}
+.pday{background:#fff;border-radius:13px;padding:10px 14px 12px;margin-bottom:10px;box-shadow:0 2px 8px rgba(11,31,69,.07);border-left:5px solid transparent}
+.pday.today{border-left-color:#ffc928;box-shadow:0 5px 16px rgba(11,31,69,.14)}
+.pday.past{opacity:.72}
+.pday.alldone{border-left-color:var(--green)}
+.pdh{display:flex;align-items:center;gap:9px;padding-bottom:7px;border-bottom:1px solid #eef1f6;margin-bottom:4px}
+.pdh b{font:700 15px var(--f-head);color:var(--navy)}
+.pdh span{font-size:12.5px;color:#9aa1b1}
+.pdh i{font-style:normal;font:700 10px var(--f-head);letter-spacing:.1em;text-transform:uppercase;background:#ffc928;color:var(--navy);border-radius:99px;padding:2px 9px}
+.pdh em{font-style:normal;margin-left:auto;font:700 10px var(--f-head);letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+.prow{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-bottom:1px solid #f3f5f9}
+.pday .prow:last-child{border-bottom:0}
+.prow.off{opacity:.62}
+.pck{flex:none;width:22px;height:22px;margin-top:2px;border-radius:7px;border:2px solid #c3cbd9;background:#fff;color:#fff;font:700 13px var(--f-head);display:grid;place-items:center;cursor:pointer}
+.prow.done .pck{background:var(--green);border-color:var(--green)}
+.prow.done .pt>b{text-decoration:line-through;color:#8c92a2}
+.pd{flex:none;width:8px;height:8px;border-radius:3px;margin-top:9px}
+.pt{flex:1;min-width:0}
+.pt>b{display:block;font:700 14px var(--f-head);color:var(--navy)}
+.pt>small{display:block;color:#6b7488;font-size:13px;line-height:1.4;margin-top:1px}
+.pbar{height:5px;border-radius:99px;background:#eef1f6;overflow:hidden;margin:6px 0 4px;max-width:260px}
+.pbar i{display:block;height:100%;border-radius:99px}
+.pacts{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:2px}
+.pst{font-size:12px;color:#9aa1b1}
+.pnote{background:#fff7d6;border-left:5px solid var(--amber);border-radius:11px;padding:11px 14px;margin:14px 0 0;font-size:14.5px;line-height:1.5}
+.pnote b{display:block;font:700 11px var(--f-head);letter-spacing:.1em;text-transform:uppercase;color:#8a6d16;margin-bottom:3px}
+.pnote.tail{background:#e7f6ee;border-left-color:var(--green);font-weight:600;color:#14543a}
+@media(max-width:700px){
+  .pseg button{padding:5px 9px;font-size:11.5px}
+  .phead{gap:10px}.pring{margin:0 auto}
+  .pdh b{font-size:14px}
+  .pt>b{font-size:13.5px}
+}
 </style>
 <script src="../gate.js"></script>
 </head><body>
@@ -6859,7 +6910,8 @@ function toolStrip(){
   const d = PX(), wrong = QB.filter(q => d.qb[q.id] && d.qb[q.id][2] === 0).length, fcn = fcCounts(BOOKS.map(b => b.id)), used = QB.filter(q => d.qb[q.id]).length, x = xpOf(d), st = streak(d);
   const lb = BOOKS.filter(x => hasLearn(x.id)), lsec = lb.reduce((n, x) => n + LEARN[x.id].secs.length, 0), lgot = lb.reduce((n, x) => n + lDone(x.id), 0);
   const it = [['qb', ICO.q, 'Question bank', used ? `${used} of ${QB.length} used` : `${QB.length} questions`], ['mist', ICO.x, 'Mistakes', wrong ? wrong + ' to retry' : 'none yet'], ['cards', ICO.cards, 'Flashcards', fcn.due ? fcn.due + ' due today' : CARDS.length + ' cards'], ['search', ICO.find, 'Search', 'every page'], ['perf', ICO.chart, 'Performance', x.xp + ' XP' + (st ? ' · ' + st + '-day streak' : '')]];
-  return `<div class="tstrip">${lb.length ? `<button class="tlrn" data-learn="">${ICO.learn}<b>Learn mode</b><small>${lgot ? `${lgot} of ${lsec} rounds done` : `${lb.length} lecture${lb.length > 1 ? 's' : ''} ready`}</small></button>` : ''}${it.map(t => `<button data-tool="${t[0]}">${t[1]}<b>${t[2]}</b><small>${t[3]}</small></button>`).join('')}<a href="../board/">${ICO.cup}<b>Leaderboard</b><small>this week</small></a></div>`;
+  const pc = planCount();
+  return `<div class="tstrip"><button class="tplan" data-plan=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M8 14h3M8 17h6"/></svg><b>Study plan</b><small>${pc.done ? `${pc.done} of ${pc.total} tasks done` : '3 weeks, day by day'}</small></button>${lb.length ? `<button class="tlrn" data-learn="">${ICO.learn}<b>Learn mode</b><small>${lgot ? `${lgot} of ${lsec} rounds done` : `${lb.length} lecture${lb.length > 1 ? 's' : ''} ready`}</small></button>` : ''}${it.map(t => `<button data-tool="${t[0]}">${t[1]}<b>${t[2]}</b><small>${t[3]}</small></button>`).join('')}<a href="../board/">${ICO.cup}<b>Leaderboard</b><small>this week</small></a></div>`;
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-tool]'); if (b){ closeOv(); openTool(b.dataset.tool); } });
 
@@ -7846,6 +7898,176 @@ Object.assign(LEARN, {
       pts: [`Obstruction or resorption: air absorbed beyond a blockage`, `Compression: fluid, air, blood or tumour in the pleural space`, `Contraction: fibrosis and scarring; patchy: lack of surfactant`, `Pleural space contents: fluid, pus (empyema), chyle, blood, air`, `Tension pneumothorax is a life-threatening shift of thoracic organs across the midline`] } }
   ]
 }});
+
+/* ---------- Study plan ---------- */
+const PLAN = {
+  src: 'Plan A for Students, by MEDWAY',
+  tail: 'The same system continues until the end-term exams.',
+  note: '20 slides of the practical every day, so the discussion never catches you out.',
+  weeks: [
+   { n: 1, days: [
+     {d: 'Sunday',    t: [{b: 'pat-l1'}, {b: 'mic-l1'}]},
+     {d: 'Monday',    t: [{b: 'pat-l2'}, {b: 'mic-l2'}]},
+     {d: 'Tuesday',   t: [{b: 'his-l1'}, {b: 'phy-l1'}]},
+     {d: 'Wednesday', t: [{b: 'par-l1', h: 'first half'}, {b: 'bio-l1', h: 'first half'}]},
+     {d: 'Thursday',  t: [{b: 'pha-l1'}, {b: 'ana-l1'}]},
+     {d: 'Friday',    t: [{k: 'off'}]},
+     {d: 'Saturday',  t: [{k: 'rev', lbl: 'Revision of the week', upto: 1}]}
+   ]},
+   { n: 2, days: [
+     {d: 'Sunday',    t: [{b: 'pat-l3'}, {b: 'mic-l3'}]},
+     {d: 'Monday',    t: [{b: 'pat-l4'}, {b: 'mic-l4'}]},
+     {d: 'Tuesday',   t: [{b: 'his-l2'}, {b: 'phy-l2'}]},
+     {d: 'Wednesday', t: [{b: 'par-l1', h: 'second half'}, {b: 'bio-l1', h: 'second half'}]},
+     {d: 'Thursday',  t: [{b: 'ana-l2'}, {b: 'pha-l2'}]},
+     {d: 'Friday',    t: [{k: 'off'}]},
+     {d: 'Saturday',  t: [{k: 'rev', lbl: 'Revision of the previous week', upto: 1}]}
+   ]},
+   { n: 3, days: [
+     {d: 'Sunday',    t: [{b: 'mic-l5'}, {k: 'sub', s: 'Pathology', lbl: 'Revise pathology and solve its questions'}]},
+     {d: 'Monday',    t: [{b: 'mic-l6'}, {k: 'sub', s: 'Pathology', lbl: 'Carry on with pathology revision and questions'}]},
+     {d: 'Tuesday',   t: [{b: 'phy-l3'}, {k: 'sub', s: 'Histology', lbl: 'Solve the histology questions'}]},
+     {d: 'Wednesday', t: [{k: 'sub', s: 'Parasitology', lbl: 'Revise parasitology from week 1, and solve its questions'}, {k: 'sub', s: 'Biochemistry', lbl: 'Revise biochemistry from week 1, and solve its questions'}]},
+     {d: 'Thursday',  t: [{b: 'ana-l3'}, {k: 'sub', s: 'Pharmacology', lbl: 'Revise pharmacology from week 1, and solve its questions'}]},
+     {d: 'Friday',    t: [{k: 'off'}]},
+     {d: 'Saturday',  t: [{k: 'end', lbl: 'Revision sessions for the end-term exams', sub: 'Your own handouts and the staff handouts'}]}
+   ]}
+  ]
+};
+
+const PBOX = document.createElement('div'); PBOX.id = 'plan'; PBOX.hidden = true; document.body.appendChild(PBOX);
+let PV = null;
+const PD = () => { const d = PX(); d.plan = d.plan || {done: {}}; d.plan.done = d.plan.done || {}; return d.plan; };
+const pKey = (w, di, ti) => 'w' + w + 'd' + di + 't' + ti;
+const bookDone = id => { const bk = byId(id); return bk ? Prog.pct(bk) >= 1 : false; };
+const subLec = name => { const s = MODULE.subjects.find(x => x.name === name); return s ? s.lectures.map(l => l.id).filter(byId) : []; };
+const weekLec = w => PLAN.weeks[w - 1].days.flatMap(d => d.t.filter(t => t.b).map(t => t.b));
+
+/* a task counts as done when it is ticked, or when its lecture is finished */
+function taskDone(t, w, di, ti){
+  const P = PD(); if (P.done[pKey(w, di, ti)]) return true;
+  if (t.b && !t.h) return bookDone(t.b);
+  return false;
+}
+function planCount(){
+  let done = 0, total = 0;
+  PLAN.weeks.forEach((wk, wi) => wk.days.forEach((d, di) => d.t.forEach((t, ti) => { if (t.k === 'off') return; total++; if (taskDone(t, wk.n, di, ti)) done++; })));
+  return {done, total};
+}
+/* dates: the student says which Sunday week 1 began */
+const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+function lastSunday(){ const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - d.getDay()); return iso(d); }
+function dayDate(w, di){ const P = PD(); if (!P.start) return null; const d = new Date(P.start + 'T00:00:00'); d.setDate(d.getDate() + (w - 1) * 7 + di); return d; }
+function todayCell(){
+  const P = PD(); if (!P.start) return null;
+  const s = new Date(P.start + 'T00:00:00'), n = new Date(); n.setHours(0, 0, 0, 0);
+  const diff = Math.round((n - s) / 864e5); if (diff < 0 || diff > 20) return null;
+  return {w: Math.floor(diff / 7) + 1, di: diff % 7};
+}
+
+function openPlan(){
+  if (typeof Tools !== 'undefined' && Tools.on) closeTool();
+  const tc = todayCell();
+  PV = {w: tc ? tc.w : 1};
+  paused = true; PBOX.hidden = false; document.body.classList.add('tooling'); planDraw(); PBOX.scrollTop = 0;
+}
+function closePlan(){ PV = null; paused = false; PBOX.hidden = true; PBOX.innerHTML = ''; document.body.classList.remove('tooling'); if (!cur) paintLib(); }
+
+function taskHtml(t, w, di, ti){
+  const key = pKey(w, di, ti), done = taskDone(t, w, di, ti), P = PD();
+  if (t.k === 'off') return `<div class="prow off"><span class="pd"></span><div class="pt"><b>Holiday</b><small>Nothing scheduled. Rest, or catch up if you are behind.</small></div></div>`;
+  if (t.k === 'rev'){
+    const ls = []; for (let i = 1; i <= t.upto; i++) ls.push(...weekLec(i));
+    return `<div class="prow ${done ? 'done' : ''}"><button class="pck" data-pk="${key}" aria-label="Mark done">${done ? '✓' : ''}</button>
+      <div class="pt"><b>${esc(t.lbl)}</b><small>${ls.length} lecture${ls.length === 1 ? '' : 's'} so far</small>
+      <div class="pacts"><button class="lnk" data-ptest="${ls.join(',')}">Test yourself on them</button><button class="lnk" data-pcards="${ls.join(',')}">Flashcards due</button></div></div></div>`;
+  }
+  if (t.k === 'sub'){
+    const ls = subLec(t.s), sc = MODULE.subjects.find(x => x.name === t.s);
+    return `<div class="prow ${done ? 'done' : ''}"><button class="pck" data-pk="${key}" aria-label="Mark done">${done ? '✓' : ''}</button>
+      <span class="pd" style="background:${sc ? sc.color : '#999'}"></span>
+      <div class="pt"><b>${esc(t.lbl)}</b><small>${ls.length} lecture${ls.length === 1 ? '' : 's'} in ${esc(t.s)}</small>
+      <div class="pacts"><button class="lnk" data-ptest="${ls.join(',')}">Solve its questions</button>${ls.filter(hasLearn).length ? `<button class="lnk" data-plearn="${ls.filter(hasLearn)[0]}">Learn mode</button>` : ''}</div></div></div>`;
+  }
+  if (t.k === 'end'){
+    return `<div class="prow ${done ? 'done' : ''}"><button class="pck" data-pk="${key}" aria-label="Mark done">${done ? '✓' : ''}</button>
+      <div class="pt"><b>${esc(t.lbl)}</b><small>${esc(t.sub)}</small>
+      <div class="pacts"><button class="lnk" data-ptest="all">Full test, every lecture</button><button class="lnk" data-pmist="1">My mistakes</button></div></div></div>`;
+  }
+  const bk = byId(t.b); if (!bk) return '';
+  const sc = subjOf(t.b), pr = Prog.data.books[t.b], pg = pr ? pr.r.length : 0, tot = bk.pages.length + 1, pc = Math.round(100 * Math.min(1, pg / tot));
+  const lr = hasLearn(t.b) ? lDone(t.b) : 0, lt = hasLearn(t.b) ? LEARN[t.b].secs.length : 0;
+  const q = pr && pr.q ? `quiz ${pr.q[0]}/${pr.q[1]}` : '';
+  return `<div class="prow ${done ? 'done' : ''}"><button class="pck" data-pk="${key}" aria-label="Mark done">${done ? '✓' : ''}</button>
+    <span class="pd" style="background:${sc.color}"></span>
+    <div class="pt"><b>${esc(bk.subj)} · ${esc(bk.lec)}${t.h ? ' · ' + t.h : ''}</b><small>${esc(bk.title)}</small>
+     <div class="pbar"><i style="width:${pc}%;background:${sc.color}"></i></div>
+     <div class="pacts"><span class="pst">${pg ? `${pg} of ${tot} pages${q ? ' · ' + q : ''}` : 'not started'}${lt ? ` · learn ${lr}/${lt}` : ''}</span>
+      <button class="lnk" data-pbook="${t.b}">Open</button>${lt ? `<button class="lnk" data-plearn="${t.b}">Learn</button>` : ''}</div></div></div>`;
+}
+
+function planDraw(){
+  const P = PD(), c = planCount(), tc = todayCell(), w = PV.w, wk = PLAN.weeks[w - 1];
+  PBOX.innerHTML = `<div class="lx"><header class="exbar">
+    <button class="exb" data-pa="close">${ICO.back}<span>${cur ? 'Back to the book' : 'Library'}</span></button>
+    <div class="exitem"><b>Study plan</b><small>${c.done} of ${c.total} tasks done</small></div><span class="sp"></span>
+    <nav class="seg pseg">${PLAN.weeks.map(x => `<button data-pw="${x.n}" class="${x.n === w ? 'on' : ''}">Week ${x.n}</button>`).join('')}</nav></header>
+   <main class="lxbody"><div class="lxin">
+    <div class="phead"><div><small>${esc(MODULE.title)}</small><h1>Week ${w}</h1>
+      <p>${tc ? `Today is <b>${wk.days[tc.di] ? PLAN.weeks[tc.w - 1].days[tc.di].d : ''}</b> of week ${tc.w}.` : 'Set the Sunday this plan started and the days will line up with your calendar.'}</p></div>
+      <div class="pring">${ringSvg(Math.round(100 * c.done / c.total), '#1e9e62', 104).replace('correct', 'of plan')}</div></div>
+    <div class="pstart"><label>Week 1 started on<input type="date" id="pstart" value="${esc(P.start || '')}"></label>
+      ${P.start ? `<button class="lnk" data-pa="clear">Clear</button>` : `<button class="lnk" data-pa="sunday">Use this Sunday</button>`}</div>
+    ${wk.days.map((d, di) => { const dt = dayDate(w, di), isT = tc && tc.w === w && tc.di === di, past = dt && !isT && dt < new Date(new Date().setHours(0, 0, 0, 0));
+      const all = d.t.some(t => t.k !== 'off') && d.t.every((t, ti) => t.k === 'off' || taskDone(t, w, di, ti));
+      return `<section class="pday ${isT ? 'today' : ''} ${past ? 'past' : ''} ${all ? 'alldone' : ''}">
+        <div class="pdh"><b>${d.d}</b>${dt ? `<span>${dt.toLocaleDateString([], {day: 'numeric', month: 'short'})}</span>` : ''}${isT ? '<i>today</i>' : ''}${all ? '<em>done</em>' : ''}</div>
+        ${d.t.map((t, ti) => taskHtml(t, w, di, ti)).join('')}</section>`; }).join('')}
+    ${w === 3 ? `<div class="pnote tail">${esc(PLAN.tail)}</div>` : ''}
+    <div class="pnote"><b>Every single day</b>${esc(PLAN.note)}</div>
+    <div class="lxfoot"><p>Schedule from <b>${esc(PLAN.src)}</b>, matched to the lectures in this module. Ticking is yours to keep; a lecture ticks itself once you have read it all the way through.</p>
+      <button class="btn gh" data-pa="reset">Clear my ticks</button></div>
+   </div></main></div>`;
+}
+
+PBOX.addEventListener('click', e => {
+  const t = e.target;
+  const ck = t.closest('[data-pk]'); if (ck){ const P = PD(), k = ck.dataset.pk; if (P.done[k]) delete P.done[k]; else P.done[k] = 1; Prog.save(); return planDraw(); }
+  const pw = t.closest('[data-pw]'); if (pw){ PV.w = +pw.dataset.pw; planDraw(); PBOX.scrollTop = 0; return; }
+  const pb = t.closest('[data-pbook]'); if (pb){ const id = pb.dataset.pbook; closePlan(); at = 0; return openBook(id, true); }
+  const pl = t.closest('[data-plearn]'); if (pl){ const id = pl.dataset.plearn; closePlan(); return openLearn(id); }
+  const pt = t.closest('[data-ptest]'); if (pt){
+    const v = pt.dataset.ptest, ids = v === 'all' ? BOOKS.map(b => b.id) : v.split(',').filter(Boolean);
+    closePlan(); openTool('qb'); QS.off = BOOKS.map(b => b.id).filter(x => !ids.includes(x)); QS.pool = 'all';
+    QS.n = Math.min(20, QB.filter(q => ids.includes(q.b)).length); saveQS(); return drawTool();
+  }
+  const pc = t.closest('[data-pcards]'); if (pc){ const ids = pc.dataset.pcards.split(',').filter(Boolean); closePlan(); FS.off = BOOKS.map(b => b.id).filter(x => !ids.includes(x)); saveFS(); openTool('cards'); return; }
+  const pm = t.closest('[data-pmist]'); if (pm){ closePlan(); return openTool('mist'); }
+  const pa = t.closest('[data-pa]'); if (!pa) return;
+  const a = pa.dataset.pa;
+  if (a === 'close') return closePlan();
+  if (a === 'sunday'){ PD().start = lastSunday(); Prog.save(); const tc = todayCell(); if (tc) PV.w = tc.w; return planDraw(); }
+  if (a === 'clear'){ delete PD().start; Prog.save(); return planDraw(); }
+  if (a === 'reset'){
+    if (pa.dataset.sure !== '1'){ pa.dataset.sure = '1'; pa.textContent = 'Tap again to clear every tick'; return; }
+    PD().done = {}; Prog.save(); return planDraw();
+  }
+});
+PBOX.addEventListener('change', e => { if (e.target.id === 'pstart'){ const v = e.target.value; const P = PD(); if (v) P.start = v; else delete P.start; Prog.save(); const tc = todayCell(); if (tc) PV.w = tc.w; planDraw(); } });
+document.addEventListener('keydown', e => { if (PV && e.key === 'Escape' && e.target.tagName !== 'INPUT') closePlan(); });
+document.addEventListener('click', e => { if (e.target.closest('[data-plan]')){ closeOv(); openPlan(); } });
+
+/* plan progress travels with the rest */
+(() => {
+  const m0 = Prog.merge.bind(Prog);
+  Prog.merge = function(R){
+    let ch = m0(R); if (!R || !R.plan) return ch; const P = PD();
+    if (R.plan.start && R.plan.start !== P.start && !P.start){ P.start = R.plan.start; ch = true; }
+    for (const k in R.plan.done || {}) if (!P.done[k]){ P.done[k] = 1; ch = true; }
+    if (ch){ try { localStorage.setItem(Prog.key, JSON.stringify(Prog.data)); } catch (e){} }
+    return ch;
+  };
+})();
 
 if (document.fonts && document.fonts.ready) Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1200))]).then(start); else start();
 
