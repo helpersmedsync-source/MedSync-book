@@ -435,6 +435,79 @@ mark{background:var(--hl);color:inherit;border-radius:3px;padding:0 1px}
   .t-perf .w{display:none}
   .lbar{gap:4px;padding:8px 10px}.lbar .ttl{display:none}.lbar .ib{padding:6px 7px;font-size:12.5px}
 }
+
+/* ---------- Learn mode ---------- */
+.tstrip .tlrn{background:linear-gradient(135deg,rgba(255,201,40,.22),rgba(255,201,40,.08));box-shadow:inset 0 0 0 1.5px rgba(255,201,40,.45)}
+.tstrip .tlrn:hover{background:linear-gradient(135deg,rgba(255,201,40,.32),rgba(255,201,40,.14))}
+.bk .tg i.lrn{background:#ffeab0;color:#6b4e00;font-weight:700}
+#learn{position:fixed;inset:0;z-index:45;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#eef1f6;color:#1d2433}
+#learn[hidden]{display:none}
+.lx{min-height:100%;display:flex;flex-direction:column}
+.lx .exbar{position:sticky;top:0;z-index:3}
+.lxdots{display:flex;gap:5px;align-items:center}
+.lxdots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.28)}
+.lxdots i.on{background:#ffc928}.lxdots i.cur{box-shadow:0 0 0 3px rgba(255,201,40,.35)}
+.lxbody{flex:1;overflow-y:auto}
+.lxin{max-width:760px;margin:0 auto;padding:22px 18px 46px}
+.lxhero{margin-bottom:16px}
+.lxhero small{font:700 11px var(--f-head);letter-spacing:.18em;text-transform:uppercase;color:#6b7488}
+.lxhero h1{font:700 clamp(23px,4vw,32px)/1.15 var(--f-head);color:var(--navy);margin:6px 0 8px}
+.lxhero p{margin:0;color:#4a556b;font-size:15px;line-height:1.55}
+.lxp{color:#4a556b;font-size:14.5px;line-height:1.55;margin:10px 0}
+.lxtag{display:flex;align-items:center;gap:9px;font:700 12.5px var(--f-head);color:#6b7488;letter-spacing:.04em;text-transform:uppercase;margin-bottom:14px}
+.lxtag i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--navy);color:#fff;font-style:normal;font-size:12px}
+.lxtag .sp{flex:1}.lxtag small{text-transform:none;letter-spacing:0;font-weight:600;color:#9aa1b1}
+button.lxsec{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:0;border-radius:13px;padding:14px 16px;margin-bottom:9px;box-shadow:0 2px 8px rgba(11,31,69,.08);font-family:var(--f-body);transition:transform .14s,box-shadow .14s}
+button.lxsec:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 7px 18px rgba(11,31,69,.14)}
+button.lxsec .n{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#eef1f6;color:var(--navy);font:700 15px var(--f-head)}
+button.lxsec.done .n{background:var(--green);color:#fff}
+button.lxsec .t{flex:1;min-width:0}
+button.lxsec b{display:block;font:700 15.5px var(--f-head);color:var(--navy)}
+button.lxsec small{display:block;color:#6b7488;font-size:13px;line-height:1.4;margin-top:2px}
+button.lxsec em{display:block;font-style:normal;font-size:12px;color:#9aa1b1;margin-top:4px}
+button.lxsec .go{flex:none;font:700 12.5px var(--f-head);color:var(--blue)}
+button.lxsec.lock{opacity:.5}button.lxsec.lock .go{color:#9aa1b1}
+.lx .stem{font-size:17.5px;line-height:1.55;font-weight:700;color:#1d2433;margin-bottom:16px}
+.lx .opt{cursor:pointer}
+.lxhint{margin-top:14px;background:#fff7d6;border-left:5px solid var(--amber);border-radius:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+.lx .expl{margin-top:16px}
+.lx .expl p{font-size:15.5px;line-height:1.6}
+.lxextp{margin-top:10px!important;padding-top:10px;border-top:1px solid #e6e9f0;font-size:13.5px!important;color:#6b7488;line-height:1.5!important}
+.lxext{display:inline-block;background:#e7ddff;color:#4a2a9c;border-radius:99px;padding:1px 9px;font:700 10.5px var(--f-head);letter-spacing:.06em;text-transform:uppercase;margin-right:6px;vertical-align:1px}
+.lxwait{text-align:center;background:#fff;border-radius:13px;padding:20px 18px;box-shadow:0 2px 8px rgba(11,31,69,.08)}
+.lxwait p{margin:0 0 14px;color:#6b7488;font-size:14.5px}
+.lxself{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;background:#fff;border-radius:12px;padding:12px 14px}
+.lxself span{font:700 14px var(--f-head);color:var(--navy);flex:1}
+.lxnav{display:flex;align-items:center;gap:10px;margin-top:22px}.lxnav .sp{flex:1}
+.lxnav .exb{background:#e1e7f1;color:var(--navy)}
+.lxta{width:100%;min-height:170px;border:1.5px solid #d8dde7;border-radius:12px;padding:14px 16px;font:15.5px/1.6 var(--f-body);resize:vertical;background:#fff;color:#1d2433}
+.lxta:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 3px rgba(46,134,222,.18)}
+.lxmine{background:#fff;border-radius:12px;padding:12px 15px;margin-bottom:16px;border-left:5px solid #c9d2e3}
+.lxmine small{font:700 10.5px var(--f-head);letter-spacing:.1em;text-transform:uppercase;color:#9aa1b1}
+.lxmine p{margin:4px 0 0;font-size:14.5px;line-height:1.55;white-space:pre-wrap}
+.lxck{background:#fff;border-radius:13px;padding:8px 16px;box-shadow:0 2px 8px rgba(11,31,69,.08)}
+.lxck .t-chk{padding:11px 0;border-bottom:1px solid #eef1f6;align-items:flex-start;gap:11px}
+.lxck .t-chk:last-child{border-bottom:0}
+.lxck .t-chk span{flex:1;font-size:15px;line-height:1.5;color:#1d2433}
+.lxck .t-chk>i{margin-top:1px}
+.lxmiss{background:#fff;border-radius:13px;padding:15px 18px;border-left:6px solid var(--amber);margin-bottom:16px}
+.lxmiss.ok{border-left-color:var(--green)}
+.lxmiss b{font:700 15px var(--f-head);color:var(--navy)}
+.lxmiss ul{margin:8px 0 0;padding-left:20px}.lxmiss li{margin:5px 0;font-size:15px;line-height:1.5}
+.lxmiss p{font-size:14.5px;color:#4a556b;line-height:1.55;margin:10px 0}
+.lxacts{display:flex;gap:9px;flex-wrap:wrap;margin-top:6px}
+.lxacts .btn{border-radius:12px;text-align:left;line-height:1.35}
+.lxfoot{margin-top:26px;padding-top:16px;border-top:1px solid #d8dde7}
+.lxfoot p{font-size:14px;color:#6b7488;line-height:1.55;margin:0 0 12px}
+@media(max-width:700px){
+  .lxin{padding:16px 13px 40px}
+  .lx .stem{font-size:16.5px}
+  .lx .exbar .exb span{display:none}
+  .lxdots i{width:7px;height:7px}
+  button.lxsec{padding:12px 13px;gap:11px}
+  .lxacts .btn{flex:1 1 100%;text-align:center}
+  .lxmiss{padding:13px 15px}
+}
 </style>
 <script src="../gate.js"></script>
 </head><body>
@@ -445,6 +518,7 @@ mark{background:var(--hl);color:inherit;border-radius:3px;padding:0 1px}
     <button class="ib" data-act="home" aria-label="Library"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg><span class="lb">Library</span></button>
     <span class="sub" id="bsub"></span>
     <span class="sp"></span><span class="ind" id="ind"></span><span class="prog"><i id="prog"></i></span>
+    <button class="ib" id="lrnb" data-act="learn" aria-label="Learn mode" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M7 10v5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5"/></svg><span class="lb">Learn</span></button>
     <button class="ib" data-tool="search" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="lb">Search</span></button>
     <button class="ib" data-act="toc" aria-label="Contents"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="lb">Contents</span></button>
     <button class="ib" data-act="sound" aria-label="Sound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg><span class="lb">Sound</span></button>
@@ -6226,7 +6300,8 @@ function paintLib(){
       const b = byId(l.id);
       if (!b){ h += `<div class="bk soon"><div class="sp" style="background:${s.color}"></div><div class="bd"><small>${l.lec}</small><b>${l.title}</b><em>Coming next</em></div></div>`; continue; }
       const p = Prog.pct(b), d = Prog.data.books[b.id], tags = [...new Set(b.pages.map(x => x[1]).filter(Boolean))].slice(0, 3);
-      h += `<button class="bk" data-open="${b.id}"><div class="sp" style="background:${s.color}"></div><div class="bd"><small>${b.lec}</small><b>${b.title}</b><div class="tg">${tags.map(t => `<i>${t}</i>`).join('')}</div><em>${b.pages.length + 1} pages${d && d.q ? ' · quiz ' + d.q[0] + '/' + d.q[1] : ''}</em></div>${ring(p)}</button>`;
+      const lrn = hasLearn(b.id), ld = lrn ? lDone(b.id) : 0, lt = lrn ? LEARN[b.id].secs.length : 0;
+      h += `<button class="bk" data-open="${b.id}"><div class="sp" style="background:${s.color}"></div><div class="bd"><small>${b.lec}</small><b>${b.title}</b><div class="tg">${lrn ? `<i class="lrn">learn mode${ld ? ` · ${ld}/${lt}` : ''}</i>` : ''}${tags.map(t => `<i>${t}</i>`).join('')}</div><em>${b.pages.length + 1} pages${d && d.q ? ' · quiz ' + d.q[0] + '/' + d.q[1] : ''}</em></div>${ring(p)}</button>`;
     }
     h += '</div></section>';
   }
@@ -6279,13 +6354,14 @@ function upd(){
 }
 function goTo(i){ if (!pf) return; closeOv(); const L = mode === 'spread' ? i - i % 2 : i, st = mode === 'spread' ? 2 : 1; if (L === at) return; if (L === at + st) pf.next(); else if (L === at - st) pf.prev(); else pf.jump(L); }
 function closeOv(){ $$('.ov').forEach(o => o.hidden = true); }
+function paintLearnBtn(){ const b = $('#lrnb'); if (b) b.hidden = !(cur && hasLearn(cur.id)); }
 function openBook(id, keep){
   const b = byId(id); if (!b) return home();
   if (b.tpl.content.querySelector('[data-ix=chest],[data-3d]') && !window.THREE && !b._tried){ b._tried = 1; const s = document.createElement('script'); s.src = 'three.min.js'; s.onload = s.onerror = () => openBook(id, keep); document.head.appendChild(s); return; }
   cur = b; at = keep ? at : (Prog.data.books[id] ? Prog.data.books[id].last || 0 : 0);
   lib.hidden = true; app.hidden = false; $('#bsub').textContent = b.subj + ' · ' + b.lec + ' · ' + b.title;
   try { if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id); } catch (e){}
-  mount();
+  paintLearnBtn(); mount();
 }
 function home(){
   unmount(); cur = null; app.hidden = true; lib.hidden = false; document.body.classList.remove('single'); paintLib();
@@ -6300,6 +6376,7 @@ document.addEventListener('click', e => {
   if (a === 'next' && pf) pf.next(); else if (a === 'prev' && pf) pf.prev();
   else if (a === 'sound') b.classList.toggle('on', Snd.toggle());
   else if (a === 'home') { closeOv(); home(); }
+  else if (a === 'learn') { closeOv(); if (cur) openLearn(cur.id); }
   else if (a === 'toc'){ $('#ovl').innerHTML = PAGES.map((p, i) => `<li><button data-go="${i}"><b>${i + 1}</b><span>${p[0]}</span><em>${p[1]}</em></button></li>`).join(''); $('#ov').hidden = false; }
   else if (a === 'acct'){ paintAcct(); $('#ovacct').hidden = false; }
   else if (a === 'signin') Sync.signIn(); else if (a === 'signout') Sync.signOut();
@@ -6344,6 +6421,7 @@ const ICO = {
   x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>',
   find: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',
   chart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
+  learn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M7 10v5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5"/></svg>',
   cup: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 21h8"/></svg>'
 };
 
@@ -6777,12 +6855,280 @@ window.addEventListener('beforeunload', () => { if (X && !X.done) saveExam(); })
 /* the strip of tools under the library heading */
 function toolStrip(){
   const d = PX(), wrong = QB.filter(q => d.qb[q.id] && d.qb[q.id][2] === 0).length, fcn = fcCounts(BOOKS.map(b => b.id)), used = QB.filter(q => d.qb[q.id]).length, x = xpOf(d), st = streak(d);
+  const lb = BOOKS.filter(x => hasLearn(x.id)), lsec = lb.reduce((n, x) => n + LEARN[x.id].secs.length, 0), lgot = lb.reduce((n, x) => n + lDone(x.id), 0);
   const it = [['qb', ICO.q, 'Question bank', used ? `${used} of ${QB.length} used` : `${QB.length} questions`], ['mist', ICO.x, 'Mistakes', wrong ? wrong + ' to retry' : 'none yet'], ['cards', ICO.cards, 'Flashcards', fcn.due ? fcn.due + ' due today' : CARDS.length + ' cards'], ['search', ICO.find, 'Search', 'every page'], ['perf', ICO.chart, 'Performance', x.xp + ' XP' + (st ? ' · ' + st + '-day streak' : '')]];
-  return `<div class="tstrip">${it.map(t => `<button data-tool="${t[0]}">${t[1]}<b>${t[2]}</b><small>${t[3]}</small></button>`).join('')}<a href="../board/">${ICO.cup}<b>Leaderboard</b><small>this week</small></a></div>`;
+  return `<div class="tstrip">${lb.length ? `<button class="tlrn" data-learn="${lb[0].id}">${ICO.learn}<b>Learn mode</b><small>${lgot ? `${lgot} of ${lsec} rounds done` : `${lb.length} lecture${lb.length > 1 ? 's' : ''}, taught by question`}</small></button>` : ''}${it.map(t => `<button data-tool="${t[0]}">${t[1]}<b>${t[2]}</b><small>${t[3]}</small></button>`).join('')}<a href="../board/">${ICO.cup}<b>Leaderboard</b><small>this week</small></a></div>`;
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-tool]'); if (b){ closeOv(); openTool(b.dataset.tool); } });
 
 /* start once every part of the page is defined */
+if (document.fonts && document.fonts.ready) Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1200))]).then(start); else start();
+
+/* ---------- Learn mode: ask first, explain back ---------- */
+const LEARN = {
+'mic-l1': {
+  blurb: `Four short rounds. Each one asks before it tells, and ends with you explaining the idea in your own words. Nothing here is new material: it is the same lecture, taken in the order the facts actually follow each other.`,
+  secs: [
+  { id: 'a', t: 'Why anything gets in at all', goal: 'Work out why this tract is infected so often, and where the line between upper and lower is drawn.', pages: [1, 2],
+    steps: [
+    { q: `You breathe thousands of litres of air a day and it is never sterile. Yet you are not ill most of the time. What does that tell you about the respiratory tract?`,
+      o: [`The air reaching the nose is practically free of microbes`, `Microbes arrive constantly, and defenses deal with them all the time`, `The nasopharynx is sterile in health`, `Only an already damaged airway can be colonised`],
+      a: 1, hint: `Two of these claim that something is sterile. Is any surface open to the outside air ever sterile?`,
+      why: `Microbes arrive with every breath, and the nasopharynx and respiratory tract carry non-pathogenic flora even in health. The host meets the rest with three standing defenses: <b>antibodies</b> that neutralise toxins, <b>phagocytes</b> that destroy bacteria, and <b>complement</b> for direct lysis. Infection is what happens when that balance tips, not when a microbe simply arrives.` },
+    { q: `Infections are split into upper and lower. Which one of these belongs to the lower group?`,
+      o: [`Otitis media`, `Epiglottitis`, `Bronchiolitis`, `Sinusitis`],
+      a: 2, hint: `The dividing landmark is the voice box. Which of these four sits below it?`,
+      why: `The larynx is the divider. <b>Below it:</b> pneumonia, bronchitis, bronchiolitis, tuberculosis. <b>Above it:</b> the common cold, otitis media, sinusitis, pharyngitis and tonsillitis, epiglottitis, laryngotracheitis. Epiglottitis sits above the vocal cords, so it counts as upper even though it threatens the airway.` },
+    { p: `A child has bacterial sinusitis. A few days later the same child has acute otitis media, caused by the same organism. Work out the route before you read on: how did it get from the sinus to the middle ear?`,
+      r: `Through the <b>nasopharynx</b>. The sinuses drain into it, and the Eustachian tube runs from it to the middle ear, so an organism colonising one space has a short path to the other. That is why <b>S. pneumoniae, H. influenzae and M. catarrhalis</b> head the list for sinusitis and for otitis media alike.`,
+      ext: `The lecture states that sinusitis pathogens often progress to the middle ear, especially in children. The Eustachian tube route, and the reason children are hit harder (a shorter, more horizontal tube that drains less well), come from standard anatomy rather than from the slide.` },
+    { q: `Given all that, which group causes the majority of upper respiratory infections?`,
+      o: [`Bacteria`, `Viruses`, `Fungi`, `Anaerobes`],
+      a: 1,
+      why: `<b>Viruses</b> cause the majority: rhinitis, pharyngitis, sinusitis, bronchitis. Bacteria matter and fungi matter, mostly in the immunocompromised and in diabetics, but they are the minority. Hold on to that proportion, because it decides what treatment is reasonable, which is the next round.` }],
+    ex: { q: `In two or three sentences, explain to a classmate who missed the lecture why most colds and sore throats need no antibiotic.`,
+      pts: [`Viruses cause most upper respiratory infections`, `Antibiotics act on bacteria, not on viruses`, `The host already has working defenses: antibodies, phagocytes, complement`, `Treatment of the common cold is symptomatic`, `Bacteria are still possible, with S. pneumoniae, H. influenzae and M. catarrhalis at the head of the list`] } },
+
+  { id: 'b', t: 'The cold, and why nothing cures it', goal: 'Derive the whole management of the common cold from two properties of one virus.', pages: [3, 4],
+    steps: [
+    { q: `A patient had 48 to 72 hours between exposure and symptoms, then nasal discharge and obstruction, sneezing, sore throat and cough. Which single finding would make you doubt an ordinary cold?`,
+      o: [`Myalgia`, `Headache`, `A high fever`, `Cough`],
+      a: 2, hint: `Three of these are listed as things that may be present. One is listed as rare.`,
+      why: `<b>High fever is rare</b> in the common cold; myalgia and headache may be present. That incubation period and that set of symptoms are enough on their own: diagnosis is <b>clinical</b>, and no test is needed.` },
+    { p: `Treatment is decongestants, antipyretics, fluids and bed rest. Something you would expect for a common viral illness is missing from that list. Name it, and say why it is missing.`,
+      r: `A <b>vaccine</b>. None is commercially available for the common cold. Rhinovirus has <b>over 100 serotypes</b>, so immunity raised against one is close to useless against the next. That is why prevention falls back on hand washing and on restricting activities so you do not infect others.`,
+      ext: `The lecture gives "over 100 serotypes" and "no vaccine available" as separate facts. Joining them is the usual explanation, but the slide does not spell it out.` },
+    { q: `Rhinovirus grows at 33°C and is acid labile. Which reading fits both properties?`,
+      o: [`It thrives in the stomach and spreads by the faecal-oral route`, `It favours the cooler upper airway, and stomach acid destroys it`, `It survives best deep in the lung at core temperature`, `It is easily inactivated by alcohol hand rub`],
+      a: 1, hint: `33°C is below core body temperature. Which part of you runs cooler than the rest? And acid labile means it does not survive acid.`,
+      why: `33°C is about the temperature of the nasal passages, cooler than the 37°C core, which fits a virus that stays in the upper airway instead of descending. Acid lability rules the stomach out, so unlike its relatives the enteroviruses, rhinovirus does not take the faecal-oral route: it travels by respiratory droplets and by hand to hand or hand to object contact.`,
+      ext: `That 33°C matches nasal temperature, and the contrast with the enteroviruses, are the standard reading of the two properties the slide gives.` },
+    { q: `Picornaviruses are naked: no envelope. The lecture says they resist alcohol and detergents. What does that change in practice?`,
+      o: [`Nothing: alcohol gel acts the same way on every virus`, `Hand washing removes them physically where alcohol gel may not inactivate them`, `They cannot survive on objects`, `They can spread only by droplets`],
+      a: 1,
+      why: `Alcohol and detergents work mainly by dissolving a lipid envelope. A naked icosahedral capsid has none, so it survives both, and it survives on hands and surfaces. Washing works because it lifts the virus off and rinses it away. That is exactly why the one prevention the lecture names is <b>hand washing</b>.`,
+      ext: `The slide gives the resistance and the hand washing separately. The mechanism that links them is standard virology.` }],
+    ex: { q: `Explain why hand washing is the prevention of choice for the common cold, and why no vaccine exists.`,
+      pts: [`Rhinoviruses are naked: there is no envelope to dissolve`, `Alcohol and detergents act on envelopes, so they are resisted`, `Washing removes the virus physically`, `Over 100 serotypes make a vaccine impractical`, `Spread is by droplets and by hand to hand or hand to object contact`] } },
+
+  { id: 'c', t: 'Three bacteria, told apart by what they are built from', goal: 'Follow one structure, the capsule, through virulence, diagnosis and prevention.', pages: [6, 7],
+    steps: [
+    { q: `S. pneumoniae carries a polysaccharide capsule, IgA protease, teichoic acid and pneumolysin O. Which is the major virulence factor, and on what grounds?`,
+      o: [`Pneumolysin O, because it damages respiratory epithelium`, `The capsule, because it defeats phagocytosis`, `Teichoic acid, because it anchors the cell wall`, `IgA protease, because it cleaves mucosal antibody`],
+      a: 1, hint: `Which one stops the host killing the organism at all, rather than merely adding to the damage?`,
+      why: `All four contribute, but the <b>capsule</b> is the one that keeps the organism alive against the host's main weapon. Pneumolysin O damages respiratory epithelium and blunts the leukocyte respiratory burst and classical complement fixation; IgA protease gets it past mucosal antibody; the capsule is what makes phagocytosis fail. Watch where the capsule turns up next.` },
+    { q: `The Quellung reaction and latex particle agglutination both test the capsule, strains are serotyped by capsule, and both vaccines are made of capsule. What does that tell you about it, beyond virulence?`,
+      o: [`It is strongly antigenic and varies between strains, so it serves to identify the organism and to vaccinate against it`, `It is not antigenic, which is precisely why it works`, `It is identical in every strain`, `It appears only in laboratory strains`],
+      a: 0,
+      why: `Because the capsule is antigenic and differs between strains, antibody against a known type will swell it (<b>Quellung</b>) or agglutinate latex coated with that antibody, and antibody raised by a vaccine will opsonise it. The two vaccines differ only in how much of that variety they cover: <b>PCV13</b> for children, <b>PPV23</b> for adults.` },
+    { p: `PCV13 is conjugated to diphtheria toxoid. The adult PPV23 is not conjugated to anything. Before you read on: why would the children's version need that extra protein?`,
+      r: `Because a polysaccharide on its own provokes a weak, short-lived antibody response in young children, with no memory. Attaching it to a protein brings <b>T-cell help</b> into the response, which gives stronger antibody and lasting memory, and that is what lets PCV13 prevent invasive disease in infants.`,
+      ext: `The slide says PCV13 is conjugated to diphtheria toxoid and prevents invasive disease. Why conjugation is needed in children is immunology from elsewhere in the course.` },
+    { q: `On blood agar, H. influenzae grows only as tiny colonies hugging a streak of S. aureus. Why there, and nowhere else on the plate?`,
+      o: [`S. aureus secretes an antibiotic that selects for it`, `S. aureus lyses the red cells, releasing the V factor (NAD) that H. influenzae cannot make`, `The two organisms exchange capsular genes`, `S. aureus raises the CO₂ around itself`],
+      a: 1, hint: `H. influenzae needs X (hematin) and V (NAD) to grow. Blood agar holds whole red cells. Where exactly is the NAD?`,
+      why: `This is the <b>satellite phenomenon</b>. Blood agar supplies X, but V stays locked inside intact red cells; haemolysis by S. aureus releases it, so Haemophilus can grow only in that zone. <b>Chocolate agar</b> is blood agar heated until the cells lyse, which is why it supplies both factors everywhere, with growth better still in 10% CO₂.` },
+    { p: `Hib disease is rare in the first two months of life, and rare in a vaccinated child. A single mechanism explains both. What is it?`,
+      r: `<b>Anticapsular antibody.</b> In the first two months it is the mother's, crossing the placenta; after vaccination it is the child's own. Between the two there is neither, and that is exactly the age band the lecture gives for Hib meningitis in the unvaccinated: <b>3 months to 2 years</b>. The vaccine is given at 2, 4 and 6 months and again at 12 to 15 months, and may be combined with DPT.` },
+    { q: `Moraxella catarrhalis is a gram-negative diplococcus, normal upper respiratory flora, working through endotoxin. Which patient fits bronchopneumonia caused by it?`,
+      o: [`A healthy young adult after a cold`, `An elderly patient with COPD`, `A neonate`, `A traveller just back from abroad`],
+      a: 1,
+      why: `It is normal flora, so it needs an airway that is already damaged. The lecture ties it to otitis media and sinusitis generally, and to bronchitis and bronchopneumonia in <b>elderly patients with COPD</b>. The same logic showed up with H. influenzae: exacerbations of acute bronchitis in smokers with COPD. Treatment is amoxicillin with clavulanate, or a second or third generation cephalosporin.` }],
+    ex: { q: `The capsule turned up three separate times in this round. Explain all three roles in your own words.`,
+      pts: [`Virulence: it prevents phagocytosis`, `Diagnosis: Quellung swelling and latex agglutination detect capsular antigen`, `Typing: strains are serotyped by capsule (S. pneumoniae, and H. influenzae type b)`, `Prevention: vaccines are made of capsular polysaccharide (PCV13, PPV23, Hib)`, `In young children the polysaccharide is conjugated to a protein to get a lasting response`] } },
+
+  { id: 'd', t: 'Your own flora, turned against you', goal: 'See what has to change before a harmless resident causes disease.', pages: [8, 9],
+    steps: [
+    { q: `Viridans streptococci are normal mouth flora, transmitted endogenously: nothing arrives from outside. They make dextran. What does dextran let them do?`,
+      o: [`Resist penicillin`, `Adhere: onto tooth enamel, and onto each other`, `Produce a toxin`, `Ferment lactose`],
+      a: 1,
+      why: `Dextran is a <b>biofilm</b>. It glues the organism and the rest of the oral flora onto enamel, which is dental plaque, and that is how S. mutans causes caries. The same adherence onto a damaged heart valve builds a vegetation, and growth inside that vegetation shields the organism from the immune system.` },
+    { p: `A patient with a damaged heart valve is given antibiotics before dental work. Build the chain of events that prophylaxis is there to interrupt.`,
+      r: `Dental work disturbs plaque and gum, <b>viridans streptococci enter the blood</b>, they reach the damaged valve, dextran-mediated adherence fixes them to it, a vegetation forms, and growth within it hides them from the immune system: <b>subacute infective endocarditis</b>. Antibiotics beforehand cover the bacteraemia. Once it is established, treatment is penicillin G with an aminoglycoside.`,
+      ext: `The slide gives the prophylaxis and the disease. Spelling out the bacteraemia step between them is the standard account.` },
+    { q: `A patient has a greyish pseudomembrane along the gum margins, gums that bleed easily and foul breath. The stained film shows spiral bacteria and fusiform bacilli. Which statement is right?`,
+      o: [`This is diphtheria, and that is the diphtheria pseudomembrane`, `This is Vincent angina: organisms already in the mouth have overgrown`, `This is thrush, and the membrane is Candida`, `This is scarlet fever`],
+      a: 1, hint: `Look at which organisms were seen. Are treponemes and fusiform bacilli visitors, or residents?`,
+      why: `Acute necrotizing ulcerative gingivitis, called trench mouth or <b>Vincent angina</b>: the treponemes and fusiform bacilli are mouth flora that have overgrown. The spirochaetes are demonstrated by <b>dark field microscopy or a Fontana stain</b> rather than relied on from a routine Gram film. Note the contrast with the diphtheria membrane, which comes from an organism carried in the throat and acting through a toxin; that one is in the next lecture.` },
+    { q: `Candida albicans makes pseudohyphae and budding yeasts at 20°C, and germ tubes at 37°C in serum. Thrush is listed in neonates, in patients on steroids, in diabetes and in AIDS. What do those four share?`,
+      o: [`All four involve antibiotic use`, `In each, the local or cell-mediated control over a normal coloniser is weakened`, `All four are acquired in hospital`, `In each the Candida came from another person`],
+      a: 1,
+      why: `Candida is a normal coloniser, and thrush is what happens when the control over it weakens. A neonate's immunity is immature, steroids suppress it, diabetes impairs it and raises mucosal glucose, and in AIDS the cell-mediated arm that holds mucosal Candida in check is lost. Diagnosis is by <b>KOH</b> showing pseudohyphae, true hyphae and budding yeasts, with culture on <b>Sabouraud's dextrose agar with chloramphenicol</b>; treatment is topical or oral imidazole, or nystatin.`,
+      ext: `The lecture lists the four risk groups. Naming the thread that runs through them is reasoning, not a statement on the slide.` }],
+    ex: { q: `Explain how an organism that lives in you harmlessly ends up causing disease. Use two examples from this round.`,
+      pts: [`It is normal flora, acquired endogenously rather than from outside`, `Something has to change: a surface to stick to, a damaged valve, weakened immunity, poor oral hygiene`, `Adherence matters: dextran onto enamel or onto a valve`, `Overgrowth of existing flora gives Vincent angina`, `Loss of immune control lets Candida cause thrush`] } }
+  ]
+}
+};
+
+/* ----- engine ----- */
+const LBOX = document.createElement('div'); LBOX.id = 'learn'; LBOX.hidden = true; document.body.appendChild(LBOX);
+let LX = null;
+const hasLearn = id => !!LEARN[id];
+const LD = () => { const d = PX(); d.lrn = d.lrn || {}; return d.lrn; };
+const lrec = (b, s) => (LD()[b] || {})[s] || null;
+function lsave(b, s, o){ const L = LD(); L[b] = L[b] || {}; L[b][s] = Object.assign({}, L[b][s], o, {t: Date.now()}); Prog.save(); }
+const lDone = b => (LEARN[b] ? LEARN[b].secs.filter(s => (lrec(b, s.id) || {}).d).length : 0);
+const EXT_NOTE = `<span class="lxext" title="Reasoning that goes beyond the lecture slides">beyond the slides</span>`;
+
+/* learn progress travels with everything else */
+(() => {
+  const m0 = Prog.merge.bind(Prog);
+  Prog.merge = function(R){
+    let ch = m0(R); if (!R || !R.lrn) return ch; const L = LD();
+    for (const b in R.lrn){ L[b] = L[b] || {};
+      for (const s in R.lrn[b]){ const r = R.lrn[b][s], l = L[b][s];
+        if (!l || (r.t || 0) > (l.t || 0)){ if (JSON.stringify(l) !== JSON.stringify(r)){ L[b][s] = r; ch = true; } } } }
+    if (ch){ try { localStorage.setItem(Prog.key, JSON.stringify(Prog.data)); } catch (e){} }
+    return ch;
+  };
+  const x0 = xpOf;
+  xpOf = function(d){ d = d || PX(); const r = x0(d); let n = 0; for (const b in d.lrn || {}) for (const s in d.lrn[b]) if (d.lrn[b][s].d) n++; r.lrn = n; r.xp += 15 * n; return r; };
+})();
+
+function openLearn(id){
+  if (!LEARN[id]) return;
+  if (typeof Tools !== 'undefined' && Tools.on) closeTool();
+  const secs = LEARN[id].secs; let i = secs.findIndex(s => !(lrec(id, s.id) || {}).d); if (i < 0) i = 0;
+  LX = {b: id, si: i, qi: 0, ph: 'map', sel: null, tries: 0, r: 0, n: 0, hit: [], txt: ''};
+  paused = true; LBOX.hidden = false; document.body.classList.add('tooling'); lxDraw(); LBOX.scrollTop = 0;
+}
+function closeLearn(){ LX = null; paused = false; LBOX.hidden = true; LBOX.innerHTML = ''; document.body.classList.remove('tooling'); if (!cur) paintLib(); }
+function lxBook(p){ const id = LX.b; closeLearn(); at = Math.max(0, (p || 1) - 1); openBook(id, true); }
+
+const lxSec = () => LEARN[LX.b].secs[LX.si];
+const lxStep = () => lxSec().steps[LX.qi];
+
+function lxDraw(){
+  const L = LEARN[LX.b], b = byId(LX.b);
+  const head = `<header class="exbar"><button class="exb" data-l="close">${ICO.back}<span>${cur ? 'Back to the book' : 'Library'}</span></button>
+    <div class="exitem"><b>Learn · ${esc(b.title)}</b><small>${esc(b.subj)} · ${esc(b.lec)}</small></div>
+    <span class="sp"></span>${LX.ph === 'map' ? '' : `<span class="lxdots">${L.secs.map((s, i) => `<i class="${i < LX.si || (lrec(LX.b, s.id) || {}).d ? 'on' : ''}${i === LX.si ? ' cur' : ''}"></i>`).join('')}</span>`}
+    ${LX.ph === 'map' ? '' : `<button class="exb" data-l="map">Rounds</button>`}</header>`;
+  let body = '';
+  if (LX.ph === 'map') body = lxMap();
+  else if (LX.ph === 'step') body = lxStepHtml();
+  else if (LX.ph === 'ex') body = lxExHtml();
+  else if (LX.ph === 'secdone') body = lxSecDone();
+  LBOX.innerHTML = `<div class="lx">${head}<main class="lxbody" id="lxbody">${body}</main></div>`;
+  const ta = LBOX.querySelector('.lxta'); if (ta && matchMedia('(hover:hover)').matches) ta.focus();
+}
+
+function lxMap(){
+  const L = LEARN[LX.b], b = byId(LX.b), done = lDone(LX.b);
+  return `<div class="lxin">
+   <div class="lxhero"><small>Learn mode</small><h1>${esc(b.title)}</h1><p>${L.blurb}</p>
+    ${done ? `<p class="lxp">${done} of ${L.secs.length} rounds done.</p>` : ''}</div>
+   ${L.secs.map((s, i) => { const r = lrec(LX.b, s.id), open = i === 0 || (lrec(LX.b, L.secs[i - 1].id) || {}).d || (r && r.d);
+     return `<button class="lxsec ${r && r.d ? 'done' : ''} ${open ? '' : 'lock'}" ${open ? `data-go="${i}"` : 'disabled'}>
+      <span class="n">${r && r.d ? '✓' : i + 1}</span>
+      <span class="t"><b>${esc(s.t)}</b><small>${esc(s.goal)}</small>
+        ${r && r.d ? `<em>${r.s[0]} of ${r.s[1]} right first time · you ticked ${r.e[0]} of ${r.e[1]} points</em>` : `<em>${s.steps.length} questions, then explain it back</em>`}</span>
+      <span class="go">${open ? (r && r.d ? 'Again' : 'Start') : 'Locked'}</span></button>`; }).join('')}
+   <div class="lxfoot"><p>Learn mode asks before it tells, so a wrong answer costs nothing: the first guess is only there to make the answer stick. When you are done here, the book itself is the place to revise.</p>
+    <button class="btn gh" data-l="book">Open the book instead</button></div></div>`;
+}
+
+function lxStepHtml(){
+  const s = lxSec(), st = lxStep(), nth = `Question ${LX.qi + 1} of ${s.steps.length}`;
+  let h = `<div class="lxin"><div class="lxtag"><i>${LX.si + 1}</i>${esc(s.t)}<span class="sp"></span><small>${nth}</small></div>`;
+  if (st.o){
+    const shown = LX.sel != null && (LX.sel === st.a || LX.tries >= 2);
+    h += `<div class="stem">${st.q}</div><div class="opts">${st.o.map((o, k) => {
+      let c = ''; if (LX.sel === k) c += 'sel '; if (shown){ if (k === st.a) c += 'right '; else if (LX.sel === k) c += 'wrong '; }
+      else if (LX.tries === 1 && LX.sel === k) c += 'wrong ';
+      return `<div class="opt ${c}" data-lo="${k}" role="button" tabindex="0"><span class="l">${LET[k]}</span><span class="t">${o}</span></div>`; }).join('')}</div>`;
+    if (LX.tries === 1 && !shown) h += `<div class="lxhint"><b>Not that one. Think again:</b> ${st.hint || 'Read the options once more and rule out the ones that claim too much.'}</div>`;
+    if (shown) h += `<div class="expl ${LX.sel === st.a ? 'ok' : 'no'}"><div class="vt">${LX.sel === st.a ? (LX.tries > 1 ? 'Right, second time' : 'Right') : 'The answer'}</div><p>${st.why}</p>${st.ext ? `<p class="lxextp">${EXT_NOTE} ${st.ext}</p>` : ''}</div>`;
+  } else {
+    h += `<div class="stem">${st.p}</div>`;
+    if (LX.sel == null) h += `<div class="lxwait"><p>Answer it in your head, or out loud, before you look. The guess is what makes the answer stick.</p><button class="btn big" data-l="reveal">I have my answer</button></div>`;
+    else h += `<div class="expl ${LX.sel === 1 ? 'ok' : ''}"><div class="vt">The answer</div><p>${st.r}</p>${st.ext ? `<p class="lxextp">${EXT_NOTE} ${st.ext}</p>` : ''}</div>
+      ${LX.sel === 0 ? `<div class="lxself"><span>Did you have it?</span><button class="btn gh" data-lself="1">I had it</button><button class="btn gh" data-lself="0">Not quite</button></div>` : ''}`;
+  }
+  const can = st.o ? (LX.sel != null && (LX.sel === st.a || LX.tries >= 2)) : (LX.sel === 1 || LX.sel === 2);
+  h += `<div class="lxnav">${LX.qi ? `<button class="exb" data-l="back">‹ Previous</button>` : '<span></span>'}<span class="sp"></span>
+    ${can ? `<button class="btn" data-l="next">${LX.qi === s.steps.length - 1 ? 'Explain it back ›' : 'Next ›'}</button>` : ''}</div></div>`;
+  return h;
+}
+
+function lxExHtml(){
+  const s = lxSec(), ex = s.ex;
+  if (!LX.hit.length){
+    return `<div class="lxin"><div class="lxtag"><i>${LX.si + 1}</i>${esc(s.t)}<span class="sp"></span><small>Explain it back</small></div>
+     <div class="stem">${ex.q}</div>
+     <p class="lxp">Write it as if the other person never saw the lecture. Nobody marks this but you: the point is to find the gap between knowing the words and being able to say the idea.</p>
+     <textarea class="lxta" placeholder="Start with the thing that has to be true first, then what follows from it…">${esc(LX.txt)}</textarea>
+     <div class="lxnav"><button class="exb" data-l="skipex">Skip this</button><span class="sp"></span><button class="btn" data-l="check">Show the checklist</button></div></div>`;
+  }
+  return `<div class="lxin"><div class="lxtag"><i>${LX.si + 1}</i>${esc(s.t)}<span class="sp"></span><small>Tick what you said</small></div>
+   ${LX.txt ? `<div class="lxmine"><small>What you wrote</small><p>${esc(LX.txt)}</p></div>` : ''}
+   <div class="stem" style="font-size:16px">Tick every point you actually made. Be strict with yourself.</div>
+   <div class="lxck">${ex.pts.map((p, i) => `<label class="t-chk"><input type="checkbox" data-lp="${i}" ${LX.hit[i] ? 'checked' : ''}><i></i><span>${p}</span></label>`).join('')}</div>
+   <div class="lxnav"><span class="sp"></span><button class="btn" data-l="finish">Finish this round</button></div></div>`;
+}
+
+function lxSecDone(){
+  const L = LEARN[LX.b], s = lxSec(), r = lrec(LX.b, s.id) || {s: [0, 0], e: [0, 0]}, nx = L.secs[LX.si + 1], miss = s.ex.pts.filter((p, i) => !(LX.hit[i]));
+  const all = L.secs.every(x => (lrec(LX.b, x.id) || {}).d);
+  return `<div class="lxin"><div class="lxhero"><small>Round ${LX.si + 1} done</small><h1>${esc(s.t)}</h1>
+    <p class="lxp"><b>${r.s[0]} of ${r.s[1]}</b> right at the first attempt · you ticked <b>${r.e[0]} of ${r.e[1]}</b> points when you explained it.</p></div>
+   ${miss.length ? `<div class="lxmiss"><b>Points you did not make:</b><ul>${miss.map(p => `<li>${p}</li>`).join('')}</ul><p>Say the whole thing again, out loud, with those in it. ${s.pages ? `The book covers this on pages ${s.pages.join(' and ')}.` : ''}</p>${s.pages ? `<button class="btn gh" data-lpage="${s.pages[0]}">Open that page</button>` : ''}</div>` : `<div class="lxmiss ok"><b>You made every point.</b><p>Say it once more without the checklist in front of you and this one is yours.</p></div>`}
+   <div class="lxacts">${nx ? `<button class="btn big" data-go="${LX.si + 1}">Next round: ${esc(nx.t)}</button>` : ''}
+    ${all ? `<button class="btn big" data-l="qb">Test yourself on this lecture</button>` : ''}
+    <button class="btn gh" data-l="map">All rounds</button><button class="btn gh" data-lpage="1">Read the book</button></div>
+   ${all ? `<div class="lxfoot"><p>That is the whole lecture. The question bank and the flashcards are the next step: you have the ideas, now make them quick.</p></div>` : ''}</div>`;
+}
+
+function lxGo(i){ LX.si = i; LX.qi = 0; LX.sel = null; LX.tries = 0; LX.r = 0; LX.n = 0; LX.hit = []; LX.txt = ''; LX.ph = 'step'; lxDraw(); LBOX.scrollTop = 0; }
+function lxNext(){
+  const s = lxSec();
+  if (LX.qi === s.steps.length - 1){ LX.ph = 'ex'; LX.sel = null; LX.tries = 0; lxDraw(); LBOX.scrollTop = 0; return; }
+  LX.qi++; LX.sel = null; LX.tries = 0; lxDraw(); const m = $('#lxbody'); if (m) m.scrollTop = 0;
+}
+function lxFinish(){
+  const s = lxSec(), hit = LX.hit.filter(Boolean).length;
+  lsave(LX.b, s.id, {d: 1, s: [LX.r, s.steps.length], e: [hit, s.ex.pts.length], x: LX.txt.slice(0, 900)});
+  LX.ph = 'secdone'; lxDraw(); LBOX.scrollTop = 0;
+}
+
+LBOX.addEventListener('click', e => {
+  const t = e.target;
+  const lo = t.closest('[data-lo]'); if (lo && LX.ph === 'step'){
+    const st = lxStep(); if (LX.sel != null && (LX.sel === st.a || LX.tries >= 2)) return;
+    const k = +lo.dataset.lo; LX.sel = k; LX.tries++;
+    if (k === st.a && LX.tries === 1) LX.r++;
+    if (k !== st.a && LX.tries < 2) LX.sel = k; else if (k !== st.a) LX.sel = k;
+    lxDraw(); return;
+  }
+  const self = t.closest('[data-lself]'); if (self){ if (self.dataset.lself === '1') LX.r++; LX.sel = 2; lxDraw(); return; }
+  const go = t.closest('[data-go]'); if (go) return lxGo(+go.dataset.go);
+  const pg = t.closest('[data-lpage]'); if (pg) return lxBook(+pg.dataset.lpage);
+  const b = t.closest('[data-l]'); if (!b) return;
+  const a = b.dataset.l;
+  if (a === 'close') return closeLearn();
+  if (a === 'map'){ LX.ph = 'map'; lxDraw(); LBOX.scrollTop = 0; return; }
+  if (a === 'next') return lxNext();
+  if (a === 'back'){ if (LX.qi){ LX.qi--; LX.sel = null; LX.tries = 0; lxDraw(); } return; }
+  if (a === 'reveal'){ LX.sel = 0; lxDraw(); return; }
+  if (a === 'check'){ const ta = LBOX.querySelector('.lxta'); LX.txt = ta ? ta.value.trim() : ''; LX.hit = lxSec().ex.pts.map(() => false); lxDraw(); LBOX.scrollTop = 0; return; }
+  if (a === 'skipex'){ const ta = LBOX.querySelector('.lxta'); LX.txt = ta ? ta.value.trim() : ''; LX.hit = lxSec().ex.pts.map(() => false); lxFinish(); return; }
+  if (a === 'finish') return lxFinish();
+  if (a === 'book') return lxBook(1);
+  if (a === 'qb'){ const id = LX.b; closeLearn(); openTool('qb'); QS.off = BOOKS.map(x => x.id).filter(x => x !== id); QS.pool = 'all'; QS.n = Math.min(8, QB.filter(q => q.b === id).length); saveQS(); drawTool(); return; }
+});
+LBOX.addEventListener('change', e => { const p = e.target.closest('[data-lp]'); if (p){ LX.hit[+p.dataset.lp] = p.checked; } });
+document.addEventListener('keydown', e => {
+  if (!LX || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'INPUT') return;
+  if (e.key === 'Escape') return closeLearn();
+  if (LX.ph !== 'step') return;
+  const st = lxStep(), shown = st.o ? (LX.sel != null && (LX.sel === st.a || LX.tries >= 2)) : (LX.sel === 1 || LX.sel === 2);
+  const k = e.key.toLowerCase();
+  if (st.o && !shown && /^[a-d]$/.test(k) && LET.indexOf(k.toUpperCase()) < st.o.length){ LBOX.querySelector(`[data-lo="${LET.indexOf(k.toUpperCase())}"]`).click(); return; }
+  if (e.key === 'Enter'){ e.preventDefault(); if (!st.o && LX.sel == null){ LX.sel = 0; lxDraw(); return; } if (shown) lxNext(); }
+});
+document.addEventListener('click', e => { const b = e.target.closest('[data-learn]'); if (b){ closeOv(); openLearn(b.dataset.learn); } });
+
 if (document.fonts && document.fonts.ready) Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1200))]).then(start); else start();
 
 </script>
