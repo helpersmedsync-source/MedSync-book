@@ -508,6 +508,8 @@ button.lxsec.lock{opacity:.5}button.lxsec.lock .go{color:#9aa1b1}
   .lxacts .btn{flex:1 1 100%;text-align:center}
   .lxmiss{padding:13px 15px}
 }
+.lxgrp{margin-bottom:16px}
+.lxgrp>b{display:block;font:700 11.5px var(--f-head);letter-spacing:.14em;text-transform:uppercase;color:#6b7488;border-left:4px solid var(--c);padding-left:8px;margin:0 0 8px}
 </style>
 <script src="../gate.js"></script>
 </head><body>
@@ -6857,7 +6859,7 @@ function toolStrip(){
   const d = PX(), wrong = QB.filter(q => d.qb[q.id] && d.qb[q.id][2] === 0).length, fcn = fcCounts(BOOKS.map(b => b.id)), used = QB.filter(q => d.qb[q.id]).length, x = xpOf(d), st = streak(d);
   const lb = BOOKS.filter(x => hasLearn(x.id)), lsec = lb.reduce((n, x) => n + LEARN[x.id].secs.length, 0), lgot = lb.reduce((n, x) => n + lDone(x.id), 0);
   const it = [['qb', ICO.q, 'Question bank', used ? `${used} of ${QB.length} used` : `${QB.length} questions`], ['mist', ICO.x, 'Mistakes', wrong ? wrong + ' to retry' : 'none yet'], ['cards', ICO.cards, 'Flashcards', fcn.due ? fcn.due + ' due today' : CARDS.length + ' cards'], ['search', ICO.find, 'Search', 'every page'], ['perf', ICO.chart, 'Performance', x.xp + ' XP' + (st ? ' · ' + st + '-day streak' : '')]];
-  return `<div class="tstrip">${lb.length ? `<button class="tlrn" data-learn="${lb[0].id}">${ICO.learn}<b>Learn mode</b><small>${lgot ? `${lgot} of ${lsec} rounds done` : `${lb.length} lecture${lb.length > 1 ? 's' : ''}, taught by question`}</small></button>` : ''}${it.map(t => `<button data-tool="${t[0]}">${t[1]}<b>${t[2]}</b><small>${t[3]}</small></button>`).join('')}<a href="../board/">${ICO.cup}<b>Leaderboard</b><small>this week</small></a></div>`;
+  return `<div class="tstrip">${lb.length ? `<button class="tlrn" data-learn="">${ICO.learn}<b>Learn mode</b><small>${lgot ? `${lgot} of ${lsec} rounds done` : `${lb.length} lecture${lb.length > 1 ? 's' : ''} ready`}</small></button>` : ''}${it.map(t => `<button data-tool="${t[0]}">${t[1]}<b>${t[2]}</b><small>${t[3]}</small></button>`).join('')}<a href="../board/">${ICO.cup}<b>Leaderboard</b><small>this week</small></a></div>`;
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-tool]'); if (b){ closeOv(); openTool(b.dataset.tool); } });
 
@@ -6987,8 +6989,11 @@ const EXT_NOTE = `<span class="lxext" title="Reasoning that goes beyond the lect
 })();
 
 function openLearn(id){
-  if (!LEARN[id]) return;
+  if (id && !LEARN[id]) return;
   if (typeof Tools !== 'undefined' && Tools.on) closeTool();
+  const lb = BOOKS.filter(x => hasLearn(x.id));
+  if (!id && lb.length === 1) id = lb[0].id;
+  if (!id){ LX = {b: null, si: 0, qi: 0, ph: 'pick', sel: null, tries: 0, r: 0, n: 0, hit: [], txt: ''}; paused = true; LBOX.hidden = false; document.body.classList.add('tooling'); lxDraw(); LBOX.scrollTop = 0; return; }
   const secs = LEARN[id].secs; let i = secs.findIndex(s => !(lrec(id, s.id) || {}).d); if (i < 0) i = 0;
   LX = {b: id, si: i, qi: 0, ph: 'map', sel: null, tries: 0, r: 0, n: 0, hit: [], txt: ''};
   paused = true; LBOX.hidden = false; document.body.classList.add('tooling'); lxDraw(); LBOX.scrollTop = 0;
@@ -7000,8 +7005,13 @@ const lxSec = () => LEARN[LX.b].secs[LX.si];
 const lxStep = () => lxSec().steps[LX.qi];
 
 function lxDraw(){
+  if (LX.ph === 'pick'){
+    LBOX.innerHTML = `<div class="lx"><header class="exbar"><button class="exb" data-l="close">${ICO.back}<span>${cur ? 'Back to the book' : 'Library'}</span></button><div class="exitem"><b>Learn mode</b><small>Pick a lecture</small></div><span class="sp"></span></header><main class="lxbody">${lxPick()}</main></div>`;
+    return;
+  }
   const L = LEARN[LX.b], b = byId(LX.b);
   const head = `<header class="exbar"><button class="exb" data-l="close">${ICO.back}<span>${cur ? 'Back to the book' : 'Library'}</span></button>
+    ${BOOKS.filter(x => hasLearn(x.id)).length > 1 ? `<button class="exb ic" data-l="pick" aria-label="Pick a lecture">${ICO.list}</button>` : ''}
     <div class="exitem"><b>Learn · ${esc(b.title)}</b><small>${esc(b.subj)} · ${esc(b.lec)}</small></div>
     <span class="sp"></span>${LX.ph === 'map' ? '' : `<span class="lxdots">${L.secs.map((s, i) => `<i class="${i < LX.si || (lrec(LX.b, s.id) || {}).d ? 'on' : ''}${i === LX.si ? ' cur' : ''}"></i>`).join('')}</span>`}
     ${LX.ph === 'map' ? '' : `<button class="exb" data-l="map">Rounds</button>`}</header>`;
@@ -7014,6 +7024,17 @@ function lxDraw(){
   const ta = LBOX.querySelector('.lxta'); if (ta && matchMedia('(hover:hover)').matches) ta.focus();
 }
 
+function lxPick(){
+  const lb = BOOKS.filter(x => hasLearn(x.id));
+  return `<div class="lxin"><div class="lxhero"><small>Learn mode</small><h1>Taught by question</h1>
+    <p>Each lecture is broken into short rounds that ask before they tell, and end with you explaining the idea in your own words. Pick where to start.</p></div>
+   ${MODULE.subjects.map(sj => { const ls = sj.lectures.map(l => byId(l.id)).filter(x => x && hasLearn(x.id)); if (!ls.length) return '';
+     return `<div class="lxgrp"><b style="--c:${sj.color}">${esc(sj.name)}</b>${ls.map(x => { const n = LEARN[x.id].secs.length, g = lDone(x.id);
+       return `<button class="lxsec ${g === n ? 'done' : ''}" data-pick="${x.id}"><span class="n">${g === n ? '✓' : x.lec.replace(/[^0-9]/g, '')}</span>
+        <span class="t"><b>${esc(x.title)}</b><small>${esc(x.lec)} · ${n} rounds, ${LEARN[x.id].secs.reduce((a, c) => a + c.steps.length, 0)} questions</small>
+        ${g ? `<em>${g} of ${n} done</em>` : ''}</span><span class="go">${g === n ? 'Again' : g ? 'Continue' : 'Start'}</span></button>`; }).join('')}</div>`; }).join('')}
+   <div class="lxfoot"><p>More lectures are added as they are written. The books themselves cover all 22.</p></div></div>`;
+}
 function lxMap(){
   const L = LEARN[LX.b], b = byId(LX.b), done = lDone(LX.b);
   return `<div class="lxin">
@@ -7026,7 +7047,8 @@ function lxMap(){
         ${r && r.d ? `<em>${r.s[0]} of ${r.s[1]} right first time · you ticked ${r.e[0]} of ${r.e[1]} points</em>` : `<em>${s.steps.length} questions, then explain it back</em>`}</span>
       <span class="go">${open ? (r && r.d ? 'Again' : 'Start') : 'Locked'}</span></button>`; }).join('')}
    <div class="lxfoot"><p>Learn mode asks before it tells, so a wrong answer costs nothing: the first guess is only there to make the answer stick. When you are done here, the book itself is the place to revise.</p>
-    <button class="btn gh" data-l="book">Open the book instead</button></div></div>`;
+    <div class="lxacts"><button class="btn gh" data-l="book">Open the book instead</button>
+    ${done ? `<button class="btn gh" data-l="reset">Start this lecture over</button>` : ''}</div></div></div>`;
 }
 
 function lxStepHtml(){
@@ -7076,7 +7098,7 @@ function lxSecDone(){
    ${miss.length ? `<div class="lxmiss"><b>Points you did not make:</b><ul>${miss.map(p => `<li>${p}</li>`).join('')}</ul><p>Say the whole thing again, out loud, with those in it. ${s.pages ? `The book covers this on pages ${s.pages.join(' and ')}.` : ''}</p>${s.pages ? `<button class="btn gh" data-lpage="${s.pages[0]}">Open that page</button>` : ''}</div>` : `<div class="lxmiss ok"><b>You made every point.</b><p>Say it once more without the checklist in front of you and this one is yours.</p></div>`}
    <div class="lxacts">${nx ? `<button class="btn big" data-go="${LX.si + 1}">Next round: ${esc(nx.t)}</button>` : ''}
     ${all ? `<button class="btn big" data-l="qb">Test yourself on this lecture</button>` : ''}
-    <button class="btn gh" data-l="map">All rounds</button><button class="btn gh" data-lpage="1">Read the book</button></div>
+    <button class="btn gh" data-l="redo">Do this round again</button><button class="btn gh" data-l="map">All rounds</button><button class="btn gh" data-lpage="1">Read the book</button></div>
    ${all ? `<div class="lxfoot"><p>That is the whole lecture. The question bank and the flashcards are the next step: you have the ideas, now make them quick.</p></div>` : ''}</div>`;
 }
 
@@ -7102,12 +7124,14 @@ LBOX.addEventListener('click', e => {
     lxDraw(); return;
   }
   const self = t.closest('[data-lself]'); if (self){ if (self.dataset.lself === '1') LX.r++; LX.sel = 2; lxDraw(); return; }
+  const pk = t.closest('[data-pick]'); if (pk){ const id = pk.dataset.pick; closeLearn(); return openLearn(id); }
   const go = t.closest('[data-go]'); if (go) return lxGo(+go.dataset.go);
   const pg = t.closest('[data-lpage]'); if (pg) return lxBook(+pg.dataset.lpage);
   const b = t.closest('[data-l]'); if (!b) return;
   const a = b.dataset.l;
   if (a === 'close') return closeLearn();
   if (a === 'map'){ LX.ph = 'map'; lxDraw(); LBOX.scrollTop = 0; return; }
+  if (a === 'pick'){ LX.ph = 'pick'; lxDraw(); LBOX.scrollTop = 0; return; }
   if (a === 'next') return lxNext();
   if (a === 'back'){ if (LX.qi){ LX.qi--; LX.sel = null; LX.tries = 0; lxDraw(); } return; }
   if (a === 'reveal'){ LX.sel = 0; lxDraw(); return; }
@@ -7115,6 +7139,11 @@ LBOX.addEventListener('click', e => {
   if (a === 'skipex'){ const ta = LBOX.querySelector('.lxta'); LX.txt = ta ? ta.value.trim() : ''; LX.hit = lxSec().ex.pts.map(() => false); lxFinish(); return; }
   if (a === 'finish') return lxFinish();
   if (a === 'book') return lxBook(1);
+  if (a === 'reset'){
+    if (b.dataset.sure !== '1'){ b.dataset.sure = '1'; b.textContent = 'Tap again to clear every round of this lecture'; return; }
+    const L = LD(); delete L[LX.b]; Prog.save(); LX.si = 0; LX.qi = 0; LX.sel = null; LX.tries = 0; LX.hit = []; LX.txt = ''; lxDraw(); LBOX.scrollTop = 0; return;
+  }
+  if (a === 'redo'){ const L = LD(); if (L[LX.b]) delete L[LX.b][lxSec().id]; Prog.save(); return lxGo(LX.si); }
   if (a === 'qb'){ const id = LX.b; closeLearn(); openTool('qb'); QS.off = BOOKS.map(x => x.id).filter(x => x !== id); QS.pool = 'all'; QS.n = Math.min(8, QB.filter(q => q.b === id).length); saveQS(); drawTool(); return; }
 });
 LBOX.addEventListener('change', e => { const p = e.target.closest('[data-lp]'); if (p){ LX.hit[+p.dataset.lp] = p.checked; } });
@@ -7128,6 +7157,316 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Enter'){ e.preventDefault(); if (!st.o && LX.sel == null){ LX.sel = 0; lxDraw(); return; } if (shown) lxNext(); }
 });
 document.addEventListener('click', e => { const b = e.target.closest('[data-learn]'); if (b){ closeOv(); openLearn(b.dataset.learn); } });
+
+/* ----- Microbiology L2 ----- */
+Object.assign(LEARN, {
+'mic-l2': {
+  blurb: `Five rounds. The sore throat looks like one complaint, but the lecture holds four different stories about it. Each round takes one organism and follows it from what it is built of to what you would do about it.`,
+  secs: [
+  { id: 'a', t: 'One organism, many weapons', goal: 'See why a single organism can give a throat today and a kidney problem next month.', pages: [3],
+    steps: [
+    { q: `S. pyogenes carries a hyaluronic acid capsule, M protein, streptolysin O and streptolysin S. Only one of these raises an antibody you can measure to prove recent infection. Which, and why?`,
+      o: [`Hyaluronic acid, because it is a polysaccharide`, `M protein, because it varies between strains`, `Streptolysin O, because it is immunogenic`, `Streptolysin S, because it is the stronger haemolysin`],
+      a: 2, hint: `The lecture marks one of the two streptolysins as immunogenic and the other as not. Only an immunogenic molecule leaves antibody behind.`,
+      why: `<b>Streptolysin O is immunogenic</b>, streptolysin S is not, so antibody against O rises after infection: the <b>anti-streptolysin O titre</b> is the serological evidence the lecture asks for. The capsule is the opposite extreme: hyaluronic acid is <b>non-immunogenic</b>, so the host raises nothing against it at all.`,
+      ext: `The slide states that the hyaluronic acid capsule is non-immunogenic. That this is because it is identical to the host's own hyaluronic acid is the standard explanation, not something the slide says.` },
+    { q: `M protein is antiphagocytic, and the lecture also links it to acute glomerulonephritis and rheumatic fever. What does that pairing tell you about how those two complications arise?`,
+      o: [`The organism invades the kidney and the heart directly`, `The response raised against M protein goes on to react with the patient's own tissue`, `M protein is a toxin that poisons kidney and heart`, `The complications come from the antibiotics given`],
+      a: 1, hint: `The complications turn up weeks after the throat has settled. Is the organism still there to do the damage?`,
+      why: `They are <b>post-streptococcal</b>, not ongoing infection: the immune response raised against the organism cross-reacts with host tissue, which is why they appear after the sore throat rather than during it. This is the reason treating the throat matters, and the reason the lecture insists on culture in children, which is the next round.`,
+      ext: `The slide lists M protein as "associated with acute glomerulonephritis, rheumatic fever". The cross-reaction mechanism comes from immunology elsewhere in the course.` },
+    { p: `Streptokinase, streptococcal DNAase and hyaluronidase are grouped on the slide as spreading factors. Before you read on: name what each one breaks down, and say why that earns the group its name.`,
+      r: `<b>Streptokinase</b> breaks down the fibrin clot. <b>DNAase</b> liquefies pus. <b>Hyaluronidase</b> hydrolyses the ground substance of connective tissue. Those three are exactly what would otherwise wall the infection off, so dissolving them lets the lesion extend: that is what spreading means.` },
+    { q: `Exotoxins A to C are phage-coded and the lecture calls them superantigens. Which consequence follows from behaving as a superantigen?`,
+      o: [`They kill cells directly by stopping protein synthesis`, `They activate very large numbers of T cells at once, so fever and rash follow`, `They are produced only in the laboratory`, `They glue the organism onto the throat`],
+      a: 1,
+      why: `A superantigen short-circuits the normal specific route and activates T cells in bulk; the flood of cytokines that follows is the <b>fever and rash of scarlet fever</b>. Phage-coded means only strains carrying the phage can make them, which is why not every group A throat turns into scarlet fever.`,
+      ext: `The slide says the exotoxins are superantigens causing the fever and rash of scarlet fever. What a superantigen does, and why only some strains make it, are standard immunology and the meaning of being phage-coded.` },
+    { q: `The distinguishing features are: β-haemolytic, bacitracin sensitive, PYR positive. Which organism from the last lecture does the first of those rule out immediately?`,
+      o: [`S. pneumoniae, which is α-haemolytic`, `H. influenzae, which will not grow on plain blood agar`, `Moraxella, which is a diplococcus`, `Candida, which is a yeast`],
+      a: 0,
+      why: `Haemolysis is the first fork in the road: S. pneumoniae and the viridans group are <b>α</b>, S. pyogenes is <b>β</b>. After that, optochin and bile solubility separate pneumococcus from viridans, while <b>bacitracin sensitivity and PYR</b> confirm pyogenes. Treatment is a beta-lactam, or a macrolide if the patient is penicillin-allergic.` }],
+    ex: { q: `Explain how one organism gives a sore throat now and a kidney or heart problem weeks later.`,
+      pts: [`M protein is antiphagocytic, so the organism survives long enough to establish infection`, `Phage-coded exotoxins act as superantigens, giving the fever and rash`, `Spreading factors (streptokinase, DNAase, hyaluronidase) let the lesion extend`, `The late complications are immune-mediated, not direct infection`, `Streptolysin O is immunogenic, so the ASO titre documents recent infection`] } },
+
+  { id: 'b', t: 'Scarlet fever, and the swab decision', goal: 'Work out why a child gets a throat culture and an adult usually does not.', pages: [4],
+    steps: [
+    { q: `A child has fever, pharyngitis, vomiting, headache, a rash and a strawberry tongue. Which part of the organism is responsible for the rash?`,
+      o: [`M protein`, `The hyaluronic acid capsule`, `The erythrogenic (pyrogenic) exotoxin`, `Streptokinase`],
+      a: 2,
+      why: `The <b>erythrogenic toxin</b> of S. pyogenes. The lecture's spot diagnosis is the pair: <b>rash and strawberry tongue</b>. It is highly contagious, spread by droplet or direct contact, and common in children.` },
+    { q: `The rapid strep test on the throat swab is negative. What does the lecture tell you to do next?`,
+      o: [`Nothing: a negative rapid test excludes it`, `Treat with antibiotics anyway`, `Send a throat culture`, `Take blood for an ASO titre instead`],
+      a: 2, hint: `A rapid test that is positive is acted on. The question is what a negative one is worth.`,
+      why: `A positive rapid test is enough to prescribe. A <b>negative one is not enough to stop</b>, so culture follows: direct Gram film showing gram-positive cocci in chains, and blood agar for identification.` },
+    { p: `The lecture then says culture matters in children and teenagers, but after a negative rapid test in an adult it is usually unnecessary. Work out the reason before you read on.`,
+      r: `Because of what a missed infection leads to. Children and teenagers can develop <b>rheumatic fever</b> from an untreated infection, so a false negative is costly and culture is worth it. Adults are generally not at that risk, so the same false negative costs much less. The test did not change; what changed is the consequence of being wrong.` },
+    { q: `The Shultz-Charlton test is described as injecting antitoxin into the rash. What result confirms the diagnosis?`,
+      o: [`The rash spreads from the injection site`, `The red area fades where the antitoxin was injected`, `A blister forms`, `Nothing happens`],
+      a: 1,
+      why: `The rash <b>blanches where the antitoxin was injected</b>: in vivo toxin neutralisation. It is specific precisely because the antitoxin only neutralises that toxin, so fading proves the toxin was what caused the redness. Serologically, a positive anti-streptolysin O titre supports recent infection.` }],
+    ex: { q: `Explain to a classmate why the same negative rapid test is followed by a culture in a child but not in an adult.`,
+      pts: [`A positive rapid test is enough to treat`, `A negative rapid test does not exclude infection`, `Untreated infection in children and teenagers can lead to rheumatic fever`, `Adults are generally not at that risk`, `The decision is driven by the cost of a missed case, not by the test itself`] } },
+
+  { id: 'c', t: 'Diphtheria: the phage is the problem', goal: 'Separate what the organism does from what its toxin does.', pages: [5],
+    steps: [
+    { q: `The lecture says C. diphtheriae is not invasive: it colonises the epithelium of the oropharynx and stays there. Yet patients die of heart and nerve damage. How?`,
+      o: [`The organism spreads through the blood to heart and nerve`, `The toxin enters the circulation while the organism stays put`, `The pseudomembrane blocks blood supply to the heart`, `A second organism causes the systemic disease`],
+      a: 1,
+      why: `The organism stays local; the <b>toxin</b> is what travels. Locally it produces the dirty grey pseudomembrane and, extending into larynx and trachea, airway obstruction. Through the systemic circulation it gives <b>myocarditis and cardiac dysfunction, recurrent laryngeal nerve palsy and lower limb polyneuritis</b>, with renal failure. Bull neck is the local swelling.` },
+    { q: `Only strains carrying a β-prophage make the toxin. What does that mean for a strain that has not been lysogenised?`,
+      o: [`It is more dangerous, because it is not controlled by the phage`, `It can colonise but cannot produce the toxin, so it cannot cause toxic disease`, `It cannot grow on Loeffler medium`, `It produces twice as much toxin`],
+      a: 1, hint: `The genes for the toxin are not the bacterium's own. Where do they sit?`,
+      why: `The toxin genes come with the <b>β-corynephage</b>, not with the bacterium. Without the phage there is no toxin and no toxic disease, which is exactly why the lecture says transmission can be <b>of the bacterium or of the phage</b>: a harmless strain can be converted by acquiring it.` },
+    { q: `Diphtheria toxin adds ADP-ribose to eEF-2. What does that do to the cell?`,
+      o: [`It stops protein synthesis`, `It stops DNA replication`, `It opens ion channels`, `It digests the cell membrane`],
+      a: 0,
+      why: `eEF-2 is an elongation factor, so ADP-ribosylating it <b>halts protein synthesis</b> and the cell dies. It is an A-B toxin: the B component binds and delivers, the A component does the damage. Keep the mechanism in mind: Pseudomonas exotoxin A, in the pneumonia lecture, does the same thing to the same target.` },
+    { q: `A patient has a pseudomembrane and you suspect diphtheria. Treatment is erythromycin and antitoxin. Why is the antibiotic alone not enough?`,
+      o: [`The organism is resistant to erythromycin`, `Antibiotic kills the organism but does nothing to toxin already released`, `Antitoxin kills the organism faster`, `Antibiotic is only for contacts`],
+      a: 1,
+      why: `Killing the organism stops further toxin being made, but the toxin already circulating is untouched by it: only <b>antitoxin</b> neutralises that, and the damage it would otherwise do is to heart and nerve. Prevention is the <b>toxoid</b>, part of DTaP, DTP or Td, with boosters at 10-year intervals. Note what the vaccine is made of: the toxin inactivated, not the organism, because the toxin is the disease.`,
+      ext: `The slide gives erythromycin and antitoxin together without saying why both. Circulating toxin being beyond the reach of antibiotic is the standard reasoning.` }],
+    ex: { q: `Explain why a bacterium that never leaves the throat can damage the heart, and why the vaccine is made of toxin rather than of the organism.`,
+      pts: [`The organism is not invasive: it colonises the oropharynx`, `The toxin enters the circulation and reaches heart and nerve`, `The toxin blocks protein synthesis by ADP-ribosylating eEF-2`, `Toxin genes come from a β-prophage, so only lysogenised strains cause toxic disease`, `A toxoid vaccine neutralises what actually causes the disease`] } },
+
+  { id: 'd', t: 'Whooping cough, read from its toxins', goal: 'Derive the cough, the difficulty of culturing it, and who to treat, from how B. pertussis works.', pages: [6],
+    steps: [
+    { q: `B. pertussis is called a mucosal surface pathogen: it attaches to ciliated nasopharyngeal epithelium and stays there. Which of its toxins explains the cough most directly?`,
+      o: [`Pertussis toxin, by ADP-ribosylating Gi`, `Tracheal cytotoxin, by interfering with ciliary action and killing ciliated cells`, `Adenylate cyclase toxin, by impairing chemotaxis`, `Endotoxin`],
+      a: 1, hint: `Which one damages the very cells whose job is to clear the airway?`,
+      why: `<b>Tracheal cytotoxin</b> interferes with ciliary action and kills ciliated cells. With the escalator gone, secretions can only be cleared by force, which is the paroxysm, and the <b>inspiratory whoop</b> is the rush of air back in afterwards. The other toxins matter too: adenylate cyclase toxin impairs leukocyte chemotaxis and inhibits phagocytosis with local oedema, and pertussis toxin ADP-ribosylates Gi.`,
+      ext: `The slide lists the toxins and the whoop separately. Reading the cough off the loss of ciliated cells is the standard account.` },
+    { q: `The lecture calls the organism fastidious and says it is difficult to culture from the middle of the paroxysmal stage onwards. What follows for diagnosis?`,
+      o: [`Culture is the only reliable method at any stage`, `Early on, cough plates or nasopharyngeal culture on Regan-Lowe or Bordet-Gengou; later, direct immunofluorescence, PCR or serology`, `Blood culture is preferred`, `Diagnosis is purely clinical and no test exists`],
+      a: 1,
+      why: `Timing decides the test. Early, when organisms are still present, <b>culture on Regan-Lowe or Bordet-Gengou</b> from a cough plate or nasopharyngeal swab can work. Once the paroxysmal stage is established, numbers fall while the cough continues, so <b>DFA on a nasopharyngeal smear, PCR or serology</b> take over.` },
+    { p: `Treatment is erythromycin for 14 days, and the lecture says to give it to all household contacts. The patient is already coughing, so the antibiotic will not shorten that much. Work out what the course is for.`,
+      r: `For <b>transmission</b>, not for the cough. By the paroxysmal stage the damage is done and the toxins are acting, so clearing the organism does little for the patient, but it stops them seeding the household. Hospitalisation is reserved for infants under 6 months, who are the ones at real risk.`,
+      ext: `The slide gives the treatment and the contacts without stating the reason. That the benefit is mainly in interrupting spread is the standard reading.` },
+    { q: `The vaccine is acellular: filamentous haemagglutinin plus pertussis toxoid. Immunity wanes after 5 to 7 years and babies are born with little or no immunity from the mother. What does that combination explain?`,
+      o: [`Why the vaccine has been withdrawn`, `Why older children and adults can carry and pass it to unprotected infants`, `Why infants are protected for the first two months`, `Why the organism is a strict anaerobe`],
+      a: 1,
+      why: `The reservoir the lecture gives is the <b>vaccinated human</b>: immunity fades, so older children and adults can be infected and pass it on, while the newborn, who gets little or no IgA from the mother, has no protection of its own. Contrast this with Hib in the last lecture, where maternal antibody did cover the first two months.` }],
+    ex: { q: `Explain the whoop, and explain why the whole household is treated.`,
+      pts: [`The organism stays on the mucosal surface and does not invade`, `Tracheal cytotoxin kills ciliated cells, so clearance fails`, `The paroxysm and whoop follow from forcing secretions out`, `By the time the cough is established, antibiotic does little for the patient`, `Treating contacts interrupts spread, which matters most for infants under 6 months`] } },
+
+  { id: 'e', t: 'The viral sore throats', goal: 'Use the blood picture and the age group, not the throat, to name the virus.', pages: [7, 8],
+    steps: [
+    { q: `EBV binds CD21 on B cells and acts as a B-cell mitogen. The lecture then says up to 70% of the white cell count can be atypical reactive T cells. Why T cells, if the virus infects B cells?`,
+      o: [`The virus infects T cells as well`, `The T cells are the response to the proliferating infected B cells`, `The atypical cells are really B cells misnamed`, `The T cells are destroyed, not increased`],
+      a: 1, hint: `If something is driving your B cells to multiply, which cells are supposed to deal with that?`,
+      why: `The virus drives B cells to proliferate; the <b>atypical reactive T cells (Downey cells)</b> are the host trying to control them. So the blood picture of infectious mononucleosis is mostly the response, not the infection: raised white count, absolute lymphocytosis, monocytosis and atypical lymphocytes. Latency is then established in B cells.` },
+    { p: `Heterophile antibodies agglutinate sheep red blood cells, and they are the basis of the Paul Bunnell and monospot tests. Nothing about EBV suggests it should raise antibody against sheep cells. Work out where they come from.`,
+      r: `From the B-cell mitogenesis itself. The virus drives B cells to proliferate and produce antibody <b>indiscriminately</b>, not only antibody against EBV, and among that output are antibodies that happen to agglutinate sheep red cells. The test is therefore detecting the consequence of the infection rather than the virus, which is also why it is called heterophile: directed somewhere other than the organism.`,
+      ext: `The slide states that EBV-transformed B cells produce heterophile antibodies and that this is the basis of the tests. The link back to indiscriminate B-cell stimulation is standard immunology.` },
+    { q: `The same virus is listed behind Burkitt lymphoma, nasopharyngeal carcinoma, hairy oral leukoplakia and lymphoproliferative disease. What do the last two have in common?`,
+      o: [`Both occur mainly in immunocompromised patients`, `Both are caused by a different virus`, `Both are benign and need no treatment`, `Both occur only in childhood`],
+      a: 0,
+      why: `Hairy oral leukoplakia occurs in <b>AIDS</b> patients, and lymphoproliferative disease in the <b>immunocompromised</b>, where T cells can no longer control B-cell growth. That is the same theme as thrush in the first lecture: the organism was always there, and what changed is the control over it. Burkitt lymphoma is the cancer of maxilla, mandible and abdomen seen in Africa with malaria as a cofactor, and nasopharyngeal carcinoma is most common in southern China.` },
+    { q: `A child has fever, sore throat, pain on swallowing, and vesicular ulcerated lesions on throat and tongue, with no rash on the hands or feet. Which fits?`,
+      o: [`Hand-foot-and-mouth disease`, `Herpangina`, `Infectious mononucleosis`, `Adenoviral pharyngitis`],
+      a: 1,
+      why: `<b>Herpangina</b>, from coxsackie A: fever, sore throat, pain on swallowing, anorexia, vomiting, and ulcerated vesicles in the throat and on the tongue. It is self-limited and treatment is symptomatic. Add a vesicular rash on hands and feet and it becomes <b>hand-foot-and-mouth disease</b>, the same group of viruses, mainly in children. Adenovirus, by contrast, gives acute respiratory disease with cough, conjunctivitis, fever, pharyngitis and hoarseness, peaking in spring and winter in children, military recruits and college students.` }],
+    ex: { q: `A young adult has fever, a sore throat, big lymph nodes and a large spleen. Explain how you would separate this from a streptococcal throat, and what the blood would show.`,
+      pts: [`EBV spreads in saliva, and most adults are already seropositive without having been ill`, `Virus infects B cells through CD21 and drives them to proliferate`, `Blood shows a raised white count with lymphocytosis, monocytosis and atypical lymphocytes`, `Heterophile antibodies give a positive Paul Bunnell or monospot test`, `A streptococcal throat would instead show gram-positive cocci in chains and a positive rapid strep test or culture`] } }
+  ]
+}});
+
+/* ----- Microbiology L3 ----- */
+Object.assign(LEARN, {
+'mic-l3': {
+  blurb: `Four rounds. Pneumonia is a long list of organisms until you have the two questions that sort them: how it behaves, and where it was caught. Get those and the list organises itself.`,
+  secs: [
+  { id: 'a', t: 'Typical or atypical: the division that does the work', goal: 'Learn the one split that lets you predict the rest of the picture.', pages: [1],
+    steps: [
+    { q: `A patient has a sudden onset, severe symptoms, a productive cough, and dense consolidation on the chest film. Which group is this, and what does it tell you?`,
+      o: [`Atypical, so expect Mycoplasma or Legionella`, `Typical, so expect S. pneumoniae, H. influenzae or Klebsiella`, `It cannot be decided without culture`, `Nosocomial by definition`],
+      a: 1, hint: `Line up the four features. Which group does the lecture describe as rapid, severe, productive and dense?`,
+      why: `All four point the same way: <b>typical</b> pneumonia is rapid in onset, more severe, productive, and dense on the film. The bacterial causes the lecture lists are <b>S. pneumoniae, H. influenzae and Klebsiella pneumoniae</b>, with Pseudomonas and two rarer organisms behind them. Atypical is the mirror image: slower onset, less severe, non-productive cough, and a patchy interstitial pattern.` },
+    { p: `The lecture also divides pneumonia anatomically: lobar, bronchopneumonia, interstitial. Before you read on: work out which anatomical pattern goes with the atypical organisms, and why.`,
+      r: `<b>Bronchopneumonia with interstitial infection</b> throughout the lung parenchyma. The atypicals spread through the tissue between the alveoli rather than filling one lobe with exudate, which is exactly why the film shows a <b>patchy interstitial pattern</b> rather than dense consolidation, and why the cough is non-productive: there is far less to cough up. Lobar pneumonia, by contrast, is infection of the alveoli of a whole lobe.`,
+      ext: `The slide gives the anatomical patterns and the typical/atypical features on separate slides. Reading the cough and the film off the anatomy is the standard explanation.` },
+    { q: `Which of these would you expect to be the hardest to see on a routine Gram-stained sputum film?`,
+      o: [`Streptococcus pneumoniae`, `Klebsiella pneumoniae`, `Mycoplasma pneumoniae`, `Haemophilus influenzae`],
+      a: 2,
+      why: `<b>Mycoplasma has no cell wall at all</b>, so it is not seen on a Gram film: the stain depends on the wall. Chlamydiaceae are also not seen on Gram stain, and Legionella stains poorly. That is one honest meaning of the word atypical: the organisms behave atypically in the laboratory too, and that is why the lecture leans on serology, PCR and antigen tests for this group.` },
+    { q: `Why does a cell wall that is absent in Mycoplasma matter for treatment as well as for staining?`,
+      o: [`It does not: treatment is the same`, `Penicillins and cephalosporins act on the cell wall, so they are useless`, `It makes the organism resistant to all antibiotics`, `It means no antibiotic is needed`],
+      a: 1,
+      why: `Beta-lactams kill by attacking wall synthesis, so against an organism with no wall there is nothing to attack. The lecture is explicit: treat with <b>erythromycin, azithromycin or clarithromycin</b>, and <b>no cephalosporin or penicillin</b>. The same membrane detail explains the laboratory: the membrane contains cholesterol that the organism cannot make, so culture needs sterol-containing media, where it grows into fried-egg colonies over about 10 days.` }],
+    ex: { q: `Explain how the words typical and atypical let you predict the cough, the film and even the choice of antibiotic.`,
+      pts: [`Typical: rapid onset, severe, productive cough, dense consolidation`, `Atypical: slower onset, milder, non-productive cough, patchy interstitial pattern`, `Atypical organisms spread through the interstitium rather than filling a lobe`, `Several atypicals cannot be seen on Gram stain`, `Mycoplasma has no cell wall, so beta-lactams do not work and macrolides are used`] } },
+
+  { id: 'b', t: 'Where was it caught?', goal: 'Use one number, 48 hours, to change the whole list of likely organisms.', pages: [2],
+    steps: [
+    { q: `A patient admitted five days ago for something else now has pneumonia. The lecture calls this nosocomial. What is the defining rule?`,
+      o: [`Any pneumonia in a hospitalised patient`, `It began 48 hours or more after admission and was not present on admission`, `Any pneumonia needing intravenous antibiotics`, `Any pneumonia in a patient over 65`],
+      a: 1,
+      why: `<b>48 hours or more after admission, and not present at the time of admission.</b> The number is doing real work: before it, the patient brought the organism in; after it, the hospital supplied it. Community-acquired means the patient has not been in hospital recently, which the lecture puts at more than 14 days.` },
+    { p: `Work out, before reading on, why that single rule changes which organisms you expect.`,
+      r: `Because it changes where the organism came from. Community-acquired pneumonia comes from the patient's own flora and the general environment, and its commonest cause is <b>S. pneumoniae</b>. Nosocomial pneumonia comes from the hospital environment and from the flora that colonise patients there: <b>gram-negative bacilli</b> such as E. coli, Klebsiella, Pseudomonas, Serratia marcescens, Acinetobacter and Enterobacter, and <b>gram-positive cocci, especially S. aureus</b>. Same disease, different list, because the source is different.` },
+    { q: `Which organism appears on the nosocomial list and is also singled out for cystic fibrosis, neutropenia, diabetic foot osteomyelitis and swimmers' otitis externa?`,
+      o: [`Klebsiella pneumoniae`, `Pseudomonas aeruginosa`, `Serratia marcescens`, `Acinetobacter`],
+      a: 1,
+      why: `<b>Pseudomonas aeruginosa.</b> The thread running through that list is the patient, not the site: neutropenia, chronic granulomatous disease, cystic fibrosis, diabetes. It is ubiquitous in water and soil, so exposure is universal and what decides disease is the host.` },
+    { q: `Which single feature of S. pneumoniae ties it to the previous lecture and to the mnemonic for encapsulated organisms?`,
+      o: [`Optochin sensitivity`, `The polysaccharide capsule`, `Alpha haemolysis`, `Bile solubility`],
+      a: 1,
+      why: `The <b>capsule</b> again. The lecture's list of major encapsulated organisms is S. pneumoniae, Klebsiella pneumoniae, H. influenzae type b, Pseudomonas aeruginosa, Neisseria meningitidis and the yeast Cryptococcus neoformans. They have little else in common; what they share is the structure that defeats phagocytosis, which is why they keep appearing as serious invasive pathogens.` }],
+    ex: { q: `Explain why knowing when the pneumonia started matters as much as knowing how ill the patient is.`,
+      pts: [`Nosocomial means 48 hours or more after admission and not present on admission`, `Community-acquired means no recent hospital stay (more than 14 days)`, `Community-acquired is most often S. pneumoniae`, `Nosocomial brings gram-negative bacilli and S. aureus`, `The rule works because it identifies where the organism came from`] } },
+
+  { id: 'c', t: 'Two gram-negative rods you must not confuse', goal: 'Tell Klebsiella and Pseudomonas apart from the plate and from the patient.', pages: [4, 5],
+    steps: [
+    { q: `Mucoid, lactose-fermenting colonies on MacConkey agar, oxidase negative, from a patient coughing thick bloody sputum. Which organism?`,
+      o: [`Pseudomonas aeruginosa`, `Klebsiella pneumoniae`, `H. influenzae`, `Legionella pneumophila`],
+      a: 1, hint: `Which of the two gram-negative rods in this lecture ferments lactose, and which does not?`,
+      why: `<b>Klebsiella.</b> Mucoid because of the <b>large polysaccharide capsule</b>, lactose-fermenting on MacConkey, oxidase negative. The sputum is thick and bloody, the classic <b>currant jelly</b>, and the lecture is careful to add that it is not foul smelling, which separates it from anaerobic aspiration pneumonia.` },
+    { p: `Klebsiella is normal flora of the human colon and upper respiratory tract, and the lecture calls its transmission endogenous. Work out how it reaches the lung, and why the lecture names older men with chronic lung disease, alcoholism or diabetes.`,
+      r: `By <b>inhalation of respiratory droplets from the patient's own upper respiratory tract</b>: nothing arrives from outside. What those patient groups share is a reduced ability to keep their own flora out of the lower airway. The outcome the lecture stresses is frequent <b>abscesses</b>, which make it hard to treat and give a high fatality rate; treatment is a third-generation cephalosporin.` },
+    { q: `The lecture adds a warning after the alcoholism point: Klebsiella is not the commonest cause of pneumonia in alcoholics. Which is?`,
+      o: [`Pseudomonas aeruginosa`, `S. pneumoniae`, `Mycoplasma pneumoniae`, `Legionella pneumophila`],
+      a: 1,
+      why: `<b>S. pneumoniae</b> remains the commonest cause even in that group. The association between Klebsiella and alcoholism is real but it is about which organism is distinctive, not which is most frequent. Exam questions trade on exactly this difference.` },
+    { q: `Pseudomonas exotoxin A ADP-ribosylates eEF-2. Where have you met that mechanism before?`,
+      o: [`Pertussis toxin`, `Diphtheria toxin`, `Streptolysin O`, `Pneumolysin O`],
+      a: 1,
+      why: `<b>Diphtheria toxin</b> does the same thing to the same target: ADP-ribosylation of eEF-2, halting protein synthesis. Two organisms with nothing else in common arrived at the same weapon. For Pseudomonas the primary target is the liver. Alongside it: endotoxin for inflammation and gram-negative shock, and a capsule or slime layer that lets pulmonary microcolonies form and resists phagocytosis.` },
+    { q: `On the bench, which set belongs to Pseudomonas?`,
+      o: [`Oxidase negative, lactose fermenter, no pigment`, `Oxidase positive, non-lactose fermenter, blue-green pyocyanin, grape-like odour`, `Requires X and V factors, grows on chocolate agar`, `No cell wall, fried-egg colonies`],
+      a: 1,
+      why: `<b>Oxidase positive, aerobic, motile, non-lactose fermenting on MacConkey</b>, with pyocyanin giving the blue-green exopigment, fluorescein, a grape-like odour and biofilm. Treatment is an antipseudomonal penicillin with an aminoglycoside, and the lecture is blunt that susceptibilities matter: resistance is very common, both intrinsic and plasmid-mediated.` }],
+    ex: { q: `Two gram-negative rods, both causing severe pneumonia. Explain how you would tell them apart on the plate and in the patient.`,
+      pts: [`Klebsiella: capsulate, mucoid, lactose fermenting, oxidase negative`, `Pseudomonas: oxidase positive, non-lactose fermenting, pyocyanin, grape-like odour`, `Klebsiella is endogenous, reaching the lung from the patient's own flora, with abscesses and currant jelly sputum`, `Pseudomonas is environmental and picks its patient: neutropenia, cystic fibrosis, diabetes, burns`, `Pseudomonas exotoxin A blocks protein synthesis like diphtheria toxin, and resistance is common`] } },
+
+  { id: 'd', t: 'The atypicals, and what gives each one away', goal: 'Attach one decisive clue to each atypical organism.', pages: [6, 9],
+    steps: [
+    { q: `A young adult in a college dormitory has a bad hacking cough but is well enough to be up and about. Which organism, and what is that picture called?`,
+      o: [`Legionella, Legionnaires disease`, `Mycoplasma, walking pneumonia`, `Coxiella, Q fever`, `Chlamydophila psittaci, psittacosis`],
+      a: 1,
+      why: `<b>Mycoplasma pneumoniae</b>, and the lecture's own phrase is <b>walking pneumonia</b>. Transmission is by respiratory droplets in close contact: families, military recruits, medical school classes, college dormitories. It is a surface parasite, not invasive, attaching to respiratory epithelium by the <b>P1 protein</b>, inhibiting ciliary action and producing hydrogen peroxide, superoxide and cytolytic enzymes that damage the epithelium.` },
+    { q: `Cold agglutinins are positive in only about 65% of cases of Mycoplasma pneumonia and are non-specific. What does that make the test worth?`,
+      o: [`It confirms the diagnosis when positive and excludes it when negative`, `It supports the diagnosis at best, and a negative result means little`, `It is the gold standard`, `It is useless and never performed`],
+      a: 1,
+      why: `A test that misses a third of cases cannot exclude anything, and one that is non-specific cannot confirm. The lecture puts the weight on <b>clinical diagnosis with PCR or nucleic acid probes</b>, with ELISA and immunofluorescence as the sensitive and specific options. A test is only as useful as the proportion of cases it catches and the number of other things that make it positive.`,
+      ext: `The slide gives the 65% and the word non-specific. Spelling out what that does to the test's usefulness is the standard way of reading those two numbers.` },
+    { q: `Two members of the Chlamydiaceae cause atypical pneumonia. One of them has an exposure history that names itself. Which, and what?`,
+      o: [`C. pneumoniae, exposure to air-conditioning`, `C. psittaci, exposure to parrots`, `C. trachomatis, exposure to swimming pools`, `C. psittaci, exposure to sheep`],
+      a: 1,
+      why: `<b>Chlamydophila psittaci</b>, from parrots. C. pneumoniae gives atypical pneumonia with intracytoplasmic inclusions in the sputum. As a family they are <b>obligate intracellular</b>, cannot make ATP, have a cell wall lacking muramic acid, alternate between elementary and reticulate bodies, and are not seen on Gram stain. Diagnosis is by PCR and nucleic acid amplification.` },
+    { p: `Legionella is acquired from aerosols from contaminated air-conditioning water, and the lecture states there is no human-to-human transmission. Before you read on: say what that single fact changes about how an outbreak behaves and how it is prevented.`,
+      r: `It makes the outbreak a <b>point source</b> rather than a chain. Everyone exposed to the same cooling system falls ill at roughly the same time, and it stops there: no secondary cases, nothing to gain from isolating patients. Prevention therefore attacks the source, not the patient, which is why the answer is <b>routine decontamination of air-conditioner cooling tanks</b>.`,
+      ext: `The slide says there is no human-to-human transmission and that cooling tanks are routinely decontaminated. The point-source reasoning between the two is standard epidemiology.` },
+    { q: `A smoker over 55 with a high alcohol intake has a severe unilateral lobar pneumonia, low sodium, confusion and diarrhoea. Which test does the lecture reach for first?`,
+      o: [`Blood culture`, `Urinary antigen test`, `Gram stain of sputum`, `Cold agglutinins`],
+      a: 1, hint: `The organism stains poorly and is fastidious to grow. What is left?`,
+      why: `The <b>urinary antigen test</b> for serogroup 1, with direct fluorescent antibody on biopsy as the other option. Gram stain is weak because it stains poorly, and culture needs <b>BCYE</b>, buffered charcoal yeast extract with added iron and cysteine. Note the extras in the clinical picture: hyponatraemia, mental confusion and diarrhoea, though there is no Legionella in the gut. Treatment is a fluoroquinolone such as levofloxacin, or a macrolide such as azithromycin, with rifampin in the immunocompromised. <b>Pontiac fever</b> is the mild flu-like form with no fatalities.` },
+    { q: `Coxiella burnetii is inhaled from dried placental material of sheep and goats and survives in the environment like a spore. Which disease name and which treatment go with it?`,
+      o: [`Legionnaires disease, azithromycin`, `Q fever, doxycycline`, `Psittacosis, erythromycin`, `Walking pneumonia, clarithromycin`],
+      a: 1,
+      why: `<b>Q fever</b>, treated with <b>doxycycline</b>. It is obligate intracellular and lives inside phagolysosomes, and the disease can be atypical pneumonia, hepatitis or endocarditis. Diagnosis is serological: phase II LPS antigen in acute disease, phase I and II in chronic disease.` }],
+    ex: { q: `Give the one clue that would make you name each atypical organism: Mycoplasma, the two chlamydiae, Legionella, Coxiella.`,
+      pts: [`Mycoplasma: a young adult in close quarters, walking pneumonia, no cell wall`, `C. pneumoniae: atypical pneumonia with intracytoplasmic inclusions in sputum`, `C. psittaci: exposure to parrots`, `Legionella: air-conditioning aerosol, hyponatraemia and confusion, urinary antigen test`, `Coxiella: sheep and goats, Q fever, doxycycline`] } }
+  ]
+}});
+
+/* ----- Microbiology L4 ----- */
+Object.assign(LEARN, {
+'mic-l4': {
+  blurb: `Four rounds. Three virus families, and one question that runs through all of them: what is the virus made of, and what follows from that for the patient, the test and the vaccine.`,
+  secs: [
+  { id: 'a', t: 'Why the influenza vaccine changes every year', goal: 'Get drift and shift from one structural fact about the genome.', pages: [3],
+    steps: [
+    { q: `The influenza genome is negative-sense ssRNA in <b>eight separate segments</b>. What does being segmented make possible that a single-piece genome could not?`,
+      o: [`Faster replication`, `Two different strains infecting one cell can swap whole segments`, `Survival outside the body for longer`, `Infection of bacteria as well as humans`],
+      a: 1, hint: `Think of the segments as separate cards. If two hands of cards are in the same room, what can happen that could not happen with one sealed deck?`,
+      why: `Segments can be <b>reassorted</b>. If one cell is infected by two different influenza A strains, the new particles assembled there can carry a mixture of segments from both. That is <b>antigenic shift</b>: rare, abrupt, and it produces an agent the population has no immunity to, which is why shift causes <b>pandemics</b>.` },
+    { q: `Antigenic drift is described as slight changes from mutations in H and/or N, in influenza A and B, causing epidemics. Given that, why does the vaccine need remaking each year rather than every few decades?`,
+      o: [`The vaccine wears off after a year inside the body`, `Drift accumulates continuously, so last year's antibody fits this year's H and N less well`, `Only shift matters, and it happens yearly`, `The vaccine is destroyed in storage`],
+      a: 1,
+      why: `Drift is the slow background process, always running, so the H and N the vaccine was matched to gradually stop matching. Shift is the rare event behind pandemics; <b>drift is the reason for the annual rebuild</b>. The killed vaccine carries two influenza A strains, H3N2 and H1N1 for example, and one influenza B.`,
+      ext: `The slide gives drift, shift and the vaccine composition. Tying the annual reformulation to drift rather than to shift is the standard reading.` },
+    { q: `Influenza A has reservoirs in birds, pigs and humans; influenza B is in humans only. Which of the two can undergo shift, and why does the reservoir explain it?`,
+      o: [`Influenza B, because humans travel`, `Influenza A, because having animal reservoirs makes co-infection with a strain the population has never met possible`, `Both equally`, `Neither: shift is theoretical`],
+      a: 1,
+      why: `<b>Influenza A only.</b> Shift needs two different strains in one cell, and the animal reservoirs supply strains that human populations have no immunity to. The lecture's two examples are <b>H5N1 in 1997</b>, jumping directly from birds to humans, and <b>H1N1 in 2009</b>, a quadruple reassortment of North American swine, avian, human, and Asian and European swine viruses.`,
+      ext: `The slide gives the reservoirs and the two outbreak examples. Connecting the reservoir to the possibility of shift is the standard explanation.` },
+    { q: `H and N are the two envelope glycoproteins, and the lecture says they are used to serotype the virus. What does the name H3N2 therefore tell you?`,
+      o: [`The year the strain appeared`, `Which versions of the two surface glycoproteins it carries`, `How many segments it has`, `Its mortality rate`],
+      a: 1,
+      why: `It names the <b>versions of haemagglutinin and neuraminidase</b> on the envelope, nothing else. Because those are the proteins on the outside, they are what antibody sees, which is why they are both the serotype and the thing drift and shift change.` }],
+    ex: { q: `Explain the difference between drift and shift, and why one gives epidemics and the other pandemics.`,
+      pts: [`The genome is segmented into eight pieces`, `Drift: small mutations in H and/or N, in both A and B, giving epidemics`, `Shift: reassortment of whole segments when two strains infect one cell, influenza A only`, `Shift needs animal reservoirs, which influenza A has and B does not`, `Shift produces an agent with no existing population immunity, hence pandemics`] } },
+
+  { id: 'b', t: 'The influenza patient', goal: 'Know what to expect, what to fear, and what the drugs and vaccine can and cannot do.', pages: [4],
+    steps: [
+    { q: `A patient has headache, malaise, fever, chills, myalgia, anorexia and cough. The lecture lists pneumonia and secondary bacterial infection as complications. Which organisms from the earlier lectures would you expect in that secondary infection?`,
+      o: [`Mycoplasma and Legionella`, `S. pneumoniae, S. aureus and H. influenzae`, `Candida and Aspergillus`, `Coxiella and Chlamydophila`],
+      a: 1,
+      why: `The virus strips the respiratory epithelium, and the bacteria that are already colonising the upper tract move in: <b>S. pneumoniae, S. aureus, H. influenzae</b>. It is the same theme as Vincent angina and thrush in the first lecture: the organism was there already, and what changed was the defence. In younger children influenza also gives bronchiolitis, croup, otitis media and vomiting.`,
+      ext: `The slide lists pneumonia and secondary bacterial infection as complications without naming the organisms. Which bacteria follow influenza is standard microbiology.` },
+    { q: `The lecture names two further complications that are not infections at all: Reye syndrome and Guillain-Barré syndrome. What should that tell you about them?`,
+      o: [`They are caused by the virus invading brain and nerve directly`, `They follow the infection rather than being part of it`, `They only occur in vaccinated patients`, `They are treated with antivirals`],
+      a: 1,
+      why: `Both follow the illness rather than being the illness, in the same way that rheumatic fever follows a streptococcal throat. Guillain-Barré is a post-infectious neuropathy; Reye syndrome is the encephalopathy with liver involvement classically linked to <b>aspirin given to a child</b> during a viral illness, which is why aspirin is avoided in children.`,
+      ext: `The slide names both complications. The aspirin association in Reye syndrome, and the post-infectious nature of Guillain-Barré, come from standard teaching rather than from the slide.` },
+    { q: `Diagnosis is given as rapid tests, or clinical symptoms plus season. What is the role of the word season there?`,
+      o: [`It is a formality with no real weight`, `The same symptoms mean something different in the middle of an influenza season than out of it`, `It means the test only works in winter`, `It refers to the vaccination season`],
+      a: 1,
+      why: `Season changes how much the symptoms are worth. In the middle of a season, that symptom set is probably influenza; in July, the same set is probably something else. It is the same logic as the exposure history for psittacosis or Legionella: who else has it, and where you are, carry real diagnostic weight.`,
+      ext: `The slide gives "clinical symptoms plus season" without elaborating. Treating prior probability as part of diagnosis is standard clinical reasoning.` },
+    { q: `The live attenuated intranasal vaccine is listed with the note that it is no longer recommended, while the killed vaccine is the one in use. What does that tell you about how to read a lecture list?`,
+      o: [`Both are equally current`, `A listed item can be there for completeness or for history, and the note is the part that matters`, `The live vaccine is better but unavailable`, `Neither vaccine is used now`],
+      a: 1,
+      why: `The lecture keeps the live vaccine on the slide and marks it <b>no longer recommended</b>; the composition is similar but it is not what is given. Treatment, separately, is amantadine or rimantadine, and zanamivir or oseltamivir.` }],
+    ex: { q: `A patient with influenza gets worse again after a few days of improvement. Explain what you would suspect and why.`,
+      pts: [`Secondary bacterial infection, especially pneumonia`, `The virus damages respiratory epithelium and defences`, `The organisms are ones already colonising the upper tract: S. pneumoniae, S. aureus, H. influenzae`, `Antivirals act on the virus, not on the bacterial superinfection`, `Prevention is the killed vaccine, remade each year`] } },
+
+  { id: 'c', t: 'CMV: the virus that waits', goal: 'Understand why one virus is harmless for most of a lifetime and lethal in one group.', pages: [9],
+    steps: [
+    { q: `CMV is a herpesvirus and establishes latency in mononuclear cells. In the immunocompetent it may do nothing at all. What follows for a transplant patient?`,
+      o: [`They are protected by their immunosuppression`, `Reactivation of a virus already present, or arriving in the transplanted organ, can give severe disease`, `They must acquire it fresh from another person`, `CMV only matters in childhood`],
+      a: 1,
+      why: `Latency means the virus is already there, held down by cell-mediated immunity. Remove that control, and it <b>reactivates</b>, or arrives in the transplanted organ itself. The lecture's range is wide: from <b>interstitial pneumonitis</b> to severe systemic infection in the transplanted or AIDS patient.` },
+    { q: `CMV mononucleosis is described as heterophile-negative. Why is that word there, and what is it contrasting with?`,
+      o: [`With EBV mononucleosis, which is heterophile-positive`, `With streptococcal pharyngitis`, `With influenza`, `With adenovirus`],
+      a: 0, hint: `Which other virus in these lectures gives a mononucleosis, and which test did it make positive?`,
+      why: `With <b>EBV</b>. The clinical picture can be the same, but the monospot or Paul Bunnell test is positive in EBV and negative in CMV, so that one result separates them. The lecture spells it out this way precisely because the bedside picture does not.` },
+    { q: `The lecture's diagnostic hallmark is the owl-eye inclusion, with the memory hook "sight-o-megalo-virus". What is actually being described?`,
+      o: [`A finding on the retina only`, `A hugely enlarged cell with a basophilic intranuclear inclusion, seen in biopsy material and urine`, `A culture appearance`, `A serological pattern`],
+      a: 1,
+      why: `A greatly enlarged infected cell carrying a <b>basophilic intranuclear inclusion</b> that looks like an eye, found in biopsy material and in urine. Serology, DNA detection and virus culture are the other routes. Treatment is supportive in the healthy, and <b>ganciclovir or foscarnet, with or without human immunoglobulin</b>, in the immunocompromised.` },
+    { p: `Herpesviruses are described as deriving their envelope from the nuclear membrane, and as producing intranuclear inclusion bodies. Before you read on: say what both of those tell you about where in the cell the virus does its work.`,
+      r: `In the <b>nucleus</b>. A large double-stranded DNA virus replicates there, which is why the inclusions are intranuclear, and why it can take its envelope from the nuclear membrane on the way out rather than from the cell surface. The two observations are the same fact seen from two angles, which is also the reason the family establishes latency so readily: its genome is already where the cell's own is kept.`,
+      ext: `The slide gives the envelope source and the inclusion bodies as separate features. Reading both as consequences of nuclear replication is standard virology.` }],
+    ex: { q: `Explain why CMV matters far more after a transplant than before one.`,
+      pts: [`It is a herpesvirus and establishes latency in mononuclear cells`, `Cell-mediated immunity normally holds it down`, `Immunosuppression allows reactivation, or the organ itself carries it`, `Disease ranges from interstitial pneumonitis to severe systemic infection`, `Diagnosis by owl-eye intranuclear inclusions; treatment ganciclovir or foscarnet`] } },
+
+  { id: 'd', t: 'One family, four stories', goal: 'Place the common cold, SARS, MERS and COVID-19 on a single family tree.', pages: [5, 6],
+    steps: [
+    { q: `Coronaviruses are enveloped, helical, positive-sense ssRNA, with hemagglutinin peplomers giving the crown appearance. Which role does the family play in the lectures you have already done?`,
+      o: [`They are the commonest cause of the common cold`, `They are the second most common cause of the common cold, with a winter and spring peak`, `They cause only severe disease`, `They cause only animal disease`],
+      a: 1,
+      why: `Second after the rhinoviruses, with a <b>winter and spring peak</b>. Keep that in view: most of the time this family is a mild upper respiratory illness, and the three severe members are the exceptions that make it famous.` },
+    { q: `SARS-CoV, MERS-CoV and SARS-CoV-2 all emerged from animal contact. Which pairing does the lecture give for MERS?`,
+      o: [`Birds and small mammals such as cats`, `Bats and camels`, `Rodents`, `Parrots`],
+      a: 1,
+      why: `<b>Bats and camels</b> for MERS, after which it passes from person to person. SARS-CoV is traced to birds and small mammals including cats. The pattern is the same each time: an animal reservoir, a jump to a human, then human-to-human spread.` },
+    { q: `In severe COVID-19 the lecture reports higher interleukin-6 and IL-10 with lower CD4+ and CD8+ T cells, correlated with severity, and calls cytokine release syndrome a vital factor in progression. What does that suggest about what makes severe disease severe?`,
+      o: [`The virus multiplying unchecked is the only factor`, `Part of the damage comes from the host's own inflammatory response, not the virus alone`, `The low T cells are irrelevant`, `Severity is unrelated to cytokines`],
+      a: 1,
+      why: `The response itself contributes to the damage: a flood of cytokines alongside falling T cells. The complications listed follow from it, including respiratory failure, <b>ARDS</b>, sepsis and septic shock, thromboembolism, multiorgan failure. For proportion, the lecture gives roughly 80% recovering without hospital treatment, about 15% needing oxygen and 5% needing intensive care.` },
+    { p: `Three kinds of test are listed: PCR, rapid antigen, and antibody. Before you read on: work out which question each one answers, and which you would use to decide whether a patient in front of you is infectious today.`,
+      r: `<b>PCR</b> on a nose or throat swab detects the virus itself and is the most commonly used molecular test: it answers "is the virus here now". <b>Rapid antigen</b> tests detect viral proteins from the same kind of swab; they are cheaper and faster but generally less accurate, so they answer the same question with more error. <b>Antibody</b> tests answer a different question entirely: whether someone has been infected in the past, even without symptoms, so they are no use at all for today's decision.` },
+    { q: `The vaccines are grouped as mRNA, viral vector and inactivated virus. What is the point of grouping them that way rather than listing brand names?`,
+      o: [`Brand names are not examinable`, `The group tells you what is actually delivered, which is the part that determines how it works`, `They were developed in that order`, `The groups have identical dosing`],
+      a: 1,
+      why: `Each group delivers something different: <b>mRNA</b> (Pfizer, two doses 21 days apart; Moderna, two doses 28 days apart), <b>viral vector</b> (Johnson and Johnson single dose; AstraZeneca two doses 8 to 12 weeks apart; Sputnik V built on adenovirus DNA carrying a segment of the SARS-CoV-2 genome), and <b>inactivated virus</b> (Sinopharm, SinoVac, two doses 3 to 4 weeks apart). The group is the mechanism; the brand is just a name attached to it.` }],
+    ex: { q: `Explain how one virus family contains both a cause of the common cold and the cause of a pandemic.`,
+      pts: [`Enveloped, helical, positive-sense ssRNA, with the crown of peplomers`, `Ordinary coronaviruses are the second commonest cause of the common cold`, `SARS, MERS and SARS-CoV-2 each crossed from an animal reservoir`, `In severe COVID-19 the host's cytokine response contributes to the damage`, `PCR and antigen tests answer "infected now"; antibody tests answer "infected before"`] } }
+  ]
+}});
 
 if (document.fonts && document.fonts.ready) Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1200))]).then(start); else start();
 
