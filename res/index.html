@@ -182,6 +182,7 @@ svg.map{display:block;width:100%}
 .toc{list-style:none;padding:0;margin:.6em 0}
 .toc li{margin:0;border-bottom:1px dashed var(--line)}
 .toc button{display:flex;width:100%;gap:.6em;align-items:baseline;border:0;background:none;padding:.42em 0;text-align:left;font-size:.92em}
+.toc.tight button{padding:.27em 0;font-size:.86em}
 .toc button b{font:700 .8em var(--f-head);color:var(--red);width:1.6em}
 .toc button span{flex:1}.toc button em{font:600 .72em var(--f-head);font-style:normal;color:#8c92a2}
 .toc .tag{font:700 .58em var(--f-head);letter-spacing:.08em;background:#eef3ff;color:var(--navy-2);border-radius:99px;padding:.1em .6em;margin-left:.4em;white-space:nowrap}
@@ -2728,14 +2729,14 @@ button.lxsec.lock{opacity:.5}button.lxsec.lock .go{color:#9aa1b1}
   <h3><i>2.2</i>Describe the specimen, then the slide</h3>
   <div class="ix" data-ix="lungs" data-start="emph">
     <div class="cap"><span>Live · gross picture</span><em>schematic</em></div>
-    <canvas class="plot" style="aspect-ratio:1/.5"></canvas>
+    <canvas class="plot" style="aspect-ratio:1/.45"></canvas>
     <div class="chips"><button class="chip sm" data-v="emph">Emphysema</button><button class="chip sm" data-v="normal">Normal</button></div>
     <div class="msg" data-k="msg"></div>
     <script type="application/json">{"emph":"<b>Specimen:</b> right lung, pale and voluminous. <b>Lesion:</b> focal, multiple, in the upper lobe, irregular in shape. <b>Cavity or mass?</b> Cavity: irregular wall, content air.","normal":"<b>Normal lungs.</b>"}</script>
   </div>
   <div class="ix" data-ix="micro" data-start="emph">
     <div class="cap"><span>Live · microscopic picture</span><em>schematic</em></div>
-    <canvas class="plot" style="aspect-ratio:1/.34"></canvas>
+    <canvas class="plot" style="aspect-ratio:1/.31"></canvas>
     <div class="chips"><button class="chip sm" data-v="emph">Emphysema</button><button class="chip sm" data-v="normal">Normal</button></div>
     <div class="msg" data-k="msg"></div>
     <script type="application/json">{"emph":"<b>Over-distended alveoli</b> of variable size and shape with thin walls. They communicate with each other through ruptured inter-alveolar septa, whose remnants hang in the spaces (<b>alveolar spurs</b>), forming large confluent air spaces (<b>emphysematous bullae</b>). Alveolar capillaries are compressed; some arterioles show hypertrophy and thickening.","normal":"<b>Normal alveoli</b> for comparison."}</script>
@@ -2811,6 +2812,9 @@ button.lxsec.lock{opacity:.5}button.lxsec.lock .go{color:#9aa1b1}
     <div class="msg" data-k="msg"></div>
     <script type="application/json">{"honey":"<b>Honeycomb fibrosis:</b> thick fibrous walls around dilated cystic spaces lined with type II pneumocytes (pink cells).","normal":"<b>Normal alveoli</b> for comparison."}</script>
   </div>
+  </section>
+
+<section class="page" data-t="Which dust?" data-g="sorting game" data-p="Part 04 · Restrictive lung diseases">
   <h3><i>4.4</i>Which dust?</h3>
   <div class="ix" data-ix="sort">
     <div class="cap"><span>Game · tap the right one</span><em data-k="n"></em></div>
@@ -3807,251 +3811,7 @@ button.lxsec.lock{opacity:.5}button.lxsec.lock .go{color:#9aa1b1}
 </section>
 
 </template>
-<template data-book="mic-l5" data-subj="Microbiology" data-lec="L5" data-title="Tuberculosis: the organism and its diagnosis" data-short="Microbiology L5">
-<section class="page" data-t="Mycobacterium tuberculosis" data-g="live figure" data-p="Part 01 · The organism">
-  <div class="part"><div class="pn">01</div><div><small>PART 01</small><b>The organism</b><span>Morphology · staining · culture · virulence factors</span></div></div>
-  <h3><i>1.1</i>Why it will not Gram stain</h3>
-  <div class="ix" data-ix="field" data-start="tb">
-    <div class="cap"><span>Live · the Ziehl–Neelsen film</span><em>schematic field</em></div>
-    <canvas class="plot" style="aspect-ratio:1/.56;background:#1d2230"></canvas>
-    <div class="chips"><button class="chip sm" data-v="tb">Acid-fast bacilli</button><button class="chip sm" data-v="cord">Serpentine cord</button></div>
-    <div class="msg" data-k="msg"></div>
-    <script type="application/json">{
-"tb":"<b>Ziehl–Neelsen stain:</b> red <b>acid-fast, alcohol-fast</b> bacilli against a blue background of host cells. M. tuberculosis is <b>not stained by the Gram stain</b> because its cell wall contains a high amount of lipids, including <b>mycolic acids</b>, which form a waxy layer that makes it impermeable to most stains. So it can be classified as neither Gram positive nor Gram negative.",
-"cord":"<b>Serpentine cord.</b> When they grow on fluid media the bacilli form a serpentine cord, in which the <b>cord factor</b> hooks the bacilli together."
-}</script>
-  </div>
-</section>
-
-<section class="page" data-t="What it is" data-g="sorting game" data-p="Part 01 · The organism">
-  <h3><i>1.2</i>What it is</h3>
-  <ul>
-    <li><mark>Acid-fast, alcohol-fast</mark> · <mark>obligate aerobic</mark> · non-spore formers · <mark>facultative intracellular</mark> organisms.</li>
-    <li><b>No exotoxins and no endotoxins</b>: they have polysaccharide but no lipid A.</li>
-  </ul>
-  <div class="ix" data-ix="sort">
-    <div class="cap"><span>Game · what does each virulence factor do?</span><em data-k="n"></em></div>
-    <div class="big2" style="grid-template-columns:1fr"><div><small>Which factor?</small><b data-k="card" style="font-size:1.05em;line-height:1.35"></b></div></div>
-    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">Sulfolipids</button><button class="chip sm" data-b="1">Serpentine cord factor</button><button class="chip sm" data-b="2">Mycolic acid</button></div>
-    <div class="msg" data-k="fb"></div>
-    <script type="application/json">[
-["Prevents phagosome and lysosome fusion",0,"Sulfolipids. This is how the organism survives inside the macrophage."],
-["Hooks the bacilli together into a cord on fluid media",1,"The serpentine cord factor."],
-["Makes the organism resistant to killing by complement, antibiotics, acid, drying and the Gram stain",2,"Mycolic acid, the waxy layer of the cell wall."],
-["It reduces the killing effect",0,"Sulfolipids."]
-]</script>
-  </div>
-  <div class="note">The lecture also lists <b>ESAT-6 protein</b> among the virulence factors. They are <b>sensitive to heat, UV light, alcohol and phenol</b>, and are destroyed by pasteurization.</div>
-</section>
-
-<section class="page" data-t="Culture and species" data-g="recall table" data-p="Part 01 · The organism">
-  <h3><i>1.3</i>Culture characteristics</h3>
-  <div class="ix" data-ix="recall">
-    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
-    <table class="rt">
-      <tr><th></th><th>M. tuberculosis in the laboratory</th></tr>
-      <tr><td class="k">Selective medium</td><td>Löwenstein–Jensen medium; also Dorset's egg and Middlebrook broth</td></tr>
-      <tr><td class="k">Growth rate</td><td>Slow: 2–8 weeks</td></tr>
-      <tr><td class="k">Atmosphere</td><td>6–8% CO₂ enhances growth</td></tr>
-      <tr><td class="k">Faster growth in broth</td><td>With palmitic acid</td></tr>
-      <tr><td class="k">Why a selective medium?</td><td>It is a slow grower: rapid growers would consume all the nutrients, and the specimen is contaminated by many types of flora</td></tr>
-    </table>
-    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
-  </div>
-  <h3><i>1.4</i>The medically important species</h3>
-  <div class="ix" data-ix="pick"><div class="cap"><span>Live · pick a species</span><em></em></div>
-    <div class="chips"><button class="chip sm" data-v="t">M. tuberculosis</button><button class="chip sm" data-v="b">M. bovis</button><button class="chip sm" data-v="l">M. leprae</button><button class="chip sm" data-v="a">Atypical (NTM)</button></div>
-    <div class="msg" data-for="t">The etiologic agent of <b>pulmonary tuberculosis</b> in humans.</div>
-    <div class="msg" data-for="b">The etiologic agent of TB <b>in cattle and humans</b>. The organism is secreted in milk; humans are infected by <b>ingestion of milk</b> from infected cattle, causing <b>intestinal tuberculosis</b>.</div>
-    <div class="msg" data-for="l">Causes <b>leprosy</b>.</div>
-    <div class="msg" data-for="a"><b>Non-tuberculosis mycobacteria</b> with worldwide distribution: <b>M. avium, M. kansasii, M. intracellulare</b>. Opportunistic; they cause chronic pulmonary lung disease simulating tuberculosis in immunosuppressed patients. <b>No human-to-human transmission</b>, and they are <b>resistant to antituberculosis drugs</b>.</div>
-  </div>
-</section>
-
-<section class="page" data-t="Typical or saprophytic?" data-g="recall table" data-p="Part 01 · The organism">
-  <h3><i>1.5</i>Typical against saprophytic mycobacteria</h3>
-  <div class="ix" data-ix="recall">
-    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
-    <table class="rt">
-      <tr><th></th><th>Typical mycobacteria</th><th>Saprophytic or NTM</th></tr>
-      <tr><td class="k">Incubation time</td><td>Slow grower</td><td>Rapid grower</td></tr>
-      <tr><td class="k">Pigmentation</td><td>Non-pigmented</td><td>Pigmented</td></tr>
-      <tr><td class="k">ZN stain</td><td>Acid fast and alcohol fast</td><td>Acid fast but not alcohol fast</td></tr>
-      <tr><td class="k">Example</td><td>M. tuberculosis</td><td>M. smegmatis: an environmental acid-fast bacillus, not associated with human illness</td></tr>
-    </table>
-    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
-  </div>
-</section>
-
-<section class="page" data-t="Primary tuberculosis" data-g="tap in order" data-p="Part 02 · Primary and secondary disease">
-  <div class="part"><div class="pn">02</div><div><small>PART 02</small><b>Primary and secondary disease</b><span>Ghon's focus · latency · reactivation · miliary spread</span></div></div>
-  <h3><i>2.1</i>Mode of transmission</h3>
-  <p><b>Air-borne:</b> the bacilli are carried by air or droplet infection.</p>
-  <h3><i>2.2</i>Primary tuberculosis, step by step</h3>
-  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each step in order</span><em data-k="n"></em></div>
-    <ol class="stp"><li>The bacilli are engulfed by alveolar macrophages</li><li>They replicate intracellularly</li><li>Formation of tubercles: epithelioid cells, lymphocytes and giant cells</li><li>Development of delayed hypersensitivity after 6 weeks</li><li>This pulmonary lesion is <b>Ghon's focus</b></li><li>Ghon's focus plus the enlarged lymph nodes is <b>Ghon's complex</b></li></ol>
-  </div>
-</section>
-
-<section class="page" data-t="Latent and secondary disease" data-g="reveal cards" data-p="Part 02 · Primary and secondary disease">
-  <h3><i>2.3</i>Latent and secondary disease</h3>
-  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
-    <div class="rvc" data-rv><small>What happens after the primary infection?</small><span>Some organisms remain viable in a <b>dormant form</b>. The lesion undergoes fibrosis.</span></div>
-    <div class="rvc" data-rv><small>How often does it come back?</small><span>Reactivation occurs in about <b>10%</b> of patients.</span></div>
-    <div class="rvc" data-rv><small>Two causes of reactivation</small><span>Exogenous reinfection, and immunosuppression.</span></div>
-    <div class="rvc" data-rv><small>Where does it reactivate?</small><span>At the <b>apex</b> of the lung.</span></div>
-    <div class="rvc" data-rv><small>Miliary tuberculosis</small><span>Dissemination of bacilli through the <b>blood stream</b> to many organs such as brain, bone and kidney, causing meningitis, renal tuberculosis and bone infection: <b>tuberculosis in all organs</b>. Seen at all ages; it can occur at any stage after the primary infection.</span></div>
-  </div>
-</section>
-
-<section class="page" data-t="Immunity in tuberculosis" data-g="tap in order" data-p="Part 03 · The immune response">
-  <div class="part"><div class="pn">03</div><div><small>PART 03</small><b>The immune response</b><span>Innate immunity · cell-mediated immunity · the granuloma</span></div></div>
-  <h3><i>3.1</i>Why innate immunity is not enough</h3>
-  <div class="ix" data-ix="pick"><div class="cap"><span>Live · two cells, two failures</span><em></em></div>
-    <div class="chips"><button class="chip" data-v="m">Macrophages</button><button class="chip" data-v="n">Neutrophils</button></div>
-    <div class="msg" data-for="m">The bacillus is taken into the phagosome, but its <b>sulfolipids inhibit phagolysosome fusion</b>, so the lysosomes never reach it.</div>
-    <div class="msg" data-for="n">Neutrophils are attracted to the bacilli but <b>fail to kill them, because they lack the lipase enzyme</b>.</div>
-  </div>
-  <h3><i>3.2</i>Cell-mediated immunity takes over</h3>
-  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each step in order</span><em data-k="n"></em></div>
-    <ol class="stp"><li>The antigen-presenting cell migrates into the lymph node to meet the specific T helper cells</li><li>It presents antigen and releases <b>IL-12</b>; NK cells release interferon</li><li><b>IL-2</b> stimulates the proliferation of clones of T cells; memory cells are formed</li><li>Effector T helper cells travel to the site of infection</li><li>Effector Th1 produces <b>IL-2, interferon and TNF-β</b>, which repeatedly activate macrophages</li><li>The activated macrophages become <b>epithelioid cells</b> and form a <b>granuloma</b>, which prevents the spread of the bacteria</li></ol>
-  </div>
-  <div class="note"><b>T cytotoxic (CD8+) cells</b> contribute to the immune response against M. tuberculosis by <b>direct killing</b>.</div>
-</section>
-
-<section class="page" data-t="Active or latent?" data-g="compare" data-p="Part 04 · Diagnosis">
-  <div class="part"><div class="pn">04</div><div><small>PART 04</small><b>Diagnosis</b><span>Active against latent · the sputum · rapid methods</span></div></div>
-  <h3><i>4.1</i>Two pictures, side by side</h3>
-  <div class="ix" data-ix="recall">
-    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
-    <table class="rt">
-      <tr><th></th><th>Active or reactivated TB</th><th>Latent TB</th></tr>
-      <tr><td class="k">Symptoms</td><td>Cough, fever and night sweats, weight loss, fatigue, weakness</td><td>Asymptomatic</td></tr>
-      <tr><td class="k">Sputum smear and culture</td><td>Positive</td><td>Negative</td></tr>
-      <tr><td class="k">Tuberculin test</td><td>Positive</td><td>Positive</td></tr>
-      <tr><td class="k">QuantiFERON test</td><td>Positive</td><td>Positive</td></tr>
-      <tr><td class="k">Contagious?</td><td>Can be transmitted to others</td><td>Not contagious</td></tr>
-      <tr><td class="k">Treatment</td><td>Full drug combination</td><td>No treatment, or monotherapy</td></tr>
-    </table>
-    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
-  </div>
-  <div class="note"><b>QuantiFERON is the gold standard test in latent TB.</b> Notice that neither skin test nor QuantiFERON can separate active from latent disease on its own: the sputum does that.</div>
-</section>
-
-<section class="page" data-t="The sputum specimen" data-g="tap in order" data-p="Part 04 · Diagnosis">
-  <h3><i>4.2</i>The sputum specimen</h3>
-  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each step</span><em data-k="n"></em></div>
-    <ol class="stp"><li>Use a suitable sterile, dry, wide-neck, leak-proof container</li><li>Avoid contamination of the rim and outside of the container</li><li>Most patients need coaching in how to cough up phlegm from deep in the chest</li><li>Early morning samples are greatly helpful: <b>three consecutive days</b> are recommended for isolation of M. tuberculosis</li><li>Adding <b>5% glycerin</b> favours the growth of M. tuberculosis but not M. bovis</li></ol>
-  </div>
-</section>
-
-<section class="page" data-t="Rapid methods · QuantiFERON" data-g="reveal cards" data-p="Part 04 · Diagnosis">
-  <h3><i>4.3</i>Four rapid methods</h3>
-  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
-    <div class="rvc" data-rv><small>BACTEC system</small><span>Culture on media containing <b>labelled palmitic acid</b>. The growing bacteria use the palmitic acid and release radioactive CO₂, which the machine detects.</span></div>
-    <div class="rvc" data-rv><small>Mycobacteria indicator tube</small><span>Culture on fluid media containing a <b>fluorescence sensor</b>: when the mycobacteria consume O₂ they produce fluorescence, detected by UV.</span></div>
-    <div class="rvc" data-rv><small>PCR</small><span>Detection of DNA.</span></div>
-    <div class="rvc" data-rv><small>QuantiFERON TB test</small><span>Measures the <b>interferon gamma</b> released when the blood of a patient with tuberculosis or latent infection is mixed with specific proteins derived from the tubercle bacillus: <b>ESAT-6, CFP-10 and TB7.7</b>. Sensitized Th1 cells release IL-2, INF-γ and TNF-β; the INF-γ is measured by ELISA in 16–24 hours.</span></div>
-  </div>
-  <h3><i>4.4</i>Four advantages of QuantiFERON</h3>
-  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each one</span><em data-k="n"></em></div>
-    <ol class="stp"><li>The result is available within 24 hours</li><li>It requires only 1 visit</li><li>No false positive, because it is not affected by BCG or non-tuberculous mycobacteria</li><li>It is more specific than the tuberculin test, for the same reason</li></ol>
-  </div>
-</section>
-
-<section class="page" data-t="The tuberculin skin test" data-g="live figure" data-p="Part 05 · The tuberculin test">
-  <div class="part"><div class="pn">05</div><div><small>PART 05</small><b>The tuberculin test</b><span>How it is done · how it is read · when it misleads</span></div></div>
-  <h3><i>5.1</i>Read the induration</h3>
-  <div class="ix" data-ix="ppd">
-    <div class="cap"><span>Live · drag the slider</span><em>induration <b data-k="mm">10 mm</b> · <b data-k="res">Positive</b></em></div>
-    <canvas class="plot" style="aspect-ratio:1/.38;background:#fbf7ef"></canvas>
-    <div class="sl"><span>Size of the induration</span><span>drag to read the test</span></div>
-    <input type="range" min="0" max="20" step="1" value="10" aria-label="Induration in millimetres">
-    <div class="msg" data-k="msg"></div>
-  </div>
-</section>
-
-<section class="page" data-t="How the test is done" data-g="recall table" data-p="Part 05 · The tuberculin test">
-  <h3><i>5.2</i>How the test is done</h3>
-  <div class="ix" data-ix="recall">
-    <div class="cap"><span>Recall · how the test is done</span><em data-k="n"></em></div>
-    <table class="rt">
-      <tr><th></th><th>Tuberculin skin test</th></tr>
-      <tr><td class="k">Material</td><td>Purified protein derivative (PPD)</td></tr>
-      <tr><td class="k">Amount</td><td>0.1 ml of PPD</td></tr>
-      <tr><td class="k">Type of injection</td><td>Intradermal, in the forearm</td></tr>
-      <tr><td class="k">Best time to read</td><td>After 48–72 hours</td></tr>
-      <tr><td class="k">A positive test</td><td>Red induration measuring not less than 9 mm</td></tr>
-      <tr><td class="k">Type of reaction</td><td>Delayed hypersensitivity</td></tr>
-    </table>
-    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
-  </div>
-  <div class="note"><b>Mechanism.</b> The induration is due to accumulation of antigen-specific T lymphocytes that are activated and release mediators (IL-1, IL-2, INF, TNF-β) which attract macrophages and polymorphs to the site of injection.</div>
-</section>
-
-<section class="page" data-t="Reading it wrongly" data-g="sorting game" data-p="Part 05 · The tuberculin test">
-  <h3><i>5.3</i>Why a test can mislead</h3>
-  <div class="ix" data-ix="sort">
-    <div class="cap"><span>Game · tap the right column</span><em data-k="n"></em></div>
-    <div class="big2" style="grid-template-columns:1fr"><div><small>This tuberculin result is…</small><b data-k="card" style="font-size:1.02em;line-height:1.35"></b></div></div>
-    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">True positive</button><button class="chip sm" data-b="1">False positive</button><button class="chip sm" data-b="2">True negative</button><button class="chip sm" data-b="3">False negative</button></div>
-    <div class="msg" data-k="fb"></div>
-    <script type="application/json">[
-["Active disease",0,"A cause of a positive tuberculin test."],
-["Latent infection",0,"The other cause of a positive test."],
-["Previous vaccination with BCG",1,"The test shares antigens with BCG and with non-tuberculous mycobacteria."],
-["Infection with a cross-reacting mycobacterium",1,"The same reason."],
-["A healthy individual",2,"A cause of a negative tuberculin test."],
-["Very recent infection",3,"Listed by the lecture among the causes of a negative test: immunity has not developed yet."],
-["Subcutaneous instead of intradermal administration",3,"A technique error."],
-["Poor quality of tuberculin",3,"A reagent error."],
-["Viral infection",3,"A cause of a false negative."],
-["A patient on steroids or with AIDS",3,"These patients are anergic: they lack a normal immune response and do not react to PPD."]
-]</script>
-  </div>
-  <h3><i>5.4</i>Four uses of the test</h3>
-  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each one</span><em data-k="n"></em></div>
-    <ol class="stp"><li>To diagnose active infection in infants and young children</li><li>To measure the prevalence of infection in an area</li><li>As an indication of successful BCG vaccination</li><li>To test cell-mediated immunity</li></ol>
-  </div>
-</section>
-
-<section class="page" data-t="Prevention and treatment" data-g="recall" data-p="Part 06 · BCG and treatment">
-  <div class="part"><div class="pn">06</div><div><small>PART 06</small><b>BCG and treatment</b><span>The vaccine · the drugs</span></div></div>
-  <h3><i>6.1</i>Immunization by BCG</h3>
-  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
-    <div class="rvc" data-rv><small>What is in it?</small><span>A <b>living attenuated vaccine</b> prepared from attenuated <b>M. bovis</b> tubercle bacilli, called BCG (bacillus Calmette–Guérin).</span></div>
-    <div class="rvc" data-rv><small>How is it given?</small><span>A single dose of <b>0.1 ml intradermally in the deltoid region</b>. It is <b>compulsory in Egypt</b>.</span></div>
-    <div class="rvc" data-rv><small>The one exception</small><span>For infants up to 3–6 months who were not vaccinated, a tuberculin test should be done first. Only the <b>negative</b> infants are given the vaccine.</span></div>
-    <div class="rvc" data-rv><small>Newer vaccine</small><span>Recombinant BCG vaccine.</span></div>
-  </div>
-  <h3><i>6.2</i>Treatment of active tuberculosis</h3>
-  <ul>
-    <li>The most commonly used antituberculous drugs are <mark>isoniazid, rifampicin and streptomycin</mark>, for <mark>6–18 months</mark>.</li>
-    <li>A <b>drug combination</b> should be used, to prevent drug resistance.</li>
-  </ul>
-  <div class="note">This is the microbiology view of tuberculosis. The <b>pathology</b> of the tubercle, caseation and the primary complex is in Pathology lecture 2; read the two together.</div>
-</section>
-
-<section class="page" data-t="Quick quiz" data-g="8 questions" data-p="Quick quiz">
-  <h3><i>✓</i>Quick quiz: which one is it?</h3>
-  <p style="font-size:.9em;color:var(--ink-2)">Eight questions, one at a time. Every answer is on the pages you just turned.</p>
-  <div class="ix" data-ix="quiz"><div data-k="qs"></div><div class="score" data-k="sc"></div>
-    <div class="row" style="justify-content:center;margin-top:.3em"><button class="btn gh" data-a="reset">Try again</button></div>
-    <script type="application/json">[
-["M. tuberculosis is not seen on Gram stain because of",["Its capsule","Mycolic acids in the cell wall","Its spores","Lack of a cell wall"],1,"The waxy layer makes it impermeable to most stains."],
-["Sulfolipids help the organism survive by",["Hooking bacilli into cords","Preventing phagosome–lysosome fusion","Resisting antibiotics","Producing an exotoxin"],1,"M. tuberculosis has no exotoxins and no endotoxins."],
-["The selective medium for M. tuberculosis is",["Chocolate agar","Löwenstein–Jensen medium","Regan–Lowe medium","BCYE"],1,"Also Dorset's egg and Middlebrook broth."],
-["Human infection with M. bovis occurs by",["Inhalation of droplets","Ingestion of milk from infected cattle","A flea bite","Contaminated water aerosols"],1,"It causes intestinal tuberculosis."],
-["Ghon's complex is",["The pulmonary lesion alone","The pulmonary lesion plus enlarged lymph nodes","A fused cavity at the apex","Dissemination to all organs"],1,"Ghon's focus alone is the pulmonary lesion."],
-["Reactivation of tuberculosis occurs in about",["1% of patients","10% of patients","50% of patients","90% of patients"],1,"Typically at the apex of the lung."],
-["The tuberculin test is read",["Immediately","After 6 hours","After 48–72 hours","After one week"],2,"A positive test is a red induration not less than 9 mm."],
-["A patient on steroids with active tuberculosis may have a negative tuberculin test because",["The PPD was too old","They are anergic","They were vaccinated with BCG","They have a non-tuberculous mycobacterium"],1,"They lack a normal immune response."]
-]</script>
-  </div>
-</section>
-
-</template>
-<template data-book="mic-l6" data-subj="Microbiology" data-lec="L6" data-title="Systemic fungal infections of the lung" data-short="Microbiology L6">
+<template data-book="mic-l6" data-subj="Microbiology" data-lec="L5" data-title="Systemic fungal infections of the lung" data-short="Microbiology L5">
 <section class="page" data-t="Fungi of the lower airway" data-g="recall" data-p="Part 01 · General features">
   <div class="part"><div class="pn">01</div><div><small>PART 01</small><b>General features</b><span>What every systemic fungus here has in common</span></div></div>
   <h3><i>1.1</i>Five features they share</h3>
@@ -4219,6 +3979,284 @@ button.lxsec.lock{opacity:.5}button.lxsec.lock .go{color:#9aa1b1}
 ["The infective stage of Coccidioides immitis is the",["Spherule","Endospore","Arthroconidium","Yeast"],2,"Highly infectious, and a danger to laboratory personnel."],
 ["Which statement about Histoplasma capsulatum is true?",["It is capsulated","It is not capsulated","It is not dimorphic","It is transmitted person to person"],1,"Despite its name."],
 ["A KOH mount showing double-walled yeast cells with a large broad-based bud indicates",["Blastomyces dermatitidis","Cryptococcus neoformans","Coccidioides immitis","Candida albicans"],0,"Its mould form has lollipop-shaped spores."]
+]</script>
+  </div>
+</section>
+
+</template>
+<template data-book="mic-l5" data-subj="Microbiology" data-lec="L6" data-title="Tuberculosis: the organism and its diagnosis" data-short="Microbiology L6">
+<section class="page" data-t="Mycobacterium tuberculosis" data-g="live figure" data-p="Part 01 · The organism">
+  <div class="part"><div class="pn">01</div><div><small>PART 01</small><b>The organism</b><span>Morphology · staining · culture · virulence factors</span></div></div>
+  <h3><i>1.1</i>Why it will not Gram stain</h3>
+  <div class="ix" data-ix="field" data-start="tb">
+    <div class="cap"><span>Live · the Ziehl–Neelsen film</span><em>schematic field</em></div>
+    <canvas class="plot" style="aspect-ratio:1/.56;background:#1d2230"></canvas>
+    <div class="chips"><button class="chip sm" data-v="tb">Acid-fast bacilli</button><button class="chip sm" data-v="cord">Serpentine cord</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{
+"tb":"<b>Ziehl–Neelsen stain:</b> red <b>acid-fast, alcohol-fast</b> bacilli against a blue background of host cells. M. tuberculosis is <b>not stained by the Gram stain</b> because its cell wall contains a high amount of lipids, including <b>mycolic acids</b>, which form a waxy layer that makes it impermeable to most stains. So it can be classified as neither Gram positive nor Gram negative.",
+"cord":"<b>Serpentine cord.</b> When they grow on fluid media the bacilli form a serpentine cord, in which the <b>cord factor</b> hooks the bacilli together."
+}</script>
+  </div>
+</section>
+
+<section class="page" data-t="What it is" data-g="sorting game" data-p="Part 01 · The organism">
+  <h3><i>1.2</i>What it is</h3>
+  <ul>
+    <li><mark>Acid-fast, alcohol-fast</mark> · <mark>obligate aerobic</mark> · non-spore formers · <mark>facultative intracellular</mark> organisms.</li>
+    <li><b>No exotoxins and no endotoxins</b>: they have polysaccharide but no lipid A.</li>
+  </ul>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · what does each virulence factor do?</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Which factor?</small><b data-k="card" style="font-size:1.05em;line-height:1.35"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">Sulfolipids</button><button class="chip sm" data-b="1">Serpentine cord factor</button><button class="chip sm" data-b="2">Mycolic acid</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Prevents phagosome and lysosome fusion",0,"Sulfolipids. This is how the organism survives inside the macrophage."],
+["Hooks the bacilli together into a cord on fluid media",1,"The serpentine cord factor."],
+["Makes the organism resistant to killing by complement, antibiotics, acid, drying and the Gram stain",2,"Mycolic acid, the waxy layer of the cell wall."],
+["It reduces the killing effect",0,"Sulfolipids."]
+]</script>
+  </div>
+  <div class="note">The lecture also lists <b>ESAT-6 protein</b> among the virulence factors. They are <b>sensitive to heat, UV light, alcohol and phenol</b>, and are destroyed by pasteurization.</div>
+</section>
+
+<section class="page" data-t="Culture and species" data-g="recall table" data-p="Part 01 · The organism">
+  <h3><i>1.3</i>Culture characteristics</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>M. tuberculosis in the laboratory</th></tr>
+      <tr><td class="k">Cell wall, outside in</td><td>Lipid, then <b>mycolic acid</b>, then <b>peptidoglycan</b>. The waxy mycolic acid layer is why the Gram stain will not penetrate</td></tr>
+      <tr><td class="k">Selective medium</td><td>Löwenstein–Jensen medium; also Dorset's egg and Middlebrook broth</td></tr>
+      <tr><td class="k">Growth rate</td><td>Slow: 2–8 weeks</td></tr>
+      <tr><td class="k">Atmosphere</td><td>6–8% CO₂ enhances growth</td></tr>
+      <tr><td class="k">Faster growth in broth</td><td>With palmitic acid</td></tr>
+      <tr><td class="k">Why a selective medium?</td><td>It is a slow grower: rapid growers would consume all the nutrients, and the specimen is contaminated by many types of flora</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <h3><i>1.4</i>The medically important species</h3>
+  <div class="ix" data-ix="pick"><div class="cap"><span>Live · pick a species</span><em></em></div>
+    <div class="chips"><button class="chip sm" data-v="t">M. tuberculosis</button><button class="chip sm" data-v="b">M. bovis</button><button class="chip sm" data-v="l">M. leprae</button><button class="chip sm" data-v="a">Atypical (NTM)</button></div>
+    <div class="msg" data-for="t">The etiologic agent of <b>pulmonary tuberculosis</b> in humans.</div>
+    <div class="msg" data-for="b">The etiologic agent of TB <b>in cattle and humans</b>. The organism is secreted in milk; humans are infected by <b>ingestion of milk</b> from infected cattle, causing <b>intestinal tuberculosis</b>.</div>
+    <div class="msg" data-for="l">Causes <b>leprosy</b>.</div>
+    <div class="msg" data-for="a"><b>Non-tuberculosis mycobacteria</b> with worldwide distribution: <b>M. avium, M. kansasii, M. intracellulare</b>. Opportunistic; they cause chronic pulmonary lung disease simulating tuberculosis in immunosuppressed patients. <b>No human-to-human transmission</b>, and they are <b>resistant to antituberculosis drugs</b>.</div>
+  </div>
+</section>
+
+<section class="page" data-t="Typical or saprophytic?" data-g="recall table" data-p="Part 01 · The organism">
+  <h3><i>1.5</i>Typical against saprophytic mycobacteria</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Typical mycobacteria</th><th>Saprophytic or NTM</th></tr>
+      <tr><td class="k">Incubation time</td><td>Slow grower</td><td>Rapid grower</td></tr>
+      <tr><td class="k">Pigmentation</td><td>Non-pigmented</td><td>Pigmented</td></tr>
+      <tr><td class="k">ZN stain</td><td>Acid fast and alcohol fast</td><td>Acid fast but not alcohol fast</td></tr>
+      <tr><td class="k">Example</td><td>M. tuberculosis</td><td>M. smegmatis: an environmental acid-fast bacillus, not associated with human illness</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="A tale of two rabbits" data-g="compare" data-p="Part 02 · Primary and secondary disease">
+  <h3><i>2.0</i>M. bovis against M. tuberculosis, in a rabbit</h3>
+  <p>Inject each organism under the skin of a rabbit and the two results are nothing alike. The experiment is on the slide because it shows that virulence is a relationship between an organism and a host, not a fixed property of the organism.</p>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>What happens, and why</th></tr>
+      <tr><td class="k">M. bovis</td><td><b>Miliary tuberculosis.</b> It is more virulent for rabbits, so it invades lymphatics and blood easily</td></tr>
+      <tr><td class="k">M. tuberculosis</td><td><b>Only a small lesion</b> at the site of injection. It is poorly virulent in rabbits, and the immune cells contain it rapidly</td></tr>
+      <tr><td class="k">The point</td><td>The same two organisms behave the other way round in humans, where M. tuberculosis is the pulmonary pathogen</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Primary tuberculosis" data-g="tap in order" data-p="Part 02 · Primary and secondary disease">
+  <div class="part"><div class="pn">02</div><div><small>PART 02</small><b>Primary and secondary disease</b><span>Ghon's focus · latency · reactivation · miliary spread</span></div></div>
+  <h3><i>2.1</i>Mode of transmission</h3>
+  <p><b>Air-borne:</b> the bacilli are carried by air or droplet infection.</p>
+  <h3><i>2.2</i>Primary tuberculosis, step by step</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each step in order</span><em data-k="n"></em></div>
+    <ol class="stp"><li>The bacilli are engulfed by alveolar macrophages</li><li>They replicate intracellularly</li><li>Formation of tubercles: epithelioid cells, lymphocytes and giant cells</li><li>Development of delayed hypersensitivity after 6 weeks</li><li>This pulmonary lesion is <b>Ghon's focus</b></li><li>Ghon's focus plus the enlarged lymph nodes is <b>Ghon's complex</b></li></ol>
+  </div>
+</section>
+
+<section class="page" data-t="Latent and secondary disease" data-g="reveal cards" data-p="Part 02 · Primary and secondary disease">
+  <h3><i>2.3</i>Latent and secondary disease</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>What happens after the primary infection?</small><span>Some organisms remain viable in a <b>dormant form</b>. The lesion undergoes fibrosis.</span></div>
+    <div class="rvc" data-rv><small>How often does it come back?</small><span>Reactivation occurs in about <b>10%</b> of patients.</span></div>
+    <div class="rvc" data-rv><small>Two causes of reactivation</small><span>Exogenous reinfection, and immunosuppression.</span></div>
+    <div class="rvc" data-rv><small>Where does it reactivate?</small><span>At the <b>apex</b> of the lung.</span></div>
+    <div class="rvc" data-rv><small>Miliary tuberculosis</small><span>Dissemination of bacilli through the <b>blood stream</b> to many organs such as brain, bone and kidney, causing meningitis, renal tuberculosis and bone infection: <b>tuberculosis in all organs</b>. Seen at all ages; it can occur at any stage after the primary infection.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Immunity in tuberculosis" data-g="tap in order" data-p="Part 03 · The immune response">
+  <div class="part"><div class="pn">03</div><div><small>PART 03</small><b>The immune response</b><span>Innate immunity · cell-mediated immunity · the granuloma</span></div></div>
+  <h3><i>3.1</i>Why innate immunity is not enough</h3>
+  <div class="ix" data-ix="pick"><div class="cap"><span>Live · two cells, two failures</span><em></em></div>
+    <div class="chips"><button class="chip" data-v="m">Macrophages</button><button class="chip" data-v="n">Neutrophils</button></div>
+    <div class="msg" data-for="m">The bacillus is taken into the phagosome, but its <b>sulfolipids inhibit phagolysosome fusion</b>, so the lysosomes never reach it.</div>
+    <div class="msg" data-for="n">Neutrophils are attracted to the bacilli but <b>fail to kill them, because they lack the lipase enzyme</b>.</div>
+  </div>
+  <h3><i>3.2</i>Cell-mediated immunity takes over</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each step in order</span><em data-k="n"></em></div>
+    <ol class="stp"><li>The antigen-presenting cell migrates into the lymph node to meet the specific T helper cells</li><li>It presents antigen and releases <b>IL-12</b>; NK cells release interferon</li><li><b>IL-2</b> stimulates the proliferation of clones of T cells; memory cells are formed</li><li>Effector T helper cells travel to the site of infection</li><li>Effector Th1 produces <b>IL-2, interferon and TNF-β</b>, which repeatedly activate macrophages</li><li>The activated macrophages become <b>epithelioid cells</b> and form a <b>granuloma</b>, which prevents the spread of the bacteria</li></ol>
+  </div>
+  <div class="note"><b>T cytotoxic (CD8+) cells</b> contribute to the immune response against M. tuberculosis by <b>direct killing</b>.</div>
+</section>
+
+<section class="page" data-t="Active or latent?" data-g="compare" data-p="Part 04 · Diagnosis">
+  <div class="part"><div class="pn">04</div><div><small>PART 04</small><b>Diagnosis</b><span>Active against latent · the sputum · rapid methods</span></div></div>
+  <h3><i>4.1</i>Two pictures, side by side</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Active or reactivated TB</th><th>Latent TB</th></tr>
+      <tr><td class="k">Symptoms</td><td>Cough, fever and night sweats, weight loss, fatigue, weakness</td><td>Asymptomatic</td></tr>
+      <tr><td class="k">Sputum smear and culture</td><td>Positive</td><td>Negative</td></tr>
+      <tr><td class="k">Tuberculin test</td><td>Positive</td><td>Positive</td></tr>
+      <tr><td class="k">QuantiFERON test</td><td>Positive</td><td>Positive</td></tr>
+      <tr><td class="k">Contagious?</td><td>Can be transmitted to others</td><td>Not contagious</td></tr>
+      <tr><td class="k">Treatment</td><td>Full drug combination</td><td>No treatment, or monotherapy</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note"><b>QuantiFERON is the gold standard test in latent TB.</b> Notice that neither skin test nor QuantiFERON can separate active from latent disease on its own: the sputum does that.</div>
+</section>
+
+<section class="page" data-t="The sputum specimen" data-g="tap in order" data-p="Part 04 · Diagnosis">
+  <h3><i>4.2</i>The sputum specimen</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each step</span><em data-k="n"></em></div>
+    <ol class="stp"><li>Use a suitable sterile, dry, wide-neck, leak-proof container</li><li>Avoid contamination of the rim and outside of the container</li><li>Most patients need coaching in how to cough up phlegm from deep in the chest</li><li>Early morning samples are greatly helpful: <b>three consecutive days</b> are recommended for isolation of M. tuberculosis</li><li>Adding <b>5% glycerin</b> favours the growth of M. tuberculosis but not M. bovis</li></ol>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid methods · QuantiFERON" data-g="reveal cards" data-p="Part 04 · Diagnosis">
+  <h3><i>4.3</i>Four rapid methods</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>BACTEC system</small><span>Culture on media containing <b>labelled palmitic acid</b>. The growing bacteria use the palmitic acid and release radioactive CO₂, which the machine detects.</span></div>
+    <div class="rvc" data-rv><small>Mycobacteria indicator tube</small><span>Culture on fluid media containing a <b>fluorescence sensor</b>: when the mycobacteria consume O₂ they produce fluorescence, detected by UV.</span></div>
+    <div class="rvc" data-rv><small>PCR</small><span>Detection of DNA.</span></div>
+    <div class="rvc" data-rv><small>QuantiFERON TB test</small><span>Measures the <b>interferon gamma</b> released when the blood of a patient with tuberculosis or latent infection is mixed with specific proteins derived from the tubercle bacillus: <b>ESAT-6, CFP-10 and TB7.7</b>. Sensitized Th1 cells release IL-2, INF-γ and TNF-β; the INF-γ is measured by ELISA in 16–24 hours.</span></div>
+  </div>
+  <h3><i>4.4</i>Four advantages of QuantiFERON</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each one</span><em data-k="n"></em></div>
+    <ol class="stp"><li>The result is available within 24 hours</li><li>It requires only 1 visit</li><li>No false positive, because it is not affected by BCG or non-tuberculous mycobacteria</li><li>It is more specific than the tuberculin test, for the same reason</li></ol>
+  </div>
+</section>
+
+<section class="page" data-t="The tuberculin skin test" data-g="live figure" data-p="Part 05 · The tuberculin test">
+  <div class="part"><div class="pn">05</div><div><small>PART 05</small><b>The tuberculin test</b><span>How it is done · how it is read · when it misleads</span></div></div>
+  <h3><i>5.1</i>Read the induration</h3>
+  <div class="ix" data-ix="ppd">
+    <div class="cap"><span>Live · drag the slider</span><em>induration <b data-k="mm">10 mm</b> · <b data-k="res">Positive</b></em></div>
+    <canvas class="plot" style="aspect-ratio:1/.38;background:#fbf7ef"></canvas>
+    <div class="sl"><span>Size of the induration</span><span>drag to read the test</span></div>
+    <input type="range" min="0" max="20" step="1" value="10" aria-label="Induration in millimetres">
+    <div class="msg" data-k="msg"></div>
+  </div>
+</section>
+
+<section class="page" data-t="How the test is done" data-g="recall table" data-p="Part 05 · The tuberculin test">
+  <h3><i>5.2</i>How the test is done</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · how the test is done</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Tuberculin skin test</th></tr>
+      <tr><td class="k">Material</td><td>Purified protein derivative (PPD)</td></tr>
+      <tr><td class="k">Amount</td><td>0.1 ml of PPD</td></tr>
+      <tr><td class="k">Type of injection</td><td>Intradermal, in the forearm</td></tr>
+      <tr><td class="k">Best time to read</td><td>After 48–72 hours</td></tr>
+      <tr><td class="k">A positive test</td><td>Red induration measuring not less than 9 mm</td></tr>
+      <tr><td class="k">Type of reaction</td><td>Delayed hypersensitivity</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note"><b>Mechanism.</b> The induration is due to accumulation of antigen-specific T lymphocytes that are activated and release mediators (IL-1, IL-2, INF, TNF-β) which attract macrophages and polymorphs to the site of injection.</div>
+</section>
+
+<section class="page" data-t="Reading it wrongly" data-g="sorting game" data-p="Part 05 · The tuberculin test">
+  <h3><i>5.3</i>Why a test can mislead</h3>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · tap the right column</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>This tuberculin result is…</small><b data-k="card" style="font-size:1.02em;line-height:1.35"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">True positive</button><button class="chip sm" data-b="1">False positive</button><button class="chip sm" data-b="2">True negative</button><button class="chip sm" data-b="3">False negative</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Active disease",0,"A cause of a positive tuberculin test."],
+["Latent infection",0,"The other cause of a positive test."],
+["Previous vaccination with BCG",1,"The test shares antigens with BCG and with non-tuberculous mycobacteria."],
+["Infection with a cross-reacting mycobacterium",1,"The same reason."],
+["A healthy individual",2,"A cause of a negative tuberculin test."],
+["Very recent infection",3,"Listed by the lecture among the causes of a negative test: immunity has not developed yet."],
+["Subcutaneous instead of intradermal administration",3,"A technique error."],
+["Poor quality of tuberculin",3,"A reagent error."],
+["Viral infection",3,"A cause of a false negative."],
+["A patient on steroids or with AIDS",3,"These patients are anergic: they lack a normal immune response and do not react to PPD."]
+]</script>
+  </div>
+  <h3><i>5.4</i>Four uses of the test</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each one</span><em data-k="n"></em></div>
+    <ol class="stp"><li>To diagnose active infection in infants and young children</li><li>To measure the prevalence of infection in an area</li><li>As an indication of successful BCG vaccination</li><li>To test cell-mediated immunity</li></ol>
+  </div>
+</section>
+
+<section class="page" data-t="Prevention and treatment" data-g="recall" data-p="Part 06 · BCG and treatment">
+  <div class="part"><div class="pn">06</div><div><small>PART 06</small><b>BCG and treatment</b><span>The vaccine · the drugs</span></div></div>
+  <h3><i>6.1</i>Immunization by BCG</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>What is in it?</small><span>A <b>living attenuated vaccine</b> prepared from attenuated <b>M. bovis</b> tubercle bacilli, called BCG (bacillus Calmette–Guérin).</span></div>
+    <div class="rvc" data-rv><small>How is it given?</small><span>A single dose of <b>0.1 ml intradermally in the deltoid region</b>. It is <b>compulsory in Egypt</b>.</span></div>
+    <div class="rvc" data-rv><small>The one exception</small><span>For infants up to 3–6 months who were not vaccinated, a tuberculin test should be done first. Only the <b>negative</b> infants are given the vaccine.</span></div>
+    <div class="rvc" data-rv><small>Newer vaccine</small><span>Recombinant BCG vaccine.</span></div>
+  </div>
+  <h3><i>6.2</i>Treatment of active tuberculosis</h3>
+  <ul>
+    <li>The most commonly used antituberculous drugs are <mark>isoniazid, rifampicin and streptomycin</mark>, for <mark>6–18 months</mark>.</li>
+    <li>A <b>drug combination</b> should be used, to prevent drug resistance.</li>
+  </ul>
+  <div class="note">This is the microbiology view of tuberculosis. The <b>pathology</b> of the tubercle, caseation and the primary complex is in Pathology lecture 2; read the two together.</div>
+</section>
+
+<section class="page" data-t="Airborne isolation" data-g="reveal cards" data-p="Part 06 · BCG and treatment">
+  <h3><i>6.3</i>Where the patient is placed</h3>
+  <p>Transmission is <mark>airborne</mark>, so isolation is <b>obligate</b> in tuberculosis. The room, not the patient, is what does the work.</p>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Airborne Infection Isolation Room · air changes</small><span><b>6 to 12 air changes per hour.</b></span></div>
+    <div class="rvc" data-rv><small>Where the air goes</small><span><b>Exhausted directly to the outside</b>, or passed through <b>HEPA filters</b> and recirculated.</span></div>
+    <div class="rvc" data-rv><small>The door</small><span><b>Kept closed</b> except for entry and exit, otherwise the pressure difference the room depends on is lost.</span></div>
+  </div>
+  <h3><i>6.4</i>If no isolation room is available</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>On the patient</small><span>A <b>surgical mask</b>, and instruction in respiratory hygiene and <b>cough etiquette</b>.</span></div>
+    <div class="rvc" data-rv><small>The room</small><span>Isolate in an <b>air-conditioned single room</b>, with a <b>suction fan</b> directing airflow towards an outside window, and the <b>toilet next to the room</b>.</span></div>
+    <div class="rvc" data-rv><small>After the patient leaves</small><span>The room stays <b>vacant for one hour</b>, long enough for a full exchange of air.</span></div>
+    <div class="rvc" data-rv><small>On the staff</small><span>A <b>fit-tested N95 mask</b> when entering the room of a patient with known or suspected infectious pulmonary tuberculosis. A surgical mask is for the patient, not for the person going in.</span></div>
+  </div>
+  <div class="note">Notice the division of labour: the <b>surgical mask</b> stops the patient's droplets leaving, the <b>N95</b> stops airborne particles reaching the staff member, and the <b>room</b> deals with everything still in the air.</div>
+</section>
+
+<section class="page" data-t="Quick quiz" data-g="8 questions" data-p="Quick quiz">
+  <h3><i>✓</i>Quick quiz: which one is it?</h3>
+  <p style="font-size:.9em;color:var(--ink-2)">Eight questions, one at a time. Every answer is on the pages you just turned.</p>
+  <div class="ix" data-ix="quiz"><div data-k="qs"></div><div class="score" data-k="sc"></div>
+    <div class="row" style="justify-content:center;margin-top:.3em"><button class="btn gh" data-a="reset">Try again</button></div>
+    <script type="application/json">[
+["M. tuberculosis is not seen on Gram stain because of",["Its capsule","Mycolic acids in the cell wall","Its spores","Lack of a cell wall"],1,"The waxy layer makes it impermeable to most stains."],
+["Sulfolipids help the organism survive by",["Hooking bacilli into cords","Preventing phagosome–lysosome fusion","Resisting antibiotics","Producing an exotoxin"],1,"M. tuberculosis has no exotoxins and no endotoxins."],
+["The selective medium for M. tuberculosis is",["Chocolate agar","Löwenstein–Jensen medium","Regan–Lowe medium","BCYE"],1,"Also Dorset's egg and Middlebrook broth."],
+["Human infection with M. bovis occurs by",["Inhalation of droplets","Ingestion of milk from infected cattle","A flea bite","Contaminated water aerosols"],1,"It causes intestinal tuberculosis."],
+["Ghon's complex is",["The pulmonary lesion alone","The pulmonary lesion plus enlarged lymph nodes","A fused cavity at the apex","Dissemination to all organs"],1,"Ghon's focus alone is the pulmonary lesion."],
+["Reactivation of tuberculosis occurs in about",["1% of patients","10% of patients","50% of patients","90% of patients"],1,"Typically at the apex of the lung."],
+["The tuberculin test is read",["Immediately","After 6 hours","After 48–72 hours","After one week"],2,"A positive test is a red induration not less than 9 mm."],
+["A patient on steroids with active tuberculosis may have a negative tuberculin test because",["The PPD was too old","They are anergic","They were vaccinated with BCG","They have a non-tuberculous mycobacterium"],1,"They lack a normal immune response."]
 ]</script>
   </div>
 </section>
@@ -6247,7 +6285,7 @@ function FlipBook(book, pages, o){
 }
 
 /* ---------- library, progress, sync and the book shell ---------- */
-const MODULE = {"id": "res", "title": "Respiratory module", "kicker": "MedSync Interactive Book · Year 2 · Semester 3", "note": "Built from last year's Respiratory lectures (Medicine 2024 drive). Every book will be re-checked against this year's lectures and pamphlets when they arrive.", "subjects": [{"name": "Physiology", "short": "Physiology", "color": "#2e86de", "lectures": [{"id": "phy-l1", "lec": "L1", "title": "Organization and pulmonary function tests"}, {"id": "phy-l2", "lec": "L2", "title": "Transport of gases"}, {"id": "phy-l3", "lec": "L3", "title": "Mechanics and regulation of breathing"}]}, {"name": "Anatomy", "short": "Anatomy", "color": "#d64545", "lectures": [{"id": "ana-l1", "lec": "L1", "title": "Thoracic wall and diaphragm"}, {"id": "ana-l2", "lec": "L2", "title": "Anatomy and development of the lungs and pleurae"}, {"id": "ana-l3", "lec": "L3", "title": "Divisions and contents of the mediastinum"}]}, {"name": "Histology", "short": "Histology", "color": "#8a55e0", "lectures": [{"id": "his-l1", "lec": "L1", "title": "Nose, larynx, trachea and the respiratory epithelium"}, {"id": "his-l2", "lec": "L2", "title": "Bronchial tree, alveoli and the blood–gas barrier"}]}, {"name": "Biochemistry", "short": "Biochemistry", "color": "#e0a422", "lectures": [{"id": "bio-l1", "lec": "L1", "title": "Gas transport and acid–base balance"}]}, {"name": "Pathology", "short": "Pathology", "color": "#c0392b", "lectures": [{"id": "pat-l1", "lec": "L1", "title": "Rhinosinusitis, pneumonia and lung abscess"}, {"id": "pat-l2", "lec": "L2", "title": "Tuberculosis, sarcoidosis and pulmonary edema"}, {"id": "pat-l3", "lec": "L3", "title": "Obstructive and restrictive lung diseases"}, {"id": "pat-l4", "lec": "L4", "title": "Lung tumors, atelectasis and pleural diseases"}]}, {"name": "Microbiology", "short": "Microbiology", "color": "#1e9e62", "lectures": [{"id": "mic-l1", "lec": "L1", "title": "Upper respiratory tract infection I"}, {"id": "mic-l2", "lec": "L2", "title": "Upper respiratory tract infection II: sore throat"}, {"id": "mic-l3", "lec": "L3", "title": "Bacterial pneumonia, typical and atypical"}, {"id": "mic-l4", "lec": "L4", "title": "Viral pneumonia and influenza"}, {"id": "mic-l5", "lec": "L5", "title": "Tuberculosis: the organism and its diagnosis"}, {"id": "mic-l6", "lec": "L6", "title": "Systemic fungal infections of the lung"}]}, {"name": "Pharmacology", "short": "Pharmacology", "color": "#16a3a3", "lectures": [{"id": "pha-l1", "lec": "L1", "title": "Treatment of respiratory tract infection"}, {"id": "pha-l2", "lec": "L2", "title": "Drug therapy of bronchial asthma"}]}, {"name": "Parasitology", "short": "Parasitology", "color": "#b5651d", "lectures": [{"id": "par-l1", "lec": "L1", "title": "Paragonimus westermani and house dust mites"}]}]}, FB = window.FB_CONFIG || null;
+const MODULE = {"id": "res", "title": "Respiratory module", "kicker": "MedSync Interactive Book · Year 2 · Semester 3", "note": "Built from last year's Respiratory lectures (Medicine 2024 drive). Every book will be re-checked against this year's lectures and pamphlets when they arrive.", "subjects": [{"name": "Physiology", "short": "Physiology", "color": "#2e86de", "lectures": [{"id": "phy-l1", "lec": "L1", "title": "Organization and pulmonary function tests"}, {"id": "phy-l2", "lec": "L2", "title": "Transport of gases"}, {"id": "phy-l3", "lec": "L3", "title": "Mechanics and regulation of breathing"}]}, {"name": "Anatomy", "short": "Anatomy", "color": "#d64545", "lectures": [{"id": "ana-l1", "lec": "L1", "title": "Thoracic wall and diaphragm"}, {"id": "ana-l2", "lec": "L2", "title": "Anatomy and development of the lungs and pleurae"}, {"id": "ana-l3", "lec": "L3", "title": "Divisions and contents of the mediastinum"}]}, {"name": "Histology", "short": "Histology", "color": "#8a55e0", "lectures": [{"id": "his-l1", "lec": "L1", "title": "Nose, larynx, trachea and the respiratory epithelium"}, {"id": "his-l2", "lec": "L2", "title": "Bronchial tree, alveoli and the blood–gas barrier"}]}, {"name": "Biochemistry", "short": "Biochemistry", "color": "#e0a422", "lectures": [{"id": "bio-l1", "lec": "L1", "title": "Gas transport and acid–base balance"}]}, {"name": "Pathology", "short": "Pathology", "color": "#c0392b", "lectures": [{"id": "pat-l1", "lec": "L1", "title": "Rhinosinusitis, pneumonia and lung abscess"}, {"id": "pat-l2", "lec": "L2", "title": "Tuberculosis, sarcoidosis and pulmonary edema"}, {"id": "pat-l3", "lec": "L3", "title": "Obstructive and restrictive lung diseases"}, {"id": "pat-l4", "lec": "L4", "title": "Lung tumors, atelectasis and pleural diseases"}]}, {"name": "Microbiology", "short": "Microbiology", "color": "#1e9e62", "lectures": [{"id": "mic-l1", "lec": "L1", "title": "Upper respiratory tract infection I"}, {"id": "mic-l2", "lec": "L2", "title": "Upper respiratory tract infection II: sore throat"}, {"id": "mic-l3", "lec": "L3", "title": "Bacterial pneumonia, typical and atypical"}, {"id": "mic-l4", "lec": "L4", "title": "Viral pneumonia and influenza"}, {"id": "mic-l6", "lec": "L5", "title": "Systemic fungal infections of the lung"}, {"id": "mic-l5", "lec": "L6", "title": "Tuberculosis: the organism and its diagnosis"}]}, {"name": "Pharmacology", "short": "Pharmacology", "color": "#16a3a3", "lectures": [{"id": "pha-l1", "lec": "L1", "title": "Treatment of respiratory tract infection"}, {"id": "pha-l2", "lec": "L2", "title": "Drug therapy of bronchial asthma"}]}, {"name": "Parasitology", "short": "Parasitology", "color": "#b5651d", "lectures": [{"id": "par-l1", "lec": "L1", "title": "Paragonimus westermani and house dust mites"}]}]}, FB = window.FB_CONFIG || null;
 const BOOKS = $$('template[data-book]').map(t => ({id: t.dataset.book, subj: t.dataset.subj, title: t.dataset.title, short: t.dataset.short, lec: t.dataset.lec, tpl: t,
   pages: [...t.content.querySelectorAll('section.page')].map(s => [s.dataset.t, s.dataset.g || ''])}));
 const byId = id => BOOKS.find(b => b.id === id);
@@ -6388,6 +6426,7 @@ function mount(){
   secs.forEach((s, i) => { s.classList.add(i % 2 ? 'pr' : 'pl'); const pin = document.createElement('div'); pin.className = 'pin'; pin.innerHTML = `<div class="rh"><span>${s.dataset.p || ''}</span><span>${cur.short}</span></div>`; while (s.firstChild) pin.appendChild(s.firstChild); pin.insertAdjacentHTML('beforeend', `<span class="pno">${i + 1}</span>`); s.appendChild(pin); book.appendChild(s); });
   book.style.width = bw + 'px'; book.style.height = d.ph + 'px'; book.style.setProperty('--pw', d.pw + 'px'); book.style.setProperty('--ph', d.ph + 'px'); stage.style.setProperty('--bw', bw + 'px');
   const toc = $('#toc', book), rd = Prog.book(cur.id).r;
+  if (PAGES.length > 13) toc.classList.add('tight');
   PAGES.forEach((p, i) => { if (!i || !secs[i].dataset.t) return; const li = document.createElement('li'); li.innerHTML = `<button data-go="${i}"><b>${i + 1}</b><span>${p[0]}${p[1] ? `<i class="tag">${p[1]}</i>` : ''}</span>${rd.includes(i) ? '<em>read</em>' : ''}</button>`; toc.appendChild(li); });
   $$('[data-rv]', book).forEach(e => { e.classList.add('hid'); e.onclick = () => e.classList.toggle('hid'); });
   at = Math.min(at, PAGES.length - 1);
@@ -7899,6 +7938,205 @@ Object.assign(LEARN, {
   ]
 }});
 
+/* ----- Microbiology L5 (fungal) and L6 (tuberculosis) ----- */
+Object.assign(LEARN, {
+'mic-l6': {
+  blurb: `Four rounds. Six fungi is a long list until you see that five of them do the same thing, and only the details of where they live and what they look like separate them.`,
+  secs: [
+  { id: 'a', t: 'What all of them have in common', goal: 'Learn the shared pattern once, so each organism is only its differences.', pages: [2, 3],
+    steps: [
+    { q: `The general features of these fungi are: transmitted by inhalation of spores, dimorphic, granuloma forming, disseminating in the immunocompromised, and not transmitted between people. Which of those explains why an outbreak never spreads through a ward?`,
+      o: [`They are dimorphic`, `They form granulomas`, `There is no human-to-human transmission`, `They disseminate in the immunocompromised`],
+      a: 2,
+      why: `<b>No human-to-human transmission.</b> Everyone who falls ill breathed in spores from the same environment, so the source is a place, not a person. That is the same point-source logic as Legionella from an air conditioner, and it means isolating a patient achieves nothing here.`,
+      ext: `The slide states that these fungi are not transmitted from human to human. Spelling out what that means for an outbreak is the standard reading.` },
+    { p: `Dimorphic means two forms. Before you read on: say which form exists where, and what decides it.`,
+      r: `<b>Temperature.</b> In the soil or on the culture plate at around 25°C they grow as a <b>mould</b>, with hyphae or spores; at human body temperature, <b>37°C</b>, they become a <b>yeast</b> or a tissue form. That is why the laboratory grows the same specimen at two temperatures and gets two completely different pictures from it, and why Histoplasma is cultured on Sabouraud's at 22°C for the hyphae and on glucose cysteine agar at 37°C for the yeast.` },
+    { q: `All of them form granulomas and all disseminate in the immunocompromised. What single mechanism connects those two facts?`,
+      o: [`The fungus changes its genes in immunosuppression`, `The granuloma is cell-mediated containment, so losing that immunity lets the organism spread`, `Granulomas cause the dissemination`, `Antifungal drugs cause dissemination`],
+      a: 1,
+      why: `The granuloma is what <b>cell-mediated immunity</b> builds to wall the organism in. Lose it and there is nothing holding the fungus in the lung, so it disseminates. The fungus has not changed; the containment has. That is exactly the same sentence you could write about tuberculosis, which is why histoplasmosis is described as resembling it.`,
+      ext: `The slides give granuloma formation and dissemination in the immunocompromised as separate general features. Linking them through cell-mediated immunity is standard immunology.` }],
+    ex: { q: `Explain the pattern that all these fungi share, before any of their individual names.`,
+      pts: [`Infection is by inhalation of spores`, `They are dimorphic: mould at about 25°C, yeast or tissue form at 37°C`, `They form granulomas, which is cell-mediated containment`, `They disseminate when that immunity is lost`, `There is no human-to-human transmission, so the source is environmental`] } },
+
+  { id: 'b', t: 'The two opportunists', goal: 'Separate a capsule from a hypha, and know what each does to the lung.', pages: [4, 5],
+    steps: [
+    { q: `Cryptococcus neoformans is found in soil contaminated with the excreta of birds, especially pigeons and chickens. It causes pneumonia, then spreads. Where does it go, and why does that matter for the laboratory?`,
+      o: [`To the liver, so test blood`, `To the meninges, causing meningitis, so the CSF is tested`, `To the kidney, so test urine`, `It does not spread`],
+      a: 1,
+      why: `To the <b>meninges</b>. That is why the lecture says <b>latex agglutination is particularly valuable for CSF</b>, where it is more sensitive than the direct India ink test. The lung is where it starts; the meninges are where it is found.` },
+    { q: `India ink is used to demonstrate the organism. What does the ink actually show?`,
+      o: [`The yeast cell staining black`, `A clear halo around the yeast: the gelatinous polysaccharide capsule excluding the ink`, `The hyphae`, `The spores`],
+      a: 1, hint: `Ink is a suspension of particles. What happens where particles cannot get in?`,
+      why: `The ink cannot penetrate the thick <b>gelatinous polysaccharide capsule</b>, so the capsule appears as a clear halo around a budding yeast. It is a negative stain: you are seeing the shape of what the ink is kept out of. Culture on Sabouraud's dextrose agar or blood agar gives <b>mucoid colonies in 1 to 2 days</b>, mucoid for the same reason.`,
+      ext: `The slide names the India ink test and the capsule. That the ink works by exclusion, and that the mucoid colony reflects the same capsule, is standard mycology.` },
+    { q: `Aspergillus is a filamentous mould, not a yeast. Which Aspergillus condition is the most common type?`,
+      o: [`Aspergilloma`, `Allergic aspergillosis, a type I hypersensitivity`, `Invasive aspergillosis`, `Chronic pulmonary aspergillosis`],
+      a: 1,
+      why: `<b>Allergic aspergillosis</b>, a <b>type I hypersensitivity</b>, is the commonest. The others are: <b>aspergilloma</b>, the fungus ball, which grows in a pre-existing space, classically a <b>tuberculosis cavity</b>, in the immunocompromised; invasive aspergillosis; and chronic pulmonary aspergillosis. Localised disease, sinusitis, keratitis and otomycosis, is attributed to A. niger, while systemic disease is A. fumigatus.` },
+    { p: `The laboratory report says: septate hyphae with a characteristic aspergillus head on a lactophenol cotton blue smear, and on Sabouraud's a green velvety surface with a cream reverse. Before you read on: say why both the surface and the reverse colour are reported.`,
+      r: `Because they are two different features of the same colony and both are used for identification. The <b>surface</b> colour comes from the spores on top, green and velvety or powdery; the <b>reverse</b> is the colony seen from underneath through the agar, cream or tan. Reporting only one would leave the identification incomplete, which is why the slide prints them as a pair. The head itself is the conidia, the conidiophore and the vesicle.`,
+      ext: `The slide gives surface and reverse colours as a pair. Why a laboratory records both is standard mycology.` }],
+    ex: { q: `Explain how you would tell Cryptococcus from Aspergillus in the laboratory, and what each does to the lung.`,
+      pts: [`Cryptococcus is a capsulate budding yeast; Aspergillus is a septate filamentous mould`, `Cryptococcus: India ink shows the capsule, latex agglutination on CSF, mucoid colonies in 1 to 2 days`, `Cryptococcus comes from bird droppings and spreads to the meninges`, `Aspergillus: lactophenol cotton blue shows septate hyphae and the aspergillus head`, `Aspergillus gives allergic disease most often, and an aspergilloma in an existing cavity`] } },
+
+  { id: 'c', t: 'The dimorphic three, placed by soil and geography', goal: 'Attach one decisive clue to each of the three endemic fungi.', pages: [6, 7, 8],
+    steps: [
+    { q: `Coccidioides immitis grows as a mycelium producing chains of arthroconidia, and becomes a spherule in tissue. The lecture adds a warning about the arthroconidia. What is it?`,
+      o: [`They are destroyed by culture`, `They are highly infectious and a serious danger to laboratory personnel`, `They are not visible microscopically`, `They cannot be cultured`],
+      a: 1,
+      why: `<b>Highly infectious, and a serious danger to laboratory staff.</b> They are the infective stage in nature as well, inhaled from the soil. Culture is on SDA at 25 to 30°C, where those dangerous arthroconidia are exactly what grows, which is the reason for the warning.` },
+    { q: `In tissue the inhaled arthroconidium becomes a spherule. What does the spherule then do?`,
+      o: [`It buds like a yeast`, `It enlarges, generates many endospores by multiple divisions, then ruptures and releases them into the tissue`, `It forms hyphae`, `It remains unchanged`],
+      a: 1,
+      why: `It enlarges, divides internally into a large number of <b>endospores</b>, then <b>ruptures</b> and releases them into the surrounding tissue, where each can form a new spherule. That is why microscopy of sputum or biopsy showing <b>spherules and endospores</b> is the characteristic finding. Most cases are asymptomatic, some give the flu-like <b>valley fever</b>, and pneumonia or dissemination is uncommon in the immunocompetent. The best diagnostic test the lecture names is <b>latex agglutination</b>.` },
+    { q: `Histoplasma capsulatum carries a misleading name. What is misleading about it?`,
+      o: [`It is not a fungus`, `It is not capsulated`, `It does not cause histoplasmosis`, `It is not dimorphic`],
+      a: 1, hint: `Compare it with Cryptococcus, where the capsule was the whole diagnostic story.`,
+      why: `<b>It is not capsulated</b>, despite the species name. It is the <b>commonest fungal systemic disease</b> of humans, prevalent in the eastern United States along the Ohio and Mississippi river valleys, from moist nitrogen-rich soil, especially the droppings of <b>bats and chickens</b>. With strong cell-mediated immunity it forms a granuloma and stays asymptomatic; with weak immunity it disseminates and <b>resembles tuberculosis</b>.` },
+    { p: `The histoplasmin skin test exists, and the lecture is explicit that it is not used for diagnosis. Before you read on: say what it is used for, and why it cannot diagnose.`,
+      r: `For <b>epidemiological surveys</b>: measuring how much of a population has been exposed. It cannot diagnose because a positive result means exposure at some point, not disease now, and in an endemic area along those river valleys a large share of healthy people would test positive. The same limitation applies to the tuberculin test, which is why that one is also listed as a way to measure prevalence in an area.`,
+      ext: `The slide says the skin test is not used for diagnosis but in epidemiological surveys. Why exposure and disease come apart in an endemic area is standard epidemiology.` },
+    { q: `Blastomyces dermatitidis: dimorphic, from soil rich in organic material, more common in men, middle and eastern North America, no association with birds or mammals, and a lollipop spore. Which microscopic finding confirms it?`,
+      o: [`Spherules containing endospores`, `Double-walled yeast cells with a large broad-based bud`, `A capsule excluding India ink`, `Septate hyphae with a conidial head`],
+      a: 1,
+      why: `A KOH mount showing <b>double-walled yeast cells with a large broad-based bud</b>: the bud attaches to the parent by a broad base, which is the point of the description. High-risk people are <b>hunters and forestry workers</b>, which fits a soil fungus with no animal reservoir. Culture is mould at 25°C converting to yeast at 37°C, and serology is by complement fixation, immunodiffusion or EIA.` }],
+    ex: { q: `Give the one clue that would make you name each of the three: Coccidioides, Histoplasma, Blastomyces.`,
+      pts: [`Coccidioides: southwest USA and northern Mexico, arthroconidia, spherules with endospores, dangerous to lab staff`, `Histoplasma: Ohio and Mississippi valleys, bat and bird droppings, not capsulated despite the name`, `Histoplasma: two culture temperatures, and the skin test is for surveys only`, `Blastomyces: middle and eastern North America, no bird association, lollipop spore`, `Blastomyces: broad-based budding, double-walled yeast on KOH`] } },
+
+  { id: 'd', t: 'Put a specimen in front of yourself', goal: 'Name the organism from one laboratory line.', pages: [9],
+    steps: [
+    { q: `CSF from an immunosuppressed patient. A negative stain shows budding yeasts each inside a clear halo. Which organism, and which test would you add?`,
+      o: [`Aspergillus; galactomannan`, `Cryptococcus neoformans; latex agglutination on the CSF`, `Histoplasma; a skin test`, `Coccidioides; culture at 25°C`],
+      a: 1,
+      why: `<b>Cryptococcus neoformans.</b> The halo is the capsule excluding India ink, and the lecture singles out <b>latex agglutination</b> for CSF as more sensitive than direct India ink in meningitis.` },
+    { q: `Sputum from a patient in Arizona shows a large round structure packed with endospores. Which organism?`,
+      o: [`Blastomyces`, `Coccidioides immitis`, `Histoplasma`, `Cryptococcus`],
+      a: 1,
+      why: `<b>Coccidioides immitis</b>: the spherule with endospores is unique to it, and the geography fits the southwest United States. Warn the laboratory, because culture will grow the arthroconidia that are dangerous to handle.` },
+    { q: `A forestry worker in the eastern United States has a KOH mount showing thick double-walled yeasts with broad-based buds. Which organism?`,
+      o: [`Histoplasma capsulatum`, `Blastomyces dermatitidis`, `Aspergillus fumigatus`, `Coccidioides immitis`],
+      a: 1,
+      why: `<b>Blastomyces dermatitidis.</b> Broad-based budding is the finding, and the occupation and region both fit a soil fungus of middle and eastern North America with no bird or mammal association.` },
+    { p: `A patient with an old tuberculous cavity now has a mass growing inside it. Before you read on: name the condition, the organism, and the stain that would show it.`,
+      r: `An <b>aspergilloma</b>, the fungus ball, caused by <b>Aspergillus fumigatus</b> growing in the pre-existing cavity. The specimen is bronchial lavage, sputum or a biopsy of the ball, and a <b>lactophenol cotton blue</b> smear shows <b>septate hyphae with the characteristic aspergillus head</b>. The chest film shows the fungal ball, and PCR is available.` }],
+    ex: { q: `Write the one-line summary you would want in front of you in an exam: each fungus and its single decisive feature.`,
+      pts: [`Cryptococcus: capsule on India ink, from bird droppings, goes to the meninges`, `Aspergillus: septate hyphae and conidial head, fungus ball in a cavity, allergic disease commonest`, `Coccidioides: spherules with endospores, southwest USA, arthroconidia dangerous in the lab`, `Histoplasma: commonest systemic mycosis, river valleys, bat and bird droppings, not capsulated`, `Blastomyces: broad-based budding double-walled yeast, lollipop spore, no animal reservoir`] } }
+  ]
+},
+
+'mic-l5': {
+  blurb: `Five rounds. Almost everything about this organism, from why it will not take a Gram stain to why a patient needs a room with twelve air changes an hour, comes out of one thing: a wall made of wax.`,
+  secs: [
+  { id: 'a', t: 'An organism built of wax', goal: 'Derive the stain, the culture and the virulence from the cell wall.', pages: [2, 4],
+    steps: [
+    { q: `The cell wall is lipid, mycolic acid and peptidoglycan, with a high lipid content. Why can M. tuberculosis not be classified as Gram-positive or Gram-negative?`,
+      o: [`It has no cell wall at all`, `The waxy mycolic acid layer makes it impermeable to most stains`, `It is too small to see`, `It grows too slowly to stain`],
+      a: 1, hint: `The Gram stain has to get into the wall to work. What is in the way?`,
+      why: `The <b>waxy layer of mycolic acids</b> makes the wall impermeable to most stains, so the organism takes neither Gram result. The answer is the <b>Ziehl–Neelsen</b> stain, which forces carbol fuchsin in with heat and then resists decolourisation: <b>acid-fast and alcohol-fast</b>. Note the contrast with Mycoplasma in lecture 3, which also fails the Gram stain, but for the opposite reason: no wall at all.` },
+    { q: `The same mycolic acid is listed as a virulence factor. What does it do there?`,
+      o: [`It produces an exotoxin`, `It reduces the killing effect, and makes the organism resistant to antibiotics, complement killing and drying`, `It speeds up growth`, `It allows spore formation`],
+      a: 1,
+      why: `It <b>reduces the killing effect</b> and underlies the organism's resistance to antibiotics, killing by complement, drying and the Gram stain itself. The lecture is explicit that there are <b>no exotoxins and no endotoxins</b>: there is polysaccharide but no lipid A. The damage comes from persistence and from the host's response, not from a toxin.` },
+    { q: `Sulfolipids are the other major virulence factor. What do they do?`,
+      o: [`They hook the bacilli into serpentine cords`, `They prevent fusion of the phagosome with the lysosome`, `They form the waxy coat`, `They inactivate antibiotics`],
+      a: 1,
+      why: `<b>Sulfolipids prevent phagosome–lysosome fusion</b>, so a macrophage can swallow the organism and still fail to kill it: it is a <b>facultative intracellular organism</b>. The <b>cord factor</b> is the separate one that hooks bacilli together into serpentine cords in fluid media, and <b>ESAT-6</b> is the protein you will meet again in the QuantiFERON test.` },
+    { p: `The organism is slow growing, 2 to 8 weeks, and the lecture insists on a selective medium such as Löwenstein–Jensen. Before you read on: give both reasons.`,
+      r: `<b>One:</b> the specimen is contaminated with many other organisms. <b>Two:</b> rapid growers would consume all the nutrients in the medium long before a 2 to 8 week organism had finished. A selective medium suppresses the competition so the slow one can be read at the end. Growth is enhanced by <b>6 to 8% CO₂</b> and is faster in broth containing <b>palmitic acid</b>, which is the same compound the BACTEC system uses to detect it.` },
+    { q: `Typical mycobacteria against saprophytic or non-tuberculous ones: which row is right?`,
+      o: [`Typical are rapid growers and pigmented`, `Typical are slow growers, non-pigmented, acid-fast and alcohol-fast; the others are rapid growers, pigmented, acid-fast but not alcohol-fast`, `Both groups are identical in the laboratory`, `Saprophytes are slow growers and non-pigmented`],
+      a: 1,
+      why: `Three columns separate them: <b>growth rate, pigment, and whether they are alcohol-fast as well as acid-fast</b>. The non-tuberculous mycobacteria, <b>M. avium, M. kansasii, M. intracellulare</b>, are opportunists causing chronic lung disease that simulates tuberculosis in the immunosuppressed, with <b>no human-to-human transmission</b> and <b>resistance to antituberculosis drugs</b>. Saprophytes like M. smegmatis cause no human illness.` }],
+    ex: { q: `Explain how one feature of the cell wall accounts for the stain, the culture and the resistance.`,
+      pts: [`The wall is lipid, mycolic acid and peptidoglycan, and the waxy mycolic acid blocks most stains`, `Hence Ziehl-Neelsen: acid-fast and alcohol-fast`, `Mycolic acid also resists antibiotics, complement killing and drying`, `Sulfolipids prevent phagosome-lysosome fusion, so it survives inside macrophages`, `Slow growth plus contaminated specimens mean a selective medium such as Löwenstein-Jensen`] } },
+
+  { id: 'b', t: 'Primary, latent, secondary', goal: 'Follow one infection through six steps and two possible futures.', pages: [6, 8],
+    steps: [
+    { q: `In primary tuberculosis the bacilli are engulfed by alveolar macrophages and replicate intracellularly. The lecture then puts a time on the next event. What happens, and when?`,
+      o: [`Caseation within 48 hours`, `Delayed hypersensitivity develops after about 6 weeks`, `Antibody appears within 1 week`, `Cavitation within 2 weeks`],
+      a: 1,
+      why: `<b>Delayed hypersensitivity develops after about six weeks</b>, and only then do tubercles form, made of epithelioid cells, lymphocytes and giant cells. Before that the organism is multiplying inside macrophages with nothing to stop it. That six-week gap is the same reason a tuberculin test is negative in very recent infection.` },
+    { q: `The pulmonary lesion is the Ghon focus. What makes it a Ghon complex?`,
+      o: [`Cavitation`, `The Ghon focus together with the enlarged lymph nodes`, `Fibrosis of the focus`, `Two separate foci`],
+      a: 1,
+      why: `<b>Ghon focus plus the enlarged draining lymph nodes.</b> Hold the pathology lecture beside this one: there it is called the primary complex, made of the primary focus, lymphangitis and lymphadenitis. Same thing, two vocabularies.` },
+    { p: `After primary infection the lecture splits the outcome: about 90% one way, about 10% the other. Before you read on: say what each number is, and what decides which way a patient goes.`,
+      r: `About <b>90% latent infection</b>, where some organisms stay viable in a dormant form, and about <b>10% reactivation</b> to active secondary disease. The causes of reactivation given are <b>exogenous reinfection</b> and <b>immunosuppression</b>, and the site is the <b>apex</b>. So the split is not decided at the time of infection at all: it is decided later, by whether the host's control holds.` },
+    { q: `A patient has a positive tuberculin test and a positive QuantiFERON, but is asymptomatic with a negative sputum smear and culture. What is this, and what follows?`,
+      o: [`Active tuberculosis; full combination treatment and isolation`, `Latent tuberculosis; not contagious, no treatment or monotherapy`, `Non-tuberculous mycobacterial disease`, `A false positive, so no action`],
+      a: 1,
+      why: `<b>Latent tuberculosis.</b> The immune tests are positive because the person has met the organism; the smear and culture are negative because nothing is being shed. The lecture's consequences are exactly that: <b>not contagious</b>, asymptomatic, and <b>no treatment or monotherapy</b>. Active or reactivated disease is the mirror image: fever, night sweats, weight loss, weakness, cough, fatigue, positive smear and culture, and transmissible.` }],
+    ex: { q: `Explain what happens after someone first inhales the organism, and what decides whether they ever become ill.`,
+      pts: [`Bacilli are engulfed by alveolar macrophages and replicate inside them`, `Delayed hypersensitivity develops after about six weeks and tubercles form`, `The lesion is the Ghon focus; with the lymph nodes it is the Ghon complex`, `About 90% become latent, about 10% reactivate`, `Reactivation follows immunosuppression or exogenous reinfection, at the apex`] } },
+
+  { id: 'c', t: 'The immunity that saves you and fails you', goal: 'See why the same response both contains the organism and cannot clear it.', pages: [9],
+    steps: [
+    { q: `Neutrophils are attracted to the bacilli but fail to kill them. The lecture gives a specific reason. What is it?`,
+      o: [`They cannot reach the lung`, `They lack the lipase enzyme`, `They are too few`, `They are killed by an exotoxin`],
+      a: 1, hint: `The organism's defence is a wall of lipid. What would a cell need in order to get through that?`,
+      why: `They <b>lack lipase</b>. Against an organism whose armour is lipid, a phagocyte with no enzyme for lipid is disarmed. The macrophage fails for the other reason you already know: <b>sulfolipids prevent phagosome–lysosome fusion</b>. Both arms of innate immunity are defeated by the same wall.`,
+      ext: `The slide gives the lack of lipase and the sulfolipids as two separate innate failures. Reading both as consequences of the lipid wall is the standard explanation.` },
+    { q: `Cell-mediated immunity then takes over. Put it in order: antigen presentation, proliferation of clones of T cells, granuloma formation. What does the granuloma achieve?`,
+      o: [`It kills every organism`, `It prevents the spread of the bacteria`, `It produces antibody`, `It clears the lung completely`],
+      a: 1,
+      why: `It <b>prevents spread</b>, which is containment, not cure. That is the whole shape of tuberculosis: the host can wall the organism in but not finish it, so the organism stays viable in a dormant form and the balance can tip later.` },
+    { q: `In the lymph node, the antigen-presenting cell meets a specific T helper cell. Which cytokine drives it towards Th1, and which does the effector Th1 then produce?`,
+      o: [`IL-4 drives it; the Th1 produces IL-5`, `IL-12 drives it; the Th1 produces IL-2, interferon gamma and TNF-β`, `IL-10 drives it; the Th1 produces IL-4`, `TNF-α drives it; the Th1 produces IL-12`],
+      a: 1,
+      why: `<b>IL-12</b> drives the Th1 response, and the effector Th1 produces <b>IL-2, interferon gamma and TNF-β</b>. IL-2 stimulates proliferation of clones of T cells; interferon gamma is what repeatedly reactivates the macrophage. Alongside them, <b>cytotoxic CD8+ T cells kill directly</b>, and memory cells are generated. Those same cytokines are what the QuantiFERON test measures.` },
+    { p: `Bacilli can reach the brain, bone and kidney through the bloodstream. Before you read on: name that pattern and say when it can occur.`,
+      r: `<b>Miliary tuberculosis</b>, tuberculosis in all organs, giving meningitis, renal tuberculosis and bone infection. The lecture is careful on the timing: it is seen at <b>any age</b> and can occur at <b>any stage after the primary infection</b>, not only early. Compare the rabbit on the earlier page, where M. bovis produced exactly this pattern because it invaded lymphatics and blood easily.` }],
+    ex: { q: `Explain why tuberculosis is contained rather than cured by the immune system.`,
+      pts: [`Neutrophils fail because they lack lipase; macrophages fail because sulfolipids block phagolysosome fusion`, `Antigen presentation leads to Th1 under IL-12`, `Th1 produces IL-2, interferon gamma and TNF-β, and CD8 cells kill directly`, `The granuloma prevents spread but does not clear the organism`, `Organisms stay dormant and viable, so reactivation remains possible`] } },
+
+  { id: 'd', t: 'Proving it', goal: 'Match each test to the question it actually answers.', pages: [11, 13],
+    steps: [
+    { q: `For sputum, the lecture gives several rules. Which one is about getting enough chances rather than a better single sample?`,
+      o: [`Use a sterile, dry, wide-necked, leak-proof container`, `Collect early morning samples`, `Collect morning samples on three consecutive days`, `Avoid contaminating the rim`],
+      a: 2,
+      why: `<b>Three consecutive mornings.</b> Shedding is intermittent, so one negative sample proves little; three raise the chance of catching it. The other rules improve a single sample: a proper container, avoiding the rim and outside, early morning collection, and coaching the patient to cough phlegm up from deep in the chest. <b>5% glycerin</b> favours M. tuberculosis but not M. bovis.`,
+      ext: `The slide lists the collection rules together. Separating "more samples" from "a better sample" is a way of organising them, not a statement on the slide.` },
+    { q: `The BACTEC system uses radiolabelled palmitic acid. What is actually measured?`,
+      o: [`The colour of the colony`, `Radioactive CO₂ released as the growing bacteria use the palmitic acid`, `Antibody in the patient's serum`, `Interferon gamma`],
+      a: 1,
+      why: `<b>Radioactive CO₂</b>: growth is detected by metabolism rather than by waiting for a visible colony, which is the whole point for a 2 to 8 week organism. The <b>mycobacteria indicator tube</b> does the same job differently: a fluorescence sensor in the fluid medium responds when the organisms consume oxygen, read under UV. <b>PCR</b> detects the DNA directly.` },
+    { p: `QuantiFERON mixes the patient's blood with ESAT-6, CFP-10 and TB7.7 and measures interferon gamma by ELISA. Before you read on: say why it is not affected by BCG, and what that makes it the gold standard for.`,
+      r: `Because those antigens are <b>specific to the tubercle bacillus</b> and are not shared with BCG or with non-tuberculous mycobacteria, so a vaccinated person does not react. That removes the main cause of a false positive tuberculin test, which is why the lecture calls it <b>more specific</b> and the <b>gold standard in latent tuberculosis</b>. Its other advantages: a result within <b>24 hours</b>, and only <b>one visit</b> needed instead of coming back to have a skin test read.` },
+    { q: `The tuberculin test: 0.1 ml of PPD, intradermally in the forearm, read at 48 to 72 hours. What counts as positive?`,
+      o: [`Any redness`, `Red induration of not less than 9 mm`, `A blister`, `Induration of 5 mm or more`],
+      a: 1,
+      why: `<b>Red induration measuring not less than 9 mm.</b> Induration, not redness: the swelling is the accumulation of antigen-specific T lymphocytes that are activated and release mediators attracting macrophages and polymorphs. It is a <b>delayed hypersensitivity</b> reaction, which is why it takes 48 to 72 hours to read.` },
+    { q: `Which of these would give a false NEGATIVE tuberculin test?`,
+      o: [`Previous BCG vaccination`, `Cross-reaction with another mycobacterium`, `Steroid use or AIDS, because the patient is anergic`, `Active tuberculosis`],
+      a: 2,
+      why: `<b>Anergy</b>: a patient on steroids or with AIDS lacks a normal immune response, so the test cannot work even though the infection is there. The other false negatives are <b>subcutaneous instead of intradermal administration, poor quality tuberculin, and viral infection</b>. False <b>positives</b> are the opposite list: BCG vaccination, and cross-reaction with other mycobacteria. True positives are active disease and latent infection.` }],
+    ex: { q: `Explain which question each test answers: sputum smear and culture, QuantiFERON, tuberculin test.`,
+      pts: [`Smear and culture answer "is the organism being shed now": positive in active disease, negative in latent`, `Three consecutive morning samples, because shedding is intermittent`, `QuantiFERON measures interferon gamma released against TB-specific antigens`, `QuantiFERON is unaffected by BCG, so it is the gold standard in latent infection`, `The tuberculin test is delayed hypersensitivity: 0.1 ml PPD intradermally, read at 48 to 72 hours, positive at 9 mm induration`] } },
+
+  { id: 'e', t: 'Keeping it from spreading', goal: 'Work out why the room matters more than the patient.', pages: [16, 17],
+    steps: [
+    { q: `BCG is a living attenuated vaccine. Attenuated from what?`,
+      o: [`M. tuberculosis`, `M. bovis`, `M. leprae`, `M. avium`],
+      a: 1,
+      why: `From <b>M. bovis</b>: bacillus Calmette–Guérin. It is given as a single dose of <b>0.1 ml intradermally in the deltoid</b>, and is <b>compulsory in Egypt for infants below one year</b>. The exception is an unvaccinated infant of 3 to 6 months, who has a tuberculin test first, with only the negative ones vaccinated. A recombinant BCG vaccine is the newer option.` },
+    { p: `Transmission is airborne, and the lecture calls isolation obligate. Before you read on: say what an airborne infection isolation room has to do, in three points.`,
+      r: `<b>Six to twelve air changes per hour</b>; air <b>exhausted directly outside</b>, or passed through <b>HEPA filters</b> and recirculated; and the <b>door kept closed</b> except for entry and exit. Notice all three are about the air, not about the patient: against an airborne organism the room is the intervention.` },
+    { q: `No isolation room is available. The patient is given a surgical mask and the staff wear fit-tested N95 masks. Why the different masks?`,
+      o: [`They are the same thing under different names`, `The surgical mask stops the patient's droplets leaving; the N95 filters airborne particles reaching the staff member`, `The N95 is for the patient and the surgical mask for staff`, `The surgical mask is more protective`],
+      a: 1,
+      why: `They solve two different problems. A <b>surgical mask</b> on the patient catches droplets at the source; an <b>N95</b>, <b>fit-tested</b>, protects the person breathing air the patient has already contaminated. Giving the patient the N95 and the staff the surgical mask would get both wrong.`,
+      ext: `The slide lists both masks without explaining the difference. Source control versus respiratory protection is standard infection control.` },
+    { q: `After such a patient leaves the room, the lecture says the room should stay vacant for one hour. Why?`,
+      o: [`To let the surfaces dry`, `To allow a full exchange of the air`, `To allow the staff to rest`, `Because the organism dies in one hour`],
+      a: 1,
+      why: `To allow a <b>full exchange of air</b>. The hazard is suspended in the air, so it leaves at the rate the air is replaced, not when the patient walks out. The rest of the improvised arrangement follows the same logic: an air-conditioned single room, a suction fan directing airflow towards an outside window, a toilet next to the room, and the patient instructed in respiratory hygiene and cough etiquette.` }],
+    ex: { q: `Explain how tuberculosis is prevented, both before exposure and in the hospital.`,
+      pts: [`BCG is a live attenuated M. bovis vaccine, 0.1 ml intradermally in the deltoid`, `Compulsory in Egypt below one year; unvaccinated infants of 3 to 6 months are tuberculin tested first`, `Transmission is airborne, so isolation is obligate`, `An isolation room needs 6 to 12 air changes an hour, direct exhaust or HEPA, and a closed door`, `Surgical mask on the patient for source control, fit-tested N95 on staff, room vacant one hour afterwards`] } }
+  ]
+}});
+
 /* ---------- Study plan ---------- */
 const PLAN = {
   src: 'Plan A for Students, by MEDWAY',
@@ -7924,8 +8162,8 @@ const PLAN = {
      {d: 'Saturday',  t: [{k: 'rev', lbl: 'Revision of the previous week', upto: 1}]}
    ]},
    { n: 3, days: [
-     {d: 'Sunday',    t: [{b: 'mic-l5'}, {k: 'sub', s: 'Pathology', lbl: 'Revise pathology and solve its questions'}]},
-     {d: 'Monday',    t: [{b: 'mic-l6'}, {k: 'sub', s: 'Pathology', lbl: 'Carry on with pathology revision and questions'}]},
+     {d: 'Sunday',    t: [{b: 'mic-l6'}, {k: 'sub', s: 'Pathology', lbl: 'Revise pathology and solve its questions'}]},
+     {d: 'Monday',    t: [{b: 'mic-l5'}, {k: 'sub', s: 'Pathology', lbl: 'Carry on with pathology revision and questions'}]},
      {d: 'Tuesday',   t: [{b: 'phy-l3'}, {k: 'sub', s: 'Histology', lbl: 'Solve the histology questions'}]},
      {d: 'Wednesday', t: [{k: 'sub', s: 'Parasitology', lbl: 'Revise parasitology from week 1, and solve its questions'}, {k: 'sub', s: 'Biochemistry', lbl: 'Revise biochemistry from week 1, and solve its questions'}]},
      {d: 'Thursday',  t: [{b: 'ana-l3'}, {k: 'sub', s: 'Pharmacology', lbl: 'Revise pharmacology from week 1, and solve its questions'}]},
