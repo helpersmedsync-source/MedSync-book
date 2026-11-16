@@ -82,7 +82,7 @@
     bar(crumbs = []){
       const el = $('#bar'); if (!el) return;
       el.className = 'bar';
-      el.innerHTML = `<a class="home" href="${ROOT}"><img src="${ROOT}helpers_badge_64.png" alt=""><b>The Helpers · Interactive Books</b></a>` +
+      el.innerHTML = `<a class="home" href="${ROOT}"><img src="${ROOT}helpers_badge_64.png" alt=""><b>MedSync Interactive Book</b></a>` +
         crumbs.map(c => c[1] ? `<a class="crumb" href="${esc(c[1])}">${esc(c[0])}</a>` : `<span class="crumb">${esc(c[0])}</span>`).join('') +
         `<span class="sp"></span><a class="nav" href="${ROOT}board/" aria-label="Leaderboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 21h8"/></svg><span>Leaderboard</span></a><button class="who" id="who" aria-label="Account and settings"><i></i><span></span></button>`;
       $('#who').onclick = () => this.settings(); paintWho();

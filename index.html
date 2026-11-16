@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Helpers · Interactive Books</title>
+<title>MedSync Interactive Book</title>
 <meta name="theme-color" content="#0b1f45"><link rel="icon" href="helpers_badge_64.png"><link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Lato:wght@400;700&display=swap">
 <link rel="stylesheet" href="common.css">
@@ -31,7 +31,7 @@ function render(){
   if (!s){
     bar.hidden = true; shown = 'welcome';
     view.innerHTML = `<div class="welcome"><div class="card"><img src="helpers_badge_192.png" alt="The Helpers">
-      <h1>The Helpers<br>Interactive Books</h1><p>Every lecture as a book you can turn, tap and test yourself on.</p>
+      <h1>MedSync<br>Interactive Book</h1><p>Every lecture as a book you can turn, tap and test yourself on.</p>
       <button class="btn" id="in">Continue with Google</button><button class="btn gh" id="guest">Continue as guest</button>
       ${Hub.err ? `<p class="or" style="color:var(--red)">${Hub.err}</p>` : ''}
       ${Hub.inApp ? '<p class="or"><b>This looks like an in-app browser.</b> Google blocks sign-in here. Open this page in Chrome or Safari to sign in.</p>' : ''}

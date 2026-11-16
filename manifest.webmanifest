@@ -1,6 +1,6 @@
 {
- "name": "The Helpers \u00b7 Interactive Books",
- "short_name": "Helpers Books",
+ "name": "MedSync Interactive Book",
+ "short_name": "MedSync Book",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
