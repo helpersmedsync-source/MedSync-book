@@ -647,6 +647,10 @@ ol.anksteps{margin:0 0 .8em;padding-left:1.3em;font-size:14.5px;line-height:1.7;
 ol.anksteps code{background:#f2efe7;border-radius:4px;padding:1px 5px;font-size:13px}
 textarea.ankiq{width:100%;font:500 12.5px ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--line);border-radius:.5em;padding:.6em;background:#fbf9f4;color:#3d4354;resize:vertical;margin-bottom:.7em}
 .rt th small{display:block;font-weight:500;font-size:.82em;opacity:.7;margin-top:.15em;letter-spacing:0;text-transform:none}
+/* a long book: the contents run in two columns rather than clipping */
+.toc.twocol{column-count:2;column-gap:2em}
+.toc.twocol button{break-inside:avoid;width:100%}
+@media (max-width:520px){.toc.twocol{column-count:1}.toc.twocol button{padding:.2em 0;font-size:.82em}}
 </style>
 <script src="../gate.js"></script>
 </head><body>
@@ -2826,6 +2830,47 @@ textarea.ankiq{width:100%;font:500 12.5px ui-monospace,Menlo,Consolas,monospace;
   </div>
 </section>
 
+<section class="page" data-t="Where sarcoidosis turns up" data-g="recall" data-p="Part 02 &middot; Sarcoidosis">
+  <h3><i>2.4</i>A multisystem disease, organ by organ</h3>
+  <p>Thoracic organs are involved in <mark>90%</mark> of cases, which is why it sits in a respiratory module &mdash; but the same granuloma can appear almost anywhere, and the exam asks for the list.</p>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Site</th><th>What it causes</th></tr>
+      <tr><td class="k">Hilar and mediastinal nodes, lung</td><td>Lymph node granulomas; lung granulomas &mdash; the thoracic 90%</td></tr>
+      <tr><td class="k">Nervous system</td><td>Meningitis, encephalitis</td></tr>
+      <tr><td class="k">Lacrimal gland</td><td>Granuloma</td></tr>
+      <tr><td class="k">Heart</td><td>Pericarditis, arrhythmias</td></tr>
+      <tr><td class="k">Liver and spleen</td><td>Granulomatous hepatitis; splenomegaly</td></tr>
+      <tr><td class="k">Joints and lymph nodes</td><td>Arthritis; lymph node granulomas</td></tr>
+      <tr><td class="k">Skin</td><td>Erythema nodosum, subcutaneous nodules</td></tr>
+      <tr><td class="k">Histopathology at every site</td><td>The same non-caseating granuloma</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note">That last row is the point of the disease: whatever organ it lands in, the biopsy shows the <b>same</b> naked non-caseating granuloma. It is one process wearing many clinical disguises.</div>
+</section>
+
+<section class="page" data-t="TB against sarcoidosis" data-g="recall table" data-p="Part 02 &middot; Sarcoidosis">
+  <h3><i>2.5</i>Two granulomatous diseases, side by side</h3>
+  <p><b>Look at the centre first.</b> Pink, structureless caseation means TB. Tight, well-circumscribed, naked granulomas without necrosis mean sarcoidosis. Everything below follows from that one difference.</p>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Tuberculosis</th><th>Sarcoidosis</th></tr>
+      <tr><td class="k">Cause</td><td>Mycobacterium tuberculosis &mdash; human by inhalation, bovine by milk</td><td>Unknown; disordered immune regulation in predisposed persons</td></tr>
+      <tr><td class="k">Immune mechanism</td><td>Delayed-type (IV) hypersensitivity after 3 weeks</td><td>Cell-mediated (type IV) hypersensitivity</td></tr>
+      <tr><td class="k">Granuloma centre</td><td>Caseous necrosis</td><td>Non-caseating</td></tr>
+      <tr><td class="k">Lymphocyte rim</td><td>Surrounded by lymphocytes and some fibroblasts</td><td>Naked: no rim, or few lymphocytes; fibroblasts at the periphery</td></tr>
+      <tr><td class="k">Giant cells</td><td>Few Langhans giant cells, nuclei in a horseshoe</td><td>Langhans <b>and</b> foreign body giant cells</td></tr>
+      <tr><td class="k">Inclusions</td><td>&mdash;</td><td>Asteroid bodies, Schaumann bodies</td></tr>
+      <tr><td class="k">Who</td><td>Primary: children &middot; secondary: young adults</td><td>Adults 20&ndash;40; no sex predilection</td></tr>
+      <tr><td class="k">Outcome</td><td>Spread, fibrosis, calcification, amyloidosis</td><td>Hypercalcaemia, hypercalciuria, raised ACE; 10&ndash;15% cor pulmonale</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
 <section class="page" data-t="Edema · pulmonary edema" data-g="sorting game" data-p="Part 03 · Vascular disorders">
   <div class="part"><div class="pn">03</div><div><small>PART 03</small><b>Vascular disorders</b><span>Causes of edema · pulmonary edema</span></div></div>
   <h3><i>3.1</i>Edema</h3>
@@ -2881,6 +2926,99 @@ textarea.ankiq{width:100%;font:500 12.5px ui-monospace,Menlo,Consolas,monospace;
   </div>
 </section>
 
+<section class="page" data-t="Rapid revision &middot; TB" data-g="recall" data-p="Part 04 &middot; Rapid revision">
+  <div class="part"><div class="pn">04</div><div><small>PART 04</small><b>Rapid revision</b><span>One-liners &middot; the mnemonic vault &middot; the traps &middot; the numbers</span></div></div>
+  <h3><i>4.1</i>Must-know one-liners: tuberculosis</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Why has TB incidence risen again?</td><td>AIDS, with lowered immunity, and multidrug-resistant strains</td></tr>
+      <tr><td class="k">Human vs bovine TB?</td><td>Human: inhalation &middot; bovine: infected milk</td></tr>
+      <tr><td class="k">Properties of M-TB?</td><td>Aerobic, non-motile, resists drying, may be killed by sunlight</td></tr>
+      <tr><td class="k">Protein part vs waxy coat?</td><td>Protein: immunologic activity &middot; waxy lipid coat: resists destruction by macrophages</td></tr>
+      <tr><td class="k">Why does TB reach the nodes in primary infection?</td><td>Immunity has not developed yet, so TB-laden macrophages travel by the lymphatics</td></tr>
+      <tr><td class="k">What causes caseation?</td><td>Delayed-type (IV) hypersensitivity: cytotoxic T cells kill TB-laden macrophages in the granuloma centre</td></tr>
+      <tr><td class="k">When does delayed hypersensitivity appear?</td><td>After 3 weeks</td></tr>
+      <tr><td class="k">Langhans giant cell?</td><td>Large, with many nuclei in a horseshoe arrangement</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; TB, part 2" data-g="recall" data-p="Part 04 &middot; Rapid revision">
+  <h3><i>4.1</i>Must-know one-liners, continued</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Primary pulmonary complex?</td><td>Ghon&rsquo;s focus, about 1 cm, plus lymphangitis plus hilar lymphadenitis</td></tr>
+      <tr><td class="k">Primary TB: who?</td><td>Children; rarely adults infected for the first time</td></tr>
+      <tr><td class="k">Secondary TB: most cases?</td><td>Endogenous reactivation of an old primary lesion when resistance is lowered</td></tr>
+      <tr><td class="k">Cavitary TB needs?</td><td>Resistance + hypersensitivity + a large dose of bacteria</td></tr>
+      <tr><td class="k">TB through a vein?</td><td>Miliary, that is disseminated, TB</td></tr>
+      <tr><td class="k">TB fibrosis in the fallopian tube?</td><td>Infertility, from obliteration of the tube</td></tr>
+      <tr><td class="k">TB fibrosis in the peritoneum?</td><td>Intestinal obstruction, from adhesions between the loops</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; the rest" data-g="recall" data-p="Part 04 &middot; Rapid revision">
+  <h3><i>4.2</i>Sarcoidosis and oedema</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Sarcoidosis granuloma?</td><td>Small, non-caseating, well-circumscribed, naked epithelioid granuloma</td></tr>
+      <tr><td class="k">Asteroid vs Schaumann bodies?</td><td>Asteroid: star-shaped eosinophilic &middot; Schaumann: laminated calcium and iron salts</td></tr>
+      <tr><td class="k">Sarcoidosis labs?</td><td>Hypercalcaemia, hypercalciuria, increased ACE</td></tr>
+      <tr><td class="k">Sarcoidosis prognosis?</td><td>65&ndash;70% recover &middot; 20% lung or visual damage &middot; 10&ndash;15% cor pulmonale</td></tr>
+      <tr><td class="k">Pulmonary oedema from raised hydrostatic pressure?</td><td>Left heart failure, mitral stenosis, high altitude, fluid overload</td></tr>
+      <tr><td class="k">Pulmonary oedema from lowered oncotic pressure?</td><td>Nephrotic syndrome, liver disease</td></tr>
+      <tr><td class="k">Pulmonary oedema from raised permeability?</td><td>Infections, drugs such as bleomycin and heroin, shock, radiation</td></tr>
+      <tr><td class="k">Heart-failure cells?</td><td>Haemosiderin-laden macrophages in pulmonary oedema</td></tr>
+      <tr><td class="k">Gross lung in pulmonary oedema?</td><td>Wet, heavy lungs, usually worse in the lower lobes</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Mnemonics, traps and numbers" data-g="recall" data-p="Part 04 &middot; Rapid revision">
+  <h3><i>4.3</i>The mnemonic vault</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Primary complex &middot; G&ndash;L&ndash;L</small><span><b>G</b>hon&rsquo;s focus, <b>L</b>ymphangitis, <b>L</b>ymphadenitis.</span></div>
+    <div class="rvc" data-rv><small>A cavity needs &middot; R&ndash;H&ndash;D</small><span><b>R</b>esistance, <b>H</b>ypersensitivity, a large <b>D</b>ose of bacteria &mdash; all three.</span></div>
+    <div class="rvc" data-rv><small>TB complications &middot; S&ndash;F&ndash;C&ndash;A</small><span><b>S</b>pread, <b>F</b>ibrosis, <b>C</b>alcification, <b>A</b>myloidosis.</span></div>
+    <div class="rvc" data-rv><small>Spread routes &middot; L&ndash;L&ndash;B&ndash;N</small><span><b>L</b>ocal, <b>L</b>ymphatic, <b>B</b>lood, <b>N</b>atural passages.</span></div>
+    <div class="rvc" data-rv><small>Sarcoid inclusions</small><span><b>A</b>steroid = <b>a star</b> &middot; <b>S</b>chaumann = <b>shells</b>, laminated.</span></div>
+    <div class="rvc" data-rv><small>Causes of oedema</small><span>Two osmotic, one hydrostatic, one lymphatic, one permeability.</span></div>
+  </div>
+  <h3><i>4.4</i>The numbers ladder</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>~1 cm</th><th>3 weeks</th><th>90%</th><th>20&ndash;40 yrs</th><th>10&ndash;15%</th></tr>
+      <tr><td>Ghon&rsquo;s focus</td><td>Delayed hypersensitivity appears</td><td>Sarcoid: thoracic organs</td><td>Sarcoidosis age</td><td>Sarcoid cor pulmonale</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Classic exam traps" data-g="recall" data-p="Part 04 &middot; Rapid revision">
+  <h3><i>4.5</i>Classic exam traps</h3>
+  <p>Six pairs the exam deliberately swaps. Say the answer before you tap.</p>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>What actually causes caseation?</small><span><b>Hypersensitivity</b>, not the bacillus directly. Cytotoxic T cells kill the TB-laden macrophages in the centre of the granuloma.</span></div>
+    <div class="rvc" data-rv><small>Which granuloma has the lymphocyte rim?</small><span><b>TB.</b> Sarcoid granulomas are non-caseating and <b>naked</b>.</span></div>
+    <div class="rvc" data-rv><small>Which has foreign body giant cells?</small><span><b>Sarcoidosis</b> has Langhans <b>and</b> foreign body giant cells; TB shows <b>few</b> Langhans cells.</span></div>
+    <div class="rvc" data-rv><small>Is secondary TB a new infection?</small><span><b>Usually not.</b> Most is <b>endogenous reactivation</b> of an old primary lesion; infection from an outside source is the other, less common route.</span></div>
+    <div class="rvc" data-rv><small>How does the bovine type spread?</small><span>By <b>milk</b>, not by inhalation. Inhalation is the human type.</span></div>
+    <div class="rvc" data-rv><small>Does sarcoidosis favour a sex or a childhood age?</small><span><b>Neither.</b> No sex predilection, and it is <b>rare under 10</b>.</span></div>
+    <div class="rvc" data-rv><small>What do heart-failure cells contain?</small><span><b>Haemosiderin.</b> They are haemosiderin-laden macrophages.</span></div>
+  </div>
+</section>
+
 <section class="page" data-t="Quick quiz" data-g="8 questions" data-p="Quick quiz">
   <h3><i>✓</i>Quick quiz: which one is it?</h3>
   <p style="font-size:.9em;color:var(--ink-2)">Eight questions, one at a time. The last two are from the lecture's own flashcards.</p>
@@ -2925,7 +3063,23 @@ textarea.ankiq{width:100%;font:500 12.5px ui-monospace,Menlo,Consolas,monospace;
 ["ARDS",1,"Restrictive, interstitial/infiltrative."]
 ]</script>
   </div>
-  <h3><i>1.2</i>Chronic bronchitis</h3>
+  <h3><i>1.2</i>What makes a lung restrictive</h3>
+  <p>Obstructive disease is one list, and it is the one everyone learns. Restrictive disease is <b>two</b> lists, because a lung can be stopped from expanding either by the <mark>wall around it</mark> or by the <mark>tissue inside it</mark>.</p>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Group</th><th>Examples</th></tr>
+      <tr><td class="k">Chest wall disorders</td><td>Obesity &middot; kyphoscoliosis &middot; polio and the like</td></tr>
+      <tr><td class="k">Interstitial / infiltrative</td><td>ARDS &middot; pneumoconiosis &middot; pulmonary fibrosis</td></tr>
+      <tr><td class="k">Obstructive, for contrast</td><td>Chronic obstructive airway disease: asthma, chronic bronchitis, emphysema, bronchiectasis</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note">Severe <b>obesity</b> gives a restrictive pattern with normal lung tissue and a normal airway &mdash; proof that "restrictive" is a <b>mechanical limit</b>, not a disease of the lung.</div>
+</section>
+
+<section class="page" data-t="Chronic bronchitis" data-g="recall" data-p="Part 02 &middot; Obstructive diseases">
+  <h3><i>1.3</i>Chronic bronchitis</h3>
   <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
     <div class="rvc" data-rv><small>The clinical definition</small><span>Persistent cough and copious sputum production for at least <b>3 months in 2 consecutive years</b>. Highly associated with smoking (90%).</span></div>
     <div class="rvc" data-rv><small>Clinical findings</small><span>Cough, sputum production, dyspnea, frequent infections, hypoxia, cyanosis, and weight gain.</span></div>
@@ -2986,6 +3140,50 @@ textarea.ankiq{width:100%;font:500 12.5px ui-monospace,Menlo,Consolas,monospace;
 }</script>
   </div>
   <div class="note"><b>The exam line.</b> Destruction of the <b>proximal</b> acinus = centrilobular &middot; the <b>entire</b> acinus = panlobular &middot; the <b>distal</b> acinus = paraseptal. That is one of the lecture&rsquo;s own flashcards.</div>
+</section>
+
+<section class="page" data-t="Centriacinar or panacinar" data-g="recall table" data-p="Part 02 &middot; Emphysema">
+  <h3><i>2.4</i>The two that matter, side by side</h3>
+  <p>Four types exist; the exam almost always asks about these two, and it asks by <b>association</b> or by <b>zone</b>.</p>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Centriacinar (centrilobular)</th><th>Panacinar (panlobular)</th></tr>
+      <tr><td class="k">Part involved</td><td>Proximal respiratory bronchioles; distal alveoli spared</td><td>The entire acinus</td></tr>
+      <tr><td class="k">Frequency</td><td>The most common type, <b>95%</b></td><td>&mdash;</td></tr>
+      <tr><td class="k">Association</td><td>Smoking, air pollution</td><td>&alpha;1-antitrypsin deficiency</td></tr>
+      <tr><td class="k">Distribution</td><td>Worse in the <b>apical segments of the upper lobes</b></td><td>The entire lung; worse in the <b>bases of the lower lobes</b></td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note"><b>Centri = Cigarettes, upper lobes. Pan = Protease-inhibitor deficiency, lower lobes.</b> Two words and two zones, and both halves of the exam question are answered.</div>
+</section>
+
+<section class="page" data-t="Describing the specimen" data-g="recall" data-p="Part 02 &middot; Emphysema">
+  <h3><i>2.5</i>How to describe the gross specimen</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Ask</th><th>Emphysema answers</th></tr>
+      <tr><td class="k">Specimen</td><td>Right lung, pale and voluminous</td></tr>
+      <tr><td class="k">Type of lesion</td><td>Focal</td></tr>
+      <tr><td class="k">Number</td><td>Multiple</td></tr>
+      <tr><td class="k">Site</td><td>In the upper lobe of the lung</td></tr>
+      <tr><td class="k">Size</td><td>The largest measuring &hellip; cm and the smallest &hellip; cm</td></tr>
+      <tr><td class="k">Shape</td><td>Irregular</td></tr>
+      <tr><td class="k">Cavity or mass?</td><td>Cavity</td></tr>
+      <tr><td class="k">Wall</td><td>Irregular</td></tr>
+      <tr><td class="k">Content</td><td>Air</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <h3><i>2.6</i>And the slide</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>The alveoli</small><span>Over-distended, of <b>variable size and shape</b>, with <b>thin walls</b>.</span></div>
+    <div class="rvc" data-rv><small>Why they communicate</small><span>The inter-alveolar septa have <b>ruptured</b>, leaving remnants hanging in the alveolar spaces &mdash; <mark>alveolar spurs</mark>.</span></div>
+    <div class="rvc" data-rv><small>What the destruction builds</small><span>Multiple fused alveoli become <b>large confluent air spaces, emphysematous bullae</b>, separated by thin septa. A <b>bulla is an emphysematous space larger than 1 cm</b>.</span></div>
+    <div class="rvc" data-rv><small>The vessels</small><span>Alveolar capillaries are <b>compressed</b>, and some arterioles show <b>hypertrophy and thickening</b> &mdash; which is how emphysema ends in pulmonary hypertension.</span></div>
+  </div>
 </section>
 
 <section class="page" data-t="Bronchial asthma" data-g="sorting game" data-p="Part 03 · Asthma and bronchiectasis">
@@ -3102,6 +3300,121 @@ textarea.ankiq{width:100%;font:500 12.5px ui-monospace,Menlo,Consolas,monospace;
 ["Birefringent particles under polarized light",2,"Silica."],
 ["Shipyard and construction work",1,"Occupations with asbestos exposure."]
 ]</script>
+  </div>
+</section>
+
+<section class="page" data-t="Asthma &middot; the airway itself" data-g="recall" data-p="Part 03 &middot; Asthma">
+  <h3><i>3.5</i>What changes in the wall</h3>
+  <p>Asthma is defined by <mark>increased irritability of the tracheobronchial tree to various stimuli, resulting in paroxysmal contraction of the bronchial airways</mark> &mdash; expiratory dyspnoea, wheeze and cough. But the wall itself changes too, and that is what the slide shows.</p>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Basement membrane</small><span><b>Thickened.</b> A structural change, not a spasm &mdash; it does not relax when the attack ends.</span></div>
+    <div class="rvc" data-rv><small>Smooth muscle</small><span><b>Hypertrophied.</b> More muscle around the airway means a stronger squeeze next time.</span></div>
+    <div class="rvc" data-rv><small>Lumen</small><span><b>Narrowed</b>, and often plugged with mucus.</span></div>
+    <div class="rvc" data-rv><small>So why does chronic asthma stop responding fully?</small><span>Because two of those three are <b>remodelling</b> rather than contraction. A bronchodilator relaxes the muscle; it cannot thin a basement membrane.</span></div>
+  </div>
+  <div class="note">That is also the argument for the controllers in pharmacology: treat the inflammation that drives the remodelling, not only the spasm of the day.</div>
+</section>
+
+<section class="page" data-t="The dusts in full" data-g="recall table" data-p="Part 04 &middot; Restrictive lung diseases">
+  <h3><i>4.6</i>Coal, asbestos and silica</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Coal worker&rsquo;s</th><th>Asbestosis</th><th>Silicosis</th></tr>
+      <tr><td class="k">Who</td><td>Coal mining</td><td>Construction, shipyard work</td><td>Sandblasters, metal grinders, miners</td></tr>
+      <tr><td class="k">The lesion</td><td>Anthracosis: carbon pigment accumulates in macrophages along the pleural lymphatics and interstitium</td><td>Diffuse interstitial fibrosis beginning in the <b>lower lobes</b>, slowly progressive dyspnoea</td><td>Dense nodular fibrosis of the <b>upper lobes</b></td></tr>
+      <tr><td class="k">Simple</td><td>Coal-dust macules and nodules in the <b>upper lobes</b>; little pulmonary dysfunction</td><td>Parietal <b>pleural plaques</b>, which may lead to adhesions</td><td>Birefringent silica particles under polarised light</td></tr>
+      <tr><td class="k">Complicated</td><td><b>Progressive massive fibrosis</b>, secondary pulmonary hypertension, cor pulmonale</td><td>Secondary pulmonary hypertension and cor pulmonale; a risk factor for <b>lung cancer</b>; <b>malignant mesothelioma</b> from pleural mesothelial cells</td><td>May progress to <b>massive fibrosis</b></td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note"><b>Upper lobes: silica and coal. Lower lobes: asbestos.</b> And <b>Caplan syndrome</b> is pneumoconiosis of <b>any</b> type plus rheumatoid arthritis.</div>
+</section>
+
+<section class="page" data-t="The diseases compared" data-g="recall table" data-p="Part 05 &middot; Compared">
+  <div class="part"><div class="pn">05</div><div><small>PART 05</small><b>The diseases compared</b><span>Everything in this lecture, read across a row</span></div></div>
+  <h3><i>5.1</i>Read across a row</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Lesion</th><th>Cause</th><th>Where</th><th>Clue</th><th>Ends in</th></tr>
+      <tr><td class="k">Chronic bronchitis</td><td>Clinical diagnosis: cough and sputum</td><td>Smoking, 90%</td><td>Airways</td><td>3 months in 2 consecutive years</td><td>Cor pulmonale, lung cancer</td></tr>
+      <tr><td class="k">Emphysema</td><td>Air-space enlargement with wall destruction</td><td>Smoking; &alpha;1-antitrypsin deficiency</td><td>Upper lobes; lower in panacinar</td><td>Alveolar spurs, bullae over 1 cm</td><td>Loss of elastic recoil</td></tr>
+      <tr><td class="k">Bronchiectasis</td><td>Permanent airway dilatation</td><td>Obstruction, Kartagener, cystic fibrosis</td><td>Bronchi out to the pleura</td><td>Dilated bronchi reaching the pleura</td><td>Abscess, septic emboli, cor pulmonale, amyloidosis</td></tr>
+      <tr><td class="k">IPF</td><td>Patchy interstitial fibrosis</td><td>Idiopathic</td><td>Diffuse</td><td>Honeycomb lung</td><td>Fatal</td></tr>
+      <tr><td class="k">Coal worker&rsquo;s</td><td>Anthracosis</td><td>Coal mining</td><td>Upper lobes</td><td>Carbon-laden macrophages</td><td>Progressive massive fibrosis</td></tr>
+      <tr><td class="k">Asbestosis</td><td>Diffuse interstitial fibrosis</td><td>Construction, shipyards</td><td>Lower lobes; pleura</td><td>Pleural plaques</td><td>Lung cancer, mesothelioma</td></tr>
+      <tr><td class="k">Silicosis</td><td>Dense nodular fibrosis</td><td>Sandblasters, grinders, miners</td><td>Upper lobes</td><td>Birefringent silica</td><td>Massive fibrosis</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; obstructive" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <div class="part"><div class="pn">06</div><div><small>PART 06</small><b>Rapid revision</b><span>One-liners &middot; the mnemonic vault &middot; the traps &middot; the numbers</span></div></div>
+  <h3><i>6.1</i>Must-know one-liners: obstructive</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Obstructive vs restrictive?</td><td>Increased airflow resistance from airway obstruction, against decreased lung volume and capacity</td></tr>
+      <tr><td class="k">Chronic bronchitis definition?</td><td>Persistent cough and copious sputum for at least 3 months in 2 consecutive years</td></tr>
+      <tr><td class="k">Emphysema mechanism?</td><td>Protease (elastase) against anti-protease imbalance</td></tr>
+      <tr><td class="k">How does smoking cause emphysema?</td><td>Neutrophils release elastase, and oxidants inhibit antitrypsin</td></tr>
+      <tr><td class="k">Emphysema definition?</td><td>Permanent enlargement of air spaces distal to the terminal bronchioles, with destruction of their walls</td></tr>
+      <tr><td class="k">Centriacinar emphysema?</td><td>Proximal bronchioles, 95%, smoking, apical upper lobes</td></tr>
+      <tr><td class="k">Panacinar emphysema?</td><td>The entire acinus, &alpha;1-antitrypsin deficiency, lower lobe bases</td></tr>
+      <tr><td class="k">Alveolar spurs?</td><td>Remnants of ruptured septa hanging in the alveolar spaces</td></tr>
+      <tr><td class="k">Bulla?</td><td>An emphysematous space larger than 1 cm</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; restrictive" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <h3><i>6.2</i>Must-know one-liners: asthma, bronchiectasis and the dusts</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Extrinsic asthma?</td><td>IgE-mediated, first 2 decades, family history, raised IgE and eosinophils</td></tr>
+      <tr><td class="k">Intrinsic asthma?</td><td>Non-immune, adults, no family history, normal IgE</td></tr>
+      <tr><td class="k">What do mast cell mediators do?</td><td>Vasodilatation, bronchospasm, increased mucous secretion</td></tr>
+      <tr><td class="k">Bronchiectasis definition?</td><td>Permanent airway dilatation due to chronic necrotising inflammation</td></tr>
+      <tr><td class="k">Kartagener syndrome?</td><td>Primary ciliary dyskinesia: situs inversus, sinusitis, bronchiectasis</td></tr>
+      <tr><td class="k">Honeycomb fibrosis?</td><td>Dilated cystic spaces lined by type II pneumocytes: end-stage lung</td></tr>
+      <tr><td class="k">Particle size entering the alveoli?</td><td>Less than 10 microns</td></tr>
+      <tr><td class="k">Caplan syndrome?</td><td>Pneumoconiosis of any type plus rheumatoid arthritis</td></tr>
+      <tr><td class="k">Asbestosis lesions?</td><td>Lower-lobe fibrosis, pleural plaques, lung cancer, mesothelioma</td></tr>
+      <tr><td class="k">Silicosis clue?</td><td>Upper-lobe nodular fibrosis; birefringent particles under polarised light</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Mnemonics, traps and numbers" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <h3><i>6.3</i>The mnemonic vault</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Obstructive &middot; A&ndash;B&ndash;C&ndash;E</small><span><b>A</b>sthma, <b>B</b>ronchiectasis, <b>C</b>hronic bronchitis, <b>E</b>mphysema.</span></div>
+    <div class="rvc" data-rv><small>Chronic bronchitis &middot; 3&ndash;2</small><span><b>3</b> months, in <b>2</b> consecutive years.</span></div>
+    <div class="rvc" data-rv><small>Centri and pan</small><span><b>Centri = Cigarettes</b>, upper lobes &middot; <b>Pan = Protease-inhibitor deficiency</b>, lower lobes.</span></div>
+    <div class="rvc" data-rv><small>Which lobes for which dust</small><span>Upper lobes: <b>S</b>ilica and <b>C</b>oal &middot; lower lobes: <b>A</b>sbestos.</span></div>
+  </div>
+  <h3><i>6.4</i>Classic exam traps</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Is chronic bronchitis a pathological diagnosis?</small><span><b>No &mdash; it is a clinical diagnosis</b>, made on the cough and the sputum over time.</span></div>
+    <div class="rvc" data-rv><small>Which emphysema does smoking cause?</small><span><b>Centriacinar</b>, not panacinar. Panacinar goes with &alpha;1-antitrypsin deficiency.</span></div>
+    <div class="rvc" data-rv><small>What is the IgE in intrinsic asthma?</small><span><b>Normal</b>, and there is no family history. Raised IgE and eosinophils belong to extrinsic asthma.</span></div>
+    <div class="rvc" data-rv><small>Does Caplan syndrome need a particular dust?</small><span><b>No &mdash; any type</b> of pneumoconiosis, plus rheumatoid arthritis.</span></div>
+  </div>
+  <h3><i>6.5</i>The numbers ladder</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>90%</th><th>95%</th><th>&lt; 10 &micro;m</th><th>&gt; 1 cm</th></tr>
+      <tr><td>Chronic bronchitis: the share linked to smoking</td><td>Centriacinar: share of all emphysema</td><td>Particle size reaching the alveoli</td><td>What makes an emphysematous space a bulla</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
   </div>
 </section>
 
@@ -7284,7 +7597,8 @@ function mount(){
   secs.forEach((s, i) => { s.classList.add(i % 2 ? 'pr' : 'pl'); const pin = document.createElement('div'); pin.className = 'pin'; pin.innerHTML = `<div class="rh"><span>${s.dataset.p || ''}</span><span>${cur.short}</span></div>`; while (s.firstChild) pin.appendChild(s.firstChild); pin.insertAdjacentHTML('beforeend', `<span class="pno">${i + 1}</span>`); s.appendChild(pin); book.appendChild(s); });
   book.style.width = bw + 'px'; book.style.height = d.ph + 'px'; book.style.setProperty('--pw', d.pw + 'px'); book.style.setProperty('--ph', d.ph + 'px'); stage.style.setProperty('--bw', bw + 'px');
   const toc = $('#toc', book), rd = Prog.book(cur.id).r;
-  if (PAGES.length > 13) toc.classList.add('tight');
+  if (PAGES.length > 13) toc.classList.add("tight");
+  if (PAGES.length > 18) toc.classList.add("twocol");
   PAGES.forEach((p, i) => { if (!i || !secs[i].dataset.t) return; const li = document.createElement('li'); li.innerHTML = `<button data-go="${i}"><b>${i + 1}</b><span>${p[0]}${p[1] ? `<i class="tag">${p[1]}</i>` : ''}</span>${rd.includes(i) ? '<em>read</em>' : ''}</button>`; toc.appendChild(li); });
   $$('[data-rv]', book).forEach(e => { e.classList.add('hid'); e.onclick = () => e.classList.toggle('hid'); });
   at = Math.min(at, PAGES.length - 1);
