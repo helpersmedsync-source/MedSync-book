@@ -641,6 +641,11 @@ a.t-card.prl,a.t-card.prl b,a.t-card.prl span{text-decoration:none}
 .t-wrap>.t-hint{color:#cfc6b4;max-width:70ch;margin:.2em 0 1em}
 .lseg{margin:0 0 1.1em}
 .t-card.prl h3 small,.t-card>h3 small{font:700 12px var(--f-head);color:#8c92a2}
+.t-card.ankib{margin-top:.9em}
+.t-card.ankib h3{margin:0 0 .5em}
+ol.anksteps{margin:0 0 .8em;padding-left:1.3em;font-size:14.5px;line-height:1.7;color:#4a4a44}
+ol.anksteps code{background:#f2efe7;border-radius:4px;padding:1px 5px;font-size:13px}
+textarea.ankiq{width:100%;font:500 12.5px ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--line);border-radius:.5em;padding:.6em;background:#fbf9f4;color:#3d4354;resize:vertical;margin-bottom:.7em}
 </style>
 <script src="../gate.js"></script>
 </head><body>
@@ -7362,7 +7367,7 @@ const SET_KEY = 'helpers.' + MODULE.id + '.qbset', EX_KEY = 'helpers.' + MODULE.
 let QS = {tutor: true, timed: false, sec: 60, pool: 'all', off: [], n: 20, scope: 'all', src: 'all'};
 try { Object.assign(QS, JSON.parse(localStorage.getItem(SET_KEY) || '{}')); } catch (e){}
 const saveQS = () => { try { localStorage.setItem(SET_KEY, JSON.stringify(QS)); } catch (e){} };
-let X = null, xTimer = 0, FC = null, srchQ = '', mistTab = 'wrong', perfOpen = '';
+let X = null, xTimer = 0, FC = null, srchQ = '', mistTab = 'wrong', perfOpen = '', ankiOpen = false;
 
 function openTool(v){
   Tools.from = cur ? 'book' : 'lib'; Tools.on = true; Tools.view = v; paused = true;
@@ -7522,7 +7527,7 @@ function mistHtml(){
   const groups = {}; list.forEach(q => (groups[q.b] = groups[q.b] || []).push(q));
   return `<div class="t-head"><div><small>${MODULE.title}</small><h1>${mistTab === 'wrong' ? 'My mistakes' : 'Marked questions'}</h1><p>${mistTab === 'wrong' ? 'Questions you got wrong on your last try. Answer one correctly and it leaves this list.' : 'Questions you marked during a test.'}</p></div>
    <div class="seg">${[['wrong', 'Mistakes · ' + wrong.length], ['flag', 'Marked · ' + flag.length]].map(t => `<button data-mt="${t[0]}" class="${mistTab === t[0] ? 'on' : ''}">${t[1]}</button>`).join('')}</div></div>
-   ${list.length ? `<div class="t-resume"><div><b>${list.length} question${list.length > 1 ? 's' : ''}.</b> Retry them as a tutor test, with the explanation after each.</div><button class="btn" data-retry="all">Retry all</button></div>` : `<div class="t-card t-empty">${mistTab === 'wrong' ? 'No mistakes yet. Take a test from the question bank, or finish a lecture quiz, and the ones you miss collect here.' : 'Nothing marked. Use the Mark button during a test.'}</div>`}
+   ${list.length ? `<div class="t-resume"><div><b>${list.length} question${list.length > 1 ? 's' : ''}.</b> Retry them as a tutor test, with the explanation after each.</div><button class="btn" data-retry="all">Retry all</button>${list.filter(q => q.src === 'bank').length ? `<button class="btn gh" data-t="anki">Send to Anki</button>` : ''}</div>${ankiOpen ? ankiPanel(list) : ''}` : `<div class="t-card t-empty">${mistTab === 'wrong' ? 'No mistakes yet. Take a test from the question bank, or finish a lecture quiz, and the ones you miss collect here.' : 'Nothing marked. Use the Mark button during a test.'}</div>`}
    ${Object.entries(groups).map(([b, qs]) => `<section class="t-card"><h3><i class="dot" style="background:${subjOf(b).color}"></i>${byId(b).short} · ${byId(b).title}<span class="sp"></span><button class="lnk" data-retry="${b}">Retry ${qs.length}</button><button class="lnk" data-ob="${b}">Open the lecture</button></h3>
      ${qs.map(q => { const h = d.qb[q.id]; return `<details class="t-mq"><summary><span>${q.q}</span><small>${h ? `right ${h[1]} of ${h[0]}` : 'not answered yet'}</small></summary><p class="ans"><b>Answer ${LET[q.a]}:</b> ${q.o[q.a]}</p>${q.x ? `<p>${q.x}</p>` : ''}${mistTab === 'flag' ? `<button class="lnk" data-unflag="${q.id}">Remove the mark</button>` : ''}</details>`; }).join('')}</section>`).join('')}`;
 }
@@ -7814,6 +7819,48 @@ function libHtml(){
    ${inner}`;
 }
 TBOX.addEventListener('click', e => { const b = e.target.closest('[data-lib]'); if (b){ libTab = b.dataset.lib; drawTool(); } });
+
+
+/* ---------- send the mistakes over to Anki ---------- */
+/* AnkiWeb has no API for other sites, and AnkiConnect only works with Anki open on the
+   same computer, so the honest link is a search you paste into Anki's own browser:
+   the site's questions and the deck share their QIDs. */
+function ankiSearch(list){
+  const ids = list.filter(q => q.src === 'bank' && q.id).map(q => 'QID:' + q.id);
+  return ids.length ? '"tag:RES::QB" (' + ids.join(' OR ') + ')' : '';
+}
+function ankiPanel(list){
+  const q = ankiSearch(list), n = list.filter(x => x.src === 'bank' && x.id).length;
+  if (!q) return `<div class="t-card ankib"><p>None of these came from the question bank, so they have no card in the deck.</p></div>`;
+  return `<div class="t-card ankib">
+    <h3>Send these ${n} to Anki</h3>
+    <ol class="anksteps">
+      <li>Copy the search below.</li>
+      <li>In Anki, open <b>Browse</b> and paste it into the search box.</li>
+      <li>Select all (Ctrl/Cmd + A), then <b>Notes → Add Tags</b> and tag them <code>site::wrong</code>.</li>
+      <li><b>Tools → Create Filtered Deck</b>, search <code>tag:site::wrong</code>, and drill them with your own scheduling.</li>
+    </ol>
+    <textarea class="ankiq" readonly rows="3">${esc(q)}</textarea>
+    <div class="row"><button class="btn" data-t="ankicopy">Copy the search</button><button class="btn gh" data-t="ankidl">Download as a file</button><button class="btn gh" data-t="anki">Close</button></div>
+    <p class="t-hint">This works because the site and your deck share the same question ids. It is one way: Anki has no public API for a website to write back to, so your reviews in Anki stay in Anki.</p></div>`;
+}
+TBOX.addEventListener('click', async e => {
+  const b = e.target.closest('[data-t]'); if (!b) return;
+  const a = b.dataset.t;
+  if (a === 'anki'){ ankiOpen = !ankiOpen; return drawTool(); }
+  if (a === 'ankicopy' || a === 'ankidl'){
+    const d = PX(), list = (mistTab === 'wrong' ? QB.filter(q => d.qb[q.id] && d.qb[q.id][2] === 0) : QB.filter(q => d.fg[q.id] > 0));
+    const q = ankiSearch(list); if (!q) return;
+    if (a === 'ankicopy'){
+      try { await navigator.clipboard.writeText(q); b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Copy the search'; }, 1600); }
+      catch (err){ const t = $('.ankiq'); if (t){ t.focus(); t.select(); } }
+      return;
+    }
+    const url = URL.createObjectURL(new Blob([q], {type: 'text/plain'}));
+    const a2 = document.createElement('a'); a2.href = url; a2.download = 'anki-search-my-mistakes.txt'; a2.click();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+  }
+});
 
 /* ---------- Learn mode: ask first, explain back ---------- */
 const LEARN = {
