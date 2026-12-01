@@ -646,6 +646,7 @@ a.t-card.prl,a.t-card.prl b,a.t-card.prl span{text-decoration:none}
 ol.anksteps{margin:0 0 .8em;padding-left:1.3em;font-size:14.5px;line-height:1.7;color:#4a4a44}
 ol.anksteps code{background:#f2efe7;border-radius:4px;padding:1px 5px;font-size:13px}
 textarea.ankiq{width:100%;font:500 12.5px ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--line);border-radius:.5em;padding:.6em;background:#fbf9f4;color:#3d4354;resize:vertical;margin-bottom:.7em}
+.rt th small{display:block;font-weight:500;font-size:.82em;opacity:.7;margin-top:.15em;letter-spacing:0;text-transform:none}
 </style>
 <script src="../gate.js"></script>
 </head><body>
@@ -2473,8 +2474,25 @@ textarea.ankiq{width:100%;font:500 12.5px ui-monospace,Menlo,Consolas,monospace;
   <div class="note">The lecture names the four stages of lobar pneumonia. The drawing of each stage is a schematic; learn the real appearance from the practical slides.</div>
 </section>
 
+<section class="page" data-t="The four stages in full" data-g="recall table" data-p="Part 02 &middot; Pneumonia">
+  <h3><i>2.4</i>The four stages, day by day</h3>
+  <p>The figure before this one shows what each stage looks like. This is the rest of what the lecture gives for them: <mark>how long each lasts</mark>, what the lung looks like in the hand, and what the slide shows. The pleura is worth watching down the last column &mdash; it tracks the stage.</p>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>1 &middot; Congestion<small>initial</small></th><th>2 &middot; Red hepatisation<small>early consolidation</small></th><th>3 &middot; Grey hepatisation<small>late consolidation</small></th><th>4 &middot; Resolution<small>healing</small></th></tr>
+      <tr><td class="k">How long</td><td>1&ndash;2 days</td><td>2&ndash;4 days</td><td>4&ndash;8 days</td><td>1&ndash;3 weeks</td></tr>
+      <tr><td class="k">Key change</td><td>Active hyperaemia and oedema</td><td>Neutrophils, congestion, fibrin</td><td>Degradation of red cells; fibrinosuppurative exudate</td><td>Healing</td></tr>
+      <tr><td class="k">Gross</td><td>Enlarged, heavy lung; mild pleurisy</td><td>Red, firm lung; serofibrinous pleurisy</td><td>Firm, grey lung; fibrinous pleurisy</td><td>Grey and red lung; resolving pleurisy</td></tr>
+      <tr><td class="k">Microscopy</td><td>Widened septa, oedema fluid, some PMNs and RBCs</td><td>Many PMNs and RBCs, fibrin strands</td><td>Dense fibrin, some lymphocytes, macrophages and PMNs, clear space</td><td>Numerous macrophages, lymphocytes, congestion</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note"><b>Why red, then grey.</b> Stage 2 is red because red cells have come out with the neutrophils and fibrin. Stage 3 is grey because <mark>those red cells have been degraded</mark> &mdash; nothing new arrived, the colour left. And the names say what the lung feels like: hepatisation means it has the firmness of liver.</div>
+</section>
+
 <section class="page" data-t="Three pneumonias compared" data-g="recall table" data-p="Part 02 · Pneumonia">
-  <h3><i>2.4</i>Fill the table from memory</h3>
+  <h3><i>2.5</i>Fill the table from memory</h3>
   <div class="ix" data-ix="recall">
     <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
     <table class="rt">
@@ -2487,14 +2505,14 @@ textarea.ankiq{width:100%;font:500 12.5px ui-monospace,Menlo,Consolas,monospace;
     <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
   </div>
   <div class="note">In children, bronchopneumonia usually complicates <b>measles, whooping cough and gastroenteritis</b>.</div>
-  <h3><i>2.5</i>Complications of bronchopneumonia</h3>
+  <h3><i>2.6</i>Complications of bronchopneumonia</h3>
   <div class="ix" data-ix="steps"><div class="cap"><span>Recall · four complications</span><em data-k="n"></em></div>
     <ol class="stp"><li>Lung abscess</li><li>Spread: to the pleura (empyema) and pericardium (suppurative pericarditis)</li><li>Healing by fibrosis (lung fibrosis)</li><li>Blood spread: pyaemic abscesses in other organs</li></ol>
   </div>
 </section>
 
 <section class="page" data-t="Diffuse alveolar damage" data-g="live figure" data-p="Part 02 · Pneumonia">
-  <h3><i>2.6</i>Diffuse alveolar damage (ARDS) in COVID-19 pneumonia</h3>
+  <h3><i>2.7</i>Diffuse alveolar damage (ARDS) in COVID-19 pneumonia</h3>
   <p>DAD shows injury to <mark>alveolar lining and endothelial cells</mark>, pulmonary edema, <mark>hyaline membrane</mark> formation, and later proliferative changes of alveolar and bronchiolar lining cells and interstitial cells.</p>
   <div class="ix" data-ix="micro" data-start="dad1">
     <div class="cap"><span>Live · three phases in time</span><em>schematic</em></div>
@@ -2512,15 +2530,20 @@ textarea.ankiq{width:100%;font:500 12.5px ui-monospace,Menlo,Consolas,monospace;
 <section class="page" data-t="Bacterial pneumonia · lung abscess" data-g="sorting game" data-p="Part 03 · At the bedside">
   <div class="part"><div class="pn">03</div><div><small>PART 03</small><b>At the bedside</b><span>Bacterial pneumonia · lung abscess · which pneumonia?</span></div></div>
   <h3><i>3.1</i>Bacterial pneumonia</h3>
+  <p><b>Acute inflammation and consolidation</b> &mdash; solidification &mdash; <b>of the lung due to a bacterial agent</b>. Everything on the cards below follows from a lung that has filled with exudate: the gas exchange that fails gives the tachypnoea, the exudate gives the sputum and the dullness, and the inflamed pleura gives the pain.</p>
   <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
     <div class="rvc" data-rv><small>Symptoms</small><span>Fever and chills · productive cough with <b>yellow-green (pus)</b> or <b>rusty (bloody)</b> sputum · tachypnea · pleuritic chest pain.</span></div>
     <div class="rvc" data-rv><small>Signs on the chest</small><span>Decreased breath sounds, rales, and dullness to percussion.</span></div>
     <div class="rvc" data-rv><small>Investigations and therapy</small><span>Elevated white blood cell count. Chest x-ray: lobar consolidation, or patchy opacification in bronchopneumonia. Keys to therapy: identify the organism and treat early with antibiotics.</span></div>
   </div>
+</section>
+
+<section class="page" data-t="Lung abscess" data-g="sorting game" data-p="Part 03 &middot; At the bedside">
   <h3><i>3.2</i>Lung abscess</h3>
+  <p>A <mark>localised collection of neutrophils (pus) and necrotic pulmonary parenchyma</mark>. Both halves of that definition matter: pus alone is an empyema or a suppurative pneumonia, and it is the <b>destroyed lung tissue</b> that makes it an abscess.</p>
   <ul>
-    <li><b>Etiology:</b> aspiration (the most common), following pneumonia, airway obstruction.</li>
-    <li><b>Complications:</b> <mark>empyema, pulmonary hemorrhage, secondary amyloidosis</mark>.</li>
+    <li><b>Etiology:</b> <mark>aspiration</mark> &mdash; the most common cause, tending to involve the <b>right lower lobe</b>, typically mixed oral flora, often both anaerobic and aerobic &middot; following pneumonia, as a complication of bronchopneumonia &middot; airway obstruction.</li>
+    <li><b>Complications:</b> <mark>empyema, pulmonary haemorrhage, secondary amyloidosis</mark> &mdash; <b>E&ndash;H&ndash;A</b>.</li>
   </ul>
   <h3><i>3.3</i>Which pneumonia?</h3>
   <div class="ix" data-ix="sort">
@@ -2537,6 +2560,125 @@ textarea.ankiq{width:100%;font:500 12.5px ui-monospace,Menlo,Consolas,monospace;
 ["Multilobar, bilateral, basal patches",1,"Gross picture of bronchopneumonia."],
 ["Interstitial inflammation with necrotizing bronchiolitis",2,"Microscopic picture of viral pneumonia."]
 ]</script>
+  </div>
+</section>
+
+<section class="page" data-t="Everything compared" data-g="recall table" data-p="Part 04 &middot; Compared">
+  <div class="part"><div class="pn">04</div><div><small>PART 04</small><b>The infections compared</b><span>All six, side by side &middot; clue to diagnosis</span></div></div>
+  <h3><i>4.1</i>Read across a row</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Pattern</th><th>Age / setting</th><th>Organisms</th><th>Gross</th><th>Microscopy</th></tr>
+      <tr><td class="k">Rhinosinusitis</td><td>Inflamed paranasal sinuses after obstruction</td><td>Follows a viral URI</td><td>Viral; secondary S. pneumoniae, H. influenzae, M. catarrhalis</td><td>CT: air-fluid levels</td><td>&mdash;</td></tr>
+      <tr><td class="k">Bronchopneumonia</td><td>Patchy, suppurative</td><td>Infancy and old age; complicates measles, whooping cough, gastroenteritis</td><td>Staph, strep, pneumococci, H. influenzae</td><td>Multilobar, bilateral, basal patches</td><td>Bronchi, bronchioles and alveoli full of suppurative exudate</td></tr>
+      <tr><td class="k">Lobar pneumonia</td><td>Fibrinous, an entire lobe</td><td>Not stated in the lecture</td><td>Pneumococci, staph, strep, H. influenzae</td><td>Congestion &rarr; red &rarr; grey hepatisation &rarr; resolution</td><td>Alveoli filled with fibrin and neutrophils</td></tr>
+          </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Compared &middot; the rest" data-g="recall table" data-p="Part 04 &middot; Compared">
+  <h3><i>4.1</i>Read across a row, continued</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Pattern</th><th>Age / setting</th><th>Organisms</th><th>Gross</th><th>Microscopy</th></tr>
+      <tr><td class="k">Viral pneumonia</td><td>Interstitial</td><td>Early childhood</td><td>RSV, adenovirus, influenza A and B, herpes</td><td>Haemorrhagic consolidation of both lungs</td><td>Congestion, DAD, necrotising bronchitis and bronchiolitis</td></tr>
+      <tr><td class="k">DAD (ARDS)</td><td>Diffuse alveolar injury</td><td>For example COVID-19 pneumonia</td><td>&mdash;</td><td>&mdash;</td><td>Oedema and hyaline membranes &rarr; type II proliferation &rarr; fibrosis</td></tr>
+      <tr><td class="k">Lung abscess</td><td>Localised pus and necrosis</td><td>Aspiration, after pneumonia, obstruction</td><td>Mixed oral flora, anaerobic and aerobic</td><td>Right lower lobe after aspiration</td><td>Neutrophils and necrotic parenchyma</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Clue to diagnosis" data-g="game" data-p="Part 04 &middot; Compared">
+  <h3><i>4.2</i>One clue, one answer</h3>
+  <p>Each of these appears in a stem and settles the diagnosis on its own.</p>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game &middot; tap the right one</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>This clue points to</small><b data-k="card" style="font-size:1.1em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">Rhinosinusitis</button><button class="chip sm" data-b="1">Bronchopneumonia</button><button class="chip sm" data-b="2">Lobar pneumonia</button><button class="chip sm" data-b="3">Bacterial pneumonia</button><button class="chip sm" data-b="4">Viral pneumonia</button><button class="chip sm" data-b="5">DAD</button><button class="chip sm" data-b="6">Lung abscess</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Air-fluid levels on CT",0,"The CT finding in rhinosinusitis."],
+["Patchy opacification on chest x-ray",1,"Scattered patches, not a whole lobe."],
+["Lobar consolidation on chest x-ray",2,"One lobe, opacified."],
+["Rusty, bloody sputum",3,"Yellow-green pus or rusty blood: bacterial pneumonia."],
+["Haemorrhagic consolidation of both lungs",4,"The gross picture of viral pneumonia."],
+["Hyaline membranes",5,"Diffuse alveolar damage, exudative phase."],
+["Collagenous fibrosis after 3 weeks",5,"Diffuse alveolar damage, fibrotic phase."],
+["Right lower lobe with mixed oral flora",6,"Aspiration is the commonest cause of a lung abscess."]
+]</script>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <div class="part"><div class="pn">05</div><div><small>PART 05</small><b>Rapid revision</b><span>One-liners &middot; the mnemonic vault &middot; the traps</span></div></div>
+  <h3><i>5.1</i>Must-know one-liners</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">What do the paranasal sinuses do?</td><td>Air-filled, mucus-lined cavities around the nose that drain into the nasal cavity and humidify inspired air</td></tr>
+      <tr><td class="k">The four sinus groups?</td><td>Frontal, sphenoid, ethmoid, maxillary</td></tr>
+      <tr><td class="k">Rhinosinusitis: the cycle?</td><td>Obstruction, usually mucus &rarr; stasis &rarr; infection</td></tr>
+      <tr><td class="k">Bacterial organisms in rhinosinusitis?</td><td>S. pneumoniae 40%, H. influenzae 35%, M. catarrhalis 5%</td></tr>
+      <tr><td class="k">When to suspect bacterial sinusitis?</td><td>Fever, purulent discharge, or viral symptoms persisting or worsening after 1&ndash;2 weeks</td></tr>
+      <tr><td class="k">When are antibiotics indicated?</td><td>Symptoms persisting longer than 10 days, or a bacterial complication</td></tr>
+      <tr><td class="k">CT finding in sinusitis?</td><td>Air-fluid levels</td></tr>
+      <tr><td class="k">Definition of pneumonia?</td><td>Consolidation of lung tissue by an intra-alveolar inflammatory exudate of infective origin</td></tr>
+          </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; pneumonia" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <h3><i>5.1</i>Must-know one-liners, continued</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Bronchopneumonia: who?</td><td>Extremes of life; in children it complicates measles, whooping cough and gastroenteritis</td></tr>
+      <tr><td class="k">Bronchopneumonia gross?</td><td>Multiple multilobar, bilateral, basal patches of consolidation</td></tr>
+      <tr><td class="k">Bronchopneumonia complications?</td><td>Lung abscess, empyema, suppurative pericarditis, fibrosis, pyaemic abscesses</td></tr>
+      <tr><td class="k">Lobar pneumonia: type of inflammation?</td><td>Fibrinous inflammation of an entire lobe</td></tr>
+      <tr><td class="k">Stages of lobar pneumonia?</td><td>Congestion &rarr; red hepatisation &rarr; grey hepatisation &rarr; resolution</td></tr>
+      <tr><td class="k">Viral pneumonia: age and organisms?</td><td>Early childhood; RSV, adenovirus, influenza A and B, herpes virus</td></tr>
+      <tr><td class="k">Viral pneumonia micro?</td><td>Congestion, DAD, interstitial inflammation, necrotising bronchitis and bronchiolitis</td></tr>
+      <tr><td class="k">Sputum in bacterial pneumonia?</td><td>Yellow-green (pus) or rusty (bloody)</td></tr>
+      <tr><td class="k">DAD phases and timing?</td><td>Exudative 1&ndash;7 days &middot; proliferative 1&ndash;3 weeks &middot; fibrotic after 3 weeks</td></tr>
+      <tr><td class="k">Why does compliance fall in DAD?</td><td>Protein-rich oedema interacts with alveolar surfactant</td></tr>
+      <tr><td class="k">Most common cause of lung abscess?</td><td>Aspiration: right lower lobe, mixed oral flora</td></tr>
+      <tr><td class="k">Complications of lung abscess?</td><td>Empyema, pulmonary haemorrhage, secondary amyloidosis</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Mnemonics and traps" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <h3><i>5.2</i>The mnemonic vault</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Sinus bugs &middot; S&ndash;H&ndash;M</small><span><b>40 &middot; 35 &middot; 5</b> &mdash; <b>S</b>trep pneumoniae, <b>H</b>aemophilus influenzae, <b>M</b>oraxella catarrhalis.</span></div>
+    <div class="rvc" data-rv><small>The sinusitis triangle</small><span><b>Obstruction &rarr; stasis &rarr; infection</b>, and the infection adds to the obstruction.</span></div>
+    <div class="rvc" data-rv><small>Lobar stages &middot; C&ndash;R&ndash;G&ndash;R</small><span><b>C</b>ongestion, <b>R</b>ed hepatisation, <b>G</b>rey hepatisation, <b>R</b>esolution.</span></div>
+    <div class="rvc" data-rv><small>Bronchopneumonia complications &middot; A&ndash;S&ndash;F&ndash;B</small><span><b>A</b>bscess, <b>S</b>pread (pleura &rarr; empyema, pericardium &rarr; suppurative pericarditis), <b>F</b>ibrosis, <b>B</b>lood spread as pyaemic abscesses.</span></div>
+    <div class="rvc" data-rv><small>DAD &middot; E&ndash;P&ndash;F</small><span><b>E</b>xudative in week 1, <b>P</b>roliferative in weeks 1&ndash;3, <b>F</b>ibrotic after week 3.</span></div>
+    <div class="rvc" data-rv><small>Abscess complications &middot; E&ndash;H&ndash;A</small><span><b>E</b>mpyema, <b>H</b>aemorrhage, <b>A</b>myloidosis (secondary).</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Classic exam traps" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <h3><i>5.3</i>Classic exam traps</h3>
+  <p>Each of these is a pair the exam deliberately swaps. Say the answer before you tap.</p>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Are antibiotics routine in sinusitis?</small><span><b>No.</b> Only after symptoms persist longer than <b>10 days</b>, or with a bacterial complication.</span></div>
+    <div class="rvc" data-rv><small>Which is suppurative and which is fibrinous?</small><span><b>Bronchopneumonia is suppurative; lobar pneumonia is fibrinous.</b></span></div>
+    <div class="rvc" data-rv><small>Which is bilateral and basal?</small><span><b>Bronchopneumonia</b> &mdash; multilobar, bilateral, basal. Lobar pneumonia involves <b>an entire lobe</b>.</span></div>
+    <div class="rvc" data-rv><small>Viral pneumonia plus pyogenic bacteria becomes&hellip;</small><span>A <b>severe suppurative bronchopneumonia</b>.</span></div>
+    <div class="rvc" data-rv><small>Where do hyaline membranes form, and in which phase?</small><span>Where the alveolar epithelium is <b>denuded and disrupted</b>, in the <b>exudative</b> phase.</span></div>
+    <div class="rvc" data-rv><small>Which cell restores the alveolar lining, and into what?</small><span><b>Type II pneumocytes</b>, differentiating into <b>type I</b>, in the <b>proliferative</b> phase. They also drain the alveolar oedema.</span></div>
+    <div class="rvc" data-rv><small>Which lobe does an aspiration abscess favour?</small><span>The <b>right lower lobe</b>, with mixed oral flora.</span></div>
   </div>
 </section>
 
