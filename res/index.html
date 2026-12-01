@@ -584,6 +584,42 @@ button.lxsec.lock{opacity:.5}button.lxsec.lock .go{color:#9aa1b1}
 .pin:has(.ix ~ .ix) .ix{margin:.25em 0 .3em;padding:.5em}
 .pin:has(.ix ~ .ix) h3{margin:.3em 0 .2em}
 .pin:has(.part):has(.ix) .part{padding:.55em 1em;margin-bottom:.5em}
+
+/* ---- Learn mode: taught, worked, said, held ---- */
+.lxph{display:flex;gap:4px;align-items:center}
+.lxph i{font:700 10.5px var(--f-head);letter-spacing:.04em;text-transform:uppercase;color:rgba(255,255,255,.5);padding:3px 7px;border-radius:99px;font-style:normal;white-space:nowrap}
+.lxph i.cur{background:#ffc928;color:var(--navy)}
+@media (max-width:700px){.lxph i{display:none}.lxph i.cur{display:block}}
+.lxgoal{background:#f4f1e9;border:1px solid #e3ddcf;border-radius:.7em;padding:.7em .9em;margin:0 0 1em}
+.lxgoal small{display:block;font:700 11px var(--f-head);letter-spacing:.06em;text-transform:uppercase;color:#8c8371;margin-bottom:.25em}
+.lxgoal p{margin:0;font-size:15px;color:var(--navy)}
+ol.lxles{list-style:none;margin:0 0 1.1em;padding:0;display:flex;flex-direction:column;gap:.85em}
+ol.lxles li{display:flex;gap:.75em;align-items:flex-start}
+ol.lxles li>b{flex:none;width:1.65em;height:1.65em;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:700 12.5px var(--f-head)}
+ol.lxles li>div{flex:1;font-size:15.5px;line-height:1.62}
+ol.lxles li>div>p:first-child{margin-top:0}
+.lxnote{background:#f7f6f2;border-left:3px solid #ccc5b4;border-radius:.4em;padding:.6em .85em;margin:0 0 1em}
+.lxnote p{margin:0;font-size:14px;color:#6c6a63}
+.lxnote.warm{background:#fff8e6;border-left-color:#ffc928}
+.lxnote.warm p{color:#7a6a3a}
+.lx .opt .lxout{position:absolute;top:50%;right:.5em;transform:translateY(-50%);width:1.75em;height:1.75em;border-radius:50%;border:1px solid #ded6c6;background:#fff;color:#a8a296;font:600 12px var(--f-head);cursor:pointer;display:grid;place-items:center;opacity:.55}
+.lx .opt .lxout:hover{opacity:1;color:var(--red);border-color:#e2b4ae}
+.lx .opt{padding-right:2.8em}
+.lx .opt.out{opacity:.42}
+.lx .opt.out .t{text-decoration:line-through}
+.lxteach{margin:.2em 0 0;display:flex;justify-content:center}
+.lxteach .exb{background:#f4f1e9;color:#6c6a63;border:1px solid #e3ddcf}
+.lxteach .exb:hover{color:var(--navy)}
+.lxscore{background:#f4f1e9;border:1px solid #e3ddcf;border-radius:.6em;padding:.6em .85em;margin:0 0 .9em;font-size:14.5px;color:#6c6a63}
+.lxscore b{color:var(--navy);font-family:var(--f-head)}
+.lxck .t-chk{padding:.3em 0}
+.lxck .t-chk.got span{color:var(--navy)}
+.lxck .t-chk.miss span{color:#8c92a2}
+.lxnear{font-style:normal;font-size:11.5px;font-weight:700;color:#9a7b2a;background:#fff3d1;border-radius:99px;padding:1px 6px;margin-left:.35em;white-space:nowrap}
+.lxsec.part .n{background:#fff3d1;color:#9a7b2a}
+.lxsec.warm{border-color:#ffd97a;background:#fffaf0}
+.lxsec.warm .n{background:#ffc928;color:var(--navy)}
+.lxp.sm{font-size:13.5px;color:#8c8371;margin:.5em 0 0}
 </style>
 <script src="../gate.js"></script>
 </head><body>
@@ -7621,21 +7657,57 @@ const EXT_NOTE = `<span class="lxext" title="Reasoning that goes beyond the lect
   xpOf = function(d){ d = d || PX(); const r = x0(d); let n = 0; for (const b in d.lrn || {}) for (const s in d.lrn[b]) if (d.lrn[b][s].d) n++; r.lrn = n; r.xp += 15 * n; return r; };
 })();
 
+/* ---- a round has four moves: learn it, work it, say it, hold it ---- */
+const LPH = {lesson: 'Learn it', step: 'Work it', ex: 'Say it', mast: 'Hold it'};
+const lMast = b => (LEARN[b] ? LEARN[b].secs.filter(s => (lrec(b, s.id) || {}).m).length : 0);
+const lShaky = b => { const L = LD()[b] || {}; let n = 0; for (const k in L) n += (L[k].sh || []).length; return n; };
+const stepTeach = st => st.o ? st.why : st.r;
+
+function lxState(b, i){
+  return {b, si: i, qi: 0, ph: 'lesson', sel: null, tries: 0, r: 0, n: 0, hit: [], txt: '',
+    ruled: {}, taught: {}, item: {}, q: [], mi: 0, mt: 0, mdone: [], rv: null, lessonSeen: false};
+}
 function openLearn(id){
   if (id && !LEARN[id]) return;
   if (typeof Tools !== 'undefined' && Tools.on) closeTool();
   const lb = BOOKS.filter(x => hasLearn(x.id));
   if (!id && lb.length === 1) id = lb[0].id;
-  if (!id){ LX = {b: null, si: 0, qi: 0, ph: 'pick', sel: null, tries: 0, r: 0, n: 0, hit: [], txt: ''}; paused = true; LBOX.hidden = false; document.body.classList.add('tooling'); lxDraw(); LBOX.scrollTop = 0; return; }
+  if (!id){ LX = Object.assign(lxState(null, 0), {ph: 'pick'}); paused = true; LBOX.hidden = false; document.body.classList.add('tooling'); lxDraw(); LBOX.scrollTop = 0; return; }
   const secs = LEARN[id].secs; let i = secs.findIndex(s => !(lrec(id, s.id) || {}).d); if (i < 0) i = 0;
-  LX = {b: id, si: i, qi: 0, ph: 'map', sel: null, tries: 0, r: 0, n: 0, hit: [], txt: ''};
+  LX = Object.assign(lxState(id, i), {ph: 'map'});
   paused = true; LBOX.hidden = false; document.body.classList.add('tooling'); lxDraw(); LBOX.scrollTop = 0;
 }
 function closeLearn(){ LX = null; paused = false; LBOX.hidden = true; LBOX.innerHTML = ''; document.body.classList.remove('tooling'); if (!cur) paintLib(); }
 function lxBook(p){ const id = LX.b; closeLearn(); at = Math.max(0, (p || 1) - 1); openBook(id, true); }
 
 const lxSec = () => LEARN[LX.b].secs[LX.si];
-const lxStep = () => lxSec().steps[LX.qi];
+const lxIdx = () => LX.ph === 'mast' ? LX.q[LX.mi] : LX.qi;
+const lxStep = () => lxSec().steps[lxIdx()];
+
+/* ---- explain-back: match what they wrote against the points ---- */
+const STOP = new Set(('the a an and or of to in is are it its that this with for on by as at be been from not no than then so does do can may if into their there which what when where who whom how all any both each few more most other some such only own same too very s t just because about over under between during within without through across after before above below up down out off again further once here why while whose whom you your they them we our us he she his her i me my'.split(' ')));
+const wordsOf = s => (s || '').toLowerCase().replace(/<[^>]*>/g, ' ').replace(/[^a-z0-9%°μ\s-]/g, ' ').split(/\s+/)
+  .map(w => w.replace(/^-+|-+$/g, '')).filter(w => w.length > 2 && !STOP.has(w));
+const stemOf = w => w.replace(/(ies)$/, 'y').replace(/(sses|ses|xes|zes|ches|shes)$/, 's').replace(/([^s])s$/, '$1').replace(/(ing|ed|al|ic|ally)$/, '');
+function pointHit(point, text){
+  const P = [...new Set(wordsOf(point).map(stemOf))], T = new Set(wordsOf(text).map(stemOf));
+  if (!P.length) return 0;
+  const key = P.filter(w => w.length > 4), hitKey = key.filter(w => T.has(w)).length;
+  const hit = P.filter(w => T.has(w)).length;
+  const frac = hit / P.length;
+  if (key.length && hitKey / key.length >= .5) return 1;
+  if (frac >= .55) return 1;
+  if (frac >= .3 || (key.length && hitKey >= 1 && key.length <= 2)) return .5;
+  return 0;
+}
+const exMatch = (pts, text) => pts.map(p => pointHit(p, text));
+
+/* ---- which items still need another look ---- */
+function lxQueue(){
+  const s = lxSec(), q = [];
+  s.steps.forEach((st, i) => { const it = LX.item[i] || {}; if (it.wrong || it.taught || it.missed) q.push(i); });
+  return q;
+}
 
 function lxDraw(){
   if (LX.ph === 'pick'){
@@ -7643,14 +7715,16 @@ function lxDraw(){
     return;
   }
   const L = LEARN[LX.b], b = byId(LX.b);
+  const inRound = LX.ph !== 'map' && LX.ph !== 'secdone';
   const head = `<header class="exbar"><button class="exb" data-l="close">${ICO.back}<span>${cur ? 'Back to the book' : 'Library'}</span></button>
     ${BOOKS.filter(x => hasLearn(x.id)).length > 1 ? `<button class="exb ic" data-l="pick" aria-label="Pick a lecture">${ICO.list}</button>` : ''}
     <div class="exitem"><b>Learn · ${esc(b.title)}</b><small>${esc(b.subj)} · ${esc(b.lec)}</small></div>
-    <span class="sp"></span>${LX.ph === 'map' ? '' : `<span class="lxdots">${L.secs.map((s, i) => `<i class="${i < LX.si || (lrec(LX.b, s.id) || {}).d ? 'on' : ''}${i === LX.si ? ' cur' : ''}"></i>`).join('')}</span>`}
+    <span class="sp"></span>${inRound ? `<span class="lxph">${['lesson', 'step', 'ex', 'mast'].map(p => `<i class="${p === LX.ph ? 'cur' : ''}">${LPH[p]}</i>`).join('')}</span>` : ''}
     ${LX.ph === 'map' ? '' : `<button class="exb" data-l="map">Rounds</button>`}</header>`;
   let body = '';
   if (LX.ph === 'map') body = lxMap();
-  else if (LX.ph === 'step') body = lxStepHtml();
+  else if (LX.ph === 'lesson') body = lxLesson();
+  else if (LX.ph === 'step' || LX.ph === 'mast') body = lxStepHtml();
   else if (LX.ph === 'ex') body = lxExHtml();
   else if (LX.ph === 'secdone') body = lxSecDone();
   LBOX.innerHTML = `<div class="lx">${head}<main class="lxbody" id="lxbody">${body}</main></div>`;
@@ -7659,122 +7733,226 @@ function lxDraw(){
 
 function lxPick(){
   const lb = BOOKS.filter(x => hasLearn(x.id));
-  return `<div class="lxin"><div class="lxhero"><small>Learn mode</small><h1>Taught by question</h1>
-    <p>Each lecture is broken into short rounds that ask before they tell, and end with you explaining the idea in your own words. Pick where to start.</p></div>
+  return `<div class="lxin"><div class="lxhero"><small>Learn mode</small><h1>Taught, then held</h1>
+    <p>Each lecture is broken into short rounds. A round teaches the idea, works it with you, asks you to say it back in your own words, and then comes back to whatever you had not got yet. Pick where to start.</p></div>
    ${MODULE.subjects.map(sj => { const ls = sj.lectures.map(l => byId(l.id)).filter(x => x && hasLearn(x.id)); if (!ls.length) return '';
-     return `<div class="lxgrp"><b style="--c:${sj.color}">${esc(sj.name)}</b>${ls.map(x => { const n = LEARN[x.id].secs.length, g = lDone(x.id);
-       return `<button class="lxsec ${g === n ? 'done' : ''}" data-pick="${x.id}"><span class="n">${g === n ? '✓' : x.lec.replace(/[^0-9]/g, '')}</span>
-        <span class="t"><b>${esc(x.title)}</b><small>${esc(x.lec)} · ${n} rounds, ${LEARN[x.id].secs.reduce((a, c) => a + c.steps.length, 0)} questions</small>
-        ${g ? `<em>${g} of ${n} done</em>` : ''}</span><span class="go">${g === n ? 'Again' : g ? 'Continue' : 'Start'}</span></button>`; }).join('')}</div>`; }).join('')}
+     return `<div class="lxgrp"><b style="--c:${sj.color}">${esc(sj.name)}</b>${ls.map(x => { const n = LEARN[x.id].secs.length, g = lDone(x.id), m = lMast(x.id);
+       return `<button class="lxsec ${m === n ? 'done' : ''}" data-pick="${x.id}"><span class="n">${m === n ? '✓' : x.lec.replace(/[^0-9]/g, '')}</span>
+        <span class="t"><b>${esc(x.title)}</b><small>${esc(x.lec)} · ${n} rounds, ${LEARN[x.id].secs.reduce((a, c) => a + c.steps.length, 0)} ideas</small>
+        ${g ? `<em>${m === n ? 'all held' : g + ' of ' + n + ' done' + (m < g ? ', ' + (g - m) + ' still shaky' : '')}</em>` : ''}</span><span class="go">${m === n ? 'Again' : g ? 'Continue' : 'Start'}</span></button>`; }).join('')}</div>`; }).join('')}
    <div class="lxfoot"><p>More lectures are added as they are written. The books themselves cover all 22.</p></div></div>`;
 }
+
 function lxMap(){
-  const L = LEARN[LX.b], b = byId(LX.b), done = lDone(LX.b);
+  const L = LEARN[LX.b], b = byId(LX.b), done = lDone(L && LX.b), mast = lMast(LX.b), shaky = lShaky(LX.b);
   return `<div class="lxin">
    <div class="lxhero"><small>Learn mode</small><h1>${esc(b.title)}</h1><p>${L.blurb}</p>
-    ${done ? `<p class="lxp">${done} of ${L.secs.length} rounds done.</p>` : ''}</div>
+    ${done ? `<p class="lxp">${done} of ${L.secs.length} rounds done${mast < done ? `, ${done - mast} of them still shaky` : ''}.</p>` : ''}</div>
+   ${shaky ? `<button class="lxsec warm" data-l="again"><span class="n">↻</span><span class="t"><b>Bring back what did not stick</b>
+     <small>The ${shaky} idea${shaky > 1 ? 's' : ''} you got wrong or had taught to you, from every round of this lecture</small></span><span class="go">Go</span></button>` : ''}
    ${L.secs.map((s, i) => { const r = lrec(LX.b, s.id), open = i === 0 || (lrec(LX.b, L.secs[i - 1].id) || {}).d || (r && r.d);
-     return `<button class="lxsec ${r && r.d ? 'done' : ''} ${open ? '' : 'lock'}" ${open ? `data-go="${i}"` : 'disabled'}>
-      <span class="n">${r && r.d ? '✓' : i + 1}</span>
+     return `<button class="lxsec ${r && r.m ? 'done' : r && r.d ? 'part' : ''} ${open ? '' : 'lock'}" ${open ? `data-go="${i}"` : 'disabled'}>
+      <span class="n">${r && r.m ? '✓' : r && r.d ? '~' : i + 1}</span>
       <span class="t"><b>${esc(s.t)}</b><small>${esc(s.goal)}</small>
-        ${r && r.d ? `<em>${r.s[0]} of ${r.s[1]} right first time · you ticked ${r.e[0]} of ${r.e[1]} points</em>` : `<em>${s.steps.length} questions, then explain it back</em>`}</span>
+        ${r && r.d ? `<em>${r.s[0]} of ${r.s[1]} right unaided · you said ${r.e[0]} of ${r.e[1]} points${(r.sh || []).length ? ` · ${r.sh.length} still shaky` : ' · held'}</em>` : `<em>Taught, then ${s.steps.length} ideas to work, then say it back</em>`}</span>
       <span class="go">${open ? (r && r.d ? 'Again' : 'Start') : 'Locked'}</span></button>`; }).join('')}
-   <div class="lxfoot"><p>Learn mode asks before it tells, so a wrong answer costs nothing: the first guess is only there to make the answer stick. When you are done here, the book itself is the place to revise.</p>
+   <div class="lxfoot"><p>This is not a test. Every round teaches first, and nothing is marked wrong against you: what you miss simply comes back until it is yours.</p>
     <div class="lxacts"><button class="btn gh" data-l="book">Open the book instead</button>
     ${done ? `<button class="btn gh" data-l="reset">Start this lecture over</button>` : ''}</div></div></div>`;
 }
 
+/* ---- move 1: learn it ---- */
+function lxLesson(){
+  const s = lxSec();
+  const beats = s.steps.map((st, i) => {
+    const teach = stepTeach(st);
+    return `<li><b>${i + 1}</b><div>${teach}${st.ext ? `<p class="lxextp">${EXT_NOTE} ${st.ext}</p>` : ''}</div></li>`;
+  }).join('');
+  return `<div class="lxin"><div class="lxtag"><i>${LX.si + 1}</i>${esc(s.t)}<span class="sp"></span><small>Learn it</small></div>
+   <div class="lxgoal"><small>What this round is for</small><p>${esc(s.goal)}</p></div>
+   <ol class="lxles">${beats}</ol>
+   <div class="lxnote"><p>Read it once, then close it and work through the same ideas as questions. If you would rather find out what you already know first, skip straight to the questions: both routes end in the same place.</p></div>
+   <div class="lxnav">${s.pages ? `<button class="exb" data-lpage="${s.pages[0]}">Read it in the book</button>` : '<span></span>'}<span class="sp"></span>
+    <button class="btn" data-l="work">Work through it ›</button></div></div>`;
+}
+
+/* ---- move 2: work it ---- */
 function lxStepHtml(){
-  const s = lxSec(), st = lxStep(), nth = `Question ${LX.qi + 1} of ${s.steps.length}`;
+  const s = lxSec(), i = lxIdx(), st = s.steps[i], mast = LX.ph === 'mast';
+  const nth = mast ? `Back again · ${LX.mi + 1} of ${LX.q.length}` : `Idea ${LX.qi + 1} of ${s.steps.length}`;
+  const ruled = LX.ruled[i] || {};
   let h = `<div class="lxin"><div class="lxtag"><i>${LX.si + 1}</i>${esc(s.t)}<span class="sp"></span><small>${nth}</small></div>`;
+  if (mast && LX.mi === 0 && LX.sel == null && !LX.mt) h += `<div class="lxnote warm"><p>These are the ones that did not stick the first time. Same ideas, asked again; they stop coming back once you have them unaided.</p></div>`;
   if (st.o){
-    const shown = LX.sel != null && (LX.sel === st.a || LX.tries >= 2);
+    const shown = LX.sel != null && (LX.sel === st.a || LX.tries >= 2 || (LX.taught[i] && !mast));
     h += `<div class="stem">${st.q}</div><div class="opts">${st.o.map((o, k) => {
-      let c = ''; if (LX.sel === k) c += 'sel '; if (shown){ if (k === st.a) c += 'right '; else if (LX.sel === k) c += 'wrong '; }
+      let c = ''; if (ruled[k] && !shown) c += 'out ';
+      if (LX.sel === k) c += 'sel ';
+      if (shown){ if (k === st.a) c += 'right '; else if (LX.sel === k) c += 'wrong '; }
       else if (LX.tries === 1 && LX.sel === k) c += 'wrong ';
-      return `<div class="opt ${c}" data-lo="${k}" role="button" tabindex="0"><span class="l">${LET[k]}</span><span class="t">${o}</span></div>`; }).join('')}</div>`;
+      return `<div class="opt ${c}" data-lo="${k}" role="button" tabindex="0"><span class="l">${LET[k]}</span><span class="t">${o}</span>
+        ${shown ? '' : `<button class="lxout" data-lrule="${k}" title="Rule this one out" aria-label="Rule this one out">${ruled[k] ? '↺' : '✕'}</button>`}</div>`; }).join('')}</div>`;
+    if (!shown && LX.sel == null && !LX.tries) h += `<p class="lxp sm">Rule out the ones you can argue against first (✕). What is left is usually the answer, and knowing why the others fail is the part that lasts.</p>`;
     if (LX.tries === 1 && !shown) h += `<div class="lxhint"><b>Not that one. Think again:</b> ${st.hint || 'Read the options once more and rule out the ones that claim too much.'}</div>`;
-    if (shown) h += `<div class="expl ${LX.sel === st.a ? 'ok' : 'no'}"><div class="vt">${LX.sel === st.a ? (LX.tries > 1 ? 'Right, second time' : 'Right') : 'The answer'}</div><p>${st.why}</p>${st.ext ? `<p class="lxextp">${EXT_NOTE} ${st.ext}</p>` : ''}</div>`;
+    if (shown) h += `<div class="expl ${LX.sel === st.a ? 'ok' : 'no'}"><div class="vt">${LX.taught[i] && LX.sel !== st.a ? 'Here it is' : LX.sel === st.a ? (LX.tries > 1 ? 'Right, second time' : 'Right') : 'The answer'}</div><p>${st.why}</p>${st.ext ? `<p class="lxextp">${EXT_NOTE} ${st.ext}</p>` : ''}</div>`;
+    if (!shown && !mast) h += `<div class="lxteach"><button class="exb" data-l="teachme">I do not know this one — teach it</button></div>`;
   } else {
     h += `<div class="stem">${st.p}</div>`;
-    if (LX.sel == null) h += `<div class="lxwait"><p>Answer it in your head, or out loud, before you look. The guess is what makes the answer stick.</p><button class="btn big" data-l="reveal">I have my answer</button></div>`;
+    if (LX.sel == null) h += `<div class="lxwait"><p>Work it out in your head, or say it out loud, before you look. The attempt is what makes the answer stick.</p><button class="btn big" data-l="reveal">I have my answer</button></div>`;
     else h += `<div class="expl ${LX.sel === 1 ? 'ok' : ''}"><div class="vt">The answer</div><p>${st.r}</p>${st.ext ? `<p class="lxextp">${EXT_NOTE} ${st.ext}</p>` : ''}</div>
       ${LX.sel === 0 ? `<div class="lxself"><span>Did you have it?</span><button class="btn gh" data-lself="1">I had it</button><button class="btn gh" data-lself="0">Not quite</button></div>` : ''}`;
   }
-  const can = st.o ? (LX.sel != null && (LX.sel === st.a || LX.tries >= 2)) : (LX.sel === 1 || LX.sel === 2);
-  h += `<div class="lxnav">${LX.qi ? `<button class="exb" data-l="back">‹ Previous</button>` : '<span></span>'}<span class="sp"></span>
-    ${can ? `<button class="btn" data-l="next">${LX.qi === s.steps.length - 1 ? 'Explain it back ›' : 'Next ›'}</button>` : ''}</div></div>`;
+  const can = st.o ? (LX.sel != null && (LX.sel === st.a || LX.tries >= 2 || LX.taught[i])) : (LX.sel === 1 || LX.sel === 2);
+  const last = mast ? LX.mi === LX.q.length - 1 : LX.qi === s.steps.length - 1;
+  h += `<div class="lxnav">${!mast && LX.qi ? `<button class="exb" data-l="back">‹ Previous</button>` : '<span></span>'}<span class="sp"></span>
+    ${can ? `<button class="btn" data-l="next">${mast ? (last ? 'Done ›' : 'Next ›') : last ? 'Say it back ›' : 'Next ›'}</button>` : ''}</div></div>`;
   return h;
 }
 
+/* ---- move 3: say it ---- */
 function lxExHtml(){
   const s = lxSec(), ex = s.ex;
-  if (!LX.hit.length){
-    return `<div class="lxin"><div class="lxtag"><i>${LX.si + 1}</i>${esc(s.t)}<span class="sp"></span><small>Explain it back</small></div>
+  if (LX.rv == null){
+    return `<div class="lxin"><div class="lxtag"><i>${LX.si + 1}</i>${esc(s.t)}<span class="sp"></span><small>Say it back</small></div>
      <div class="stem">${ex.q}</div>
-     <p class="lxp">Write it as if the other person never saw the lecture. Nobody marks this but you: the point is to find the gap between knowing the words and being able to say the idea.</p>
+     <p class="lxp">Write it as if the other person never saw the lecture. This is the step that tells you whether you know the idea or only recognise the words.</p>
      <textarea class="lxta" placeholder="Start with the thing that has to be true first, then what follows from it…">${esc(LX.txt)}</textarea>
-     <div class="lxnav"><button class="exb" data-l="skipex">Skip this</button><span class="sp"></span><button class="btn" data-l="check">Show the checklist</button></div></div>`;
+     <div class="lxnav"><button class="exb" data-l="skipex">Skip this</button><span class="sp"></span><button class="btn" data-l="check">Check what I said</button></div></div>`;
   }
-  return `<div class="lxin"><div class="lxtag"><i>${LX.si + 1}</i>${esc(s.t)}<span class="sp"></span><small>Tick what you said</small></div>
-   ${LX.txt ? `<div class="lxmine"><small>What you wrote</small><p>${esc(LX.txt)}</p></div>` : ''}
-   <div class="stem" style="font-size:16px">Tick every point you actually made. Be strict with yourself.</div>
-   <div class="lxck">${ex.pts.map((p, i) => `<label class="t-chk"><input type="checkbox" data-lp="${i}" ${LX.hit[i] ? 'checked' : ''}><i></i><span>${p}</span></label>`).join('')}</div>
-   <div class="lxnav"><span class="sp"></span><button class="btn" data-l="finish">Finish this round</button></div></div>`;
+  const got = LX.rv.filter(v => v === 1).length, part = LX.rv.filter(v => v === .5).length;
+  return `<div class="lxin"><div class="lxtag"><i>${LX.si + 1}</i>${esc(s.t)}<span class="sp"></span><small>What you said</small></div>
+   ${LX.txt ? `<div class="lxmine"><small>Your own words</small><p>${esc(LX.txt)}</p></div>` : ''}
+   <div class="lxscore"><b>${got} of ${ex.pts.length}</b> points made${part ? `, ${part} touched on` : ''}. Correct any of these if the reading is unfair — you know what you meant.</div>
+   <div class="lxck">${ex.pts.map((p, i) => `<label class="t-chk ${LX.rv[i] === 1 ? 'got' : LX.rv[i] === .5 ? 'near' : 'miss'}"><input type="checkbox" data-lp="${i}" ${LX.hit[i] ? 'checked' : ''}><i></i><span>${p}${LX.rv[i] === .5 ? ' <em class="lxnear">touched on</em>' : ''}</span></label>`).join('')}</div>
+   <div class="lxnav"><span class="sp"></span><button class="btn" data-l="finish">${lxQueueAfterEx().length ? 'Go over what is missing ›' : 'Finish this round ›'}</button></div></div>`;
+}
+function lxQueueAfterEx(){
+  const q = lxQueue().slice();
+  return q;
 }
 
 function lxSecDone(){
-  const L = LEARN[LX.b], s = lxSec(), r = lrec(LX.b, s.id) || {s: [0, 0], e: [0, 0]}, nx = L.secs[LX.si + 1], miss = s.ex.pts.filter((p, i) => !(LX.hit[i]));
-  const all = L.secs.every(x => (lrec(LX.b, x.id) || {}).d);
-  return `<div class="lxin"><div class="lxhero"><small>Round ${LX.si + 1} done</small><h1>${esc(s.t)}</h1>
-    <p class="lxp"><b>${r.s[0]} of ${r.s[1]}</b> right at the first attempt · you ticked <b>${r.e[0]} of ${r.e[1]}</b> points when you explained it.</p></div>
-   ${miss.length ? `<div class="lxmiss"><b>Points you did not make:</b><ul>${miss.map(p => `<li>${p}</li>`).join('')}</ul><p>Say the whole thing again, out loud, with those in it. ${s.pages ? `The book covers this on ${s.pages.length > 1 ? 'pages ' + s.pages.slice(0, -1).join(', ') + ' and ' + s.pages[s.pages.length - 1] : 'page ' + s.pages[0]}.` : ''}</p>${s.pages ? `<button class="btn gh" data-lpage="${s.pages[0]}">Open that page</button>` : ''}</div>` : `<div class="lxmiss ok"><b>You made every point.</b><p>Say it once more without the checklist in front of you and this one is yours.</p></div>`}
+  const L = LEARN[LX.b], s = lxSec(), r = lrec(LX.b, s.id) || {s: [0, 0], e: [0, 0], sh: []}, nx = L.secs[LX.si + 1];
+  const miss = s.ex.pts.filter((p, i) => !LX.hit[i]);
+  const sh = (r.sh || []).map(i => s.steps[i]).filter(Boolean);
+  const allDone = L.secs.every(x => (lrec(LX.b, x.id) || {}).d);
+  const allMast = L.secs.every(x => (lrec(LX.b, x.id) || {}).m);
+  return `<div class="lxin"><div class="lxhero"><small>Round ${LX.si + 1} ${r.m ? 'held' : 'done'}</small><h1>${esc(s.t)}</h1>
+    <p class="lxp"><b>${r.s[0]} of ${r.s[1]}</b> right unaided · you said <b>${r.e[0]} of ${r.e[1]}</b> points in your own words${r.m ? ' · everything came back right' : ''}.</p></div>
+   ${sh.length ? `<div class="lxmiss"><b>Still shaky, so it will come back:</b><ul>${sh.map(st => `<li>${esc(strip(st.o ? st.q : st.p).slice(0, 110))}…</li>`).join('')}</ul>
+     <p>Nothing is lost: these sit in <b>Bring back what did not stick</b> on the rounds list, and the lecture is only marked held once they come back right.</p></div>`
+    : `<div class="lxmiss ok"><b>Every idea came back right unaided.</b><p>That is the round held, not merely answered.</p></div>`}
+   ${miss.length ? `<div class="lxmiss"><b>Points you did not say:</b><ul>${miss.map(p => `<li>${p}</li>`).join('')}</ul><p>Say the whole thing again, out loud, with those in it. ${s.pages ? `The book covers this on ${s.pages.length > 1 ? 'pages ' + s.pages.slice(0, -1).join(', ') + ' and ' + s.pages[s.pages.length - 1] : 'page ' + s.pages[0]}.` : ''}</p>${s.pages ? `<button class="btn gh" data-lpage="${s.pages[0]}">Open that page</button>` : ''}</div>` : ''}
    <div class="lxacts">${nx ? `<button class="btn big" data-go="${LX.si + 1}">Next round: ${esc(nx.t)}</button>` : ''}
-    ${all ? `<button class="btn big" data-l="qb">Test yourself on this lecture</button>` : ''}
+    ${lShaky(LX.b) ? `<button class="btn big" data-l="again">Bring back what did not stick</button>` : ''}
+    ${allDone ? `<button class="btn ${allMast ? 'big' : 'gh'}" data-l="qb">Test yourself on this lecture</button>` : ''}
     <button class="btn gh" data-l="redo">Do this round again</button><button class="btn gh" data-l="map">All rounds</button><button class="btn gh" data-lpage="1">Read the book</button></div>
-   ${all ? `<div class="lxfoot"><p>That is the whole lecture. The question bank and the flashcards are the next step: you have the ideas, now make them quick.</p></div>` : ''}</div>`;
+   ${allDone ? `<div class="lxfoot"><p>${allMast ? 'The whole lecture is held. The question bank and the flashcards are the next step: you have the ideas, now make them quick.' : 'Every round is done, but some ideas are still shaky. Bring those back before you move to the question bank.'}</p></div>` : ''}</div>`;
 }
 
-function lxGo(i){ LX.si = i; LX.qi = 0; LX.sel = null; LX.tries = 0; LX.r = 0; LX.n = 0; LX.hit = []; LX.txt = ''; LX.ph = 'step'; lxDraw(); LBOX.scrollTop = 0; }
+/* ---- navigation ---- */
+function lxGo(i){
+  LX = Object.assign(lxState(LX.b, i), {ph: (lrec(LX.b, LEARN[LX.b].secs[i].id) || {}).d ? 'step' : 'lesson'});
+  lxDraw(); LBOX.scrollTop = 0;
+}
 function lxNext(){
   const s = lxSec();
+  if (LX.ph === 'mast'){
+    if (LX.mi === LX.q.length - 1) return lxFinish();
+    LX.mi++; LX.sel = null; LX.tries = 0; lxDraw(); const m0 = $('#lxbody'); if (m0) m0.scrollTop = 0; return;
+  }
   if (LX.qi === s.steps.length - 1){ LX.ph = 'ex'; LX.sel = null; LX.tries = 0; lxDraw(); LBOX.scrollTop = 0; return; }
   LX.qi++; LX.sel = null; LX.tries = 0; lxDraw(); const m = $('#lxbody'); if (m) m.scrollTop = 0;
 }
+/* after saying it back: go over whatever is still shaky, then finish */
+function lxToMast(){
+  const q = lxQueue();
+  if (!q.length) return lxFinish();
+  LX.q = q; LX.mi = 0; LX.mt = 0; LX.mdone = []; LX.ph = 'mast'; LX.sel = null; LX.tries = 0; lxDraw(); LBOX.scrollTop = 0;
+}
 function lxFinish(){
   const s = lxSec(), hit = LX.hit.filter(Boolean).length;
-  lsave(LX.b, s.id, {d: 1, s: [LX.r, s.steps.length], e: [hit, s.ex.pts.length], x: LX.txt.slice(0, 900)});
+  const sh = s.steps.map((st, i) => i).filter(i => { const it = LX.item[i] || {}; return (it.wrong || it.taught || it.missed) && !it.held; });
+  lsave(LX.b, s.id, {d: 1, m: sh.length ? 0 : 1, s: [LX.r, s.steps.length], e: [hit, s.ex.pts.length], x: LX.txt.slice(0, 900), sh});
   LX.ph = 'secdone'; lxDraw(); LBOX.scrollTop = 0;
+}
+/* lecture-wide: everything still shaky, from every round */
+function lxAgain(){
+  const L = LEARN[LX.b], D = LD()[LX.b] || {}, list = [];
+  L.secs.forEach((s, si) => (D[s.id] || {}).sh && D[s.id].sh.forEach(i => s.steps[i] && list.push([si, i])));
+  if (!list.length){ LX.ph = 'map'; lxDraw(); return; }
+  LX.ag = shuffle(list.slice()); LX.agi = 0;
+  const [si, i] = LX.ag[0];
+  LX = Object.assign(lxState(LX.b, si), {ph: 'mast', q: [i], mi: 0, ag: LX.ag, agi: 0, agMode: 1});
+  lxDraw(); LBOX.scrollTop = 0;
+}
+function lxAgainNext(){
+  const held = (LX.item[LX.q[0]] || {}).held;
+  const prev = lrec(LX.b, lxSec().id) || {sh: []};
+  if (held){ const sh = (prev.sh || []).filter(x => x !== LX.q[0]); lsave(LX.b, lxSec().id, {sh, m: sh.length ? 0 : 1}); }
+  const ag = LX.ag, i = LX.agi + 1;
+  if (i >= ag.length){ LX = Object.assign(lxState(LX.b, LX.si), {ph: 'map'}); lxDraw(); LBOX.scrollTop = 0; return; }
+  const [si, qi] = ag[i];
+  LX = Object.assign(lxState(LX.b, si), {ph: 'mast', q: [qi], mi: 0, ag, agi: i, agMode: 1});
+  lxDraw(); LBOX.scrollTop = 0;
 }
 
 LBOX.addEventListener('click', e => {
   const t = e.target;
-  const lo = t.closest('[data-lo]'); if (lo && LX.ph === 'step'){
-    const st = lxStep(); if (LX.sel != null && (LX.sel === st.a || LX.tries >= 2)) return;
+  const ru = t.closest('[data-lrule]');
+  if (ru && (LX.ph === 'step' || LX.ph === 'mast')){
+    e.stopPropagation(); const i = lxIdx(), k = +ru.dataset.lrule;
+    LX.ruled[i] = LX.ruled[i] || {}; LX.ruled[i][k] = !LX.ruled[i][k]; lxDraw(); return;
+  }
+  const lo = t.closest('[data-lo]');
+  if (lo && (LX.ph === 'step' || LX.ph === 'mast')){
+    const i = lxIdx(), st = lxStep();
+    if (LX.sel != null && (LX.sel === st.a || LX.tries >= 2 || LX.taught[i])) return;
     const k = +lo.dataset.lo; LX.sel = k; LX.tries++;
-    if (k === st.a && LX.tries === 1) LX.r++;
-    if (k !== st.a && LX.tries < 2) LX.sel = k; else if (k !== st.a) LX.sel = k;
+    const it = LX.item[i] = LX.item[i] || {};
+    if (k === st.a){
+      if (LX.tries === 1 && LX.ph === 'step') LX.r++;
+      if (LX.ph === 'mast' || LX.tries === 1) it.held = LX.tries === 1 || LX.ph === 'mast' ? 1 : it.held;
+      if (LX.tries > 1 && LX.ph === 'step'){ it.wrong = 1; it.held = 0; }
+    } else {
+      it.wrong = 1; it.held = 0;
+      if (LX.ph === 'mast' && LX.tries >= 2) it.held = 0;
+    }
     lxDraw(); return;
   }
-  const self = t.closest('[data-lself]'); if (self){ if (self.dataset.lself === '1') LX.r++; LX.sel = 2; lxDraw(); return; }
+  const self = t.closest('[data-lself]');
+  if (self){
+    const i = lxIdx(), it = LX.item[i] = LX.item[i] || {};
+    if (self.dataset.lself === '1'){ if (LX.ph === 'step') LX.r++; it.held = 1; } else { it.missed = 1; it.held = 0; }
+    LX.sel = 2; lxDraw(); return;
+  }
   const pk = t.closest('[data-pick]'); if (pk){ const id = pk.dataset.pick; closeLearn(); return openLearn(id); }
   const go = t.closest('[data-go]'); if (go) return lxGo(+go.dataset.go);
   const pg = t.closest('[data-lpage]'); if (pg) return lxBook(+pg.dataset.lpage);
   const b = t.closest('[data-l]'); if (!b) return;
   const a = b.dataset.l;
   if (a === 'close') return closeLearn();
-  if (a === 'map'){ LX.ph = 'map'; lxDraw(); LBOX.scrollTop = 0; return; }
+  if (a === 'map'){ LX = Object.assign(lxState(LX.b, LX.si), {ph: 'map'}); lxDraw(); LBOX.scrollTop = 0; return; }
   if (a === 'pick'){ LX.ph = 'pick'; lxDraw(); LBOX.scrollTop = 0; return; }
-  if (a === 'next') return lxNext();
+  if (a === 'work'){ LX.lessonSeen = true; LX.ph = 'step'; LX.qi = 0; LX.sel = null; LX.tries = 0; lxDraw(); LBOX.scrollTop = 0; return; }
+  if (a === 'teachme'){ const i = lxIdx(); LX.taught[i] = 1; (LX.item[i] = LX.item[i] || {}).taught = 1; LX.item[i].held = 0; LX.sel = LX.sel == null ? -1 : LX.sel; lxDraw(); return; }
+  if (a === 'next'){ if (LX.ph === 'mast' && LX.agMode) return lxAgainNext(); return lxNext(); }
   if (a === 'back'){ if (LX.qi){ LX.qi--; LX.sel = null; LX.tries = 0; lxDraw(); } return; }
   if (a === 'reveal'){ LX.sel = 0; lxDraw(); return; }
-  if (a === 'check'){ const ta = LBOX.querySelector('.lxta'); LX.txt = ta ? ta.value.trim() : ''; LX.hit = lxSec().ex.pts.map(() => false); lxDraw(); LBOX.scrollTop = 0; return; }
-  if (a === 'skipex'){ const ta = LBOX.querySelector('.lxta'); LX.txt = ta ? ta.value.trim() : ''; LX.hit = lxSec().ex.pts.map(() => false); lxFinish(); return; }
-  if (a === 'finish') return lxFinish();
+  if (a === 'check'){
+    const ta = LBOX.querySelector('.lxta'); LX.txt = ta ? ta.value.trim() : '';
+    const pts = lxSec().ex.pts;
+    LX.rv = exMatch(pts, LX.txt); LX.hit = LX.rv.map(v => v === 1);
+    LX.rv.forEach((v, i) => { if (v < 1) LX.exmiss = true; });
+    lxDraw(); LBOX.scrollTop = 0; return;
+  }
+  if (a === 'skipex'){ const ta = LBOX.querySelector('.lxta'); LX.txt = ta ? ta.value.trim() : ''; LX.rv = lxSec().ex.pts.map(() => 0); LX.hit = LX.rv.map(() => false); return lxToMast(); }
+  if (a === 'finish') return lxToMast();
+  if (a === 'again') return lxAgain();
   if (a === 'book') return lxBook(1);
   if (a === 'reset'){
     if (b.dataset.sure !== '1'){ b.dataset.sure = '1'; b.textContent = 'Tap again to clear every round of this lecture'; return; }
-    const L = LD(); delete L[LX.b]; Prog.save(); LX.si = 0; LX.qi = 0; LX.sel = null; LX.tries = 0; LX.hit = []; LX.txt = ''; lxDraw(); LBOX.scrollTop = 0; return;
+    const L = LD(); delete L[LX.b]; Prog.save(); LX = Object.assign(lxState(LX.b, 0), {ph: 'map'}); lxDraw(); LBOX.scrollTop = 0; return;
   }
   if (a === 'redo'){ const L = LD(); if (L[LX.b]) delete L[LX.b][lxSec().id]; Prog.save(); return lxGo(LX.si); }
   if (a === 'qb'){ const id = LX.b; closeLearn(); openTool('qb'); QS.off = BOOKS.map(x => x.id).filter(x => x !== id); QS.pool = 'all'; QS.n = Math.min(8, QB.filter(q => q.b === id).length); saveQS(); drawTool(); return; }
@@ -7783,11 +7961,12 @@ LBOX.addEventListener('change', e => { const p = e.target.closest('[data-lp]'); 
 document.addEventListener('keydown', e => {
   if (!LX || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'INPUT') return;
   if (e.key === 'Escape') return closeLearn();
-  if (LX.ph !== 'step') return;
-  const st = lxStep(), shown = st.o ? (LX.sel != null && (LX.sel === st.a || LX.tries >= 2)) : (LX.sel === 1 || LX.sel === 2);
+  if (LX.ph === 'lesson' && e.key === 'Enter'){ e.preventDefault(); LX.ph = 'step'; LX.qi = 0; lxDraw(); return; }
+  if (LX.ph !== 'step' && LX.ph !== 'mast') return;
+  const i = lxIdx(), st = lxStep(), shown = st.o ? (LX.sel != null && (LX.sel === st.a || LX.tries >= 2 || LX.taught[i])) : (LX.sel === 1 || LX.sel === 2);
   const k = e.key.toLowerCase();
   if (st.o && !shown && /^[a-d]$/.test(k) && LET.indexOf(k.toUpperCase()) < st.o.length){ LBOX.querySelector(`[data-lo="${LET.indexOf(k.toUpperCase())}"]`).click(); return; }
-  if (e.key === 'Enter'){ e.preventDefault(); if (!st.o && LX.sel == null){ LX.sel = 0; lxDraw(); return; } if (shown) lxNext(); }
+  if (e.key === 'Enter'){ e.preventDefault(); if (!st.o && LX.sel == null){ LX.sel = 0; lxDraw(); return; } if (shown){ if (LX.ph === 'mast' && LX.agMode) return lxAgainNext(); lxNext(); } }
 });
 document.addEventListener('click', e => { const b = e.target.closest('[data-learn]'); if (b){ closeOv(); openLearn(b.dataset.learn); } });
 
