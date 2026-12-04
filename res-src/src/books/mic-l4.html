@@ -1,0 +1,292 @@
+<section class="page" data-t="Which virus, which disease?" data-g="sorting game" data-p="Part 01 · The viral causes">
+  <div class="part"><div class="pn">01</div><div><small>PART 01</small><b>The viral causes</b><span>Bronchiolitis · pneumonia · the virus families</span></div></div>
+  <h3><i>1.1</i>Two lists to learn</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Viral causes of bronchiolitis</th><th>Viral causes of pneumonia</th></tr>
+      <tr><td>Respiratory syncytial virus (the most common cause)</td><td>Adenoviruses</td></tr>
+      <tr><td>Parainfluenza viruses</td><td>Influenza viruses</td></tr>
+      <tr><td>Influenza viruses</td><td>Cytomegalovirus</td></tr>
+      <tr><td>Adenoviruses</td><td>Coronaviruses</td></tr>
+      <tr><td>Coronaviruses</td><td>Respiratory syncytial virus and parainfluenza viruses</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Build the virus" data-g="live figure" data-p="Part 01 · The viral causes">
+  <h3><i>1.2</i>Build the virus from its family</h3>
+  <div class="ix" data-ix="virion" data-start="ortho">
+    <div class="cap"><span>Live · pick a family</span><em>schematic</em></div>
+    <canvas class="plot" style="aspect-ratio:1/.44"></canvas>
+    <div class="chips"><button class="chip sm" data-v="ortho">Orthomyxoviridae</button><button class="chip sm" data-v="paramyxo">Paramyxoviridae</button><button class="chip sm" data-v="corona">Coronaviridae</button><button class="chip sm" data-v="herpes">Herpesviridae</button><button class="chip sm" data-v="bunya">Bunyaviridae</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{
+"ortho":"<b>Orthomyxoviridae:</b> negative-sense ssRNA, enveloped, helical, and <b>segmented into 8 segments</b>. Influenza A and B. The envelope contains two glycoproteins, <b>H and N</b>, used to serotype the virus.",
+"paramyxo":"<b>Paramyxoviridae:</b> enveloped, helical nucleocapsid, negative-sense ssRNA, <b>not segmented</b>. Measles, mumps, parainfluenza, respiratory syncytial virus and human metapneumovirus.",
+"corona":"<b>Coronaviridae:</b> enveloped, helical, positive-sense ssRNA. Hemagglutinin molecules make up the <b>peplomers</b> on the surface, giving the shape of a sun with a corona. Coronavirus, SARS-CoV and MERS-CoV.",
+"herpes":"<b>Herpesviridae:</b> large dsDNA, enveloped, icosahedral; the envelope comes from the nuclear membrane; intranuclear inclusion bodies; establishes latency. Here: <b>cytomegalovirus</b>.",
+"bunya":"<b>Bunyaviridae:</b> negative-sense ssRNA, enveloped, with <b>three segments</b>, one ambisense. Hantavirus (sin nombre)."
+}</script>
+  </div>
+</section>
+
+<section class="page" data-t="Influenza · drift and shift" data-g="live figure" data-p="Part 02 · Influenza">
+  <div class="part"><div class="pn">02</div><div><small>PART 02</small><b>Influenza</b><span>Drift and shift · disease · treatment and vaccines</span></div></div>
+  <h3><i>2.1</i>Why the virus keeps coming back</h3>
+  <div class="ix" data-ix="flu">
+    <div class="cap"><span>Live · press a button and watch</span><em>schematic</em></div>
+    <canvas class="plot" style="aspect-ratio:1/.52;background:#fbf7ef"></canvas>
+    <div class="chips"><button class="chip" data-v="idle">Reset</button><button class="chip" data-v="drift">Antigenic drift</button><button class="chip" data-v="shift">Antigenic shift</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{
+"idle":"The envelope carries <b>H</b> (round spikes) and <b>N</b> (square spikes); the eight coloured bars inside are the eight genome segments. Press a button to change the virus.",
+"drift":"<b>Antigenic drift.</b> Influenza <b>A and B</b>. Slight changes in antigenicity due to <b>mutations</b> in H and/or N. Press again to drift further and watch the colour creep. Drift causes <b>epidemics</b>.",
+"shift":"<b>Antigenic shift.</b> Influenza <b>A only</b>. A rare genetic <b>reassortment</b>: one cell is infected by two different strains of influenza A, and segments of the genome are swapped. The product is a new agent to which the population has no immunity, so shift is responsible for <b>pandemics</b>."
+}</script>
+  </div>
+  <div class="note"><b>Reservoir:</b> influenza A in birds, pigs and humans; influenza B in humans only. The 1997 <b>H5N1</b> strain jumped directly from birds to humans (avian). The 2009 <b>H1N1</b> strain was a quadruple reassortment virus (North American swine, avian, human; Asian and European swine).</div>
+</section>
+
+<section class="page" data-t="Influenza · the patient" data-g="reveal cards" data-p="Part 02 · Influenza">
+  <h3><i>2.2</i>The disease</h3>
+  <p>A patient with <mark>headache, malaise, fever, myalgia and cough</mark>.</p>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Full list of features</small><span>Headache and malaise · fever, chills, myalgias, anorexia · in younger children: bronchiolitis, croup, otitis media, vomiting · pneumonia and secondary bacterial infections.</span></div>
+    <div class="rvc" data-rv><small>Two syndromes it can lead to</small><span><b>Reye syndrome</b> and <b>Guillain–Barré syndrome</b>.</span></div>
+    <div class="rvc" data-rv><small>Diagnosis</small><span>Rapid tests (serology); clinical symptoms plus the season.</span></div>
+    <div class="rvc" data-rv><small>Treatment</small><span>Amantadine/rimantadine; zanamivir/oseltamivir.</span></div>
+  </div>
+  <h3><i>2.3</i>The two vaccines</h3>
+  <div class="ix" data-ix="pick"><div class="cap"><span>Live · compare</span><em></em></div>
+    <div class="chips"><button class="chip" data-v="k">Killed vaccine</button><button class="chip" data-v="l">Live, attenuated</button></div>
+    <div class="msg" data-for="k">Two strains of influenza A (H3N2 and H1N1, for example) and one strain of influenza B are incorporated into the vaccine.</div>
+    <div class="msg" data-for="l">Intranasal administration, similar composition. <b>No longer recommended.</b></div>
+  </div>
+</section>
+
+<section class="page" data-t="Coronaviruses" data-g="compare" data-p="Part 03 · Coronaviruses">
+  <div class="part"><div class="pn">03</div><div><small>PART 03</small><b>Coronaviruses</b><span>Common cold · SARS · MERS · COVID-19</span></div></div>
+  <h3><i>3.1</i>Four members, four stories</h3>
+  <div class="ix" data-ix="pick"><div class="cap"><span>Live · pick one</span><em></em></div>
+    <div class="chips"><button class="chip sm" data-v="c">Coronavirus</button><button class="chip sm" data-v="s">SARS-CoV</button><button class="chip sm" data-v="m">MERS-CoV</button><button class="chip sm" data-v="v">SARS-CoV-2</button></div>
+    <div class="msg" data-for="c">The <b>second most common cause of the common cold</b>, with a winter/spring peak incidence.</div>
+    <div class="msg" data-for="s"><b>Severe acute respiratory syndrome.</b> Reservoir: birds and small mammals (cats); the original case is thought to have jumped from animal to human. Transmission: respiratory droplets; the virus is also found in urine, sweat and feces. An <b>atypical pneumonia</b>: fever above 38.0 °C, flu-like illness, dry cough, dyspnea and progressive hypoxia; chest x-ray may show a patchy distribution of focal interstitial infiltrates. Diagnosis includes travel history, antibody detection, RT-PCR and isolation in culture. Treatment is supportive; ribavirin and interferon are promising.</div>
+    <div class="msg" data-for="m"><b>Middle East respiratory syndrome.</b> Reservoir: <b>bats and camels</b>; disease and transmission are similar to SARS. It caused an outbreak of pneumonia and respiratory failure in Saudi Arabia and other countries of the region. Most patients who died had medical co-morbidities. Contact with bats or camels leads to the initial human infections, which can then pass from person to person.</div>
+    <div class="msg" data-for="v"><b>COVID-19</b> is the disease caused by SARS-CoV-2. WHO first learned of this new virus on 31 December 2019, after a report of a cluster of cases of viral pneumonia in China. SARS-CoV and MERS-CoV also caused large outbreaks, with mortality of 10–30%.</div>
+  </div>
+  <h3><i>3.2</i>COVID-19: how far it goes</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Course</th><th>Clinical manifestations</th><th>Frequency</th></tr>
+      <tr><td class="k">A · Asymptomatic</td><td>Absence of clinical manifestations</td><td>40%</td></tr>
+      <tr><td class="k">B · Mild</td><td>Fever, dry cough, sore throat, runny nose, sneezing, fatigue, myalgia, headache, smell loss; atypical: nausea, vomiting, diarrhea, abdominal pain</td><td>40%</td></tr>
+      <tr><td class="k">C · Moderate</td><td>Mild to moderate pneumonia: persistent fever, dry cough, dyspnea, fast breathing</td><td>15%</td></tr>
+      <tr><td class="k">D · Severe</td><td>Dyspnea, hypoxia, more than 50% lung involvement, severe respiratory distress; patients show clinical worsening</td><td rowspan="2">5%</td></tr>
+      <tr><td class="k">E · Critical</td><td>Severe shortness of breath, chest pain, movement impairment, loss of speech, with complications</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note">About <b>80% recover</b> without hospital treatment; about 15% become seriously ill and require oxygen; 5% become critically ill and need intensive care.</div>
+</section>
+
+<section class="page" data-t="COVID-19 · the rest" data-g="reveal cards" data-p="Part 03 · Coronaviruses">
+  <h3><i>3.3</i>What the lecture adds</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Complications leading to death</small><span>Respiratory failure, acute respiratory distress syndrome (ARDS), sepsis and septic shock, thromboembolism, multiorgan failure, or <b>cytokine storm</b>.</span></div>
+    <div class="rvc" data-rv><small>Cytokine release syndrome</small><span>A vital factor that aggravates disease progression. Higher levels of <b>IL-6 and IL-10</b>, and lower levels of <b>CD4+ and CD8+ T cells</b>, have been observed, and correlate with the severity of disease.</span></div>
+    <div class="rvc" data-rv><small>Modes of transmission</small><span>Droplets · indirectly through contaminated surfaces or fomites · faeco-oral transmission.</span></div>
+    <div class="rvc" data-rv><small>Incubation period</small><span>4–6 days; symptoms within 14 days from infection.</span></div>
+    <div class="rvc" data-rv><small>Diagnosis</small><span><b>RT-PCR</b> is the most commonly used molecular test, from a nose or throat swab. <b>Rapid antigen tests</b> detect viral proteins: cheaper and faster, but generally less accurate. <b>Antibody tests</b> show whether someone has had an infection in the past.</span></div>
+    <div class="rvc" data-rv><small>Vaccine platforms</small><span>At least 13 different vaccines have been administered. <b>mRNA:</b> Pfizer (2 doses, 21 days apart), Moderna (2 doses, 28 days apart). <b>Viral vector:</b> Johnson &amp; Johnson (single dose), AstraZeneca (2 doses, 8–12 weeks apart), SII/Covishield, Sputnik V. <b>Inactivated virus:</b> Sinopharm, SinoVac (2 doses, 3–4 weeks).</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Measles and the paramyxoviruses" data-g="recall table" data-p="Part 04 · Paramyxoviruses and CMV">
+  <div class="part"><div class="pn">04</div><div><small>PART 04</small><b>Paramyxoviruses and CMV</b><span>Measles · RSV · parainfluenza · cytomegalovirus · hantavirus</span></div></div>
+  <h3><i>4.1</i>Measles virus</h3>
+  <p>A single serotype; H-glycoprotein and fusion protein; <mark>no neuraminidase</mark>. Reservoir: human respiratory tract; transmission by the respiratory route. It causes <b>cell-to-cell fusion</b> into giant cells, so the virus can escape immune detection.</p>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>The disease: the 3 Cs</small><span><b>Cough, coryza and conjunctivitis</b>, with photophobia · <b>Koplik spots</b> → maculopapular rash from the ears (head and neck) downwards → <b>giant cell pneumonia</b> (Warthin–Finkeldey cells).</span></div>
+    <div class="rvc" data-rv><small>The late complication</small><span><b>Subacute sclerosing panencephalitis:</b> a rare late complication, mean time 7–10 years. A mutant measles virus persists in the brain and acts as a slow virus, causing chronic CNS degeneration.</span></div>
+    <div class="rvc" data-rv><small>Diagnosis, treatment, prevention</small><span>Serology · supportive treatment, ribavirin (experimental) · live, attenuated vaccine (MMR).</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Parainfluenza · RSV · hMPV" data-g="recall table" data-p="Part 04 · Paramyxoviruses and CMV">
+  <h3><i>4.2</i>The other three paramyxoviruses</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Virus</th><th>Diseases</th><th>Treatment / prevention</th></tr>
+      <tr><td class="k">Parainfluenza</td><td>Older children and adults: subglottal swelling, hoarse barking cough. Infants: colds, bronchiolitis, pneumonia, croup</td><td>Supportive; none</td></tr>
+      <tr><td class="k">RSV</td><td>Adults: colds. Infants and premature babies: bronchiolitis and necrosis of bronchioles; atypical pneumonia with low fever, tachypnea, tachycardia and expiratory wheeze</td><td>Ribavirin and anti-RSV antibodies; <b>palivizumab</b> blocks the fusion protein</td></tr>
+      <tr><td class="k">Human metapneumovirus</td><td>Common cold (15% in children), bronchiolitis, pneumonia</td><td>Supportive; none</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Cytomegalovirus · hantavirus" data-g="reveal cards" data-p="Part 04 · Paramyxoviruses and CMV">
+  <h3><i>4.3</i>Cytomegalovirus</h3>
+  <p>Reservoir: humans. Transmission: saliva. CMV infects salivary gland epithelial cells and establishes a <mark>persistent infection</mark> in fibroblasts, epithelial cells and macrophages, with latency in mononuclear cells.</p>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Diseases</small><span><b>Heterophile-negative mononucleosis</b> in children and adults. In immunocompromised patients: interstitial pneumonitis to severe systemic infection, due to reactivation in a transplanted organ or in an AIDS patient.</span></div>
+    <div class="rvc" data-rv><small>Diagnosis</small><span><b>Owl-eye inclusion</b> ("sight-o-megalo-virus") in biopsy material and urine · basophilic intranuclear inclusions · serology, DNA detection, virus culture.</span></div>
+    <div class="rvc" data-rv><small>Treatment</small><span>Supportive for healthy patients; <b>ganciclovir or foscarnet</b> ± human immunoglobulin for the immunocompromised.</span></div>
+  </div>
+  <h3><i>4.4</i>Hantavirus (sin nombre)</h3>
+  <ul>
+    <li><b>Transmission:</b> rodent excreta, four-corners region, rainy season. Infection occurs through <mark>inhalation of aerosols of infected rodent excreta</mark> (urine, feces, saliva). <b>No human-to-human transmission.</b></li>
+    <li><b>Hantavirus pulmonary syndrome:</b> cough, myalgia, dyspnea, tachycardia, pulmonary edema and effusion, and hypotension, often leading to respiratory failure. Mortality 50%.</li>
+    <li><b>Diagnosis:</b> RT-PCR; detection of specific antibodies in serum by ELISA.</li>
+  </ul>
+</section>
+
+<section class="page" data-t="The five virus families" data-g="recall table" data-p="Part 05 &middot; Compared">
+  <div class="part"><div class="pn">05</div><div><small>PART 05</small><b>Master comparison</b><span>Every virus in the lecture, side by side</span></div></div>
+  <h3><i>5.1</i>The families</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Family</th><th>Genome and structure</th><th>Viruses of medical importance</th></tr>
+      <tr><td class="k">Orthomyxoviridae</td><td>Negative-sense ssRNA, enveloped, helical, <b>segmented &mdash; 8 segments</b></td><td>Influenza A, influenza B</td></tr>
+      <tr><td class="k">Herpesviridae</td><td>Large dsDNA, enveloped, icosahedral; envelope from the <b>nuclear membrane</b>; intranuclear inclusion bodies; establishes <b>latency</b></td><td>EBV, CMV</td></tr>
+      <tr><td class="k">Coronaviridae</td><td>Enveloped, helical, <b>positive-sense</b> ssRNA; haemagglutinin <b>peplomers</b> give the corona shape</td><td>Coronavirus, SARS-CoV, MERS-CoV</td></tr>
+      <tr><td class="k">Paramyxoviridae</td><td>Enveloped, helical nucleocapsid; negative-sense ssRNA</td><td>Measles, mumps, parainfluenza, RSV, human metapneumovirus</td></tr>
+      <tr><td class="k">Bunyaviridae</td><td>Negative-sense ssRNA, enveloped; <b>three segments</b>, one ambisense</td><td>Hantavirus (sin nombre)</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note"><b>Segments are the key to shift.</b> Only a segmented genome can reassort, which is why antigenic shift belongs to influenza and not to measles.</div>
+</section>
+
+<section class="page" data-t="The viruses compared" data-g="recall table" data-p="Part 05 &middot; Compared">
+  <h3><i>5.2</i>Read across a row</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Reservoir</th><th>Transmission</th><th>Disease</th><th>Diagnosis</th><th>Treatment</th></tr>
+      <tr><td class="k">Influenza</td><td>A: birds, pigs, humans &middot; B: humans only</td><td>Direct contact; respiratory</td><td>Headache, malaise, fever, chills, myalgias; pneumonia or secondary bacterial infection; Reye or Guillain-Barr&eacute;</td><td>Rapid tests (serology); clinical symptoms plus season</td><td>Amantadine / rimantadine, zanamivir / oseltamivir</td></tr>
+      <tr><td class="k">CMV</td><td>Humans</td><td>Saliva</td><td><b>Heterophile-negative</b> mononucleosis; interstitial pneumonitis in the immunocompromised</td><td><b>Owl-eye</b> basophilic intranuclear inclusion; serology, DNA detection, culture</td><td>Supportive; ganciclovir or foscarnet</td></tr>
+      <tr><td class="k">SARS-CoV</td><td>Birds and small mammals (cats)</td><td>Respiratory droplets</td><td>SARS: atypical pneumonia, dry cough, dyspnoea, progressive hypoxia</td><td>Clinical plus travel history; antibodies, RT-PCR, culture</td><td>Supportive; ribavirin and interferon</td></tr>
+      <tr><td class="k">MERS-CoV</td><td>Bats and camels</td><td>Similar to SARS, then person to person</td><td>Pneumonia and respiratory failure; most who died had co-morbidities</td><td>&mdash;</td><td>&mdash;</td></tr>
+          </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Compared &middot; the rest" data-g="recall table" data-p="Part 05 &middot; Compared">
+  <h3><i>5.3</i>Read across a row, continued</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Reservoir</th><th>Transmission</th><th>Disease</th><th>Diagnosis</th><th>Treatment</th></tr>
+      <tr><td class="k">SARS-CoV-2</td><td>&mdash;</td><td>Droplets, fomites, faeco-oral</td><td>COVID-19: fever, dry cough, fatigue; the 80 / 15 / 5 split</td><td>RT-PCR; rapid antigen; antibody tests</td><td>&mdash;</td></tr>
+      <tr><td class="k">Measles</td><td>Human respiratory tract</td><td>Respiratory route</td><td>The 3 Cs, Koplik spots, maculopapular rash, giant cell pneumonia; SSPE</td><td>Serology</td><td>Supportive; ribavirin is experimental</td></tr>
+      <tr><td class="k">Hantavirus</td><td>Rodents</td><td>Inhalation of aerosols of rodent excreta; <b>no human to human</b></td><td>Hantavirus pulmonary syndrome; mortality 50%</td><td>RT-PCR; ELISA</td><td>&mdash;</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; influenza" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <div class="part"><div class="pn">06</div><div><small>PART 06</small><b>Rapid revision</b><span>One-liners, mnemonics and the traps</span></div></div>
+  <h3><i>6.1</i>Influenza and the herpesviruses</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Commonest cause of bronchiolitis?</td><td>RSV</td></tr>
+      <tr><td class="k">Which virus is on the pneumonia list but not the bronchiolitis list?</td><td>Cytomegalovirus</td></tr>
+      <tr><td class="k">What serotypes influenza?</td><td>The H and N glycoproteins</td></tr>
+      <tr><td class="k">Influenza reservoirs?</td><td>A: birds, pigs, humans &middot; B: humans only</td></tr>
+      <tr><td class="k">1997 and 2009?</td><td>H5N1 jumped directly from birds to humans; H1N1 was a quadruple reassortment virus</td></tr>
+      <tr><td class="k">Antigenic drift?</td><td>A and B; slight changes from mutation; causes <b>epidemics</b></td></tr>
+      <tr><td class="k">Antigenic shift?</td><td>Influenza <b>A only</b>; rare genetic reassortment; causes <b>pandemics</b></td></tr>
+      <tr><td class="k">Two syndromes influenza can lead to?</td><td>Reye syndrome and Guillain-Barr&eacute; syndrome</td></tr>
+      <tr><td class="k">What is in the killed influenza vaccine?</td><td>Two strains of A and one strain of B</td></tr>
+      <tr><td class="k">CMV transmission and latency?</td><td>Saliva; latency in mononuclear cells</td></tr>
+      <tr><td class="k">What separates CMV from EBV mononucleosis?</td><td>CMV is <b>heterophile-negative</b>, with the owl-eye inclusion</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; the rest" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <h3><i>6.2</i>Coronaviruses, measles and hantavirus</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Coronaviridae structure?</td><td>Enveloped, helical, positive-sense ssRNA with haemagglutinin peplomers</td></tr>
+      <tr><td class="k">Where does coronavirus rank in the common cold?</td><td>The second most common cause, peaking in winter and spring</td></tr>
+      <tr><td class="k">SARS clinical case definition?</td><td>Fever above 38.0&nbsp;&deg;C, flu-like illness, dry cough, dyspnoea, progressive hypoxia</td></tr>
+      <tr><td class="k">When did WHO first learn of SARS-CoV-2?</td><td>31 December 2019</td></tr>
+      <tr><td class="k">The 80 / 15 / 5 split?</td><td>80% recover without hospital, 15% need oxygen, 5% need intensive care</td></tr>
+      <tr><td class="k">Which markers track COVID-19 severity?</td><td>Higher IL-6 and IL-10, lower CD4+ and CD8+ T cells</td></tr>
+      <tr><td class="k">Mortality of SARS-CoV and MERS-CoV?</td><td>10&ndash;30%</td></tr>
+      <tr><td class="k">COVID-19 incubation?</td><td>4&ndash;6 days, with symptoms within 14 days</td></tr>
+      <tr><td class="k">Measles glycoproteins?</td><td>A single serotype, H-glycoprotein and fusion protein, and <b>no neuraminidase</b></td></tr>
+      <tr><td class="k">Why giant cells in measles?</td><td>The fusion protein causes cell-to-cell fusion</td></tr>
+      <tr><td class="k">When does SSPE appear?</td><td>A rare late complication, at a mean of 7&ndash;10 years</td></tr>
+      <tr><td class="k">Hantavirus setting and mortality?</td><td>Rodent excreta, four-corners region, rainy season; mortality 50%</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Mnemonics and traps" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <h3><i>6.3</i>The mnemonic vault</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Drift and shift</small><span><b>Drift is a draft, shift is a swap</b>: drift is mutation in H or N, shift is reassortment of whole segments.</span></div>
+    <div class="rvc" data-rv><small>Who causes pandemics?</small><span><b>A shifts alone</b> &mdash; only influenza A.</span></div>
+    <div class="rvc" data-rv><small>The CMV inclusion</small><span><b>Owl eyes see megalo</b> &mdash; "sight-o-megalo-virus".</span></div>
+    <div class="rvc" data-rv><small>Measles</small><span><b>3 Cs plus K</b>: cough, coryza, conjunctivitis, then Koplik spots.</span></div>
+    <div class="rvc" data-rv><small>COVID-19 severity</small><span><b>80 / 15 / 5</b>: home, oxygen, intensive care.</span></div>
+    <div class="rvc" data-rv><small>The animal reservoirs</small><span><b>Bats and camels for MERS, cats and birds for SARS.</b></span></div>
+    <div class="rvc" data-rv><small>Why "corona"</small><span><b>Corona = crown</b> &mdash; the haemagglutinin peplomers make the sun-like corona.</span></div>
+  </div>
+  <h3><i>6.4</i>The numbers ladder</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>8</th><th>4&ndash;6 days</th><th>14 days</th><th>7&ndash;10 yrs</th><th>50%</th></tr>
+      <tr><td>Influenza genome segments</td><td>COVID-19 incubation</td><td>Symptoms appear within</td><td>Mean time to SSPE</td><td>Hantavirus mortality</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Classic exam traps" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <h3><i>6.5</i>Classic exam traps</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Does measles have a neuraminidase?</small><span><b>No</b> &mdash; only the H-glycoprotein and the fusion protein.</span></div>
+    <div class="rvc" data-rv><small>Does hantavirus spread person to person?</small><span><b>No</b> &mdash; only aerosols of rodent excreta.</span></div>
+    <div class="rvc" data-rv><small>Heterophile antibodies in CMV mononucleosis?</small><span><b>Negative.</b> That is what separates it from EBV.</span></div>
+    <div class="rvc" data-rv><small>Is drift restricted to influenza A?</small><span><b>No &mdash; drift happens in both A and B.</b> It is <b>shift</b> that is restricted to A.</span></div>
+    <div class="rvc" data-rv><small>Which influenza vaccine is recommended?</small><span>The <b>killed</b> one. The live attenuated intranasal vaccine is <b>no longer recommended</b>.</span></div>
+    <div class="rvc" data-rv><small>Rapid antigen tests against PCR?</small><span>Cheaper and quicker, but generally <b>less</b> accurate &mdash; not more.</span></div>
+    <div class="rvc" data-rv><small>Which COVID-19 vaccines are single dose?</small><span><b>Sputnik V and Johnson &amp; Johnson</b>; the rest need two. Pfizer 21 days apart, Moderna 28, Sinopharm and SinoVac 3&ndash;4 weeks.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Quick quiz" data-g="8 questions" data-p="Quick quiz">
+  <h3><i>✓</i>Quick quiz: which one is it?</h3>
+  <p style="font-size:.9em;color:var(--ink-2)">Eight questions, one at a time. Every answer is on the pages you just turned.</p>
+  <div class="ix" data-ix="quiz"><div data-k="qs"></div><div class="score" data-k="sc"></div>
+    <div class="row" style="justify-content:center;margin-top:.3em"><button class="btn gh" data-a="reset">Try again</button></div>
+    <script type="application/json">[
+["The most common viral cause of bronchiolitis is",["Adenovirus","Respiratory syncytial virus","Influenza virus","Coronavirus"],1,"RSV heads the lecture's list."],
+["Antigenic shift",["Occurs in influenza A and B","Is caused by point mutations","Is reassortment of genome segments in influenza A","Causes only epidemics"],2,"It produces a new agent to which the population has no immunity: pandemics."],
+["Antigenic drift is responsible for",["Pandemics","Epidemics","Latency","Reye syndrome"],1,"Slight changes in H and/or N due to mutation, in influenza A and B."],
+["Influenza can lead to which two syndromes?",["Reye and Guillain–Barré","Horner and Eaton–Lambert","Kartagener and Caplan","SIADH and Cushing"],0,"Besides pneumonia and secondary bacterial infection."],
+["The reservoir of MERS-CoV is",["Birds and cats","Bats and camels","Rodents","Parrots"],1,"SARS-CoV: birds and small mammals (cats)."],
+["In COVID-19, which pattern was observed in severe disease?",["Low IL-6, high CD4+ T cells","High IL-6 and IL-10, low CD4+ and CD8+ T cells","No change in cytokines","High CD8+ T cells only"],1,"Cytokine release syndrome aggravates disease progression."],
+["Koplik spots and a rash spreading from the head downwards suggest",["Parainfluenza","Measles","Adenovirus","CMV"],1,"With the 3 Cs: cough, coryza, conjunctivitis."],
+["The 'owl-eye' inclusion is seen in",["Measles","Cytomegalovirus","Hantavirus","Respiratory syncytial virus"],1,"In biopsy material and urine."]
+]</script>
+  </div>
+</section>

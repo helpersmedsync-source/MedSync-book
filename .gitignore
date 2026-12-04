@@ -1,0 +1,5 @@
+# build output — regenerate with res-src/build_site.py
+res-src/site/
+
+# dependencies
+node_modules/

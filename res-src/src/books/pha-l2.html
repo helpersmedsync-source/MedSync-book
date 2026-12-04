@@ -1,0 +1,318 @@
+<section class="page" data-t="Bronchial asthma" data-g="reveal cards" data-p="Part 01 · The disease and the plan">
+  <div class="part"><div class="pn">01</div><div><small>PART 01</small><b>Bronchial asthma</b><span>What goes wrong · early and late responses · the drug groups</span></div></div>
+  <h3><i>1.1</i>What asthma is</h3>
+  <p>An <mark>inflammatory disease</mark> associated with bronchial hyperreactivity (BHR), bronchospasm, increased mucus secretion, edema and cellular infiltration.</p>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Early asthmatic response (EAR)</small><span>Lasts 30 to 60 minutes. Bronchospasm from the actions of released histamine and leukotrienes.</span></div>
+    <div class="rvc" data-rv><small>Late asthmatic response (LAR)</small><span>Infiltration of eosinophils and lymphocytes into the airways → bronchoconstriction and inflammation with mucous plugging.</span></div>
+    <div class="rvc" data-rv><small>Management includes</small><span>Bronchodilators for short-term relief. Anti-inflammatory agents that reduce bronchial hyperactivity and protect against cellular infiltration.</span></div>
+  </div>
+  <h3><i>1.2</i>The drug groups</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each group in order</span><em data-k="n"></em></div>
+    <ol class="stp"><li>Bronchodilators: sympathomimetics (β₂-adrenergic agonists), anticholinergics (ipratropium), methylxanthines (aminophylline, theophylline)</li><li>Corticosteroids</li><li>Mast cell stabilizers (ketotifen, cromoglycate)</li><li>Leukotriene antagonists (zileuton, zafirlukast, montelukast)</li><li>Monoclonal antibodies (omalizumab)</li></ol>
+  </div>
+</section>
+
+<section class="page" data-t="Treat the airway" data-g="live airway" data-p="Part 01 · The disease and the plan">
+  <h3><i>1.3</i>Treat the airway: pick a drug and watch</h3>
+  <div class="ix" data-ix="airway">
+    <div class="cap"><span>Live · a bronchiole in cross-section</span><em>schematic · lumen: <b data-k="open">–</b></em></div>
+    <canvas class="plot" style="aspect-ratio:1/.72;background:#fbf7ef"></canvas>
+    <div class="chips"><button class="chip sm" data-g="st" data-v="normal">Normal</button><button class="chip sm on" data-g="st" data-v="asthma">Asthma</button><button class="chip sm" data-g="st" data-v="ear">Early response</button><button class="chip sm" data-g="st" data-v="lar">Late response</button></div>
+    <div class="chips"><button class="chip sm" data-g="dr" data-v="b2">β₂ agonist</button><button class="chip sm" data-g="dr" data-v="m">Muscarinic antagonist</button><button class="chip sm" data-g="dr" data-v="th">Theophylline</button><button class="chip sm" data-g="dr" data-v="cs">Corticosteroid</button><button class="chip sm" data-g="dr" data-v="cr">Cromolyn</button><button class="chip sm" data-g="dr" data-v="lt">Leukotriene inhibitor</button><button class="chip sm" data-g="dr" data-v="om">Omalizumab</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{
+"b2":[0.12,1,1,0.6,"","<b>β₂ agonist.</b> Increases cyclic AMP in bronchial smooth muscle → the muscle relaxes. Also thought to inhibit mast cell release of immediate hypersensitivity mediators. The wall inflammation is still there."],
+"m":[0.4,1,0.45,1,"","<b>Muscarinic antagonist</b> (ipratropium, tiotropium). Antagonizes acetylcholine at M₃ receptors: prevents bronchoconstriction and reduces secretions from mucous glands."],
+"th":[0.35,1,1,1,"","<b>Theophylline.</b> Inhibits phosphodiesterase, the enzyme that breaks down cyclic AMP → smooth muscle relaxation. Also antagonizes adenosine, a bronchoconstrictor."],
+"cs":[0.75,0.2,0.5,0.45,"","<b>Corticosteroid.</b> Anti-inflammatory: inhibits inflammatory cells and the production of inflammatory mediators, and decreases bronchial hyperreactivity. It does not relax the muscle directly."],
+"cr":[0.85,0.8,0.9,0.08,"","<b>Cromolyn.</b> A mast cell stabilizer: prevents degranulation and the release of histamine. Prophylactic use: it prevents bronchoconstriction in response to inhaled antigens."],
+"lt":[0.6,0.6,0.85,1,"","<b>Leukotriene inhibitor.</b> Leukotrienes promote bronchoconstriction and neutrophil chemotaxis. Montelukast and zafirlukast antagonize leukotriene receptors; zileuton inhibits 5-lipoxygenase."],
+"om":[0.85,0.75,0.9,0.25,"","<b>Omalizumab.</b> An anti-IgE monoclonal antibody, for asthma poorly controlled with steroids or beta agonists."]
+}</script>
+  </div>
+  <div class="note"><b>Clinical correlate.</b> All asthmatics need a short-acting β₂ agonist for acute attacks. For prophylaxis, glucocorticoids are most often used.</div>
+</section>
+
+<section class="page" data-t="β₂ agonists · the cAMP map" data-g="tap a drug" data-p="Part 02 · Bronchodilators">
+  <div class="part"><div class="pn">02</div><div><small>PART 02</small><b>Bronchodilators</b><span>β₂ agonists · muscarinic antagonists · methylxanthines</span></div></div>
+  <h3><i>2.1</i>Where each drug acts</h3>
+  <div class="ix" data-ix="hl" data-start="b2">
+    <div class="cap"><span>Live · tap a drug</span><em>orange = its target</em></div>
+    <svg class="map pw" viewBox="0 0 360 178">
+      <g class="n"><rect x="6" y="8" width="52" height="22" rx="6"/><text x="32" y="23" text-anchor="middle">ATP</text></g>
+      <g class="n" data-on="b2"><rect x="76" y="6" width="92" height="26" rx="13"/><text x="122" y="23" text-anchor="middle">Adenyl cyclase</text></g>
+      <g class="n"><rect x="186" y="8" width="52" height="22" rx="6"/><text x="212" y="23" text-anchor="middle">cAMP</text></g>
+      <g class="n" data-on="th"><rect x="252" y="6" width="54" height="26" rx="13"/><text x="279" y="23" text-anchor="middle">PDE</text></g>
+      <g class="n"><rect x="318" y="8" width="38" height="22" rx="6"/><text x="337" y="23" text-anchor="middle">AMP</text></g>
+      <path class="ed" d="M58 19h18M168 19h18M238 19h14M306 19h12M212 30v14"/>
+      <g class="n good"><rect x="150" y="44" width="124" height="22" rx="6"/><text x="212" y="59" text-anchor="middle">Smooth muscle relaxation</text></g>
+      <g class="n" data-on="m"><rect x="6" y="84" width="96" height="24" rx="12"/><text x="54" y="100" text-anchor="middle">ACh → M₃ receptor</text></g>
+      <g class="n" data-on="th"><rect x="112" y="84" width="70" height="24" rx="12"/><text x="147" y="100" text-anchor="middle">Adenosine</text></g>
+      <g class="n" data-on="mont"><rect x="192" y="84" width="96" height="24" rx="12"/><text x="240" y="100" text-anchor="middle">Leukotriene receptor</text></g>
+      <path class="ed" d="M54 108v10h186v-10M147 108v10M147 118v8"/>
+      <g class="n bad"><rect x="92" y="126" width="110" height="20" rx="6"/><text x="147" y="140" text-anchor="middle">Bronchoconstriction</text></g>
+      <g class="n" data-on="oma"><rect x="6" y="152" width="40" height="22" rx="11"/><text x="26" y="167" text-anchor="middle">IgE</text></g>
+      <g class="n" data-on="crom ster"><rect x="58" y="152" width="70" height="22" rx="11"/><text x="93" y="167" text-anchor="middle">Mast cell</text></g>
+      <g class="n"><rect x="214" y="152" width="78" height="22" rx="6"/><text x="253" y="167" text-anchor="middle">Arachidonic acid</text></g>
+      <g class="n" data-on="zil"><rect x="298" y="118" width="58" height="24" rx="12"/><text x="327" y="134" text-anchor="middle">5-LOX</text></g>
+      <g class="n" data-on="ster"><rect x="298" y="84" width="58" height="24" rx="6"/><text x="327" y="100" text-anchor="middle">Leukotrienes</text></g>
+      <path class="ed" d="M46 163h12M128 163h20M292 163h35v-21M327 118v-10M298 96h-10"/>
+      <text class="rg" x="150" y="166">histamine</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="b2">β₂ agonists</button><button class="chip sm" data-v="th">Theophylline</button><button class="chip sm" data-v="m">Ipratropium</button><button class="chip sm" data-v="crom">Cromolyn</button><button class="chip sm" data-v="mont">Montelukast</button><button class="chip sm" data-v="zil">Zileuton</button><button class="chip sm" data-v="oma">Omalizumab</button><button class="chip sm" data-v="ster">Glucocorticoids</button></div>
+    <div class="msg" data-for="b2"><b>β₂ agonists</b> act on β₂ receptors of adenyl cyclase, the enzyme that converts ATP to cyclic AMP. More cyclic AMP in bronchial smooth muscle → relaxation.</div>
+    <div class="msg" data-for="th"><b>Theophylline</b> inhibits phosphodiesterase (PDE), the enzyme that breaks down cyclic AMP, and antagonizes adenosine (a bronchoconstrictor).</div>
+    <div class="msg" data-for="m"><b>Ipratropium and tiotropium</b> antagonize acetylcholine at muscarinic (M₃) receptors on bronchial smooth muscle and reduce secretions from mucous glands.</div>
+    <div class="msg" data-for="crom"><b>Cromolyn</b> prevents degranulation of pulmonary mast cells and decreases release of histamine, PAF and LTC₄ from inflammatory cells.</div>
+    <div class="msg" data-for="mont"><b>Montelukast and zafirlukast</b> are antagonists at LTD₄ receptors, with a slow onset of activity; used prophylactically.</div>
+    <div class="msg" data-for="zil"><b>Zileuton</b> selectively inhibits 5-lipoxygenase, the enzyme that forms leukotrienes from arachidonic acid. More rapid onset (1–3 hours); adjunctive to steroids.</div>
+    <div class="msg" data-for="oma"><b>Omalizumab</b> is an anti-IgE monoclonal antibody.</div>
+    <div class="msg" data-for="ster"><b>Glucocorticoids</b> block mediator release and decrease BHR by decreasing prostaglandins, leukotrienes and inflammatory interleukins.</div>
+  </div>
+</section>
+
+<section class="page" data-t="β₂ agonists in detail" data-g="reveal cards" data-p="Part 02 · Bronchodilators">
+  <h3><i>2.2</i>Inhaled β₂-adrenergic selective agonists</h3>
+  <ul>
+    <li><b>Short acting:</b> <mark>albuterol, levalbuterol</mark> (also terbutaline). <b>Long acting:</b> <mark>salmeterol, formoterol</mark>.</li>
+    <li>Long-acting drugs may decrease night-time attacks (<mark>prophylaxis only</mark>) and permit dosage reduction of other agents.</li>
+  </ul>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Clinical uses (6)</small><span>Alleviate acute bronchospasm in acute asthma exacerbations (most common) · prophylaxis against exercise-induced asthma · bronchospasm in COPD · during general anesthesia · in NRDS or RSV infection · rapid treatment of critical hyperkalemia (drive K⁺ into cells).</span></div>
+    <div class="rvc" data-rv><small>Side effects</small><span>Tachycardia and palpitations (some β₁ effects; levalbuterol is more β₂ selective than albuterol and causes less tachycardia) · tremors, anxiety · hypokalemia.</span></div>
+    <div class="rvc" data-rv><small>Aerosol forms</small><span>Low potential for systemic toxicity, but may cause anxiety, muscle tremors and cardiovascular toxicity with overuse.</span></div>
+  </div>
+  <h3><i>2.3</i>Muscarinic antagonists</h3>
+  <ul>
+    <li><mark>Ipratropium</mark> (short acting), <mark>tiotropium</mark> (long acting); by inhalation.</li>
+    <li><b>Uses:</b> COPD maintenance therapy and asthma exacerbations. May be safer than β agonists in patients with cardiovascular disease.</li>
+    <li><mark>Drugs of choice in bronchospasm caused by β blockers.</mark></li>
+    <li><b>Side effects:</b> nasal mucosa dryness, xerostomia, bronchitis, sinusitis (minor atropine-like effects).</li>
+  </ul>
+</section>
+
+<section class="page" data-t="Methylxanthines · PDE4 inhibitors" data-g="reveal cards" data-p="Part 02 · Bronchodilators">
+  <h3><i>2.4</i>Methylxanthines: theophylline</h3>
+  <ul>
+    <li>Bronchodilation through inhibition of phosphodiesterase → ↑ cyclic AMP; also antagonism of adenosine. Also thought to increase the contraction force of the diaphragm by increasing Ca²⁺ uptake into the muscle.</li>
+    <li><b>Uses:</b> asthma controller medication and treatment for COPD; mainly adjunctive. Aminophylline IV is sometimes used in bronchospasm or status asthmaticus.</li>
+  </ul>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Why is it a last-line controller?</small><span>Narrow therapeutic index (window), which predisposes to toxicity. Used in patients with poorly controlled asthma.</span></div>
+    <div class="rvc" data-rv><small>Toxicity</small><span>Tremor, irritability, nausea, vomiting, diarrhea, tachyarrhythmia (↑ HR, arrhythmias) and CNS excitation.</span></div>
+    <div class="rvc" data-rv><small>Toxicity is increased by</small><span>Erythromycin, cimetidine and fluoroquinolones. Many drug interactions.</span></div>
+  </div>
+  <h3><i>2.5</i>Phosphodiesterase-4 inhibitors: roflumilast</h3>
+  <ul>
+    <li>Selectively inhibits PDE4 → accumulation of cyclic AMP within inflammatory and structural cells important in the pathogenesis of <mark>COPD</mark>.</li>
+    <li><b>Use:</b> treatment of COPD. <b>Side effects:</b> headache, diarrhea, weight loss.</li>
+  </ul>
+</section>
+
+<section class="page" data-t="Anti-inflammatory drugs" data-g="compare" data-p="Part 03 · Anti-inflammatory and preventive drugs">
+  <div class="part"><div class="pn">03</div><div><small>PART 03</small><b>Anti-inflammatory and preventive drugs</b><span>Corticosteroids · cromolyn · leukotriene inhibitors · omalizumab</span></div></div>
+  <h3><i>3.1</i>Corticosteroids</h3>
+  <div class="ix" data-ix="pick"><div class="cap"><span>Live · compare the two routes</span><em></em></div>
+    <div class="chips"><button class="chip" data-v="i">Inhaled</button><button class="chip" data-v="o">Oral and IV</button></div>
+    <div class="msg" data-for="i"><b>Drugs:</b> beclomethasone, budesonide, fluticasone, mometasone (also flunisolide).<br><b>Use:</b> <b>first-line asthma controller medications</b>; used by inhalation for both acute attacks and prophylaxis.<br><b>Toxicity:</b> minimal systemic absorption, so minimal toxicity. May cause <b>oropharyngeal candidiasis</b>, prevented with spacers and gargling.<br>Low dosage may also prevent the desensitization of β receptors that can occur with overuse of β₂ agonists.</div>
+    <div class="msg" data-for="o"><b>Drugs:</b> prednisone, dexamethasone.<br><b>Use:</b> asthma exacerbations unresponsive to other measures; generally reserved for severe acute attacks.<br><b>Side effects:</b> osteoporosis, immunosuppression, hypertension, Cushing syndrome, hyperglycemia, cataracts, glaucoma, fluid retention, avascular necrosis of the femoral head, depression, mania, adrenal insufficiency on cessation.</div>
+  </div>
+  <h3><i>3.2</i>Cromolyn</h3>
+  <ul>
+    <li>Mast cell stabilizer (blocks histamine release) and anti-inflammatory agent. <b>Prophylactic:</b> decreases symptoms and BHR, especially responses to allergens.</li>
+    <li><b>Uses:</b> asthma controller medication; allergic rhinitis.</li>
+    <li>Minimal systemic toxicity, but may cause <mark>throat irritation and cough</mark>, relieved by a β₂ agonist.</li>
+  </ul>
+</section>
+
+<section class="page" data-t="Leukotriene inhibitors · omalizumab" data-g="reveal cards" data-p="Part 03 · Anti-inflammatory and preventive drugs">
+  <h3><i>3.3</i>Leukotriene inhibitors</h3>
+  <p>Leukotrienes are mediators synthesized by leukocytes that promote <mark>bronchoconstriction and neutrophil chemotaxis</mark>.</p>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Montelukast, zafirlukast: uses</small><span>Asthma controller medication; especially useful in <b>triad asthma</b> (asthma induced by aspirin, NSAID use). Used prophylactically for many forms of asthma, including antigen, exercise or drug-induced. Montelukast is also indicated for acute prevention of exercise-induced bronchoconstriction and for allergic rhinitis.</span></div>
+    <div class="rvc" data-rv><small>Montelukast, zafirlukast: side effects</small><span>Minimal toxicity. Headache can be a side effect.</span></div>
+    <div class="rvc" data-rv><small>Zileuton</small><span>Selectively inhibits 5-lipoxygenase → decreases formation of all leukotrienes. Asthma controller medication, adjunctive to steroids, with a more rapid onset (1–3 hours). Minimal toxicity.</span></div>
+  </div>
+  <h3><i>3.4</i>Omalizumab</h3>
+  <ul>
+    <li>An <mark>anti-IgE monoclonal antibody</mark>.</li>
+    <li><b>Use:</b> asthma that is poorly controlled with steroids or beta agonists. Minimal toxicity.</li>
+  </ul>
+  <div class="note"><b>COPD</b> (emphysema, chronic bronchitis): multiple bronchodilators are used, including β₂ agonists and M blockers, and the PDE4 inhibitor roflumilast.</div>
+</section>
+
+<section class="page" data-t="Reliever, controller or preventer?" data-g="sorting game" data-p="Part 04 · Put it together">
+  <div class="part"><div class="pn">04</div><div><small>PART 04</small><b>Put it together</b><span>Sort the inhalers · fill the table · quick quiz</span></div></div>
+  <h3><i>4.1</i>Sort the drug</h3>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · tap the right group</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Drug</small><b data-k="card"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip" data-b="0">Reliever</button><button class="chip" data-b="1">Controller</button><button class="chip" data-b="2">Preventer</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Salbutamol",0,"Relievers: short-acting β-agonists (salbutamol, fenoterol)."],
+["Salmeterol",1,"Controllers: long-acting β-agonists (formoterol, salmeterol)."],
+["Budesonide",2,"Preventers: inhaled corticosteroids."],
+["Ipratropium bromide",0,"Relievers also include the anticholinergics (ipratropium bromide, tiotropium)."],
+["Formoterol",1,"Controllers: long-acting β-agonists."],
+["Montelukast",2,"Preventers: leukotriene receptor antagonist."],
+["Fenoterol",0,"Relievers: short-acting β-agonists."],
+["Beclomethasone",2,"Preventers: inhaled corticosteroids (ciclesonide, beclomethasone, budesonide, fluticasone)."]
+]</script>
+  </div>
+  <h3><i>4.2</i>One line each: fill it from memory</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Acts by</th><th>Remember</th></tr>
+      <tr><td class="k">β₂ agonists</td><td>↑ cyclic AMP → smooth muscle relaxation</td><td>Tachycardia, tremors, hypokalemia</td></tr>
+      <tr><td class="k">Ipratropium</td><td>Blocks M₃ receptors</td><td>Drug of choice in bronchospasm caused by β blockers</td></tr>
+      <tr><td class="k">Theophylline</td><td>Inhibits PDE; antagonizes adenosine</td><td>Narrow therapeutic index</td></tr>
+      <tr><td class="k">Cromolyn</td><td>Mast cell stabilizer</td><td>Prophylactic; throat irritation and cough</td></tr>
+      <tr><td class="k">Zileuton</td><td>Inhibits 5-lipoxygenase</td><td>Onset 1–3 hours; adjunct to steroids</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Bronchodilators compared" data-g="recall" data-p="Part 05 &middot; Master comparison">
+  <div class="part"><div class="pn">05</div><div><small>PART 05</small><b>Master comparison</b><span>Every anti-asthma drug, side by side</span></div></div>
+  <h3><i>5.1</i>Bronchodilators compared</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Group &amp; agents</th><th>Mechanism</th><th>Clinical uses</th><th>Side effects</th></tr>
+      <tr><td class="k">Inhaled &beta;&#8322;-selective agonists &mdash; short: <b>albuterol, levalbuterol</b> &middot; long: <b>salmeterol, formoterol</b></td><td>Act on &beta;&#8322; receptors of adenyl cyclase &rarr; ATP to cAMP &rarr; <b>&uarr; cAMP</b> in bronchial smooth muscle &rarr; relaxation; also inhibit mast cell mediator release</td><td><b>Acute bronchospasm</b> in exacerbations (most common); exercise-induced asthma prophylaxis; COPD; general anaesthesia; NRDS or RSV; <b>critical hyperkalemia</b></td><td>Tachycardia, palpitations (&beta;&#8321;); tremors, anxiety, hypokalemia</td></tr>
+      <tr><td class="k">Muscarinic antagonists &mdash; <b>ipratropium</b> (short), <b>tiotropium</b> (long)</td><td>Antagonize ACh at <b>M&#8323;</b>, prevent the rise in <b>cGMP</b>, and <b>reduce mucous gland secretions</b></td><td>COPD maintenance therapy and asthma exacerbations</td><td>Nasal mucosa dryness, xerostomia, bronchitis, sinusitis</td></tr>
+      <tr><td class="k">PDE-4 inhibitors &mdash; <b>roflumilast</b></td><td>Selectively inhibit <b>PDE4</b> &rarr; cAMP accumulation in the inflammatory and structural cells of COPD</td><td><b>COPD</b></td><td>Headache, diarrhoea, weight loss</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Methylxanthines compared" data-g="recall" data-p="Part 05 &middot; Master comparison">
+  <h3><i>5.2</i>Methylxanthines</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Group &amp; agents</th><th>Mechanism</th><th>Clinical uses</th><th>Side effects</th></tr>
+      <tr><td class="k">Methylxanthines &mdash; <b>theophylline</b> (aminophylline)</td><td>Inhibit <b>phosphodiesterase</b> &rarr; &uarr; cAMP &rarr; relaxation; also increase <b>diaphragm contraction force</b> by increasing Ca&sup2;&#8314; uptake</td><td>Asthma controller and COPD</td><td>Tremor, irritability, nausea, vomiting, tachyarrhythmia; <b>narrow therapeutic index</b> &rarr; last-line controller</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Controllers compared &middot; 1" data-g="recall" data-p="Part 05 &middot; Master comparison">
+  <h3><i>5.3</i>Mast cell stabilizer and the leukotriene drugs</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Group &amp; agents</th><th>Mechanism</th><th>Clinical uses</th><th>Side effects</th></tr>
+      <tr><td class="k">Mast cell stabilizer &mdash; <b>cromolyn</b></td><td>Mast cell stabilizer, blocking histamine release, and anti-inflammatory; <b>prevents</b> bronchoconstriction to inhaled antigens</td><td>Asthma controller and allergic rhinitis</td><td>Minimal toxicity</td></tr>
+      <tr><td class="k">Leukotriene receptor antagonists &mdash; <b>montelukast, zafirlukast</b></td><td>Selectively antagonize <b>leukotriene receptors</b></td><td>Asthma controller, especially <b>triad asthma</b> (aspirin / NSAID induced); montelukast also for exercise-induced bronchoconstriction and allergic rhinitis</td><td>Minimal toxicity; headache</td></tr>
+      <tr><td class="k">5-lipoxygenase inhibitor &mdash; <b>zileuton</b></td><td>Selectively inhibits <b>5-lipoxygenase</b>, the enzyme forming leukotrienes from arachidonic acid</td><td>Asthma controller</td><td>Minimal toxicity</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <p>The distinction the examiner wants: <mark>"-lukast" sits on the receptor, zileuton sits on the enzyme</mark> &mdash; so zileuton reduces the formation of <b>all</b> leukotrienes, not just LTD&#8324;.</p>
+</section>
+
+<section class="page" data-t="Controllers compared &middot; 2" data-g="recall" data-p="Part 05 &middot; Master comparison">
+  <h3><i>5.4</i>Corticosteroids and omalizumab</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Group &amp; agents</th><th>Mechanism</th><th>Clinical uses</th><th>Side effects</th></tr>
+      <tr><td class="k">Corticosteroids &mdash; <b>inhaled</b>: beclomethasone, budesonide, fluticasone, mometasone</td><td>Anti-inflammatory &mdash; inhibit inflammatory cells and mediator production</td><td><b>First-line</b> asthma controller medications</td><td><b>Minimal systemic absorption</b> &rarr; minimal toxicity</td></tr>
+      <tr><td class="k">Corticosteroids &mdash; <b>oral</b>: prednisone, dexamethasone</td><td>Anti-inflammatory &mdash; inhibit inflammatory cells and mediator production</td><td>Exacerbations unresponsive to other measures, and other inflammatory conditions</td><td>Osteoporosis, immunosuppression, hypertension, Cushing syndrome, hyperglycemia, cataracts, glaucoma, fluid retention, avascular necrosis of the femoral head, depression, mania, <b>adrenal insufficiency on cessation</b></td></tr>
+      <tr><td class="k">Monoclonal antibody &mdash; <b>omalizumab</b></td><td><b>Anti-IgE</b> monoclonal antibody</td><td>Asthma poorly controlled with steroids or beta agonists</td><td>Minimal toxicity</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note">The long side-effect list belongs to the <mark>oral</mark> column only. Inhaled steroids are first-line precisely because almost none of it applies to them &mdash; their one local problem is oropharyngeal candidiasis.</div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; disease and relievers" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <div class="part"><div class="pn">06</div><div><small>PART 06</small><b>Rapid revision</b><span>One-liners, mnemonics and the traps</span></div></div>
+  <h3><i>6.1</i>The disease and the bronchodilators</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>What asthma is</small><span>An <b>inflammatory</b> disease with BHR, bronchospasm, &uarr; mucus, oedema and cellular infiltration.</span></div>
+    <div class="rvc" data-rv><small>The early asthmatic response</small><span>Lasts <b>30&ndash;60 minutes</b> &mdash; bronchospasm from <b>histamine and leukotrienes</b>.</span></div>
+    <div class="rvc" data-rv><small>The late asthmatic response</small><span>Infiltration by <b>eosinophils and lymphocytes</b> &rarr; bronchoconstriction, inflammation, mucous plugging.</span></div>
+    <div class="rvc" data-rv><small>The two arms of management</small><span><b>Bronchodilators</b> for short-term relief &middot; <b>anti-inflammatory</b> agents for the hyperreactivity.</span></div>
+    <div class="rvc" data-rv><small>How &beta;&#8322; agonists work</small><span>&uarr; <b>cAMP</b> in bronchial smooth muscle &rarr; relaxation; they also <b>inhibit mast cell mediator release</b>.</span></div>
+    <div class="rvc" data-rv><small>Levalbuterol against albuterol</small><span>More <b>&beta;&#8322; selective</b>, so <b>less tachycardia</b>.</span></div>
+    <div class="rvc" data-rv><small>Why &beta;&#8322; agonists in critical hyperkalemia?</small><span>They drive <b>K&#8314; into cells</b>.</span></div>
+    <div class="rvc" data-rv><small>How muscarinic antagonists work</small><span>Block <b>M&#8323;</b>, prevent a rise in <b>cGMP</b>, and <b>reduce mucous gland secretions</b>.</span></div>
+    <div class="rvc" data-rv><small>Short against long, and one special use</small><span><b>Ipratropium</b> short, <b>tiotropium</b> long. M blockers are the drugs of <b>choice</b> in bronchospasm caused by <b>&beta; blockers</b>.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; controllers" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <h3><i>6.2</i>The xanthines and the controllers</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Roflumilast</small><span>Inhibits <b>PDE4</b>; used in <b>COPD</b>.</span></div>
+    <div class="rvc" data-rv><small>Theophylline, three actions</small><span>Inhibits <b>phosphodiesterase</b>, <b>antagonizes adenosine</b>, and increases <b>diaphragm contraction force</b>.</span></div>
+    <div class="rvc" data-rv><small>What raises theophylline toxicity, and when is aminophylline used?</small><span><b>Erythromycin, cimetidine and fluoroquinolones</b>. IV aminophylline in bronchospasm or <b>status asthmaticus</b>.</span></div>
+    <div class="rvc" data-rv><small>Cromolyn</small><span>Stabilizes mast cells and reduces release of <b>histamine, PAF and LTC&#8324;</b> &mdash; <b>prophylactic only</b>. Its throat irritation and cough are relieved by a <b>&beta;&#8322; agonist</b>.</span></div>
+    <div class="rvc" data-rv><small>The three leukotriene drugs</small><span><b>Montelukast and zafirlukast</b> antagonize <b>LTD&#8324;</b> receptors; <b>zileuton</b> inhibits <b>5-lipoxygenase</b>, has a more rapid onset (<b>1&ndash;3 hours</b>) and is adjunctive to steroids.</span></div>
+    <div class="rvc" data-rv><small>Where leukotriene antagonists shine</small><span><b>Triad asthma</b> &mdash; aspirin / NSAID induced.</span></div>
+    <div class="rvc" data-rv><small>Inhaled against oral steroids</small><span>Inhaled are <b>first-line controllers</b>; oral are for <b>unresponsive exacerbations</b>.</span></div>
+    <div class="rvc" data-rv><small>The one local steroid problem, and its prevention</small><span><b>Oropharyngeal candidiasis</b> &mdash; prevented with <b>spacers and gargling</b>.</span></div>
+    <div class="rvc" data-rv><small>Why add a low-dose steroid to a &beta;&#8322; agonist?</small><span>It prevents <b>desensitization of &beta; receptors</b> from &beta;&#8322; agonist overuse.</span></div>
+    <div class="rvc" data-rv><small>Omalizumab, and the clinical correlate</small><span>An <b>anti-IgE</b> monoclonal antibody for asthma poorly controlled on steroids or beta agonists. <b>All</b> asthmatics need a <b>short-acting beta-2 agonist</b>; glucocorticoids are the usual prophylaxis.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Mnemonics and traps" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <h3><i>6.3</i>The mnemonic vault</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Relieve with cAMP, control with inflammation</small><span>Bronchodilators raise <b>cAMP</b>; controllers act on the <b>inflammatory cells</b>.</span></div>
+    <div class="rvc" data-rv><small>"-terol" relaxes, "-tropium" dries</small><span>Albuterol and salmeterol relax muscle; ipratropium and tiotropium also <b>reduce secretions</b>.</span></div>
+    <div class="rvc" data-rv><small>"-lukast" on the receptor, zileuton on the enzyme</small><span>Receptor antagonists against the <b>5-LOX</b> inhibitor.</span></div>
+    <div class="rvc" data-rv><small>Short &lt; long</small><span><b>Albuterol and ipratropium</b> are the short pair; <b>salmeterol and tiotropium</b> the long pair.</span></div>
+    <div class="rvc" data-rv><small>ECL</small><span><b>E</b>rythromycin, <b>C</b>imetidine and fluoroquino<b>L</b>ones raise theophylline toxicity.</span></div>
+    <div class="rvc" data-rv><small>Five classes</small><span>Bronchodilators, corticosteroids, mast cell stabilizers, leukotriene antagonists, monoclonal antibodies.</span></div>
+  </div>
+  <h3><i>6.4</i>The numbers ladder</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>30&ndash;60 min</small><span>Duration of the early asthmatic response.</span></div>
+    <div class="rvc" data-rv><small>M&#8323;</small><span>The receptor blocked by ipratropium.</span></div>
+    <div class="rvc" data-rv><small>PDE4</small><span>The enzyme inhibited by roflumilast.</span></div>
+    <div class="rvc" data-rv><small>5-LOX</small><span>The enzyme inhibited by zileuton.</span></div>
+    <div class="rvc" data-rv><small>1&ndash;3 h</small><span>Onset of zileuton.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Classic exam traps" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <h3><i>6.5</i>Classic exam traps</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Is salmeterol a rescue drug?</small><span><b>No</b> &mdash; prophylaxis only. It is <b>not</b> the drug for an acute attack.</span></div>
+    <div class="rvc" data-rv><small>Why is theophylline last line?</small><span>Its <b>narrow therapeutic index</b> &mdash; not because it is weak.</span></div>
+    <div class="rvc" data-rv><small>Is roflumilast an asthma controller?</small><span><b>No</b> &mdash; it is a <b>COPD</b> drug.</span></div>
+    <div class="rvc" data-rv><small>Does cromolyn reverse bronchoconstriction?</small><span><b>No</b> &mdash; it <b>prevents</b> it.</span></div>
+    <div class="rvc" data-rv><small>Whose side-effect list is the long one?</small><span>The <b>oral</b> steroids'. Inhaled steroids have <b>minimal</b> toxicity.</span></div>
+    <div class="rvc" data-rv><small>When does adrenal insufficiency appear?</small><span>On <b>cessation</b> of oral steroids &mdash; not during treatment.</span></div>
+    <div class="rvc" data-rv><small>Cardiovascular disease and a bronchodilator?</small><span><b>M blockers</b> may be safer than &beta; agonists.</span></div>
+    <div class="rvc" data-rv><small>Does zileuton only affect LTD&#8324;?</small><span><b>No</b> &mdash; it inhibits 5-lipoxygenase, so it reduces the formation of <b>all</b> leukotrienes.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Quick quiz" data-g="8 questions" data-p="Quick quiz">
+  <h3><i>✓</i>Quick quiz: which one is it?</h3>
+  <p style="font-size:.9em;color:var(--ink-2)">Eight questions, one at a time. Every answer is on the pages you just turned.</p>
+  <div class="ix" data-ix="quiz"><div data-k="qs"></div><div class="score" data-k="sc"></div>
+    <div class="row" style="justify-content:center;margin-top:.3em"><button class="btn gh" data-a="reset">Try again</button></div>
+    <script type="application/json">[
+["The early asthmatic response is due to bronchospasm from released",["Eosinophils and lymphocytes","Histamine and leukotrienes","Acetylcholine","Adenosine"],1,"It lasts 30 to 60 minutes. The late response involves infiltration of eosinophils and lymphocytes."],
+["β₂ agonists relax bronchial smooth muscle by increasing",["Cyclic GMP","Cyclic AMP","Leukotrienes","Acetylcholine"],1,"They act on β₂ receptors of adenyl cyclase, which converts ATP to cyclic AMP."],
+["The drugs of choice in bronchospasm caused by β blockers are",["β₂ agonists","Methylxanthines","Muscarinic-receptor blockers","Corticosteroids"],2,"Ipratropium and tiotropium."],
+["Which drug has a narrow therapeutic index?",["Cromolyn","Montelukast","Theophylline","Omalizumab"],2,"So it is a last-line controller in poorly controlled asthma."],
+["Zileuton acts by",["Blocking leukotriene receptors","Inhibiting 5-lipoxygenase","Stabilizing mast cells","Binding IgE"],1,"5-lipoxygenase forms leukotrienes from arachidonic acid."],
+["First-line asthma controller medications are",["Oral corticosteroids","Inhaled corticosteroids","Long-acting β₂ agonists","Methylxanthines"],1,"Minimal systemic absorption, so minimal toxicity."],
+["Oropharyngeal candidiasis from inhaled steroids is prevented with",["A β₂ agonist","Spacers and gargling","Oral prednisone","Cromolyn"],1,"Surface-active steroids used by inhalation may cause oropharyngeal candidiasis."],
+["Triad asthma (induced by aspirin or NSAIDs) is especially helped by",["Leukotriene receptor antagonists","Roflumilast","Ipratropium","Aminophylline"],0,"Montelukast and zafirlukast are especially useful in triad asthma."]
+]</script>
+  </div>
+</section>

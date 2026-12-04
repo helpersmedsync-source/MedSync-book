@@ -1,0 +1,368 @@
+<section class="page" data-t="Lung cancer · who and why" data-g="recall" data-p="Part 01 · Lung cancer">
+  <div class="part"><div class="pn">01</div><div><small>PART 01</small><b>Lung cancer</b><span>Risk factors · three carcinomas · spread · paraneoplastic syndromes</span></div></div>
+  <h3><i>1.1</i>Risk factors</h3>
+  <ul>
+    <li>Males more than females; <mark>50–80 years</mark>.</li>
+    <li><b>Cigarette smoking</b>; occupational exposure (asbestosis, uranium mining, radiation); passive smoking; air pollution.</li>
+  </ul>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · gene mutations</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Gene</th><th>Kind</th><th>Linked to</th></tr>
+      <tr><td class="k">MYCL</td><td>Oncogene</td><td>Small cell carcinomas</td></tr>
+      <tr><td class="k">KRAS</td><td>Oncogene</td><td>Adenocarcinomas</td></tr>
+      <tr><td class="k">TP53 and RB1</td><td>Tumor suppressor genes</td><td>Lung cancer</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <h3><i>1.2</i>Treatment and outlook</h3>
+  <div class="ix" data-ix="pick"><div class="cap"><span>Live · compare</span><em></em></div>
+    <div class="chips"><button class="chip" data-v="n">Non–small cell</button><button class="chip" data-v="s">Small cell</button></div>
+    <div class="msg" data-for="n">Treatment is with <b>surgery</b>.</div>
+    <div class="msg" data-for="s">Treatment is with <b>chemotherapy and radiation</b>.</div>
+  </div>
+  <div class="note">Despite treatment the prognosis is poor: overall 5-year survival <b>16%</b>.</div>
+</section>
+
+<section class="page" data-t="Tumors on the lungs" data-g="live figure" data-p="Part 01 · Lung cancer">
+  <h3><i>1.3</i>Central or peripheral? Single or many?</h3>
+  <div class="ix" data-ix="lungs" data-start="sq">
+    <div class="cap"><span>Live · pick a tumor</span><em>schematic, front view</em></div>
+    <canvas class="plot" style="aspect-ratio:1/.7"></canvas>
+    <div class="chips"><button class="chip sm" data-v="adeno">Adenocarcinoma</button><button class="chip sm" data-v="sq">Squamous cell carcinoma</button><button class="chip sm" data-v="small">Small cell carcinoma</button><button class="chip sm" data-v="mets">Metastases</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{
+"adeno":"<b>Adenocarcinoma (scar carcinoma).</b> Females, non-smokers. Usually on top of a scar: <b>peripheral</b> location. Microscopic patterns: acinar, papillary, mucinous and solid.",
+"sq":"<b>Squamous cell carcinoma.</b> Males more than females; strongly related to smoking. <b>Central</b>, related to a bronchus: metaplasia → dysplasia → carcinoma in situ → invasive carcinoma. Gross: gray-white bronchial mass. Microscopic: malignant squamous epithelium with <b>cell nest</b> formation.",
+"small":"<b>Small cell carcinoma.</b> Males more than females; related to smoking. An aggressive, rapidly disseminating tumor, commonly associated with <b>paraneoplastic syndrome</b>. Gross: central, gray-white masses. Microscopic: small round or polygonal cells in clusters.",
+"mets":"<b>Metastatic carcinoma</b> is the most common malignant neoplasm in the lung. It typically causes <b>multiple, bilateral, scattered nodules</b>. Common primary sites: breast, stomach, pancreas and colon."
+}</script>
+  </div>
+  <h3><i>1.4</i>Which carcinoma?</h3>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · tap the right one</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Which tumor?</small><b data-k="card" style="font-size:1.1em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">Adenocarcinoma</button><button class="chip sm" data-b="1">Squamous cell</button><button class="chip sm" data-b="2">Small cell</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Females, non-smokers",0,"Adenocarcinoma."],
+["Cell nest formation",1,"Malignant squamous epithelium with cell nests."],
+["Treated with chemotherapy and radiation",2,"Non–small cell cancers are treated with surgery."],
+["Peripheral, on top of a scar",0,"Scar carcinoma."],
+["Hypercalcemia from PTH production",1,"A paraneoplastic effect of squamous cell carcinoma."],
+["MYCL oncogene",2,"KRAS goes with adenocarcinoma."],
+["Metaplasia → dysplasia → carcinoma in situ",1,"The central squamous sequence in a bronchus."]
+]</script>
+  </div>
+</section>
+
+<section class="page" data-t="How squamous cancer starts" data-g="recall" data-p="Part 01 &middot; Lung cancer">
+  <h3><i>1.6</i>Four steps from irritation to cancer</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall &middot; the sequence</span><em data-k="n"></em></div>
+    <ol class="stp"><li>Metaplasia &mdash; the respiratory epithelium is replaced by stratified squamous, which resists the irritation better</li><li>Dysplasia</li><li>Carcinoma in situ</li><li>Invasive carcinoma</li></ol>
+  </div>
+  <p>Step one is the <b>metaplasia</b> from Histology L2: chronic irritation from cigarettes and fumes makes the lining squamous. It is a sensible repair, and it is also where many lung cancers begin &mdash; which is why that lecture ends by saying so.</p>
+  <h3><i>1.7</i>The commonest malignancy in the lung is not a lung cancer</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>What is it?</small><span><mark>Metastatic carcinoma</mark> is the most common malignant neoplasm in the lung &mdash; more common than all the primaries.</span></div>
+    <div class="rvc" data-rv><small>What does it look like?</small><span><b>Multiple, bilateral, scattered nodules</b> &mdash; against the single mass of a primary.</span></div>
+    <div class="rvc" data-rv><small>Where from?</small><span><b>Breast, stomach, pancreas, colon.</b></span></div>
+    <div class="rvc" data-rv><small>And the outlook for a primary?</small><span>Poor despite treatment: overall <b>5-year survival 16%</b>.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Spread of lung cancer" data-g="tap the map" data-p="Part 01 · Lung cancer">
+  <h3><i>1.8</i>What the tumor reaches, and what the patient shows</h3>
+  <div class="ix" data-ix="hl" data-start="apex">
+    <div class="cap"><span>Live · tap a structure</span><em>orange = involved</em></div>
+    <svg class="map pw" viewBox="0 0 360 160">
+      <g class="n bad"><rect x="130" y="64" width="100" height="32" rx="16"/><text x="180" y="84" text-anchor="middle">Lung cancer</text></g>
+      <g class="n" data-on="apex"><rect x="6" y="6" width="150" height="24" rx="6"/><text x="81" y="22" text-anchor="middle">Apex · sympathetic trunk</text></g>
+      <g class="n" data-on="svc"><rect x="204" y="6" width="150" height="24" rx="6"/><text x="279" y="22" text-anchor="middle">Superior vena cava</text></g>
+      <g class="n" data-on="eso"><rect x="6" y="68" width="96" height="24" rx="6"/><text x="54" y="84" text-anchor="middle">Esophagus</text></g>
+      <g class="n" data-on="rln"><rect x="244" y="68" width="110" height="24" rx="6"/><text x="299" y="84" text-anchor="middle">Recurrent laryngeal n.</text></g>
+      <g class="n" data-on="phr"><rect x="6" y="130" width="110" height="24" rx="6"/><text x="61" y="146" text-anchor="middle">Phrenic nerve</text></g>
+      <g class="n" data-on="ple"><rect x="130" y="130" width="100" height="24" rx="6"/><text x="180" y="146" text-anchor="middle">Pleura</text></g>
+      <g class="n" data-on="far"><rect x="244" y="130" width="110" height="24" rx="6"/><text x="299" y="146" text-anchor="middle">Lymph and blood</text></g>
+      <path class="ed" d="M150 66L100 30M210 66L260 30M130 80h-28M230 80h14M150 94L80 130M180 96v34M210 94L290 130"/>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="apex">Apex</button><button class="chip sm" data-v="svc">SVC</button><button class="chip sm" data-v="eso">Esophagus</button><button class="chip sm" data-v="rln">Recurrent laryngeal</button><button class="chip sm" data-v="phr">Phrenic</button><button class="chip sm" data-v="ple">Pleura</button><button class="chip sm" data-v="far">Distant</button></div>
+    <div class="msg" data-for="apex"><b>Horner syndrome:</b> ptosis, miosis, anhidrosis, enophthalmos, due to infiltration of the sympathetic nerve trunk by a tumor at the apex of the lung.</div>
+    <div class="msg" data-for="svc"><b>Superior vena cava syndrome:</b> distended head and neck veins, plethora, and facial and upper arm edema.</div>
+    <div class="msg" data-for="eso">Esophageal obstruction causes <b>dysphagia</b>.</div>
+    <div class="msg" data-for="rln">Recurrent laryngeal nerve involvement causes <b>hoarseness</b>.</div>
+    <div class="msg" data-for="phr">Phrenic nerve damage causes <b>diaphragmatic paralysis</b>.</div>
+    <div class="msg" data-for="ple">Local spread to the pleura, especially by <b>adenocarcinoma</b>.</div>
+    <div class="msg" data-for="far"><b>Lymphatic:</b> hilar, bronchial, tracheal and mediastinal lymph nodes. <b>Blood:</b> the lecture's mnemonic is <b>LLBBRR</b>.</div>
+  </div>
+  <div class="note">The lecture writes the blood spread only as the letters LLBBRR. Ask which six organs your lecturer means before you memorise them.</div>
+</section>
+
+<section class="page" data-t="Paraneoplastic syndromes" data-g="sorting game" data-p="Part 01 · Lung cancer">
+  <h3><i>1.9</i>Paraneoplastic syndromes</h3>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · what causes it?</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>The tumor produces…</small><b data-k="card"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">Cushing syndrome</button><button class="chip sm" data-b="1">SIADH</button><button class="chip sm" data-b="2">Hypercalcemia</button><button class="chip sm" data-b="3">Eaton–Lambert</button><button class="chip sm" data-b="4">Acanthosis nigricans</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["ACTH",0,"Cushing syndrome secondary to ACTH production."],
+["ADH",1,"SIADH secondary to ADH production."],
+["PTH",2,"Hypercalcemia secondary to PTH production (squamous cell carcinoma)."],
+["Autoantibodies to the presynaptic membrane",3,"Eaton–Lambert syndrome. It resembles myasthenia gravis, which is postsynaptic."],
+["Insulin-like growth factor and other growth factors",4,"Acanthosis nigricans."]
+]</script>
+  </div>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · the same list as a table</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Syndrome</th><th>Mechanism</th></tr>
+      <tr><td class="k">Cushing syndrome</td><td>ACTH production</td></tr>
+      <tr><td class="k">SIADH</td><td>ADH production</td></tr>
+      <tr><td class="k">Hypercalcemia</td><td>PTH production (squamous cell carcinoma)</td></tr>
+      <tr><td class="k">Eaton–Lambert syndrome</td><td>Autoantibodies to the presynaptic membrane</td></tr>
+      <tr><td class="k">Acanthosis nigricans</td><td>Insulin-like growth factor and other growth factors</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Atelectasis" data-g="live figure" data-p="Part 02 · Atelectasis">
+  <div class="part"><div class="pn">02</div><div><small>PART 02</small><b>Atelectasis</b><span>Four types of lung collapse</span></div></div>
+  <h3><i>2.1</i>Four ways a lung collapses</h3>
+  <p><b>Atelectasis</b> is an area of collapsed or non-expanded lung. It is <mark>reversible</mark>, but it predisposes to infection because mucociliary clearance is decreased.</p>
+  <div class="ix" data-ix="lungs" data-start="ares">
+    <div class="cap"><span>Live · pick a type</span><em>schematic, front view</em></div>
+    <canvas class="plot" style="aspect-ratio:1/.54"></canvas>
+    <div class="chips"><button class="chip sm" data-v="ares">Obstruction / resorption</button><button class="chip sm" data-v="acomp">Compression</button><button class="chip sm" data-v="acon">Contraction (scar)</button><button class="chip sm" data-v="apatch">Patchy</button><button class="chip sm" data-v="normal">Normal</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{
+"ares":"<b>Obstruction / resorption atelectasis.</b> Collapse of lung due to resorption of air distal to an obstruction. Examples: aspiration of a foreign body, chronic obstructive pulmonary disease (COPD), and postoperative atelectasis.",
+"acomp":"<b>Compression atelectasis.</b> Due to fluid, air, blood or tumor in the pleural space.",
+"acon":"<b>Contraction (scar) atelectasis.</b> Due to fibrosis and scarring of the lung.",
+"apatch":"<b>Patchy atelectasis.</b> Due to a lack of surfactant, as in hyaline membrane disease of the newborn or acute (adult) respiratory distress syndrome (ARDS).",
+"normal":"<b>Normal lungs.</b>"
+}</script>
+  </div>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · which type?</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Which atelectasis?</small><b data-k="card" style="font-size:1.12em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">Resorption</button><button class="chip sm" data-b="1">Compression</button><button class="chip sm" data-b="2">Contraction</button><button class="chip sm" data-b="3">Patchy</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Aspirated foreign body",0,"Air distal to the obstruction is resorbed."],
+["Blood in the pleural space",1,"Compression: fluid, air, blood or tumor in the pleural space."],
+["Hyaline membrane disease of the newborn",3,"Lack of surfactant."],
+["Fibrosis and scarring of the lung",2,"Contraction (scar) atelectasis."],
+["After an operation",0,"Postoperative atelectasis is a resorption type."],
+["ARDS",3,"Patchy atelectasis from lack of surfactant."]
+]</script>
+  </div>
+</section>
+
+<section class="page" data-t="Where the tumour sits" data-g="3D model" data-p="Part 02 · Spread of lung cancer">
+  <h3><i>2.2</i>Grow it, and watch what it reaches</h3>
+  <p>Each carcinoma starts in its own place, and the place decides the symptoms. Pick a type, then drag the size up: the structures it reaches <mark>light up</mark> and are named below.</p>
+  <div class="ix x3p" data-3d data-ix="tum3d">
+    <div class="cap"><span>3D &middot; drag to rotate</span><em>schematic model</em></div>
+    <canvas></canvas>
+    <div class="l3lab" data-k="lab"></div>
+    <div class="nogl">This device could not start 3D graphics, so the model is hidden. The description below still works.</div>
+  </div>
+  <div class="chips" data-k="ty">
+    <button class="chip sm on" data-v="sq">Squamous</button><button class="chip sm" data-v="sc">Small cell</button>
+    <button class="chip sm" data-v="ad">Adenocarcinoma</button><button class="chip sm" data-v="ap">At the apex</button>
+  </div>
+  <div class="row"><label class="sld">Size of the tumour<input type="range" min="0" max="100" value="40" data-k="sz"><b data-k="szout">40%</b></label></div>
+  <div class="msg" data-k="msg"></div>
+  <div class="msg eff" data-k="eff"></div>
+</section>
+
+<section class="page" data-t="The pleural cavity" data-g="live figure" data-p="Part 03 · Pleura">
+  <div class="part"><div class="pn">03</div><div><small>PART 03</small><b>Pleura</b><span>What fills the pleural cavity · pneumothorax · mesothelioma</span></div></div>
+  <h3><i>3.1</i>Name it by what is inside</h3>
+  <div class="ix" data-ix="lungs" data-start="eff">
+    <div class="cap"><span>Live · fill the right pleural cavity</span><em>schematic, front view</em></div>
+    <canvas class="plot" style="aspect-ratio:1/.7"></canvas>
+    <div class="chips"><button class="chip sm" data-v="eff">Pleural effusion</button><button class="chip sm" data-v="emp">Empyema</button><button class="chip sm" data-v="chy">Chylothorax</button><button class="chip sm" data-v="hem">Hemothorax</button><button class="chip sm" data-v="pnx">Pneumothorax</button><button class="chip sm" data-v="ten">Tension pneumothorax</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{
+"eff":"<b>Pleural effusion:</b> accumulation of fluid in the pleural cavity.",
+"emp":"<b>Empyema:</b> pus in the pleural space.",
+"chy":"<b>Chylothorax:</b> chylous fluid in the pleural space, secondary to obstruction of the <b>thoracic duct</b>, usually by tumor.",
+"hem":"<b>Hemothorax:</b> blood in the pleural cavity. Trauma is a common cause.",
+"pnx":"<b>Pneumothorax:</b> air in the pleural cavity. It can be due to traumatic penetrating chest wall injuries, or spontaneous: primary (without underlying lung disease) or secondary (with underlying lung disease).",
+"ten":"<b>Tension pneumothorax:</b> air cannot leave, so there is a <b>life-threatening shift of thoracic organs across the midline</b>, with pressure on the lung, trachea, heart and other structures. Most commonly seen after traumatic chest injury or in those on mechanical ventilation. Treatment: <b>needle decompression</b>."
+}</script>
+  </div>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Symptoms of pneumothorax</small><span>Shortness of breath · acute chest pain · ↓ blood pressure · ↓ blood O₂ · ↑ heart rate.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Pneumothorax in full" data-g="recall table" data-p="Part 03 &middot; The pleural cavity">
+  <h3><i>3.2</i>Air in the pleural cavity</h3>
+  <p>Of everything that can fill the pleural space, air is the one that can kill within minutes &mdash; so it gets its own page.</p>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Pathophysiology</th><th>Causes</th><th>Symptoms</th><th>Treatment</th></tr>
+      <tr><td>Air enters the pleural space. In a <b>tension</b> pneumothorax the air <b>cannot leave</b>, so pressure builds on the lung, trachea, heart and other structures</td><td><b>Spontaneous / simple</b> &mdash; primary, without underlying lung disease; secondary, with underlying lung disease. <b>Traumatic</b> &mdash; from any trauma, including complications of medical procedures</td><td>Shortness of breath &middot; acute chest pain &middot; decreased blood pressure &middot; decreased blood O&#8322; &middot; increased heart rate</td><td><b>Needle decompression</b></td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note"><b>Tension pneumothorax</b> is the term used when a <mark>life-threatening shift of thoracic organs across the midline</mark> occurs. <b>Any</b> of the causes above can develop into it &mdash; most commonly after traumatic chest injury, or in someone on mechanical ventilation.</div>
+</section>
+
+<section class="page" data-t="Mesothelioma" data-g="live figure" data-p="Part 03 · Pleura">
+  <h3><i>3.3</i>Malignant mesothelioma</h3>
+  <div class="ix" data-ix="lungs" data-start="meso">
+    <div class="cap"><span>Live · gross picture</span><em>schematic</em></div>
+    <canvas class="plot" style="aspect-ratio:1/.66"></canvas>
+    <div class="chips"><button class="chip sm" data-v="meso">Mesothelioma</button><button class="chip sm" data-v="normal">Normal</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{"meso":"<b>Gross:</b> the tumor encases and compresses the lung.","normal":"<b>Normal lungs.</b>"}</script>
+  </div>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Cause</small><span>A rare, highly malignant neoplasm associated with occupational exposure to <b>asbestos in 90%</b> of cases.</span></div>
+    <div class="rvc" data-rv><small>Presentation</small><span>Recurrent pleural effusions, dyspnea and chest pain.</span></div>
+    <div class="rvc" data-rv><small>Microscopic</small><span>Carcinomatous and sarcomatous elements: a <b>biphasic pattern</b>.</span></div>
+    <div class="rvc" data-rv><small>Prognosis</small><span>Poor.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="The three carcinomas" data-g="recall table" data-p="Part 04 &middot; Compared">
+  <h3><i>4.1</i>The three carcinomas, read across a row</h3>
+  <p>Three tumours, and every exam question about them is one cell of this table.</p>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Adenocarcinoma</th><th>Squamous cell</th><th>Small cell</th></tr>
+      <tr><td class="k">Who</td><td><b>Females, non-smokers</b></td><td>Male &gt; female; strongly smoking-related</td><td>Male &gt; female; smoking-related</td></tr>
+      <tr><td class="k">Site</td><td><b>Peripheral</b>, on a scar</td><td><b>Central</b>, related to a bronchus</td><td><b>Central</b></td></tr>
+      <tr><td class="k">Gross</td><td>Peripheral mass</td><td>Grey-white bronchial mass</td><td>Grey-white masses</td></tr>
+      <tr><td class="k">Microscopy</td><td>Acinar, papillary, mucinous, solid</td><td>Malignant squamous epithelium with <b>cell nests</b></td><td>Small round or polygonal cells in clusters</td></tr>
+      <tr><td class="k">Extra</td><td><b>KRAS</b>; spreads to the pleura</td><td><b>PTH</b> &rarr; hypercalcaemia</td><td><b>MYCL</b>; aggressive; paraneoplastic</td></tr>
+      <tr><td class="k">Treatment</td><td>Surgery (non&ndash;small cell)</td><td>Surgery (non&ndash;small cell)</td><td>Chemotherapy and radiation</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note"><b>Adenocarcinoma is the one in non-smoking women</b>, and the one that sits <b>peripherally on a scar</b>. The other two are central and smoking-related, and the one you do <b>not</b> operate on is small cell.</div>
+</section>
+
+<section class="page" data-t="The lesions compared" data-g="recall table" data-p="Part 04 &middot; Compared">
+  <div class="part"><div class="pn">04</div><div><small>PART 04</small><b>The lesions compared</b><span>Atelectasis and the pleural lesions, side by side</span></div></div>
+  <h3><i>4.2</i>Read across a row</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Lesion</th><th>What it is</th><th>Cause or mechanism</th><th>Key point</th></tr>
+      <tr><td class="k">Resorption atelectasis</td><td>Collapse from air resorbed distal to an obstruction</td><td>Obstruction</td><td>Foreign body, COPD, post-operative</td></tr>
+      <tr><td class="k">Compression atelectasis</td><td>Collapse from pressure in the pleural space</td><td>Fluid, air, blood or tumour in the pleural space</td><td>&mdash;</td></tr>
+      <tr><td class="k">Contraction atelectasis</td><td>Collapse from scarring</td><td>Fibrosis and scarring of the lung</td><td>&mdash;</td></tr>
+      <tr><td class="k">Patchy atelectasis</td><td>Collapse from lack of surfactant</td><td>No surfactant</td><td>Hyaline membrane disease of the newborn; ARDS</td></tr>
+          </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Pleural lesions compared" data-g="recall table" data-p="Part 04 &middot; Compared">
+  <h3><i>4.3</i>And the pleural lesions</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Lesion</th><th>What it is</th><th>Cause or mechanism</th><th>Key point</th></tr>
+      <tr><td class="k">Pleural effusion</td><td>Fluid in the pleural cavity</td><td>&mdash;</td><td>&mdash;</td></tr>
+      <tr><td class="k">Empyema</td><td>Pus in the pleural space</td><td>&mdash;</td><td>&mdash;</td></tr>
+      <tr><td class="k">Chylothorax</td><td>Chylous fluid in the pleural space</td><td>Thoracic duct obstruction</td><td>Usually by tumour</td></tr>
+      <tr><td class="k">Haemothorax</td><td>Blood in the pleural cavity</td><td>Trauma</td><td>A common cause</td></tr>
+      <tr><td class="k">Pneumothorax</td><td>Air in the pleural cavity</td><td>Traumatic or spontaneous</td><td>Tension: life-threatening mediastinal shift</td></tr>
+      <tr><td class="k">Mesothelioma</td><td>Rare, highly malignant pleural neoplasm</td><td>Asbestos, 90%</td><td>Encases the lung; biphasic; poor prognosis</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <div class="part"><div class="pn">05</div><div><small>PART 05</small><b>Rapid revision</b><span>One-liners &middot; the mnemonic vault &middot; the traps</span></div></div>
+  <h3><i>5.1</i>Must-know one-liners</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">What is atelectasis?</td><td>An area of collapsed or non-expanded lung</td></tr>
+      <tr><td class="k">Is atelectasis reversible?</td><td>Yes, but it predisposes to infection, from decreased mucociliary clearance</td></tr>
+      <tr><td class="k">Resorption atelectasis?</td><td>Air resorbed distal to an obstruction: foreign body, COPD, post-operative</td></tr>
+      <tr><td class="k">Compression atelectasis?</td><td>Fluid, air, blood or tumour in the pleural space</td></tr>
+      <tr><td class="k">Contraction atelectasis?</td><td>Fibrosis and scarring of the lung</td></tr>
+      <tr><td class="k">Patchy atelectasis?</td><td>Lack of surfactant: hyaline membrane disease of the newborn, ARDS</td></tr>
+      <tr><td class="k">Empyema?</td><td>Pus in the pleural space</td></tr>
+      <tr><td class="k">Chylothorax cause?</td><td>Thoracic duct obstruction, usually by tumour</td></tr>
+      <tr><td class="k">Common cause of haemothorax?</td><td>Trauma</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; part 2" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <h3><i>5.1</i>One-liners, continued</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Tension pneumothorax?</td><td>A life-threatening shift of thoracic organs across the midline</td></tr>
+      <tr><td class="k">Primary vs secondary spontaneous pneumothorax?</td><td>Primary: no underlying lung disease &middot; secondary: with underlying lung disease</td></tr>
+      <tr><td class="k">Treatment of tension pneumothorax?</td><td>Needle decompression</td></tr>
+      <tr><td class="k">Mesothelioma and asbestos?</td><td>Occupational asbestos exposure in 90% of cases</td></tr>
+      <tr><td class="k">Mesothelioma microscopy?</td><td>Carcinomatous and sarcomatous elements: a biphasic pattern</td></tr>
+      <tr><td class="k">Horner syndrome?</td><td>Ptosis, miosis, anhidrosis, enophthalmos</td></tr>
+      <tr><td class="k">PTH-related hypercalcaemia?</td><td>Squamous cell carcinoma</td></tr>
+      <tr><td class="k">Adenocarcinoma?</td><td>Females, non-smokers, peripheral, scar carcinoma</td></tr>
+      <tr><td class="k">Most common malignant neoplasm in the lung?</td><td>Metastatic carcinoma: breast, stomach, pancreas, colon</td></tr>
+      <tr><td class="k">Lung cancer age and survival?</td><td>50&ndash;80 years; overall 5-year survival 16%</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Mnemonics and traps" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <h3><i>5.2</i>The mnemonic vault</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Atelectasis &middot; R&ndash;C&ndash;C&ndash;P</small><span><b>R</b>esorption, <b>C</b>ompression, <b>C</b>ontraction, <b>P</b>atchy.</span></div>
+    <div class="rvc" data-rv><small>What is in the pleural space</small><span>Fluid = effusion &middot; pus = empyema &middot; chyle = chylothorax &middot; blood = haemothorax &middot; air = pneumothorax.</span></div>
+    <div class="rvc" data-rv><small>Mesothelioma &middot; A&ndash;B&ndash;C</small><span><b>A</b>sbestos, 90% &middot; <b>B</b>iphasic &middot; <b>C</b>ompresses the lung.</span></div>
+    <div class="rvc" data-rv><small>Horner &middot; P&ndash;M&ndash;A&ndash;E</small><span><b>P</b>tosis, <b>M</b>iosis, <b>A</b>nhidrosis, <b>E</b>nophthalmos.</span></div>
+    <div class="rvc" data-rv><small>Lung cancer genes</small><span><b>S</b>mall = <b>MYCL</b> &middot; <b>A</b>deno = <b>KRAS</b>. Tumour suppressors: TP53 and RB1.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Classic exam traps" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <h3><i>5.3</i>Classic exam traps</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>If atelectasis is reversible, why does it matter?</small><span>It still <b>predisposes to infection</b>, because mucociliary clearance is decreased.</span></div>
+    <div class="rvc" data-rv><small>Compression or resorption &mdash; which comes from the pleural space?</small><span><b>Compression</b> comes from the pleural space; <b>resorption</b> from an airway obstruction.</span></div>
+    <div class="rvc" data-rv><small>Is patchy atelectasis about obstruction?</small><span><b>No &mdash; about surfactant.</b></span></div>
+    <div class="rvc" data-rv><small>What usually blocks the thoracic duct?</small><span>A <b>tumour</b>, giving chylothorax.</span></div>
+    <div class="rvc" data-rv><small>Eaton-Lambert or myasthenia gravis &mdash; which is presynaptic?</small><span><b>Eaton-Lambert is presynaptic</b>; myasthenia gravis is postsynaptic.</span></div>
+    <div class="rvc" data-rv><small>Is small cell carcinoma operated on?</small><span><b>No.</b> Chemotherapy and radiation. Surgery is for non&ndash;small cell.</span></div>
+    <div class="rvc" data-rv><small>Are primaries the commonest lung malignancy?</small><span><b>No &mdash; metastases are.</b></span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Quick quiz" data-g="8 questions" data-p="Quick quiz">
+  <h3><i>✓</i>Quick quiz: which one is it?</h3>
+  <p style="font-size:.9em;color:var(--ink-2)">Eight questions, one at a time. Every answer is on the pages you just turned.</p>
+  <div class="ix" data-ix="quiz"><div data-k="qs"></div><div class="score" data-k="sc"></div>
+    <div class="row" style="justify-content:center;margin-top:.3em"><button class="btn gh" data-a="reset">Try again</button></div>
+    <script type="application/json">[
+["The most common malignant neoplasm in the lung is",["Adenocarcinoma","Squamous cell carcinoma","Small cell carcinoma","Metastatic carcinoma"],3,"It typically causes multiple, bilateral, scattered nodules."],
+["Which tumor is typically peripheral and seen in non-smoking females?",["Squamous cell carcinoma","Small cell carcinoma","Adenocarcinoma","Mesothelioma"],2,"Usually on top of a scar."],
+["Ptosis, miosis, anhidrosis and enophthalmos in a patient with an apical lung tumor is",["Superior vena cava syndrome","Horner syndrome","Eaton–Lambert syndrome","Caplan syndrome"],1,"Infiltration of the sympathetic nerve trunk."],
+["Hoarseness in lung cancer means involvement of the",["Phrenic nerve","Vagus trunk","Recurrent laryngeal nerve","Sympathetic trunk"],2,"Phrenic nerve damage causes diaphragmatic paralysis."],
+["Collapse of lung due to resorption of air distal to a blocked bronchus is",["Compression atelectasis","Contraction atelectasis","Patchy atelectasis","Obstruction atelectasis"],3,"Examples: foreign body, COPD, postoperative."],
+["Chylothorax is usually due to",["Trauma to the chest wall","Obstruction of the thoracic duct by tumor","Heart failure","Asbestos exposure"],1,"Chylous fluid in the pleural space."],
+["The treatment of tension pneumothorax is",["Antibiotics","Needle decompression","Chemotherapy","Corticosteroids"],1,"Air cannot leave; organs shift across the midline."],
+["Microscopically, malignant mesothelioma shows",["Cell nests","Small round cells in clusters","A biphasic pattern","Caseating granulomas"],2,"Carcinomatous and sarcomatous elements."]
+]</script>
+  </div>
+</section>

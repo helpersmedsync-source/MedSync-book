@@ -1,0 +1,222 @@
+<!-- p0 -->
+<section class="page pl"><div class="pin cover">
+  <div class="rh"><span>RES module · pilot</span><span>Physiology · Mechanics of breathing</span></div>
+  <div class="kick">The Helpers MedSync · Year 2 · Semester 3</div>
+  <h1>RES Interactive Book</h1>
+  <p class="hand">Pilot: Mechanics &amp; regulation of breathing</p>
+  <p style="font-size:.86em;color:var(--ink-2)">Built from last year's Respiratory Physiology lecture 3 to test the new page turning and the new interactive figures.</p>
+  <ul class="toc" id="toc"></ul>
+  <div class="note"><b>How to use it.</b> Drag a page corner or swipe to turn. Every blue-labelled box is live: tap, drag or slide it. Turn on <b>Sound</b> in the top bar to hear the breathing.</div>
+  <span class="pno">1</span>
+</div></section>
+
+<!-- p1 -->
+<section class="page pr"><div class="pin">
+  <div class="rh"><span>Part 01 · Mechanics of breathing</span><span>Physiology L3</span></div>
+  <div class="part"><div class="pn">01</div><div><small>PART 01</small><b>Mechanics of breathing</b><span>The respiratory cycle · quiet breathing · forced breathing</span></div></div>
+  <h3><i>1.1</i>The respiratory cycle</h3>
+  <div class="ix" data-ix="cycle">
+    <div class="cap"><span>Live · see it, hear it</span><em data-k="rate"></em></div>
+    <svg class="lungs" viewBox="0 0 300 214" aria-hidden="true">
+      <g data-k="air" fill="none" stroke="#2e86de" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0"><path d="M150 0v16M144 10l6 7 6-7"/></g>
+      <path d="M144 22h12v40h-12z" fill="#fff" stroke="#3f4bb8" stroke-width="3" stroke-linejoin="round"/>
+      <g data-k="lg">
+        <path d="M128 54C100 42 62 72 52 122c-6 30-2 56 8 64 24 8 58 2 72-8 6-26 6-86-4-124z" fill="#dfe6ff" stroke="#3f4bb8" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M172 54c28-12 66 18 76 68 6 30 2 56-8 64-24 8-58 2-72-8-6-26-6-86 4-124z" fill="#e9defc" stroke="#6b4fc4" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M150 62l-34 32M150 62l34 32M116 94l-22 44M116 94l8 50M184 94l22 44M184 94l-8 50" fill="none" stroke="#3f4bb8" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      </g>
+      <path data-k="dia" d="M36 202Q150 172 264 202" fill="none" stroke="#d64545" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+    <canvas class="trace" data-k="tr"></canvas>
+    <ul class="lst">
+      <li data-ph="in">Inspiration <small>· active · 1.3 s</small></li>
+      <li data-ph="out">Expiration <small>· passive · 1.7 s</small></li>
+      <li data-ph="pause">Expiratory pause <small>· rest · about 0.7 s</small></li>
+    </ul>
+    <div class="chips" style="justify-content:center"><button class="chip on" data-m="quiet">Quiet breathing</button><button class="chip" data-m="ex">Rapid (muscular exercise)</button></div>
+  </div>
+  <ul>
+    <li>The <mark>expiratory pause</mark> is a period of rest after expiration.</li>
+    <li>It is <mark>absent in rapid respiration</mark>, as in muscular exercise. Tap the second button and watch the pause disappear.</li>
+  </ul>
+  <span class="pno">2</span>
+</div></section>
+
+<!-- p2 -->
+<section class="page pl"><div class="pin">
+  <div class="rh"><span>Part 01 · Mechanics of breathing</span><span>Physiology L3</span></div>
+  <h3><i>1.2</i>Inside the chest: who is working?</h3>
+  <div class="ix x3" data-ix="chest">
+    <div class="cap"><span>3D · drag to rotate</span><em>schematic model</em></div>
+    <canvas></canvas>
+    <div class="nogl">This device could not start 3D graphics, so the model is hidden. The controls and numbers below still work.</div>
+    <div class="hud"><div class="ph" data-k="ph">Inspiration<small>active</small></div><div class="pr"><small>Intrapulmonary pressure</small><span data-k="pr">0</span> mmHg</div></div>
+  </div>
+  <div class="row" style="justify-content:space-between">
+    <div class="seg" data-k="mode"><button class="on" data-v="quiet">Quiet</button><button data-v="forced">Forced</button></div>
+    <div class="seg" data-k="ctl"><button class="on" data-v="auto">Auto</button><button data-v="in">Breathe in</button><button data-v="out">Breathe out</button></div>
+  </div>
+  <div class="chips" data-k="mus">
+    <span class="chip sm" data-g="dia">Diaphragm</span><span class="chip sm" data-g="ext">External intercostals</span>
+    <span class="chip sm" data-g="acc">Accessory muscles</span><span class="chip sm" data-g="int">Internal intercostals</span><span class="chip sm" data-g="abd">Abdominal muscles</span>
+  </div>
+  <div class="msg" data-k="msg"></div>
+  <span class="pno">3</span>
+</div></section>
+
+<!-- p3 -->
+<section class="page pr"><div class="pin">
+  <div class="rh"><span>Part 01 · Mechanics of breathing</span><span>Physiology L3</span></div>
+  <h3><i>1.3</i>Quiet vs forced: fill the table from memory</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell to check yourself</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Quiet inspiration</th><th>Quiet expiration</th></tr>
+      <tr><td class="k">Process</td><td>Active</td><td>Passive</td></tr>
+      <tr><td class="k">Caused by</td><td>Contraction of the diaphragm and external intercostal muscles</td><td>Relaxation of the diaphragm and external intercostal muscles</td></tr>
+      <tr><td class="k">Thoracic cavity</td><td>Increased in all dimensions</td><td>Decreased in all dimensions</td></tr>
+      <tr><td class="k">Intrapulmonary pressure</td><td>Decreases to −1 mmHg</td><td>Increases to about +1 mmHg</td></tr>
+      <tr><td class="k">Air</td><td>Rushes inside the lungs</td><td>Rushes outside the lungs</td></tr>
+      <tr><th></th><th>Forced inspiration</th><th>Forced expiration</th></tr>
+      <tr><td class="k">Process</td><td>Active</td><td>Active</td></tr>
+      <tr><td class="k">Caused by</td><td>Contraction of the accessory muscles</td><td>Contraction of abdominal and internal intercostal muscles</td></tr>
+      <tr><td class="k">Intrapulmonary pressure</td><td>Decreases to about −20 mmHg</td><td>Increases to about +30 mmHg</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <p><b>Accessory muscles of respiration</b> (forced inspiration):</p>
+  <div class="chips"><span class="chip sm">Sternocleidomastoid</span><span class="chip sm">Serratus anterior</span><span class="chip sm">Scaleni</span><span class="chip sm">Pectoralis minor</span><span class="chip sm">Latissimus dorsi</span></div>
+  <ul>
+    <li>The diaphragm accounts for about <mark>75%</mark> of the increase in chest size (vertical diameter).</li>
+    <li>External intercostals <mark>elevate and protrude the ribs forward</mark>: transverse and anteroposterior diameters.</li>
+  </ul>
+  <span class="pno">4</span>
+</div></section>
+
+<!-- p4 -->
+<section class="page pl"><div class="pin">
+  <div class="rh"><span>Part 02 · Respiratory centres</span><span>Physiology L3</span></div>
+  <div class="part"><div class="pn">02</div><div><small>PART 02</small><b>Respiratory centres</b><span>Groups of neurons that control the rate, rhythm and force of respiration</span></div></div>
+  <h3><i>2.1</i>The four centres and how the rhythm is made</h3>
+  <div class="ix" data-ix="centres">
+    <div class="cap"><span data-k="capt">Tap a centre</span><div class="seg"><button class="on" data-v="explore">Explore</button><button data-v="rhythm">Rhythm</button></div></div>
+    <svg class="map" viewBox="0 0 360 232">
+      <path d="M22 14h150a14 14 0 0 1 14 14v84H8V28a14 14 0 0 1 14-14z" fill="#f5f1ff" stroke="#d9cdf7"/>
+      <path d="M8 116h178v88a14 14 0 0 1-14 14H22a14 14 0 0 1-14-14z" fill="#eef6ff" stroke="#cfe0f7"/>
+      <text class="rg" x="16" y="28">PONS</text><text class="rg" x="16" y="212">MEDULLA</text>
+      <path class="ed inh" data-e="e2" d="M97 58v20"/><text class="sg inh" data-e="e2" x="103" y="72">−</text>
+      <path class="ed" data-e="e1" d="M97 104v46"/><text class="sg" data-e="e1" x="103" y="132">+</text>
+      <path class="ed inh" data-e="e3" d="M244 44C200 44 190 91 156 91"/><text class="sg inh" data-e="e3" x="196" y="60">−</text>
+      <path class="ed" data-e="e4" d="M148 158C200 150 220 112 262 108"/><text class="sg" data-e="e4" x="200" y="128">+</text>
+      <path class="ed" data-e="e5" d="M148 166C200 166 220 148 262 148"/><text class="sg" data-e="e5" x="222" y="160">+</text>
+      <path class="ed" data-e="e6" d="M170 196C210 196 230 188 262 188"/><text class="sg" data-e="e6" x="222" y="186">+</text>
+      <path class="ed" data-e="e7" d="M170 204C210 210 230 222 262 220"/><text class="sg" data-e="e7" x="218" y="225">+</text>
+      <g class="nd" data-n="pn"><rect x="38" y="32" width="118" height="26" rx="13"/><text x="97" y="49" text-anchor="middle">Pneumotaxic centre</text></g>
+      <g class="nd" data-n="ap"><rect x="38" y="78" width="118" height="26" rx="13"/><text x="97" y="95" text-anchor="middle">Apneustic centre</text></g>
+      <g class="nd" data-n="drg"><rect x="46" y="150" width="102" height="26" rx="13"/><text x="97" y="167" text-anchor="middle">DRG · inspiratory</text></g>
+      <g class="nd" data-n="vrg"><rect x="68" y="186" width="102" height="26" rx="13"/><text x="119" y="203" text-anchor="middle">VRG · expiratory</text></g>
+      <g class="mu" data-m="vag"><rect x="244" y="32" width="108" height="24" rx="6"/><text x="298" y="48" text-anchor="middle">Lung stretch · vagus</text></g>
+      <g class="mu" data-m="dia"><rect x="262" y="96" width="90" height="24" rx="6"/><text x="307" y="112" text-anchor="middle">Diaphragm</text></g>
+      <g class="mu" data-m="ext"><rect x="262" y="136" width="90" height="24" rx="6"/><text x="307" y="152" text-anchor="middle">Ext. intercostals</text></g>
+      <g class="mu" data-m="int"><rect x="262" y="176" width="90" height="24" rx="6"/><text x="307" y="192" text-anchor="middle">Int. intercostals</text></g>
+      <g class="mu" data-m="acc"><rect x="262" y="206" width="90" height="22" rx="6"/><text x="307" y="221" text-anchor="middle">Accessory muscles</text></g>
+    </svg>
+    <div class="msg" data-k="msg"></div>
+    <div class="steps" data-k="steps" hidden><button class="btn gh" data-a="back">Back</button><div class="dots"><i></i><i></i><i></i><i></i><i></i></div><button class="btn" data-a="next">Next</button></div>
+  </div>
+  <span class="pno">5</span>
+</div></section>
+
+<!-- p5 -->
+<section class="page pr"><div class="pin">
+  <div class="rh"><span>Part 02 · Respiratory centres</span><span>Physiology L3</span></div>
+  <h3><i>2.2</i>Turn the pneumotaxic signal up and down</h3>
+  <div class="ix" data-ix="pneumo">
+    <div class="cap"><span>Live · slide it</span><em>trace window: 30 s</em></div>
+    <canvas class="trace" data-k="tr" style="height:6.2em"></canvas>
+    <input type="range" min="0" max="100" value="50" data-k="sl" aria-label="Pneumotaxic signal strength">
+    <div class="sl"><span>Weak signal</span><span>Strong signal</span></div>
+    <div class="read"><div><small>Pneumotaxic signal</small><b data-k="s">–</b></div><div><small>Inspiration lasts</small><b data-k="ti">–</b></div><div><small>Respiratory rate</small><b data-k="rr">–</b></div></div>
+  </div>
+  <ul>
+    <li>The pneumotaxic centre <mark>turns off inspiration</mark>, limits the size of the tidal volume and, secondarily, regulates the respiratory rate.</li>
+    <li><b>Strong signal:</b> inspiration may reach <mark>0.5 s</mark>; rate <mark>30–40/min</mark>.</li>
+    <li><b>Weak signal:</b> inspiration may reach <mark>2 s</mark>; rate <mark>3–5/min</mark>.</li>
+  </ul>
+  <h3><i>2.3</i>The inspiratory ramp signal</h3>
+  <div class="ix" data-ix="ramp">
+    <div class="cap"><span>Live · DRG discharge</span><em>one breath after another</em></div>
+    <canvas class="trace" data-k="tr" style="height:4.2em"></canvas>
+  </div>
+  <p style="font-size:.9em">DRG signals <mark>begin weakly and increase steadily</mark> (a ramp), then <mark>stop suddenly</mark>; expiration occurs, then a new cycle starts. Output reaches the diaphragm through the <mark>phrenic nerve</mark>.</p>
+  <span class="pno">6</span>
+</div></section>
+
+<!-- p6 -->
+<section class="page pl"><div class="pin">
+  <div class="rh"><span>Part 03 · Regulation of respiration</span><span>Physiology L3</span></div>
+  <div class="part"><div class="pn">03</div><div><small>PART 03</small><b>Regulation of respiration</b><span>Chemical regulation · nervous regulation</span></div></div>
+  <h3><i>3.1</i>Chemical regulation: change the blood gases</h3>
+  <div class="ix" data-ix="chem">
+    <div class="cap"><span>Live · slide the gases</span><em>drive bar is qualitative</em></div>
+    <canvas class="chem" data-k="cv"></canvas>
+    <div class="sl" style="margin-top:.4em"><span>Arterial PO₂</span><span data-k="o2v">100 mmHg</span></div>
+    <input type="range" min="30" max="100" value="100" data-k="o2" aria-label="Arterial PO2">
+    <div class="sl"><span>Arterial PCO₂</span><span data-k="co2v">normal</span></div>
+    <input type="range" min="0" max="100" value="0" data-k="co2" aria-label="Arterial PCO2">
+    <div class="sl"><span>Stimulation of the respiratory centre</span><span></span></div>
+    <div class="drive"><i data-k="dr"></i></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+  <span class="pno">7</span>
+</div></section>
+
+<!-- p7 -->
+<section class="page pr"><div class="pin">
+  <div class="rh"><span>Part 03 · Regulation of respiration</span><span>Physiology L3</span></div>
+  <h3><i>3.2</i>Central vs peripheral chemoreceptors</h3>
+  <ul>
+    <li><b>Central</b> (medulla oblongata): stimulated by <mark>increased H⁺ in the CSF</mark>. H⁺ does not pass the blood–brain barrier; CO₂ enters the CSF and reacts with H₂O to give carbonic acid, which dissociates into HCO₃⁻ and H⁺.</li>
+    <li><b>Peripheral</b> (aortic and carotid bodies): <mark>decreased PO₂ is the main stimulus</mark>; increased CO₂ and decreased pH are weaker stimuli. Afferents travel in the <mark>vagus and glossopharyngeal</mark> nerves to the dorsal inspiratory area.</li>
+    <li>The respiratory centre is stimulated <mark>more by a rise in CO₂</mark> than by a drop in O₂, and only when arterial PO₂ falls <mark>below 60 mmHg</mark>.</li>
+  </ul>
+  <h3><i>3.3</i>Higher centres: try each one</h3>
+  <div class="ix" data-ix="higher">
+    <div class="cap"><span>Live · tap a trigger</span><em data-k="src"></em></div>
+    <canvas class="trace" data-k="tr"></canvas>
+    <div class="chips">
+      <button class="chip sm on" data-v="rest">Resting</button><button class="chip sm" data-v="hyper">Voluntary hyperventilation</button><button class="chip sm" data-v="apnea">Voluntary apnea</button>
+      <button class="chip sm" data-v="mpain">Mild pain</button><button class="chip sm" data-v="spain">Severe pain</button><button class="chip sm" data-v="temp">Raised temperature</button>
+      <button class="chip sm" data-v="memo">Mild emotion</button><button class="chip sm" data-v="semo">Severe emotion</button>
+    </div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+  <span class="pno">8</span>
+</div></section>
+
+<!-- p8 -->
+<section class="page pl"><div class="pin">
+  <div class="rh"><span>Part 03 · Regulation of respiration</span><span>Physiology L3</span></div>
+  <h3><i>3.4</i>Reflexes from the body: build each arc</h3>
+  <div class="ix" data-ix="reflex">
+    <div class="cap"><span>Recall · pick a reflex, then reveal</span><em data-k="grp"></em></div>
+    <div class="chips" data-k="list"></div>
+    <div class="arc"><div class="cd hid" data-c="0"><small>Trigger</small><span></span></div><div class="ar">→</div><div class="cd hid" data-c="1"><small>Pathway</small><span></span></div><div class="ar">→</div><div class="cd hid" data-c="2"><small>Response</small><span></span></div></div>
+  </div>
+  <div class="note"><b>Do not mix them up.</b> Sneezing: forced expiration against an <b>opened</b> glottis. Cough: deep forced expiration against a <b>closed</b> glottis which opens suddenly.</div>
+  <ul>
+    <li><b>Afferents from other systems:</b> respiratory, cardiovascular, skeletal muscle, viscera.</li>
+    <li>Proprioceptor impulses help <mark>increase ventilation during exercise</mark>.</li>
+  </ul>
+  <span class="pno">9</span>
+</div></section>
+
+<!-- p9 -->
+<section class="page pr"><div class="pin">
+  <div class="rh"><span>Quick quiz</span><span>Physiology L3</span></div>
+  <h3><i>✓</i>Quick quiz: which one is it?</h3>
+  <p style="font-size:.9em;color:var(--ink-2)">Eight questions, one at a time. Every answer is on the pages you just turned.</p>
+  <div class="ix" data-ix="quiz"><div data-k="qs"></div><div class="score" data-k="sc"></div>
+    <div class="row" style="justify-content:center;margin-top:.3em"><button class="btn gh" data-a="reset">Try again</button></div></div>
+  <span class="pno">10</span>
+</div></section>

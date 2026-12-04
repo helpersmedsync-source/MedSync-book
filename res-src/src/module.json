@@ -1,0 +1,174 @@
+{
+ "id": "res",
+ "title": "Respiratory module",
+ "kicker": "MedSync Interactive Book · Year 2 · Semester 3",
+ "note": "Built from last year's Respiratory lectures (Medicine 2024 drive). Every book will be re-checked against this year's lectures and pamphlets when they arrive.",
+ "subjects": [
+  {
+   "name": "Physiology",
+   "short": "Physiology",
+   "color": "#2e86de",
+   "lectures": [
+    {
+     "id": "phy-l1",
+     "lec": "L1",
+     "title": "Organization and pulmonary function tests"
+    },
+    {
+     "id": "phy-l2",
+     "lec": "L2",
+     "title": "Transport of gases"
+    },
+    {
+     "id": "phy-l3",
+     "lec": "L3",
+     "title": "Mechanics and regulation of breathing"
+    }
+   ]
+  },
+  {
+   "name": "Anatomy",
+   "short": "Anatomy",
+   "color": "#d64545",
+   "lectures": [
+    {
+     "id": "ana-l1",
+     "lec": "L1",
+     "title": "Thoracic wall and diaphragm"
+    },
+    {
+     "id": "ana-l2",
+     "lec": "L2",
+     "title": "Anatomy and development of the lungs and pleurae"
+    },
+    {
+     "id": "ana-l3",
+     "lec": "L3",
+     "title": "Divisions and contents of the mediastinum"
+    }
+   ]
+  },
+  {
+   "name": "Histology",
+   "short": "Histology",
+   "color": "#8a55e0",
+   "lectures": [
+    {
+     "id": "his-l1",
+     "lec": "L1",
+     "title": "Nose, larynx, trachea and the respiratory epithelium"
+    },
+    {
+     "id": "his-l2",
+     "lec": "L2",
+     "title": "Bronchial tree, alveoli and the blood–gas barrier"
+    }
+   ]
+  },
+  {
+   "name": "Biochemistry",
+   "short": "Biochemistry",
+   "color": "#e0a422",
+   "lectures": [
+    {
+     "id": "bio-l1",
+     "lec": "L1",
+     "title": "Gas transport and acid–base balance"
+    }
+   ]
+  },
+  {
+   "name": "Pathology",
+   "short": "Pathology",
+   "color": "#c0392b",
+   "lectures": [
+    {
+     "id": "pat-l1",
+     "lec": "L1",
+     "title": "Rhinosinusitis, pneumonia and lung abscess"
+    },
+    {
+     "id": "pat-l2",
+     "lec": "L2",
+     "title": "Tuberculosis, sarcoidosis and pulmonary edema"
+    },
+    {
+     "id": "pat-l3",
+     "lec": "L3",
+     "title": "Obstructive and restrictive lung diseases"
+    },
+    {
+     "id": "pat-l4",
+     "lec": "L4",
+     "title": "Lung tumors, atelectasis and pleural diseases"
+    }
+   ]
+  },
+  {
+   "name": "Microbiology",
+   "short": "Microbiology",
+   "color": "#1e9e62",
+   "lectures": [
+    {
+     "id": "mic-l1",
+     "lec": "L1",
+     "title": "Upper respiratory tract infection I"
+    },
+    {
+     "id": "mic-l2",
+     "lec": "L2",
+     "title": "Upper respiratory tract infection II: sore throat"
+    },
+    {
+     "id": "mic-l5",
+     "lec": "L3",
+     "title": "Tuberculosis: the organism and its diagnosis"
+    },
+    {
+     "id": "mic-l3",
+     "lec": "L4",
+     "title": "Bacterial pneumonia, typical and atypical"
+    },
+    {
+     "id": "mic-l4",
+     "lec": "L5",
+     "title": "Viral pneumonia and influenza"
+    },
+    {
+     "id": "mic-l6",
+     "lec": "L6",
+     "title": "Systemic fungal infections of the lung"
+    }
+   ]
+  },
+  {
+   "name": "Pharmacology",
+   "short": "Pharmacology",
+   "color": "#16a3a3",
+   "lectures": [
+    {
+     "id": "pha-l1",
+     "lec": "L1",
+     "title": "Treatment of respiratory tract infection"
+    },
+    {
+     "id": "pha-l2",
+     "lec": "L2",
+     "title": "Drug therapy of bronchial asthma"
+    }
+   ]
+  },
+  {
+   "name": "Parasitology",
+   "short": "Parasitology",
+   "color": "#b5651d",
+   "lectures": [
+    {
+     "id": "par-l1",
+     "lec": "L1",
+     "title": "Paragonimus westermani and house dust mites"
+    }
+   ]
+  }
+ ]
+}

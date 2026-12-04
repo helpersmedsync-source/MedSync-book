@@ -1,0 +1,358 @@
+<section class="page" data-t="The respiratory cycle" data-g="live lungs + sound" data-p="Part 01 · Mechanics of breathing">
+  <div class="part"><div class="pn">01</div><div><small>PART 01</small><b>Mechanics of breathing</b><span>The respiratory cycle · quiet breathing · forced breathing</span></div></div>
+  <h3><i>1.1</i>The respiratory cycle</h3>
+  <div class="ix" data-ix="cycle">
+    <div class="cap"><span>Live · see it, hear it</span><em data-k="rate"></em></div>
+    <svg class="lungs" viewBox="0 0 300 214" aria-hidden="true">
+      <g data-k="air" fill="none" stroke="#2e86de" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0"><path d="M150 0v16M144 10l6 7 6-7"/></g>
+      <path d="M144 22h12v40h-12z" fill="#fff" stroke="#3f4bb8" stroke-width="3" stroke-linejoin="round"/>
+      <g data-k="lg">
+        <path d="M128 54C100 42 62 72 52 122c-6 30-2 56 8 64 24 8 58 2 72-8 6-26 6-86-4-124z" fill="#dfe6ff" stroke="#3f4bb8" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M172 54c28-12 66 18 76 68 6 30 2 56-8 64-24 8-58 2-72-8-6-26-6-86 4-124z" fill="#e9defc" stroke="#6b4fc4" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M150 62l-34 32M150 62l34 32M116 94l-22 44M116 94l8 50M184 94l22 44M184 94l-8 50" fill="none" stroke="#3f4bb8" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      </g>
+      <path data-k="dia" d="M36 202Q150 172 264 202" fill="none" stroke="#d64545" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+    <canvas class="trace" data-k="tr"></canvas>
+    <ul class="lst">
+      <li data-ph="in">Inspiration <small>· active · 1.3 s</small></li>
+      <li data-ph="out">Expiration <small>· passive · 1.7 s</small></li>
+      <li data-ph="pause">Expiratory pause <small>· rest · about 0.7 s</small></li>
+    </ul>
+    <div class="chips" style="justify-content:center"><button class="chip on" data-m="quiet">Quiet breathing</button><button class="chip" data-m="ex">Rapid (muscular exercise)</button></div>
+  </div>
+  <ul>
+    <li>The <mark>expiratory pause</mark> is a period of rest after expiration.</li>
+    <li>It is <mark>absent in rapid respiration</mark>, as in muscular exercise. Tap the second button and watch the pause disappear.</li>
+  </ul>
+</section>
+
+<section class="page" data-t="Inside the chest" data-g="3D model" data-p="Part 01 · Mechanics of breathing">
+  <h3><i>1.2</i>Inside the chest: who is working?</h3>
+  <div class="ix x3" data-ix="chest">
+    <div class="cap"><span>3D · drag to rotate</span><em>schematic model</em></div>
+    <canvas></canvas>
+    <div class="nogl">This device could not start 3D graphics, so the model is hidden. The controls and numbers below still work.</div>
+    <div class="hud"><div class="ph" data-k="ph">Inspiration<small>active</small></div><div class="pr"><small>Intrapulmonary pressure</small><span data-k="pr">0</span> mmHg</div></div>
+  </div>
+  <div class="row" style="justify-content:space-between">
+    <div class="seg" data-k="mode"><button class="on" data-v="quiet">Quiet</button><button data-v="forced">Forced</button></div>
+    <div class="seg" data-k="ctl"><button class="on" data-v="auto">Auto</button><button data-v="in">Breathe in</button><button data-v="out">Breathe out</button></div>
+  </div>
+  <div class="chips" data-k="mus">
+    <span class="chip sm" data-g="dia">Diaphragm</span><span class="chip sm" data-g="ext">External intercostals</span>
+    <span class="chip sm" data-g="acc">Accessory muscles</span><span class="chip sm" data-g="int">Internal intercostals</span><span class="chip sm" data-g="abd">Abdominal muscles</span>
+  </div>
+  <div class="msg" data-k="msg"></div>
+</section>
+
+<section class="page" data-t="Quiet vs forced" data-g="recall table" data-p="Part 01 · Mechanics of breathing">
+  <h3><i>1.3</i>Quiet vs forced: fill the table from memory</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell to check yourself</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Quiet inspiration</th><th>Quiet expiration</th></tr>
+      <tr><td class="k">Process</td><td>Active</td><td>Passive</td></tr>
+      <tr><td class="k">Caused by</td><td>Contraction of the diaphragm and external intercostal muscles</td><td>Relaxation of the diaphragm and external intercostal muscles</td></tr>
+      <tr><td class="k">Thoracic cavity</td><td>Increased in all dimensions</td><td>Decreased in all dimensions</td></tr>
+      <tr><td class="k">Intrapulmonary pressure</td><td>Decreases to −1 mmHg</td><td>Increases to about +1 mmHg</td></tr>
+      <tr><td class="k">Air</td><td>Rushes inside the lungs</td><td>Rushes outside the lungs</td></tr>
+      <tr><th></th><th>Forced inspiration</th><th>Forced expiration</th></tr>
+      <tr><td class="k">Process</td><td>Active</td><td>Active</td></tr>
+      <tr><td class="k">Caused by</td><td>Contraction of the accessory muscles</td><td>Contraction of abdominal and internal intercostal muscles</td></tr>
+      <tr><td class="k">Intrapulmonary pressure</td><td>Decreases to about −20 mmHg</td><td>Increases to about +30 mmHg</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <p><b>Accessory muscles of respiration</b> (forced inspiration):</p>
+  <div class="chips"><span class="chip sm">Sternocleidomastoid</span><span class="chip sm">Serratus anterior</span><span class="chip sm">Scaleni</span><span class="chip sm">Pectoralis minor</span><span class="chip sm">Latissimus dorsi</span></div>
+  <ul>
+    <li>The diaphragm accounts for about <mark>75%</mark> of the increase in chest size (vertical diameter).</li>
+    <li>External intercostals <mark>elevate and protrude the ribs forward</mark>: transverse and anteroposterior diameters.</li>
+  </ul>
+</section>
+
+<section class="page" data-t="Respiratory centres" data-g="tap map" data-p="Part 02 · Respiratory centres">
+  <div class="part"><div class="pn">02</div><div><small>PART 02</small><b>Respiratory centres</b><span>Groups of neurons that control the rate, rhythm and force of respiration</span></div></div>
+  <h3><i>2.1</i>The four centres and how the rhythm is made</h3>
+  <div class="ix" data-ix="centres">
+    <div class="cap"><span data-k="capt">Tap a centre</span><div class="seg"><button class="on" data-v="explore">Explore</button><button data-v="rhythm">Rhythm</button></div></div>
+    <svg class="map" viewBox="0 0 360 232">
+      <path d="M22 14h150a14 14 0 0 1 14 14v84H8V28a14 14 0 0 1 14-14z" fill="#f5f1ff" stroke="#d9cdf7"/>
+      <path d="M8 116h178v88a14 14 0 0 1-14 14H22a14 14 0 0 1-14-14z" fill="#eef6ff" stroke="#cfe0f7"/>
+      <text class="rg" x="16" y="28">PONS</text><text class="rg" x="16" y="212">MEDULLA</text>
+      <path class="ed inh" data-e="e2" d="M97 58v20"/><text class="sg inh" data-e="e2" x="103" y="72">−</text>
+      <path class="ed" data-e="e1" d="M97 104v46"/><text class="sg" data-e="e1" x="103" y="132">+</text>
+      <path class="ed inh" data-e="e3" d="M244 44C200 44 190 91 156 91"/><text class="sg inh" data-e="e3" x="196" y="60">−</text>
+      <path class="ed" data-e="e4" d="M148 158C200 150 220 112 262 108"/><text class="sg" data-e="e4" x="200" y="128">+</text>
+      <path class="ed" data-e="e5" d="M148 166C200 166 220 148 262 148"/><text class="sg" data-e="e5" x="222" y="160">+</text>
+      <path class="ed" data-e="e6" d="M170 196C210 196 230 188 262 188"/><text class="sg" data-e="e6" x="222" y="186">+</text>
+      <path class="ed" data-e="e7" d="M170 204C210 210 230 222 262 220"/><text class="sg" data-e="e7" x="218" y="225">+</text>
+      <g class="nd" data-n="pn"><rect x="38" y="32" width="118" height="26" rx="13"/><text x="97" y="49" text-anchor="middle">Pneumotaxic centre</text></g>
+      <g class="nd" data-n="ap"><rect x="38" y="78" width="118" height="26" rx="13"/><text x="97" y="95" text-anchor="middle">Apneustic centre</text></g>
+      <g class="nd" data-n="drg"><rect x="46" y="150" width="102" height="26" rx="13"/><text x="97" y="167" text-anchor="middle">DRG · inspiratory</text></g>
+      <g class="nd" data-n="vrg"><rect x="68" y="186" width="102" height="26" rx="13"/><text x="119" y="203" text-anchor="middle">VRG · expiratory</text></g>
+      <g class="mu" data-m="vag"><rect x="244" y="32" width="108" height="24" rx="6"/><text x="298" y="48" text-anchor="middle">Lung stretch · vagus</text></g>
+      <g class="mu" data-m="dia"><rect x="262" y="96" width="90" height="24" rx="6"/><text x="307" y="112" text-anchor="middle">Diaphragm</text></g>
+      <g class="mu" data-m="ext"><rect x="262" y="136" width="90" height="24" rx="6"/><text x="307" y="152" text-anchor="middle">Ext. intercostals</text></g>
+      <g class="mu" data-m="int"><rect x="262" y="176" width="90" height="24" rx="6"/><text x="307" y="192" text-anchor="middle">Int. intercostals</text></g>
+      <g class="mu" data-m="acc"><rect x="262" y="206" width="90" height="22" rx="6"/><text x="307" y="221" text-anchor="middle">Accessory muscles</text></g>
+    </svg>
+    <div class="msg" data-k="msg"></div>
+    <div class="steps" data-k="steps" hidden><button class="btn gh" data-a="back">Back</button><div class="dots"><i></i><i></i><i></i><i></i><i></i></div><button class="btn" data-a="next">Next</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Pneumotaxic signal · ramp" data-g="slider" data-p="Part 02 · Respiratory centres">
+  <h3><i>2.2</i>Turn the pneumotaxic signal up and down</h3>
+  <div class="ix" data-ix="pneumo">
+    <div class="cap"><span>Live · slide it</span><em>trace window: 30 s</em></div>
+    <canvas class="trace" data-k="tr" style="height:6.2em"></canvas>
+    <input type="range" min="0" max="100" value="50" data-k="sl" aria-label="Pneumotaxic signal strength">
+    <div class="sl"><span>Weak signal</span><span>Strong signal</span></div>
+    <div class="read"><div><small>Pneumotaxic signal</small><b data-k="s">–</b></div><div><small>Inspiration lasts</small><b data-k="ti">–</b></div><div><small>Respiratory rate</small><b data-k="rr">–</b></div></div>
+  </div>
+  <ul>
+    <li>The pneumotaxic centre <mark>turns off inspiration</mark>, limits the size of the tidal volume and, secondarily, regulates the respiratory rate.</li>
+    <li><b>Strong signal:</b> inspiration may reach <mark>0.5 s</mark>; rate <mark>30–40/min</mark>.</li>
+    <li><b>Weak signal:</b> inspiration may reach <mark>2 s</mark>; rate <mark>3–5/min</mark>.</li>
+  </ul>
+  <h3><i>2.3</i>The inspiratory ramp signal</h3>
+  <div class="ix" data-ix="ramp">
+    <div class="cap"><span>Live · DRG discharge</span><em>one breath after another</em></div>
+    <canvas class="trace" data-k="tr" style="height:4.2em"></canvas>
+  </div>
+  <p style="font-size:.9em">DRG signals <mark>begin weakly and increase steadily</mark> (a ramp), then <mark>stop suddenly</mark>; expiration occurs, then a new cycle starts. Output reaches the diaphragm through the <mark>phrenic nerve</mark>.</p>
+</section>
+
+<section class="page" data-t="Chemical regulation" data-g="blood gases" data-p="Part 03 · Regulation of respiration">
+  <div class="part"><div class="pn">03</div><div><small>PART 03</small><b>Regulation of respiration</b><span>Chemical regulation · nervous regulation</span></div></div>
+  <h3><i>3.1</i>Chemical regulation: change the blood gases</h3>
+  <div class="ix" data-ix="chem">
+    <div class="cap"><span>Live · slide the gases</span><em>drive bar is qualitative</em></div>
+    <canvas class="chem" data-k="cv"></canvas>
+    <div class="sl" style="margin-top:.4em"><span>Arterial PO₂</span><span data-k="o2v">100 mmHg</span></div>
+    <input type="range" min="30" max="100" value="100" data-k="o2" aria-label="Arterial PO2">
+    <div class="sl"><span>Arterial PCO₂</span><span data-k="co2v">normal</span></div>
+    <input type="range" min="0" max="100" value="0" data-k="co2" aria-label="Arterial PCO2">
+    <div class="sl"><span>Stimulation of the respiratory centre</span><span></span></div>
+    <div class="drive"><i data-k="dr"></i></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</section>
+
+<section class="page" data-t="Chemoreceptors · higher centres" data-g="triggers" data-p="Part 03 · Regulation of respiration">
+  <h3><i>3.2</i>Central vs peripheral chemoreceptors</h3>
+  <ul>
+    <li><b>Central</b> (medulla oblongata): stimulated by <mark>increased H⁺ in the CSF</mark>. H⁺ does not pass the blood–brain barrier; CO₂ enters the CSF and reacts with H₂O to give carbonic acid, which dissociates into HCO₃⁻ and H⁺.</li>
+    <li><b>Peripheral</b> (aortic and carotid bodies): <mark>decreased PO₂ is the main stimulus</mark>; increased CO₂ and decreased pH are weaker stimuli. Afferents travel in the <mark>vagus and glossopharyngeal</mark> nerves to the dorsal inspiratory area.</li>
+    <li>The respiratory centre is stimulated <mark>more by a rise in CO₂</mark> than by a drop in O₂, and only when arterial PO₂ falls <mark>below 60 mmHg</mark>.</li>
+  </ul>
+  <h3><i>3.3</i>Higher centres: try each one</h3>
+  <div class="ix" data-ix="higher">
+    <div class="cap"><span>Live · tap a trigger</span><em data-k="src"></em></div>
+    <canvas class="trace" data-k="tr"></canvas>
+    <div class="chips">
+      <button class="chip sm on" data-v="rest">Resting</button><button class="chip sm" data-v="hyper">Voluntary hyperventilation</button><button class="chip sm" data-v="apnea">Voluntary apnea</button>
+      <button class="chip sm" data-v="mpain">Mild pain</button><button class="chip sm" data-v="spain">Severe pain</button><button class="chip sm" data-v="temp">Raised temperature</button>
+      <button class="chip sm" data-v="memo">Mild emotion</button><button class="chip sm" data-v="semo">Severe emotion</button>
+    </div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</section>
+
+<section class="page" data-t="Reflexes" data-g="build the arc" data-p="Part 03 · Regulation of respiration">
+  <h3><i>3.4</i>Reflexes from the body: build each arc</h3>
+  <div class="ix" data-ix="reflex">
+    <div class="cap"><span>Recall · pick a reflex, then reveal</span><em data-k="grp"></em></div>
+    <div class="chips" data-k="list"></div>
+    <div class="arc"><div class="cd hid" data-c="0"><small>Trigger</small><span></span></div><div class="ar">→</div><div class="cd hid" data-c="1"><small>Pathway</small><span></span></div><div class="ar">→</div><div class="cd hid" data-c="2"><small>Response</small><span></span></div></div>
+  </div>
+  <div class="note"><b>Do not mix them up.</b> Sneezing: forced expiration against an <b>opened</b> glottis. Cough: deep forced expiration against a <b>closed</b> glottis which opens suddenly.</div>
+  <ul>
+    <li><b>Afferents from other systems:</b> respiratory, cardiovascular, skeletal muscle, viscera.</li>
+    <li>Proprioceptor impulses help <mark>increase ventilation during exercise</mark>.</li>
+  </ul>
+</section>
+
+<section class="page" data-t="Master comparison &middot; breathing" data-g="recall" data-p="Part 04 &middot; Master comparison">
+  <div class="part"><div class="pn">04</div><div><small>PART 04</small><b>Master comparison</b><span>Quiet against forced, and the four centres side by side</span></div></div>
+  <h3><i>4.1</i>The four phases of breathing</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Quiet inspiration</th><th>Quiet expiration</th><th>Forced inspiration</th><th>Forced expiration</th></tr>
+      <tr><td class="k">Process</td><td>Active</td><td><b>Passive</b></td><td>Active</td><td>Active</td></tr>
+      <tr><td class="k">Muscles</td><td>Contraction of the diaphragm and external intercostals</td><td><b>Relaxation</b> of the diaphragm and external intercostals</td><td>Contraction of the <b>accessory</b> muscles</td><td>Contraction of the <b>abdominal and internal intercostal</b> muscles</td></tr>
+      <tr><td class="k">Thoracic cavity</td><td>Increased in all dimensions</td><td>Decreased in all dimensions</td><td>Further increased</td><td>Further decreased</td></tr>
+      <tr><td class="k">Intrapulmonary pressure</td><td><b>&minus;1</b> mmHg</td><td><b>+1</b> mmHg</td><td><b>&minus;20</b> mmHg</td><td><b>+30</b> mmHg</td></tr>
+      <tr><td class="k">Air flow</td><td>Rushes into the lungs</td><td>Rushes out of the lungs</td><td>More air drawn in</td><td>More air removed</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note">One cell in this table is the whole idea: quiet expiration is <mark>passive</mark>. Nothing contracts &mdash; the muscles that lifted the chest simply let go, and elastic recoil does the rest. Everything else in the row follows from that.</div>
+</section>
+
+<section class="page" data-t="Master comparison &middot; the centres" data-g="recall" data-p="Part 04 &middot; Master comparison">
+  <h3><i>4.2</i>The four respiratory centres</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Centre</th><th>Site</th><th>Role</th></tr>
+      <tr><td class="k">Dorsal respiratory group (DRG)</td><td>Bilaterally in the <b>dorsal and medial medulla</b></td><td>The <b>inspiratory</b> centre &mdash; inspiratory neurons only; sets the basic rhythm and the frequency of inspiration; output to the diaphragm via the <b>phrenic</b> nerve; discharges as an <b>inspiratory ramp</b> that stops suddenly</td></tr>
+      <tr><td class="k">Ventral respiratory group (VRG)</td><td>Bilaterally in the medulla, anterior and lateral to the inspiratory neurons</td><td>The <b>expiratory</b> centre &mdash; <b>totally inactive in quiet breathing</b>, active only during forced expiration</td></tr>
+      <tr><td class="k">Apneustic centre</td><td><b>Lower third</b> of the pons</td><td><b>Continuously excites</b> the DRG, so it <b>prolongs</b> inspiration; inhibited by the pneumotaxic centre and the vagus</td></tr>
+      <tr><td class="k">Pneumotaxic centre</td><td><b>Upper</b> part of the pons</td><td><b>Turns off</b> inspiration, limits the tidal volume and secondarily regulates the rate. Strong signal: inspiration <b>0.5 s</b>, rate <b>30&ndash;40</b>/min. Weak signal: inspiration <b>2 s</b>, rate <b>3&ndash;5</b>/min</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; mechanics" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <div class="part"><div class="pn">05</div><div><small>PART 05</small><b>Rapid revision</b><span>One-line answers, the numbers and the traps</span></div></div>
+  <h3><i>5.1</i>The cycle and its mechanics</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Duration of inspiration and expiration?</td><td><b>1.3 s</b> &mdash; active &middot; <b>1.7 s</b> &mdash; passive</td></tr>
+      <tr><td class="k">Duration of the expiratory pause, and when does it disappear?</td><td>About <b>0.7 s</b>; in rapid respiration, as in muscular exercise</td></tr>
+      <tr><td class="k">What increases the <i>length</i> of the thorax, and what is the diaphragm&rsquo;s shape at rest?</td><td>Contraction of the <b>diaphragm</b>; <b>dome</b> shaped</td></tr>
+      <tr><td class="k">The diaphragm&rsquo;s share of the increase in chest size?</td><td>About <b>75%</b></td></tr>
+      <tr><td class="k">What increases the transverse and AP diameters, and how?</td><td>Contraction of the <b>external intercostals</b> &mdash; <b>elevation and forward protrusion</b> of the ribs</td></tr>
+      <tr><td class="k">Intrapulmonary pressure in quiet inspiration and expiration?</td><td><b>&minus;1</b> mmHg and about <b>+1</b> mmHg</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; forced breathing" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <h3><i>5.2</i>Forced breathing</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Five accessory muscles of respiration?</td><td>Sternocleidomastoid &middot; serratus anterior &middot; scaleni &middot; pectoralis minor &middot; latissimus dorsi</td></tr>
+      <tr><td class="k">Muscles of forced expiration, and how the abdominals help?</td><td>Abdominal and internal intercostal muscles; they raise the <b>intra-abdominal pressure</b>, elevating the diaphragm</td></tr>
+      <tr><td class="k">Intrapulmonary pressure in forced inspiration and expiration?</td><td>About <b>&minus;20</b> and <b>+30</b> mmHg</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; the centres" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <h3><i>5.3</i>The centres and the rhythm</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">What do the respiratory centres control?</td><td>The <b>rate, rhythm and force</b> of respiration</td></tr>
+      <tr><td class="k">The two medullary and the two pontine centres?</td><td>Dorsal and ventral respiratory centres &middot; apneustic and pneumotaxic centres</td></tr>
+      <tr><td class="k">Site of the DRG, and which nerve carries its output?</td><td>Dorsal and medial medulla, bilaterally; the <b>phrenic</b> nerve</td></tr>
+      <tr><td class="k">What is the inspiratory ramp signal?</td><td>DRG signals begin weakly, increase steadily, then <b>stop suddenly</b></td></tr>
+      <tr><td class="k">When is the VRG active?</td><td><b>Only during forced expiration</b> &mdash; inactive in quiet breathing</td></tr>
+      <tr><td class="k">Site and action of the apneustic centre, and what inhibits it?</td><td>Lower third of the pons; it <b>prolongs</b> inspiration; inhibited by the pneumotaxic centre and the <b>vagus</b> (lung stretch receptors)</td></tr>
+      <tr><td class="k">Site and action of the pneumotaxic centre?</td><td>Upper pons; it <b>turns off</b> inspiration and limits the tidal volume</td></tr>
+      <tr><td class="k">Effect of a strong and a weak pneumotaxic signal?</td><td>Strong: inspiration down to <b>0.5 s</b>, rate <b>30&ndash;40</b>/min &middot; weak: inspiration up to <b>2 s</b>, rate <b>3&ndash;5</b>/min</td></tr>
+      <tr><td class="k">What switches inspiration on, and off?</td><td>On: continuous impulses from the <b>apneustic</b> centre &middot; off: inhibitory impulses from the <b>pneumotaxic</b> centre</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; chemical control" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <h3><i>5.4</i>Chemical regulation</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Three chemical stimuli to the chemoreceptors?</td><td>Hypoxia &middot; hypercapnea &middot; increased H&#8314; (acidosis)</td></tr>
+      <tr><td class="k">Site of the central chemoreceptors, and their direct stimulus?</td><td>The <b>medulla oblongata</b>; increased <b>H&#8314; in the CSF</b></td></tr>
+      <tr><td class="k">Do H&#8314; ions cross the blood&ndash;brain barrier?</td><td><b>No</b> &mdash; <b>CO&#8322;</b> crosses and becomes H&#8314; inside the CSF</td></tr>
+      <tr><td class="k">So the central chemoreceptors respond to what?</td><td>Directly to the <b>pH of CSF</b>; indirectly to arterial PCO&#8322;</td></tr>
+      <tr><td class="k">Site of the peripheral chemoreceptors, and their main stimulus?</td><td><b>Aortic and carotid bodies</b>; a <b>decreased PO&#8322;</b></td></tr>
+      <tr><td class="k">Their afferent nerves?</td><td><b>Vagus</b> and <b>glossopharyngeal</b></td></tr>
+      <tr><td class="k">Which is the stronger respiratory stimulus?</td><td>A rise in <b>CO&#8322;</b> tension, not a drop in O&#8322;</td></tr>
+      <tr><td class="k">At what PO&#8322; is the centre stimulated?</td><td>When arterial O&#8322; tension drops below <b>60 mmHg</b></td></tr>
+      <tr><td class="k">What is the breaking point?</td><td>The point in voluntary apnea where accumulated CO&#8322; stimulates the respiratory centre</td></tr>
+      <tr><td class="k">Effect of voluntary hyperventilation?</td><td>A CO&#8322; wash &rarr; respiratory <b>alkalosis</b> &rarr; <b>inhibition</b> of the respiratory centre</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; the reflexes" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <h3><i>5.5</i>Nervous regulation and the reflexes</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Effect of mild and of severe pain?</td><td>Mild &rarr; accelerated breathing &middot; severe &rarr; <b>slow</b> breathing</td></tr>
+      <tr><td class="k">Effect of an increased temperature?</td><td>Stimulates respiration, to lose heat by evaporation of water from the lungs</td></tr>
+      <tr><td class="k">What is the Hering-Breuer reflex?</td><td>Lung <b>distention</b> stimulates airway mechanoreceptors &rarr; a reflex <b>decrease</b> in breathing rate</td></tr>
+      <tr><td class="k">Nerve and glottis in the sneezing reflex?</td><td>The <b>trigeminal</b> nerve &mdash; expiration against an <b>opened</b> glottis</td></tr>
+      <tr><td class="k">Nerve and effect in the swallowing reflex?</td><td>The <b>glossopharyngeal</b> nerve &mdash; breathing is <b>inhibited</b></td></tr>
+      <tr><td class="k">The glottis in the cough reflex?</td><td><b>Closed</b>, then opens suddenly</td></tr>
+      <tr><td class="k">What is Harrison&rsquo;s reflex?</td><td>Increased venous return &rarr; right atrial stretch receptors &rarr; <b>vagus</b> &rarr; stimulation of respiration</td></tr>
+      <tr><td class="k">What stimulates respiration from the limbs in exercise?</td><td><b>Proprioceptors</b> in muscles, tendons and joints, via the somatic nerve</td></tr>
+      <tr><td class="k">What is a hiccup?</td><td>A reflex spasmodic contraction of the diaphragm with <b>sudden closure of the glottis</b></td></tr>
+      <tr><td class="k">Two possible purposes of yawning?</td><td>Stretch and open <b>under-ventilated alveoli</b> &middot; increase <b>venous return</b></td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="The mnemonic vault" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <h3><i>5.6</i>The mnemonic vault</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>1.3 &middot; 1.7 &middot; 0.7</small><span>Inspiration, expiration, pause &mdash; in seconds.</span></div>
+    <div class="rvc" data-rv><small>&minus;1 / +1 quiet, &minus;20 / +30 forced</small><span>The four intrapulmonary pressures.</span></div>
+    <div class="rvc" data-rv><small>"SSSPL"</small><span>The accessory muscles &mdash; <b>S</b>ternocleidomastoid, <b>S</b>erratus anterior, <b>S</b>caleni, <b>P</b>ectoralis minor, <b>L</b>atissimus dorsi.</span></div>
+    <div class="rvc" data-rv><small>D for Dorsal = D for Drive</small><span>The <b>DRG</b> is the inspiratory centre and sets the rhythm; the <b>V</b>entral group is for <b>V</b>igorous (forced) expiration.</span></div>
+    <div class="rvc" data-rv><small>Lower and longer, upper and shorter</small><span><b>Apneustic</b> is lower in the pons and <b>prolongs</b> inspiration; <b>pneumotaxic</b> is upper and <b>turns it off</b>.</span></div>
+    <div class="rvc" data-rv><small>CO&#8322; crosses, H&#8314; does not</small><span>The central chemoreceptors sense the H&#8314; that CO&#8322; <b>makes once it is inside</b>.</span></div>
+    <div class="rvc" data-rv><small>Sneeze and cough</small><span>Sneeze = <b>open</b> glottis &middot; cough = <b>closed</b> glottis.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="The numbers ladder" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <h3><i>5.7</i>The numbers ladder</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>1.3 s &middot; 1.7 s &middot; 0.7 s</small><span>Inspiration &middot; expiration &middot; expiratory pause.</span></div>
+    <div class="rvc" data-rv><small>75%</small><span>The diaphragm&rsquo;s share of the increase in chest size.</span></div>
+    <div class="rvc" data-rv><small>&minus;1 / +1 and &minus;20 / +30</small><span>Quiet and forced intrapulmonary pressures, in mmHg.</span></div>
+    <div class="rvc" data-rv><small>0.5 s and 30&ndash;40 / min</small><span>A <b>strong</b> pneumotaxic signal.</span></div>
+    <div class="rvc" data-rv><small>2 s and 3&ndash;5 / min</small><span>A <b>weak</b> pneumotaxic signal.</span></div>
+    <div class="rvc" data-rv><small>60 mmHg</small><span>The O&#8322; threshold for stimulating the centre.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Classic exam traps" data-g="recall" data-p="Part 05 &middot; Rapid revision">
+  <h3><i>5.8</i>Classic exam traps</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Is quiet expiration active?</small><span><b>No</b> &mdash; it is <b>passive</b>; no muscle contracts. <b>Forced</b> expiration is active.</span></div>
+    <div class="rvc" data-rv><small>What does the VRG do in quiet breathing?</small><span><b>Nothing.</b> It is recruited only for forced expiration.</span></div>
+    <div class="rvc" data-rv><small>Which pontine centre excites and which inhibits?</small><span><b>Apneustic excites</b>, <b>pneumotaxic inhibits</b> &mdash; routinely reversed in questions.</span></div>
+    <div class="rvc" data-rv><small>A strong pneumotaxic signal gives what?</small><span>A <b>short</b> inspiration and a <b>fast</b> rate. A weak signal does the opposite.</span></div>
+    <div class="rvc" data-rv><small>CO&#8322; or O&#8322; &mdash; which drives breathing?</small><span><b>CO&#8322;</b> is the stronger stimulus. The O&#8322; drive only appears <b>below 60 mmHg</b>.</span></div>
+    <div class="rvc" data-rv><small>Central or peripheral &mdash; which senses what?</small><span><b>Central</b>: H&#8314; in the CSF &middot; <b>peripheral</b>: mainly a fall in PO&#8322;.</span></div>
+    <div class="rvc" data-rv><small>Pain and emotion &mdash; which way?</small><span><b>Mild</b> pain and mild emotion <b>stimulate</b> breathing; <b>severe</b> pain and severe emotion <b>slow or inhibit</b> it.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Quick quiz" data-g="8 questions" data-p="Quick quiz">
+  <h3><i>✓</i>Quick quiz: which one is it?</h3>
+  <p style="font-size:.9em;color:var(--ink-2)">Eight questions, one at a time. Every answer is on the pages you just turned.</p>
+  <div class="ix" data-ix="quiz"><div data-k="qs"></div><div class="score" data-k="sc"></div>
+    <div class="row" style="justify-content:center;margin-top:.3em"><button class="btn gh" data-a="reset">Try again</button></div>
+    <script type="application/json">[
+["In the quiet respiratory cycle, inspiration lasts", ["0.7 s", "1.3 s", "1.7 s", "2 s"], 1, "Inspiration 1.3 s, expiration 1.7 s, expiratory pause about 0.7 s."],
+["The diaphragm accounts for about ___ of the increase in chest size", ["25%", "50%", "75%", "90%"], 2, "It contracts and flattens, increasing the vertical diameter."],
+["In forced expiration the intrapulmonary pressure rises to about", ["+1 mmHg", "+30 mmHg", "−1 mmHg", "−20 mmHg"], 1, "Forced inspiration: about −20 mmHg. Forced expiration: about +30 mmHg."],
+["Which centre is totally inactive in normal quiet breathing?", ["Dorsal respiratory group", "Apneustic centre", "Ventral respiratory group", "Pneumotaxic centre"], 2, "Expiration is passive, so the VRG fires only in forced expiration."],
+["A strong pneumotaxic signal gives", ["Inspiration 2 s, rate 3–5/min", "Inspiration 0.5 s, rate 30–40/min", "Inspiration 2 s, rate 30–40/min", "Inspiration 0.5 s, rate 3–5/min"], 1, "Strong: shorter inspiration, faster rate. Weak: 2 s and 3–5/min."],
+["Central chemoreceptors are stimulated by", ["Decreased PO₂ in the blood", "H⁺ crossing the blood–brain barrier", "Increased H⁺ in the CSF", "Stretch of the lungs"], 2, "H⁺ does not pass the barrier; CO₂ enters the CSF and gives H⁺ there."],
+["The main stimulus of the peripheral chemoreceptors is", ["Decreased PO₂", "Increased CO₂", "Decreased pH", "Increased blood pressure"], 0, "Increased CO₂ and decreased pH are weaker stimuli for them."],
+["Forced expiration against a closed glottis which opens suddenly is the", ["Sneezing reflex", "Hiccup", "Hering–Breuer reflex", "Cough reflex"], 3, "Sneezing is against an opened glottis."]
+]</script></div>
+</section>

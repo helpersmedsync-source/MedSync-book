@@ -1,0 +1,320 @@
+<section class="page" data-t="Who causes what" data-g="tap the airway" data-p="Part 01 · Matching the drug to the bug">
+  <div class="part"><div class="pn">01</div><div><small>PART 01</small><b>Matching the drug to the bug</b><span>The organisms at each level · the goal of therapy</span></div></div>
+  <h3><i>1.1</i>The organisms, level by level</h3>
+  <div class="ix" data-ix="hl" data-start="sin">
+    <div class="cap"><span>Live · tap a level of the airway</span><em>schematic</em></div>
+    <svg class="map" viewBox="0 0 360 170">
+      <g class="zn" data-on="sin"><ellipse cx="60" cy="24" rx="34" ry="18"/></g>
+      <g class="zn" data-on="phar"><rect x="46" y="44" width="28" height="26" rx="8"/></g>
+      <g class="zn" data-on="trach"><rect x="50" y="72" width="20" height="34" rx="6"/></g>
+      <g class="zn" data-on="bronch"><path d="M50 106h20l22 24-10 8-22-20-22 20-10-8z"/></g>
+      <g class="zn" data-on="pneu"><ellipse cx="26" cy="146" rx="22" ry="20"/><ellipse cx="94" cy="146" rx="22" ry="20"/></g>
+      <g class="zn" data-on="tb"><rect x="44" y="134" width="32" height="26" rx="8"/></g>
+      <text class="lbl s" x="60" y="26" text-anchor="middle" style="pointer-events:none">sinus</text>
+      <text class="lbl s" x="60" y="60" text-anchor="middle" style="pointer-events:none">pharynx</text>
+      <text class="lbl s" x="60" y="92" text-anchor="middle" style="pointer-events:none">trachea</text>
+      <text class="lbl s" x="60" y="150" text-anchor="middle" style="pointer-events:none">lungs</text>
+      <path class="ld" d="M96 24h38M78 56h56M72 90h62M96 126h38M50 166h84"/>
+      <text class="lbl" x="140" y="24">Sinusitis</text><text class="lbl" x="140" y="56">Pharyngitis</text><text class="lbl" x="140" y="90">Tracheitis</text><text class="lbl" x="140" y="126">Bronchitis</text><text class="lbl" x="140" y="166">Pneumonia · TB</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="sin">Sinusitis</button><button class="chip sm" data-v="phar">Pharyngitis</button><button class="chip sm" data-v="trach">Tracheitis</button><button class="chip sm" data-v="bronch">Bronchitis</button><button class="chip sm" data-v="pneu">Pneumonia</button><button class="chip sm" data-v="tb">Tuberculosis</button></div>
+    <div class="msg" data-for="sin"><b>Sinusitis:</b> Streptococcus pneumoniae, Haemophilus influenzae.</div>
+    <div class="msg" data-for="phar"><b>Pharyngitis:</b> Streptococcus pyogenes, Haemophilus influenzae.</div>
+    <div class="msg" data-for="trach"><b>Tracheitis:</b> Staphylococcus aureus.</div>
+    <div class="msg" data-for="bronch"><b>Bronchitis:</b> Mycoplasma pneumoniae, Haemophilus influenzae, Moraxella catarrhalis.</div>
+    <div class="msg" data-for="pneu"><b>Pneumonia:</b> Streptococcus pneumoniae, Haemophilus influenzae. <b>Atypical pneumonia:</b> Mycoplasma pneumoniae, Chlamydia pneumoniae, Legionella pneumophila.</div>
+    <div class="msg" data-for="tb"><b>Tuberculosis:</b> Mycobacterium tuberculosis.</div>
+  </div>
+  <h3><i>1.2</i>The two rules of antibiotic therapy</h3>
+  <ul>
+    <li><b>The goal:</b> eliminate the patient's symptoms, minimize or prevent complications, and decrease mortality.</li>
+    <li><b>The choice:</b> use the agent with the <mark>narrowest spectrum</mark> that covers the suspected pathogen without acting on organisms not involved in the infection. This minimizes the development of resistance.</li>
+  </ul>
+</section>
+
+<section class="page" data-t="Community acquired pneumonia" data-g="decision tree" data-p="Part 02 · Community acquired pneumonia">
+  <div class="part"><div class="pn">02</div><div><small>PART 02</small><b>Community acquired pneumonia</b><span>The algorithm · four groups of patient</span></div></div>
+  <h3><i>2.1</i>Work through the algorithm</h3>
+  <p>Treatment of CAP is predominantly <mark>empiric</mark>: it is started without knowing the causative pathogen. Patients are sorted into two broad categories, outpatient and inpatient.</p>
+  <div class="ix" data-ix="tree">
+    <div class="cap"><span>Live · answer each question</span><em>the lecture's CAP algorithm</em></div>
+    <div class="msg" data-k="trail" style="min-height:2em"></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><b data-k="q" style="font-size:1.02em;line-height:1.4"></b></div></div>
+    <div class="chips" data-k="opts" style="justify-content:center"></div>
+    <div class="row" style="justify-content:center"><button class="btn gh" data-a="reset">Start again</button></div>
+    <script type="application/json">{"start":"where","nodes":{
+"where":{"q":"Where is the patient being treated?","o":[["Outpatient","out"],["Inpatient, not in the ICU","ward"],["Inpatient, in the ICU","icu"]]},
+"out":{"q":"Any comorbid conditions? (diabetes, COPD, chronic heart, liver or renal disease, alcoholism, malignancy, immunosuppression)","o":[["Previously healthy","healthy"],["Comorbid conditions","como"]]},
+"healthy":{"r":"<b>First line:</b> a <b>macrolide</b> (erythromycin, clarithromycin or azithromycin) <b>or doxycycline</b>.<br><br>If a resistant organism is suspected: one of the respiratory <b>fluoroquinolones</b> active against S. pneumoniae (gemifloxacin, levofloxacin or moxifloxacin)."},
+"como":{"q":"Did the patient receive antibiotics in the last 3 months?","o":[["No antibiotics in 3 months","como0"],["Yes, had antibiotics","como1"]]},
+"como0":{"r":"Either a <b>respiratory fluoroquinolone alone</b>, or a combination of an <b>oral β-lactam plus a macrolide</b>.<br><br>Preferred β-lactams: high-dose amoxicillin or high-dose amoxicillin-clavulanate. Alternatives: second- and third-generation cephalosporins such as cefuroxime, cefpodoxime or ceftriaxone."},
+"como1":{"r":"Use an agent from a <b>different class</b> from the one recently given. <b>Doxycycline</b> is an acceptable alternative to a macrolide.<br><br>The same β-lactam options apply: high-dose amoxicillin or amoxicillin-clavulanate, or cefuroxime, cefpodoxime or ceftriaxone."},
+"ward":{"r":"Either a <b>respiratory fluoroquinolone alone</b>, or a combination of an <b>IV β-lactam plus an advanced macrolide</b> (clarithromycin or azithromycin) or doxycycline.<br><br>Recommended β-lactams: cefotaxime, ceftriaxone, ampicillin-sulbactam or ertapenem. The first dose should be given <b>within the first 24 hours of admission</b>, and conversion to oral therapy should happen when the patient is haemodynamically stable, often within 48–72 hours."},
+"icu":{"q":"Is Pseudomonas aeruginosa suspected?","o":[["No","icu0"],["Yes","icu1"]]},
+"icu0":{"q":"Is the patient allergic to β-lactams?","o":[["Not allergic","icu0a"],["Allergic","icu0b"]]},
+"icu0a":{"r":"An <b>IV β-lactam plus either azithromycin or a respiratory fluoroquinolone</b>.<br><br>The commonest pathogens in the ICU are S. pneumoniae, H. influenzae, L. pneumophila, enteric gram-negative bacilli and S. aureus. The combination minimizes the risk of treatment failure due to a resistant pathogen and gives broad coverage."},
+"icu0b":{"r":"<b>Aztreonam plus a respiratory fluoroquinolone</b> are preferred."},
+"icu1":{"r":"Broaden to cover Pseudomonas as well as the organisms above: an <b>antipneumococcal, antipseudomonal β-lactam</b> (cefepime, ceftazidime, piperacillin/tazobactam, imipenem or meropenem) <b>plus either ciprofloxacin or levofloxacin or an aminoglycoside</b>.<br><br>If the aminoglycoside is chosen, add IV azithromycin or a respiratory fluoroquinolone to cover S. pneumoniae and the atypical organisms. If CA-MRSA is suspected, consider adding <b>vancomycin or linezolid</b>."}
+}}</script>
+  </div>
+</section>
+
+<section class="page" data-t="Hospital pneumonia" data-g="recall table" data-p="Part 03 · Hospital-associated pneumonia">
+  <div class="part"><div class="pn">03</div><div><small>PART 03</small><b>Hospital-associated pneumonia</b><span>HCAP · HAP · VAP · early and late onset</span></div></div>
+  <h3><i>3.1</i>The names and the rules</h3>
+  <ul>
+    <li>"Nosocomial pneumonia" has been replaced by <mark>health care–associated (HCAP)</mark>, <mark>hospital-associated (HAP)</mark> and <mark>ventilator-associated (VAP)</mark> pneumonia.</li>
+    <li>Selection is <b>empirical and broad spectrum</b>; once culture and susceptibility are available the therapy should be <b>narrowed (de-escalation)</b> to cover the identified pathogens.</li>
+    <li>Two factors drive the empirical choice: <b>onset time after admission</b>, and <b>risk factors for MDR organisms</b>.</li>
+  </ul>
+</section>
+
+<section class="page" data-t="Early or late onset" data-g="recall table" data-p="Part 03 · Hospital-associated pneumonia">
+  <h3><i>3.2</i>Early onset or late onset?</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Early onset (under 5 days), no MDR risk</th><th>Late onset or MDR risk</th></tr>
+      <tr><td class="k">Most frequent pathogens</td><td>S. pneumoniae, H. influenzae, methicillin-susceptible S. aureus (MSSA), enteric gram-negative bacilli</td><td>P. aeruginosa, extended-spectrum β-lactamase–producing K. pneumoniae, MRSA</td></tr>
+      <tr><td class="k">Empirical choice</td><td>A third-generation cephalosporin (ceftriaxone or cefotaxime); or a respiratory fluoroquinolone (gemifloxacin, levofloxacin, moxifloxacin); or ampicillin/sulbactam; or ertapenem</td><td>Must cover <b>P. aeruginosa</b>, which then often covers the other gram-negative pathogens</td></tr>
+      <tr><td class="k">Available agents</td><td>As above</td><td>Cefepime, ceftazidime, imipenem, meropenem, piperacillin/tazobactam, ticarcillin/clavulanate, levofloxacin, ciprofloxacin, gentamicin, tobramycin, amikacin</td></tr>
+      <tr><td class="k">If MRSA is suspected</td><td>—</td><td>Add <b>vancomycin or linezolid</b> to the regimen</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="VAP and HAP" data-g="compare" data-p="Part 03 · Hospital-associated pneumonia">
+  <h3><i>3.3</i>The two ward algorithms</h3>
+  <div class="ix" data-ix="pick"><div class="cap"><span>Live · pick a situation</span><em></em></div>
+    <div class="chips"><button class="chip sm" data-v="v0">VAP · no MDR risk</button><button class="chip sm" data-v="v1">VAP · MDR risk</button><button class="chip sm" data-v="h0">HAP · low mortality risk</button><button class="chip sm" data-v="h1">HAP · high mortality risk</button></div>
+    <div class="msg" data-for="v0">A <b>single antipseudomonal agent</b> with at least 90% empiric activity on the local ICU antibiogram: cefepime, imipenem, levofloxacin, meropenem or piperacillin/tazobactam.</div>
+    <div class="msg" data-for="v1">An <b>antipseudomonal β-lactam</b> (aztreonam, cefepime, ceftazidime, imipenem, meropenem, piperacillin/tazobactam) <b>plus an antipseudomonal fluoroquinolone</b> (ciprofloxacin or levofloxacin). The same combination is used when a single agent has less than 90% empiric activity locally. Add <b>vancomycin or linezolid</b> where MRSA is a concern.</div>
+    <div class="msg" data-for="h0">If local MRSA prevalence is <b>20% or less</b>: a single antipseudomonal agent (cefepime, imipenem, levofloxacin, meropenem, piperacillin/tazobactam). If local MRSA prevalence is <b>above 20% or not known</b>: add <b>linezolid or vancomycin</b>.</div>
+    <div class="msg" data-for="h1">An <b>antipseudomonal β-lactam</b> (aztreonam, cefepime, ceftazidime, imipenem, meropenem, piperacillin/tazobactam) <b>plus either</b> an antipseudomonal fluoroquinolone (ciprofloxacin or levofloxacin) <b>or</b> an aminoglycoside (amikacin, gentamicin or tobramycin), <b>and</b> linezolid or vancomycin.</div>
+  </div>
+  <div class="note">The lecture presents all of this as flow charts. Work through the live algorithm on the previous page for CAP, and use this page for the hospital algorithms.</div>
+</section>
+
+<section class="page" data-t="Drug therapy of cough" data-g="tap in order" data-p="Part 04 · Cough and secretions">
+  <div class="part"><div class="pn">04</div><div><small>PART 04</small><b>Cough and secretions</b><span>The reflex · expectorants · mucolytics</span></div></div>
+  <h3><i>4.1</i>The cough reflex</h3>
+  <p>Cough is a <mark>protective reflex</mark>.</p>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each step in order</span><em data-k="n"></em></div>
+    <ol class="stp"><li>Cough receptors are located in the <b>pharynx, larynx, trachea and bronchi</b></li><li>Irritation of the respiratory airway generates cough impulses</li><li>They are carried by <b>afferent fibers</b> originating from irritant receptors in the respiratory passage</li><li>They relay in the <b>cough center in the medulla oblongata</b></li></ol>
+  </div>
+  <h3><i>4.2</i>Two groups of drug</h3>
+  <div class="ix" data-ix="pick"><div class="cap"><span>Live · compare</span><em></em></div>
+    <div class="chips"><button class="chip" data-v="e">Expectorants</button><button class="chip" data-v="m">Mucolytics</button></div>
+    <div class="msg" data-for="e"><b>Expectorants (cough stimulants)</b> increase the volume of bronchial secretion and facilitate removal of respiratory tract secretions by coughing.</div>
+    <div class="msg" data-for="m"><b>Mucolytic</b> refers to the breakdown or lysis of mucus. Mucolytics help the action of expectorants.</div>
+  </div>
+</section>
+
+<section class="page" data-t="Guaifenesin and acetylcysteine" data-g="recall table" data-p="Part 04 · Cough and secretions">
+  <h3><i>4.3</i>The two named drugs</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Guaifenesin (expectorant)</th><th>N-acetylcysteine (mucolytic)</th></tr>
+      <tr><td class="k">Mechanism</td><td>Reduces the viscosity of tracheal and bronchial secretions</td><td>Cleaves <b>disulfide bonds</b> in mucous glycoproteins, loosening thick sputum; also a <b>glutathione donor</b> in acetaminophen overdose</td></tr>
+      <tr><td class="k">Clinical uses</td><td>An expectorant in over-the-counter medications, and in intensive care to help patients on mechanical ventilation clear secretions</td><td>Cystic fibrosis, tracheostomy care, any respiratory condition with abnormal or inspissated mucous secretions, and acetaminophen overdose</td></tr>
+      <tr><td class="k">Side effects</td><td>Minimal toxicity</td><td>Minimal toxicity</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note">The lecture's objectives also name <b>antitussive, anti-secretory and nasal decongestant</b> agents, and it has a slide headed "Cough suppressants (antitussives)", but the file carries no content under it. Ask for that slide in this year's lecture.</div>
+</section>
+
+<section class="page" data-t="Which group of drug?" data-g="sorting game" data-p="Part 05 · Put it together">
+  <div class="part"><div class="pn">05</div><div><small>PART 05</small><b>Put it together</b><span>Sorting the regimens · the lecture's two cases</span></div></div>
+  <h3><i>5.1</i>Name the group</h3>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · tap the group</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Which group does it belong to?</small><b data-k="card" style="font-size:1.05em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">Macrolide</button><button class="chip sm" data-b="1">Respiratory fluoroquinolone</button><button class="chip sm" data-b="2">β-lactam</button><button class="chip sm" data-b="3">Aminoglycoside</button><button class="chip sm" data-b="4">Anti-MRSA</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Azithromycin",0,"The macrolides named are erythromycin, clarithromycin and azithromycin."],
+["Moxifloxacin",1,"With gemifloxacin and levofloxacin: active against S. pneumoniae."],
+["Ceftriaxone",2,"A third-generation cephalosporin."],
+["Tobramycin",3,"With amikacin and gentamicin."],
+["Linezolid",4,"With vancomycin, added when MRSA is suspected."],
+["Piperacillin/tazobactam",2,"An antipseudomonal β-lactam."],
+["Clarithromycin",0,"An advanced macrolide."],
+["Amikacin",3,"An aminoglycoside."],
+["Vancomycin",4,"Added when CA-MRSA or MRSA is suspected."],
+["Ertapenem",2,"Recommended for an inpatient not in the ICU."]
+]</script>
+  </div>
+  <h3><i>5.2</i>Doxycycline: where does it fit?</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Previously healthy outpatient</small><span>A first-line option alongside a macrolide.</span></div>
+    <div class="rvc" data-rv><small>Outpatient with comorbidity who had antibiotics recently</small><span>An acceptable <b>alternative to a macrolide</b>, when a different class is needed.</span></div>
+    <div class="rvc" data-rv><small>Inpatient not in the ICU</small><span>May be combined with an IV β-lactam, in place of an advanced macrolide.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="The lecture's two cases" data-g="2 cases" data-p="Part 05 · Put it together">
+  <h3><i>5.3</i>Case 1</h3>
+  <p style="font-size:.92em">A <b>68-year-old man</b> developed a harsh, productive cough four days before being seen. The sputum is thick and yellow. He developed fever, shaking chills and malaise, and one day ago pain in his right chest that intensifies with inspiration. He had a chronic smoker's cough for 10 or 15 years, mild and non-productive, most often in the early morning. He smoked 2 packs a day for 50 years; a retired truck driver treated for mild hypertension and bronchitis. <b>BP</b> 152/90, <b>heart rate</b> 112 and regular, <b>respiratory rate</b> 24. Both lungs resonant except the right mid-anterior and right mid-lateral fields, which are dull; bilateral diminished vesicular breath sounds. <b>WBC</b> 17,000/mm³ with 70% neutrophils, 15% bands, 15% lymphocytes. Chest x-ray revealed an acute pneumonia in the <b>right middle lobe</b>; he was treated with antibiotics as an outpatient and improved over 10 days.</p>
+  <div class="ix"><div class="cap"><span>Recall · tap for the lecture's answer</span><em></em></div>
+    <div class="rvc" data-rv><small>What would you prescribe? Penicillin or not? How long?</small><span>A <b>macrolide</b> is an effective agent, as the emergence of <b>penicillin-resistant strains</b> is of great concern. A third-generation cephalosporin (<b>ceftriaxone</b>) is also effective. Duration around <b>7–10 days</b>.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Case 2" data-g="case" data-p="Part 05 · Put it together">
+  <h3><i>5.4</i>Case 2</h3>
+  <p style="font-size:.92em">A <b>15-year-old girl</b> with a history of hay fever develops fever, headache and malaise for 4 days, followed by a <b>non-productive cough</b> and scratchy throat. Despite chicken soup and orange juice the cough and fever persist. On examination temperature 39 °C, pulse 90, BP 110/70, respiratory rate 20. Examination is unremarkable except for scattered rales over the left lower lung. Chest x-ray reveals a <b>patchy left lower lobe infiltrate</b>. She makes a heroic effort but is unable to produce sputum.</p>
+  <div class="ix"><div class="cap"><span>Recall · tap for the lecture's answer</span><em></em></div>
+    <div class="rvc" data-rv><small>What would you prescribe? Penicillin or not? How long?</small><span>The same answer: a <b>macrolide</b>, because of penicillin-resistant strains; a third-generation cephalosporin (ceftriaxone) is also effective. Duration around <b>7–10 days</b>.</span></div>
+    <div class="rvc" data-rv><small>Why does this pattern fit an atypical pneumonia?</small><span>A teenager with a <b>dry, non-productive cough</b>, a patchy infiltrate and no sputum to send: the picture of atypical pneumonia. The microbiology lecture puts Mycoplasma pneumoniae at the top of that list for this age group.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="The four CAP categories" data-g="recall" data-p="Part 05 &middot; Master comparison">
+  <div class="part"><div class="pn">05</div><div><small>PART 05</small><b>Master comparison</b><span>Every regimen and every cough drug, side by side</span></div></div>
+  <h3><i>5.1</i>The four CAP categories at a glance</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Category</th><th>Setting</th><th>First-line regimen</th><th>Alternative / extension</th></tr>
+      <tr><td class="k">1</td><td>Outpatient, previously healthy</td><td><b>Macrolide</b> (erythromycin, clarithromycin, azithromycin) <b>or doxycycline</b></td><td>Respiratory <b>fluoroquinolone</b> (gemifloxacin, levofloxacin, moxifloxacin) if a resistant organism is suspected</td></tr>
+      <tr><td class="k">2</td><td>Outpatient with comorbidities</td><td>Respiratory fluoroquinolone <b>alone</b>, or oral <b>&beta;-lactam + macrolide</b></td><td>Antibiotic in the last <b>3 months</b> &rarr; a <b>different class</b>; doxycycline instead of the macrolide. &beta;-lactams: high-dose amoxicillin or amoxicillin&ndash;clavulanate; alternatives cefuroxime, cefpodoxime, ceftriaxone</td></tr>
+      <tr><td class="k">3</td><td>Inpatient, <b>not</b> in ICU</td><td>Respiratory fluoroquinolone alone, or <b>IV &beta;-lactam + advanced macrolide</b> or doxycycline</td><td>&beta;-lactams: cefotaxime, ceftriaxone, ampicillin&ndash;sulbactam, ertapenem. First dose within <b>24 h</b>; oral switch at <b>48&ndash;72 h</b></td></tr>
+      <tr><td class="k">4</td><td>Inpatient <b>in ICU</b></td><td><b>IV &beta;-lactam + azithromycin</b> or a respiratory fluoroquinolone</td><td>&beta;-lactam allergy &rarr; <b>aztreonam</b> + respiratory fluoroquinolone. <i>Pseudomonas</i> &rarr; antipseudomonal &beta;-lactam + ciprofloxacin / levofloxacin / aminoglycoside. <b>CA-MRSA</b> &rarr; vancomycin or linezolid</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Cough drugs compared" data-g="recall" data-p="Part 05 &middot; Master comparison">
+  <h3><i>5.2</i>Cough drugs compared</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Group &amp; drug</th><th>Mechanism</th><th>Clinical uses</th><th>Side effects</th></tr>
+      <tr><td class="k">Expectorant &mdash; <b>guaifenesin</b></td><td>Expectorant effect by <b>reducing the viscosity</b> of tracheal and bronchial secretions</td><td>OTC medications; in the ICU to help ventilated patients clear secretions</td><td>Minimal toxicity</td></tr>
+      <tr><td class="k">Mucolytic &mdash; <b>N-acetylcysteine</b></td><td><b>Cleaves disulfide bonds</b> in mucous glycoproteins, loosening thick sputum; a <b>glutathione donor</b> in acetaminophen overdose</td><td>Cystic fibrosis, tracheostomy care, inspissated secretions, acetaminophen overdose</td><td>Minimal toxicity</td></tr>
+      <tr><td class="k">Central antitussive &mdash; <b>dextromethorphan</b></td><td>Opioid, <b>non-addictive</b></td><td>Suppression of cough</td><td>&mdash;</td></tr>
+      <tr><td class="k">Central antitussive &mdash; <b>codeine</b></td><td>Opioid, <b>mildly addictive</b></td><td>Suppression of cough</td><td>&mdash;</td></tr>
+      <tr><td class="k">Peripheral antitussive &mdash; <b>benzonatate</b>, demulcents, steam inhalation</td><td>Act <b>peripherally</b> on the irritant receptors</td><td>Suppression of cough</td><td>&mdash;</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Every antibiotic class &middot; 1" data-g="recall" data-p="Part 05 &middot; Master comparison">
+  <h3><i>5.3</i>Every antibiotic class named in the lecture</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Class</th><th>Agents named</th><th>Where it is used</th></tr>
+      <tr><td class="k">Macrolides</td><td>Erythromycin, clarithromycin, azithromycin</td><td>First line in the healthy outpatient; the <b>advanced</b> macrolide (clarithromycin / azithromycin) with an IV &beta;-lactam on the ward; IV azithromycin with an aminoglycoside regimen in the ICU</td></tr>
+      <tr><td class="k">Tetracycline</td><td>Doxycycline</td><td>Alternative to a macrolide in the outpatient, and when an antibiotic was given in the last <b>3 months</b></td></tr>
+      <tr><td class="k">Respiratory fluoroquinolones</td><td>Gemifloxacin, levofloxacin, moxifloxacin</td><td>Suspected resistant <i>S. pneumoniae</i>; alone on the ward; with an IV &beta;-lactam in the ICU; <b>early-onset</b> HAP/VAP</td></tr>
+      <tr><td class="k">Antipseudomonal fluoroquinolones</td><td>Ciprofloxacin, levofloxacin</td><td>Added to an antipseudomonal &beta;-lactam when <i>P. aeruginosa</i> is suspected</td></tr>
+      <tr><td class="k">Penicillins</td><td>High-dose amoxicillin, amoxicillin&ndash;clavulanate, ampicillin&ndash;sulbactam, piperacillin / tazobactam, ticarcillin / clavulanate</td><td>Comorbid outpatient (oral), ward admission, and the antipseudomonal regimens</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Every antibiotic class &middot; 2" data-g="recall" data-p="Part 05 &middot; Master comparison">
+  <h3><i>5.4</i>The rest of the classes</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall &middot; tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Class</th><th>Agents named</th><th>Where it is used</th></tr>
+      <tr><td class="k">Cephalosporins</td><td>Cefuroxime, cefpodoxime, cefotaxime, ceftriaxone, cefepime, ceftazidime</td><td>Alternative &beta;-lactams in the outpatient; ward admission; <b>cefepime and ceftazidime</b> for <i>Pseudomonas</i></td></tr>
+      <tr><td class="k">Carbapenems</td><td>Ertapenem, imipenem, meropenem</td><td><b>Ertapenem</b> on the ward and in early-onset HAP/VAP; <b>imipenem and meropenem</b> for <i>Pseudomonas</i></td></tr>
+      <tr><td class="k">Monobactam</td><td>Aztreonam</td><td>The ICU patient who is <b>allergic to &beta;-lactams</b></td></tr>
+      <tr><td class="k">Aminoglycosides</td><td>Gentamicin, tobramycin, amikacin</td><td>Antipseudomonal cover &mdash; <b>always</b> needs azithromycin or a fluoroquinolone added for the atypicals</td></tr>
+      <tr><td class="k">Anti-MRSA agents</td><td>Vancomycin, linezolid</td><td>Suspected <b>CA-MRSA</b> in the ICU, and MRSA in <b>late-onset</b> HAP/VAP</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note">One line to carry out of this table: an aminoglycoside chosen for <i>Pseudomonas</i> <mark>never stands alone</mark>. It covers the pseudomonas and nothing else that causes this pneumonia, so the atypical cover has to be added beside it.</div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; CAP" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <div class="part"><div class="pn">06</div><div><small>PART 06</small><b>Rapid revision</b><span>One-liners, mnemonics and the traps</span></div></div>
+  <h3><i>6.1</i>The principles and the four categories</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>The goal of antibiotic therapy</small><span>Eliminate symptoms, minimize or prevent complications, <b>decrease mortality</b>.</span></div>
+    <div class="rvc" data-rv><small>Which spectrum?</small><span>The <b>narrowest</b> that covers the suspected pathogen &mdash; it minimizes resistance.</span></div>
+    <div class="rvc" data-rv><small>What kind of therapy is CAP treatment?</small><span><b>Empiric</b> &mdash; started without knowing the causative pathogen.</span></div>
+    <div class="rvc" data-rv><small>Healthy outpatient CAP</small><span><b>Macrolide or doxycycline</b>.</span></div>
+    <div class="rvc" data-rv><small>Resistant organism suspected in an outpatient</small><span>A <b>respiratory fluoroquinolone</b> active against <i>S. pneumoniae</i>.</span></div>
+    <div class="rvc" data-rv><small>Comorbid outpatient, no antibiotic in 3 months</small><span>Respiratory fluoroquinolone <b>alone</b>, or oral <b>&beta;-lactam + macrolide</b>.</span></div>
+    <div class="rvc" data-rv><small>Preferred &beta;-lactams there</small><span><b>High-dose amoxicillin</b> or <b>amoxicillin&ndash;clavulanate</b>.</span></div>
+    <div class="rvc" data-rv><small>Ward timing</small><span>First dose within <b>24 hours</b> of admission; oral switch when haemodynamically stable, often within <b>48&ndash;72 hours</b>.</span></div>
+    <div class="rvc" data-rv><small>ICU pathogens</small><span><i>S. pneumoniae</i>, <i>H. influenzae</i>, <i>L. pneumophila</i>, enteric gram-negative bacilli, <i>S. aureus</i>.</span></div>
+    <div class="rvc" data-rv><small>&beta;-lactam allergy in the ICU, and CA-MRSA</small><span><b>Aztreonam</b> + respiratory fluoroquinolone &middot; add <b>vancomycin or linezolid</b>.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision &middot; HAP and cough" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <h3><i>6.2</i>HAP/VAP and the cough drugs</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>HAP/VAP strategy</small><span><b>Broad spectrum first</b>, then <b>de-escalation</b> once culture and susceptibility return.</span></div>
+    <div class="rvc" data-rv><small>The two deciding factors</small><span><b>Onset time</b> after admission, and <b>MDR risk factors</b>.</span></div>
+    <div class="rvc" data-rv><small>Early onset</small><span><b>Under 5 days</b> with <b>no</b> MDR risk.</span></div>
+    <div class="rvc" data-rv><small>Late-onset organisms</small><span><i>P. aeruginosa</i>, <b>ESBL-producing</b> <i>K. pneumoniae</i>, <b>MRSA</b>.</span></div>
+    <div class="rvc" data-rv><small>Where are the cough receptors, and the centre?</small><span>Receptors in the <b>pharynx, larynx, trachea and bronchi</b>; the centre in the <b>medulla oblongata</b>.</span></div>
+    <div class="rvc" data-rv><small>Expectorants against mucolytics</small><span>Expectorants <b>increase the volume</b> of bronchial secretion; mucolytics <b>break down mucus</b> and help the expectorants.</span></div>
+    <div class="rvc" data-rv><small>Guaifenesin and N-acetylcysteine</small><span>Guaifenesin <b>reduces the viscosity</b> of secretions. N-acetylcysteine <b>cleaves disulfide bonds</b> and is the <b>glutathione donor</b> in acetaminophen overdose.</span></div>
+    <div class="rvc" data-rv><small>Both clinical cases</small><span><b>Macrolide</b> (or ceftriaxone), duration <b>7&ndash;10 days</b>.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Mnemonics and traps" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <h3><i>6.3</i>The mnemonic vault</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Narrow is safer</small><span>The narrowest spectrum that still covers the pathogen is always the preferred answer.</span></div>
+    <div class="rvc" data-rv><small>1 &rarr; 2 &rarr; 3 &rarr; 4</small><span>One oral drug &rarr; change class &rarr; IV combination &rarr; cover <i>Pseudomonas</i> and MRSA.</span></div>
+    <div class="rvc" data-rv><small>24 in, 48&ndash;72 out</small><span>First IV dose within <b>24 hours</b> of admission; oral switch at <b>48&ndash;72 hours</b>.</span></div>
+    <div class="rvc" data-rv><small>5 is the line</small><span>Under 5 days is <b>early</b> onset; 5 days or more is <b>late</b> onset.</span></div>
+    <div class="rvc" data-rv><small>ACC</small><span><b>A</b>cetylcysteine <b>C</b>uts disulfide bonds and <b>C</b>overs acetaminophen overdose.</span></div>
+    <div class="rvc" data-rv><small>The two central antitussives</small><span><b>Dextromethorphan</b> is the safe one, <b>codeine</b> is the addictive one &mdash; both are central opioid antitussives.</span></div>
+  </div>
+  <h3><i>6.4</i>The numbers ladder</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>24 h</small><span>First dose on ward admission.</span></div>
+    <div class="rvc" data-rv><small>48&ndash;72 h</small><span>Switch to oral therapy.</span></div>
+    <div class="rvc" data-rv><small>3 months</small><span>Prior-antibiotic lookback.</span></div>
+    <div class="rvc" data-rv><small>&lt; 5 days</small><span>Early-onset HAP/VAP.</span></div>
+    <div class="rvc" data-rv><small>7&ndash;10 days</small><span>Duration in both cases.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Classic exam traps" data-g="recall" data-p="Part 06 &middot; Rapid revision">
+  <h3><i>6.5</i>Classic exam traps</h3>
+  <div class="ix"><div class="cap"><span>Recall &middot; tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>What defines CAP, HAP and VAP?</small><span><b>Time</b> &mdash; not how sick the patient looks.</span></div>
+    <div class="rvc" data-rv><small>In the comorbid outpatient, what is the question?</small><span>Not which drug is stronger, but <b>which class was used in the last 3 months</b>.</span></div>
+    <div class="rvc" data-rv><small>A patient allergic to &beta;-lactams needs a &beta;-lactam &mdash; which?</small><span><b>Aztreonam</b>.</span></div>
+    <div class="rvc" data-rv><small>An aminoglycoside is chosen for <i>Pseudomonas</i>. Is that enough?</small><span><b>No</b> &mdash; the regimen still needs <b>azithromycin or a fluoroquinolone</b> for <i>S. pneumoniae</i> and the atypicals.</span></div>
+    <div class="rvc" data-rv><small>What is de-escalation?</small><span><b>Narrowing</b> after culture &mdash; it is <b>not stopping</b> treatment.</span></div>
+    <div class="rvc" data-rv><small>Do expectorants suppress cough?</small><span><b>No</b> &mdash; they make it <b>productive</b>. The <b>antitussives</b> suppress it.</span></div>
+    <div class="rvc" data-rv><small>Why be careful suppressing a productive cough?</small><span>Cough is a <b>protective reflex</b> &mdash; suppressing it removes a defence mechanism.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Quick quiz" data-g="8 questions" data-p="Quick quiz">
+  <h3><i>✓</i>Quick quiz: which one is it?</h3>
+  <p style="font-size:.9em;color:var(--ink-2)">Eight questions, one at a time. Every answer is on the pages you just turned.</p>
+  <div class="ix" data-ix="quiz"><div data-k="qs"></div><div class="score" data-k="sc"></div>
+    <div class="row" style="justify-content:center;margin-top:.3em"><button class="btn gh" data-a="reset">Try again</button></div>
+    <script type="application/json">[
+["Antimicrobial choice should favour the agent with",["The broadest possible spectrum","The narrowest spectrum that covers the suspected pathogen","The lowest cost","The longest half-life"],1,"This minimizes the development of resistance."],
+["Treatment of community acquired pneumonia is predominantly",["Guided by culture before starting","Empiric: started without knowing the pathogen","Always intravenous","Always a single agent"],1,"The lecture calls it a best guess."],
+["For a previously healthy adult outpatient, first-line options are",["A macrolide or doxycycline","Vancomycin","An aminoglycoside","Ceftazidime"],0,"A respiratory fluoroquinolone if a resistant organism is suspected."],
+["An outpatient with comorbidity who received an antibiotic in the last 3 months should be given",["The same class again","An agent from a different class","No antibiotic","An aminoglycoside"],1,"Doxycycline is an acceptable alternative to a macrolide."],
+["For a hospitalized patient not in the ICU, the first antibiotic dose should be given within",["24 hours of admission","48 hours of admission","72 hours of admission","One week"],0,"Conversion to oral therapy often follows within 48–72 hours."],
+["If CA-MRSA is suspected in an ICU patient, the lecture suggests adding",["Doxycycline","Vancomycin or linezolid","Azithromycin","Amikacin"],1,"To the preceding regimen."],
+["N-acetylcysteine works by",["Increasing the volume of bronchial secretions","Cleaving disulfide bonds in mucous glycoproteins","Blocking the cough center","Dilating the bronchi"],1,"It is also a glutathione donor in acetaminophen overdose."],
+["In both of the lecture's cases, the preferred agent was",["Penicillin","A macrolide","An aminoglycoside","Vancomycin"],1,"Because of penicillin-resistant strains; ceftriaxone is also effective, for about 7–10 days."]
+]</script>
+  </div>
+</section>
