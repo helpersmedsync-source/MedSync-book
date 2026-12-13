@@ -198,15 +198,17 @@ function drawTool(){
   if (v === 'results' && X) return tframe('qb', resHtml());
   if (v === 'card' && FC) return cardDraw();
   if (v === 'prac' && PR) return pracDraw();
+  if (v === 'mockrun' && typeof MK !== 'undefined' && MK) return mkDraw();
+  if (v === 'mockres' && typeof MK !== 'undefined' && MK) return tframe('mock', mockRes());
   if (v === 'play' && typeof TEAM !== 'undefined' && TEAM) return teamDraw();
-  tframe(v, v === 'qb' ? qbHtml() : v === 'mist' ? mistHtml() : v === 'cards' ? fcHtml() : v === 'prac' ? pracHtml() : v === 'lib' ? libHtml() : v === 'search' ? srchHtml() : v === 'perf' ? perfHtml() : v === 'team' ? teamHtml() : v === 'vault' ? vaultHtml() : '');
+  tframe(v, v === 'qb' ? qbHtml() : v === 'mist' ? mistHtml() : v === 'cards' ? fcHtml() : v === 'prac' ? pracHtml() : v === 'mock' ? mockHtml() : v === 'lib' ? libHtml() : v === 'search' ? srchHtml() : v === 'perf' ? perfHtml() : v === 'team' ? teamHtml() : v === 'vault' ? vaultHtml() : '');
   if (v === 'search'){ const i = $('#tq'); if (i && matchMedia('(hover:hover)').matches){ i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }
 }
 function tframe(tab, inner){
   const d = PX(), wrong = QB.filter(q => d.qb[q.id] && d.qb[q.id][2] === 0).length, due = fcCounts(BOOKS.map(b => b.id)).due;
   const qdue = qdueN();
   const tabs = [['qb', 'Question bank', ICO.q, qdue], ['mist', 'Mistakes', ICO.x, wrong], ['cards', 'Flashcards', ICO.cards, due]]
-    .concat(typeof PRAC !== 'undefined' && PRAC.length ? [['prac', 'Practical', ICO.cards, '']] : [])
+    .concat(typeof PRAC !== 'undefined' && PRAC.length ? [['prac', 'Practical', ICO.cards, ''], ['mock', 'Mock practical', ICO.cup, '']] : [])
     .concat(typeof PAM !== 'undefined' ? [['lib', 'Library', ICO.list, '']] : [])
     .concat([['vault', 'Mnemonics', ICO.cards, ''], ['team', 'Team mode', ICO.cup, '']])
     .concat([['search', 'Search', ICO.find, ''], ['perf', 'Performance', ICO.chart, '']]);

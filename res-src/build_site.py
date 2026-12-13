@@ -15,6 +15,7 @@ shell += '\n' + (src / 'qhook.js').read_text()
 shell += '\n' + (src / 'tools.js').read_text()
 shell += '\n' + (src / 'hook.js').read_text()
 shell += '\n' + (src / 'vault.js').read_text()
+shell += '\n' + (src / 'mock.js').read_text()   # needs PRAC, PX, SUBC from tools.js
 shell += '\n' + (src / 'team.js').read_text()
 shell += '\n' + (src / 'learn.js').read_text()
 for _f in sorted(src.glob('learn_*.js')): shell += '\n' + _f.read_text()
