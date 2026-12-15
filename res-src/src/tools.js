@@ -216,6 +216,29 @@ function tframe(tab, inner){
     <nav class="t-tabs">${tabs.map(t => `<button data-tv="${t[0]}" class="${tab === t[0] ? 'on' : ''}">${t[2]}<span>${t[1]}</span>${t[3] ? `<i>${t[3]}</i>` : ''}</button>`).join('')}</nav>
     <a class="t-lb" href="../board/">${ICO.cup}<span>Leaderboard</span></a></header><div class="t-wrap">${inner}</div>`;
 }
+/* ----- slide images -----
+   Every practical slide has a 20px base64 placeholder in LQIP, shown stretched
+   behind the <img> so a station never opens on an empty grey box; the real
+   JPEG paints over it.
+   photos/sm/ holds half-width (590px) copies. Thumbnails always use them -- at
+   120px on screen there is nothing to lose. The main slide uses them only on a
+   narrow, low-density screen: on a high-dpr phone the labels are the whole
+   point of the exercise and must stay sharp. */
+const slideSmall = () => innerWidth <= 760 && (devicePixelRatio || 1) <= 2;
+const slideSrc = (f, thumb) => ((thumb || slideSmall()) ? 'photos/sm/' : 'photos/') + f;
+function slideImg(f, cls, eager, thumb){
+  const ph = typeof LQIP !== 'undefined' ? LQIP[String(f).replace(/\.jpg$/, '')] : '';
+  return `<img class="${cls || 'prim'}" src="${slideSrc(f, thumb)}" alt=""`
+    + (eager ? ' fetchpriority="high"' : ' loading="lazy"')
+    + (ph ? ` style="background:url(${ph}) 0 0/100% 100% no-repeat"` : '') + '>';
+}
+/* pull the next images into cache while the student is still naming this one */
+function slidePrefetch(){
+  for (let i = 0; i < arguments.length; i++){
+    const f = arguments[i];
+    if (f){ const im = new Image(); im.src = slideSrc(f); }
+  }
+}
 const qdueN = () => { const d = PX(), t = dayNo(); return QB.filter(q => { const h = d.qb[q.id]; return h && h[4] != null && h[4] <= t; }).length; };
 const pct = (a, b) => b ? Math.round(100 * a / b) : 0;
 const bar = (p, c) => `<span class="t-meter"><i style="width:${Math.max(0, Math.min(100, p))}%;${c ? 'background:' + c : ''}"></i></span>`;
@@ -651,7 +674,7 @@ function pracOpen(which){
 }
 function pracDraw(){
   const id = PR.q[PR.at], c = PRAC[id], d = PRD();
-  const img = f => `<img class="prim" src="photos/${f}" alt="" loading="lazy">`;
+  const img = f => slideImg(f, 'prim', true);
   TBOX.innerHTML = `<div class="ex">
    <header class="exbar"><button class="exb" data-pr="back">${ICO.back}<span>All labs</span></button>
     <div class="exitem"><b>${esc(c.h)}</b><small>Slide ${PR.at + 1} of ${PR.q.length}${c.o ? ' · ' + esc(c.o) : ''}</small></div>
@@ -663,6 +686,8 @@ function pracDraw(){
    <footer class="exfoot"><button class="exb" data-pr="prev" ${PR.at ? '' : 'disabled'}>‹ Previous</button><span class="sp"></span>
     ${PR.show ? `<button class="btn gh" data-pr="again">Not yet</button><button class="btn" data-pr="got">I had it ›</button>`
       : `<button class="btn big" data-pr="show">Uncover the labels</button>`}</footer></div>`;
+  const nx = PR.q[PR.at + 1];
+  slidePrefetch(PR.show ? null : c.a, nx != null ? PRAC[nx].q : null);
 }
 TBOX.addEventListener('click', e => {
   const pl = e.target.closest('[data-prl]'); if (pl){ const v = pl.dataset.prl; return pracOpen(v === 'all' ? 'all' : +v); }

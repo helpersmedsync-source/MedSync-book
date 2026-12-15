@@ -9,6 +9,7 @@ shell = (root / 'vendor/fsrs.min.js').read_text() + '\n'
 shell += (src / 'shell.js').read_text().replace('/*MODULE*/null', json.dumps(MODULE, ensure_ascii=False)).replace('/*FIREBASE*/null', FIREBASE)
 shell += '\n' + (src / 'qbank.js').read_text()
 shell += '\n' + (src / 'practical.js').read_text()
+shell += '\n' + (src / 'lqip.js').read_text()   # slide placeholders, from make_slides.py
 shell += '\n' + (src / 'library.js').read_text()
 shell += '\n' + (src / 'mnem.js').read_text()
 shell += '\n' + (src / 'qhook.js').read_text()

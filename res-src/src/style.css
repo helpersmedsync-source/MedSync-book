@@ -627,7 +627,10 @@ ol.lxles li>div>p:first-child{margin-top:0}
 .t-card.prl .pl-n{font-size:12.5px;color:#8c92a2}
 .prbody{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6em;padding:1em}
 .prwrap{width:100%;max-width:980px;background:#fff;border:1px solid var(--line);border-radius:.7em;overflow:hidden}
-img.prim{display:block;width:100%;height:auto}
+/* every slide is 1180x664; declaring the ratio reserves the box before the
+   JPEG arrives, so the blurred placeholder has somewhere to paint and the
+   page does not jump when the real image lands */
+img.prim{display:block;width:100%;height:auto;aspect-ratio:1180/664;background-color:var(--line)}
 .t-hint.ctr{text-align:center}
 .t-foot{display:flex;justify-content:center;padding:1.2em 0 2em}
 a.t-card.prl,a.t-card.prl b,a.t-card.prl span{text-decoration:none}

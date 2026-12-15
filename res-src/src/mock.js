@@ -110,7 +110,7 @@ function mockHtml(){
 /* ----- one station ----- */
 function mkDraw(){
   const c = PRAC[MK.q[MK.at]], n = MK.q.length, mark = MK.marks[MK.at];
-  const img = f => `<img class="prim" src="photos/${f}" alt="" loading="lazy">`;
+  const img = f => slideImg(f, 'prim', true);
   const timed = MK.secs > 0;
   TBOX.innerHTML = `<div class="ex">
    <header class="exbar"><button class="exb" data-mk="quit">${ICO.back}<span>End paper</span></button>
@@ -133,6 +133,9 @@ function mkDraw(){
       : `<button class="btn big" data-mk="show">Uncover the labels</button>`}</footer></div>`;
   mkStop();
   if (timed && !MK.show) MKT = setInterval(mkTick, 1000);
+  /* the answer is one tap away, and the next station follows it */
+  const nx = MK.q[MK.at + 1];
+  slidePrefetch(MK.show ? null : c.a, nx != null ? PRAC[nx].q : null);
 }
 
 function mkMark(ok){
@@ -171,7 +174,7 @@ function mockRes(){
        <b>${by[s].r}/${by[s].n}</b>${bar(pct(by[s].r, by[s].n), SUBC(s))}</div>`).join('')}</div>
    ${missed.length ? `<div class="t-card"><h3>The ${missed.length} you missed</h3>
      <div class="mkmiss">${missed.map(([id, i]) => `<button class="mkthumb" data-mk="goto" data-i="${i}">
-       <img src="photos/${PRAC[id].a}" alt="" loading="lazy"><span>${i + 1} · ${esc(PRAC[id].s)}</span></button>`).join('')}</div></div>`
+       ${slideImg(PRAC[id].a, "", false, true)}<span>${i + 1} · ${esc(PRAC[id].s)}</span></button>`).join('')}</div></div>`
      : '<div class="t-card"><h3>Nothing missed.</h3><p>Every station marked right.</p></div>'}
    <div class="t-foot"><button class="btn gh" data-mk="again" data-paper="${MK.paper}">Sit this paper again</button>
      <button class="btn big" data-mk="new">New paper</button></div>`;
