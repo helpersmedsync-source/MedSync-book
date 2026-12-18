@@ -1,0 +1,34 @@
+{
+  "id": "his-l2",
+  "title": "Cardiovascular system lecture 2",
+  "source": "lecture 2 - updated amira.pdf, Dr. Amira Fahmy (Medicine 2025 › Semester 3 › CVS › Histology › Lectures)",
+  "mnem": [
+    {"k": "mnem", "t": "Veins wear thick coats", "b": "In a vein the outer coat, the <b>adventitia</b>, is the thickest layer; in an artery the <b>media</b> is."},
+    {"k": "mnem", "t": "LSB for sinusoids", "b": "<b>L</b>iver, <b>S</b>pleen, <b>B</b>one marrow."},
+    {"k": "mnem", "t": "Glomerulus goes naked", "b": "Fenestrae <b>without</b> a diaphragm: only in the renal glomeruli."},
+    {"k": "mnem", "t": "Pericyte = the capillary's media", "b": "It contains <b>actin and myosin</b> because it replaces the tunica media."},
+    {"k": "num", "t": "7–9 µm", "b": "Diameter of a blood capillary."},
+    {"k": "num", "t": "65%", "b": "Share of the total blood found in the veins at any time."},
+    {"k": "trap", "t": "Does a medium vein have an internal elastic lamina?", "b": "No, and no external elastic lamina either. The medium artery has both, prominently."},
+    {"k": "trap", "t": "Are venous valves folds of the media?", "b": "No: folds of the <b>tunica intima</b>."},
+    {"k": "trap", "t": "Do fenestrated capillaries lack tight junctions?", "b": "No: both continuous and fenestrated capillaries have <b>tight junctions</b> and a <b>continuous basal lamina</b>."},
+    {"k": "trap", "t": "Is the sinusoid basal lamina continuous?", "b": "No: <b>discontinuous</b>, with wide clefts that let blood cells cross."},
+    {"k": "trap", "t": "Fenestrated with diaphragm in the glomerulus?", "b": "No: the glomerulus has fenestrae <b>without</b> a diaphragm; the diaphragm type is in the intestine and endocrine glands."},
+    {"k": "trap", "t": "What marks a section as the inferior vena cava?", "b": "<b>Longitudinal smooth muscle bundles</b> in the adventitia."}
+  ],
+  "written": [
+    {"q": "Describe the structure of a medium-sized vein and correlate it with its function.", "m": "Thin wall and a wide, irregular, collapsed lumen (walls thinner and lumens larger than corresponding arteries; veins hold 65% of the blood). Intima: no internal elastic lamina; folds form valves, most abundant in the limbs. Media: thin, poorly developed smooth muscle, no external elastic lamina. Adventitia: the thickest layer. Function: conducting blood in one direction towards the heart; valves maintain the direction and the smooth muscle opposes gravity by pumping blood up.", "r": "Lecture 2 › Medium sized veins"},
+    {"q": "Compare the structure of a medium-sized artery and vein.", "m": "Artery: thick wall, narrow rounded patent lumen, prominent IEL and EEL, thick media of smooth muscle, thin adventitia, no valves. Vein: thin wall, wide irregular collapsed lumen, no IEL or EEL, thin poorly developed media, adventitia the thickest layer, valves (folds of the intima).", "r": "Lecture 2 › Compare between medium sized artery and vein"},
+    {"q": "Describe the structure and correlated function of the inferior vena cava.", "m": "A large vein whose adventitia is characterized by longitudinal bundles of smooth muscle fibers. Function: conveys blood in one direction towards the heart. Adaptation: provided with valves; its circular and longitudinal smooth muscle oppose gravity by pumping blood up to the heart.", "r": "Lecture 2 › Large veins, inferior vena cava"},
+    {"q": "Interpret: varicose veins are common in older people and pregnant women.", "m": "Varicose veins are abnormally tortuous dilated veins, usually of the leg, caused by a decline in muscle tone and valve incompetence; they generally occur in older people and pregnant women. Treated with support stockings, or removal in severe cases.", "r": "Lecture 2 › Clinical application"},
+    {"q": "Describe the structure of a blood capillary and the pericyte.", "m": "Capillaries are 7–9 µm with an extremely thin wall for exchange: a single layer of flat endothelial cells, a basement membrane, and pericytes. Pericytes are branching cells enclosed within the basal lamina that partially surround the capillary (support), act as stem cells that can become endothelial and muscle cells after injury, and contain actin and myosin because they replace the tunica media.", "r": "Lecture 2 › Capillaries, Pericyte"},
+    {"q": "Enumerate the types of blood capillaries with their structure and sites.", "m": "Continuous: no fenestrae, tight junctions, continuous basal lamina, pinocytotic vesicles; brain, skin, muscles, connective tissue; share in the blood barrier. Fenestrated: fenestrae, tight junctions, continuous basal lamina, more exchange; with diaphragm in intestine and endocrine glands, without diaphragm only in renal glomeruli. Sinusoids: large twisted lumen, larger intercellular clefts, more fenestrae, discontinuous basement membrane, macrophages and reticular fibers; liver, spleen, bone marrow.", "r": "Lecture 2 › Types of capillaries"},
+    {"q": "Compare blood capillaries and blood sinusoids.", "m": "Capillaries: narrow uniform lumen, fenestrated or continuous, continuous basal lamina, found everywhere. Sinusoids: wide irregular lumen, fenestrated with wide clefts, discontinuous basal lamina, associated macrophages, found in bone marrow, liver and spleen.", "r": "Lecture 2 › Compare between blood capillaries and sinusoids"}
+  ],
+  "flags": [
+    "The lecture states that large veins (inferior vena cava) 'are provided with valves'. Kept as written; worth a check against the textbook.",
+    "The capillary-versus-sinusoid comparison table came out garbled in the text read: 'Pericytes' appears in both columns and its pairing is unclear. The book leaves the pericyte row out of that table and marks sinusoid pericytes as 'not described'.",
+    "The two fenestrated subtypes are lettered A and B on the slide in an order the text read did not make clear; the book names them by feature (with or without diaphragm) instead of by letter.",
+    "Lecture 2 says ANP comes from 'the heart mostly the atrium'; lecture 1 says 'the right atrium'."
+  ]
+}

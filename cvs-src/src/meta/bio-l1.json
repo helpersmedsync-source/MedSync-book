@@ -1,0 +1,146 @@
+{
+  "id": "bio-l1",
+  "title": "Plasma Lipids",
+  "source": "LAST YEAR's CVS biochemistry study material: \"study material of Biochemistry .pdf\" (The Helpers), used until this year's biochemistry lecture is uploaded",
+  "mnem": [
+    {
+      "k": "mnem",
+      "t": "LDL: Lousy · HDL: Healthy",
+      "b": "LDL carries cholesterol <b>from the liver to the tissues</b> (atherogenic); HDL brings it <b>from the tissues to the liver</b>."
+    },
+    {
+      "k": "mnem",
+      "t": "Insulin builds, glucagon brakes",
+      "b": "Insulin <b>activates</b> HMG-CoA reductase; glucagon <b>inhibits</b> it."
+    },
+    {
+      "k": "mnem",
+      "t": "MSVB",
+      "b": "Cholesterol makes <b>M</b>embranes, <b>S</b>teroid hormones, <b>V</b>itamin D, <b>B</b>ile acids."
+    },
+    {
+      "k": "mnem",
+      "t": "Troponin stays, CK-MB goes",
+      "b": "CK-MB is normal again within <b>36 h</b>; troponin T stays up to <b>2 weeks</b>."
+    },
+    {
+      "k": "num",
+      "t": "400–700 mg/dL",
+      "b": "Total plasma lipid."
+    },
+    {
+      "k": "num",
+      "t": "120–200 · 50–150 mg/dL",
+      "b": "Normal cholesterol · normal triacylglycerols."
+    },
+    {
+      "k": "num",
+      "t": "150–250 · 10–20 mg/dL",
+      "b": "Normal phospholipids · free fatty acids."
+    },
+    {
+      "k": "num",
+      "t": "> 240 mg/dL",
+      "b": "Hypercholesterolemia."
+    },
+    {
+      "k": "num",
+      "t": "LDL/HDL > 4",
+      "b": "High risk of cardiovascular disease."
+    },
+    {
+      "k": "num",
+      "t": "~75%",
+      "b": "Share of plasma cholesterol carried by LDL."
+    },
+    {
+      "k": "num",
+      "t": "3–4 h · 24 h · 36 h",
+      "b": "CK-MB rises, peaks, returns to normal."
+    },
+    {
+      "k": "trap",
+      "t": "Does HDL carry most plasma cholesterol?",
+      "b": "No: <b>LDL</b> carries about 75% (LDL > HDL > VLDL)."
+    },
+    {
+      "k": "trap",
+      "t": "Do statins destroy HMG-CoA reductase?",
+      "b": "No: they <b>competitively inhibit</b> it. Cholesterol is what increases its degradation."
+    },
+    {
+      "k": "trap",
+      "t": "Is CK-MB more specific than troponin?",
+      "b": "No: <b>troponins</b> are more specific for myocardial injury."
+    },
+    {
+      "k": "trap",
+      "t": "Do vitamins C and A protect LDL like vitamin E?",
+      "b": "No, despite being antioxidants."
+    },
+    {
+      "k": "trap",
+      "t": "Is type I hyperlipidemia caused by defective LDL receptors?",
+      "b": "No: type I lacks <b>lipoprotein lipase</b>; defective LDL receptors are <b>type IIa</b>."
+    }
+  ],
+  "written": [
+    {
+      "q": "Enumerate the plasma lipids with their normal levels.",
+      "m": "Total plasma lipid 400–700 mg/dL, sampled after a 12-hour fast. Cholesterol 120–200 mg/dL; triacylglycerols 50–150 mg/dL; phospholipids 150–250 mg/dL; free fatty acids 10–20 mg/dL. Also present: fat-soluble vitamins, carotenoids, steroid hormones.",
+      "r": "Study material › Plasma lipids"
+    },
+    {
+      "q": "Compare LDL and HDL.",
+      "m": "LDL ('bad'): carries most plasma cholesterol (~75%) from the liver to the tissues; atherogenic. HDL ('good'): carries cholesterol from the tissues to the liver. An LDL/HDL ratio above 4 indicates high cardiovascular risk.",
+      "r": "Study material › LDL vs HDL"
+    },
+    {
+      "q": "Describe the regulation of HMG-CoA reductase.",
+      "m": "HMG-CoA reductase, in the SER, is the rate-limiting enzyme of cholesterol synthesis and produces mevalonate. It is activated by insulin and inhibited by glucagon. Cholesterol suppresses its gene expression and increases its degradation. Statins competitively inhibit it.",
+      "r": "Study material › Cholesterol metabolism, Regulation"
+    },
+    {
+      "q": "Interpret: statins may cause muscle symptoms.",
+      "m": "Statins competitively inhibit HMG-CoA reductase, reducing mevalonate and farnesyl pyrophosphate, which is needed for coenzyme Q synthesis; less coenzyme Q (ETC) means less ATP in muscle, so muscle symptoms may occur. Liver function tests should be checked after 2–3 months.",
+      "r": "Study material › Statin drugs"
+    },
+    {
+      "q": "Enumerate the causes of hypercholesterolemia.",
+      "m": "Hypercholesterolemia is cholesterol above 240 mg/dL. Causes: familial hyperlipoproteinemia, dietary causes, diabetes, obesity, obstructive jaundice, nephrosis, hypothyroidism.",
+      "r": "Study material › Hypercholesterolemia"
+    },
+    {
+      "q": "Describe the mechanism of atherosclerosis.",
+      "m": "Excessive LDL uptake by macrophages because of high plasma LDL, oxidized LDL (reactive oxygen species) or glycated LDL (diabetes). LDL accumulates in the vessel wall; macrophages ingest it to form foam cells; foam cells stimulate release of growth factors; smooth muscle proliferates; an atheromatous plaque forms; the lumen narrows and thrombosis is predisposed.",
+      "r": "Study material › Pathophysiology"
+    },
+    {
+      "q": "Enumerate the complications of atherosclerosis.",
+      "m": "Unstable angina; stroke or transient ischemic attacks; renal thrombosis with activation of the RAAS and hypertension; degeneration of the arterial wall with aneurysm formation.",
+      "r": "Study material › Complications of atherosclerosis"
+    },
+    {
+      "q": "Describe the role of vitamin E in atherosclerosis.",
+      "m": "Oxidation of LDL at sites of endothelial injury is a major trigger for macrophage uptake and plaque formation. Vitamin E, a lipid-soluble antioxidant, protects LDL from oxidation and prevents peroxidation of membrane lipids; some studies show it may protect against progression. Vitamins C and A do not give the same protection.",
+      "r": "Study material › Role of vitamin E"
+    },
+    {
+      "q": "Describe the cardiac markers used in diagnosing myocardial infarction.",
+      "m": "CK-MB: more specific for cardiac muscle; rises within 3–4 h, peaks at 24 h, normal within 36 h. Troponins I and T: structural proteins, more specific than CK-MB; rise within 3–12 h; troponin I stays elevated 5–10 days, troponin T up to 2 weeks. AST: rises after 12 h, peaks 1–2 days, normal by day 5. LDH: rises after 12 h, peaks 2–3 days, normal after 1 week or more. Used in combination to confirm MI, assess timing and monitor progression.",
+      "r": "Study material › Diagnosis of MI"
+    },
+    {
+      "q": "Compare type I hypertriglyceridemia and type IIa hypercholesterolemia.",
+      "m": "Type I: rare inherited absence of lipoprotein lipase; chylomicrons accumulate with very high TG; pancreatitis, recurrent abdominal pain, xanthomas, hepatosplenomegaly, fat intolerance; fasting chylomicronemia with milky plasma. Type IIa (familial hypercholesterolemia): autosomal dominant defect in LDL receptors; marked rise in LDL with atherosclerosis and coronary artery disease risk; tendon (Achilles) xanthomas, xanthelasma, tuberous xanthomas over the elbows, corneal arcus.",
+      "r": "Study material › Primary hyperlipidemias"
+    }
+  ],
+  "flags": [
+    "This book is built from LAST YEAR's CVS biochemistry study material (a student-made summary, not this year's lecture). Re-check it against this year's biochemistry lecture once that is uploaded.",
+    "The carbon counts in the cholesterol pathway figure were partly garbled in the text read ('(SC) HMG-CoA', '(C) Mevalonate'); the book uses 6C for both, with 2C, 4C, 15C, 30C, 30C and 27C for the others as read. Check against the figure.",
+    "The list of 'most commonly affected vessels' in atherosclerosis seems cut off in the material: only the abdominal aorta and the coronary arteries were readable.",
+    "The split of risk factors into modifiable and non-modifiable was read from a figure whose layout came out jumbled; smoking, obesity, sedentary lifestyle and oral contraceptive use were placed with the modifiable group. Check against the figure.",
+    "The material gives no peak time for the troponins; the book shows none."
+  ]
+}

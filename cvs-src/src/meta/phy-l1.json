@@ -1,0 +1,40 @@
+{
+  "id": "phy-l1",
+  "title": "Cardiac properties I",
+  "source": "CVS Med-1.pdf (Medicine 2025 › Semester 3 › CVS › Physiology › Lectures) · Cardiovascular Physiology Lecture (1): Cardiac Properties – I, Dr. Sahar Greish",
+  "mnem": [
+    {"k": "num", "t": "30%", "b": "Share of the <b>venous return</b> the atria pump into the ventricles during their diastole."},
+    {"k": "num", "t": "60–90 / min", "b": "Firing rate of the <b>SA node</b>, the normal pacemaker."},
+    {"k": "num", "t": "−85 to −90 mV", "b": "Resting membrane potential of <b>ventricular</b> muscle."},
+    {"k": "num", "t": "−55 to −60 mV", "b": "Resting potential of the <b>SA node</b> (leaky Na⁺ and Ca²⁺ channels), and the level its hyperpolarization reaches."},
+    {"k": "num", "t": "−40 mV", "b": "SA node <b>firing threshold</b>: L-type Ca²⁺ channels open."},
+    {"k": "num", "t": "250–300 ms", "b": "Duration of the <b>fast response</b> action potential."},
+    {"k": "num", "t": "100–150 ms", "b": "Duration of the <b>slow response</b> (nodal) action potential."},
+    {"k": "mnem", "t": "Na in, Ca holds, K out", "b": "Phase <b>0</b> inward Na⁺ · phase <b>2</b> inward Ca²⁺ (plateau) · phase <b>3</b> outward K⁺."},
+    {"k": "mnem", "t": "Slow response = 4, 0, 3", "b": "The SAN and AVN have <b>no phases 1 and 2</b>."},
+    {"k": "mnem", "t": "Mild speeds, severe slows", "b": "<b>Mild</b> hypoxia is positive chronotropic; <b>severe</b> hypoxia is negative."},
+    {"k": "mnem", "t": "SAN → AVN → Purkinje", "b": "Normal, potential and <b>tertiary</b> pacemakers, in that order of takeover."},
+    {"k": "trap", "t": "Purkinje fibres are specialized, so is their AP a slow response?", "b": "No. Purkinje fibres give a <b>fast response</b>; only the <b>SAN and AVN</b> give slow responses."},
+    {"k": "trap", "t": "Does the vagus decrease ventricular properties?", "b": "No. The ventricles are <b>not supplied by the vagus</b>."},
+    {"k": "trap", "t": "Which ion carries the SA node upstroke?", "b": "<b>Ca²⁺</b> through L-type channels, not Na⁺."},
+    {"k": "trap", "t": "Does sympathetic stimulation lower the SA node threshold?", "b": "No. It gives a <b>faster decay</b> of phase 4; vagal gives <b>slowed decay + hyperpolarization</b>."},
+    {"k": "trap", "t": "Where does the systemic circulation end?", "b": "In the <b>right atrium</b>. The pulmonary circulation ends in the left atrium."}
+  ],
+  "written": [
+    {"q": "Enumerate the functions of the atria.", "m": "1. Blood reservoirs during ventricular systole. 2. Pump 30% of venous return into the ventricles during their diastole. 3. Contain the SAN and AVN, important for initiation and propagation of the heart beat. 4. The right atrium contains the receptors of many cardiac reflexes.", "r": "Lecture 1 › Structure of the heart"},
+    {"q": "Compare the effects of sympathetic and parasympathetic supply on the heart.", "m": "Sympathetic: increases all cardiac properties and increases coronary blood flow. Parasympathetic: decreases all cardiac properties except in the ventricles (not supplied by the vagus) and decreases coronary blood flow.", "r": "Lecture 1 › Nerve supply of the heart"},
+    {"q": "Compare the systemic and pulmonary circulations.", "m": "Systemic: starts from the left ventricle, ends in the right atrium, carries oxygenated blood to all organs and returns non-oxygenated blood; high pressure. Pulmonary: starts from the right ventricle, ends in the left atrium, carries non-oxygenated blood to the lungs and returns oxygenated blood; low pressure.", "r": "Lecture 1 › Overview of the circulation"},
+    {"q": "Define autorhythmicity. Which tissue is the normal pacemaker and at what rate?", "m": "The ability of the heart to generate its own electric impulses and beat regularly. The SA node, firing regularly at 60–90 impulses/min. The AV node is a potential pacemaker; if it fails, Purkinje fibres become a tertiary pacemaker.", "r": "Lecture 1 › Autorhythmicity"},
+    {"q": "Describe the ionic basis of the phases of the ventricular (fast response) action potential.", "m": "Phase 0: rapid depolarization, fast Na⁺ channels open (inward Na⁺ current). Phase 1: fast Na⁺ channels close and voltage-gated K⁺ channels open. Phase 2: plateau, slow (L-type) Ca²⁺ channels open (inward Ca²⁺ current). Phase 3: repolarization, Ca²⁺ channels close and additional voltage-gated K⁺ channels open (outward K⁺ current). Phase 4: resting potential, −85 to −90 mV.", "r": "Lecture 1 › Action potential of ordinary ventricular muscle"},
+    {"q": "Describe the ionic mechanism of the pacemaker potential of the SA node.", "m": "Leaky Na⁺ and Ca²⁺ channels give a less negative resting potential (−55 to −60 mV) that drifts up to the threshold, −40 mV. L-type Ca²⁺ channels then open: a large Ca²⁺ inflow gives the AP (100–150 ms) before they inactivate. Simultaneously K⁺ channels open in increasing number; K⁺ outflux restores the negativity and continues to hyperpolarization (−55 to −60 mV); the K⁺ channels then close.", "r": "Lecture 1 › Ionic mechanism of pacemaker potential"},
+    {"q": "Differentiate between fast and slow response action potentials.", "m": "Fast (atria, ventricles, Purkinje): more negative resting potential, steeper upstroke, greater overshoot and amplitude, phases 1 and 2 present, 250–300 ms. Slow (SAN, AVN): less negative resting potential, less steep upstroke, smaller overshoot and amplitude, phases 1 and 2 absent, 100–150 ms.", "r": "Lecture 1 › Compare fast and slow response fibers"},
+    {"q": "Enumerate the factors affecting autorhythmicity.", "m": "Positive chronotropic: sympathetic stimulation, mild alkalosis, mild hypoxia, fever. Negative chronotropic: parasympathetic stimulation, severe hypoxia, hypothermia, mild acidosis. Sympathetic (noradrenaline) gives a faster decay of the pacemaker potential; vagal (acetylcholine) a slowed decay plus hyperpolarization.", "r": "Lecture 1 › Factors affecting autorhythmicity"}
+  ],
+  "flags": [
+    "The general action potential curve in the lecture (redrawn from Blankenship, Neurophysiology) shows an RMP of −70 mV and an overshoot of +30 mV, while the ventricular resting potential is given as −85 to −90 mV. Both are kept; the book presents −70/+30 only as the lecture's general curve.",
+    "The SA node's resting potential and the level of its hyperpolarization are both given as −55 to −60 mV. Kept as written.",
+    "The phase 1 label of the ventricular AP is garbled in the slide text (\"closure of Na channels and opening of K channels\"); the book reads it as closure of fast Na⁺ channels and opening of voltage-gated K⁺ channels, which matches the channel sequence on the same slide.",
+    "The fast/slow comparison slide lists durations of 250–300 ms and 100–150 ms; the 'upstroke carried by' row in the book's grid is taken from the channel slides, not from the comparison table itself.",
+    "The lecture's text extract may miss labels inside figures (heart structure, intercalated disc). The book covers only what the text and figure labels give."
+  ]
+}

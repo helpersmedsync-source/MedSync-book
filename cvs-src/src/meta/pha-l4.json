@@ -1,0 +1,38 @@
+{
+  "id": "pha-l4",
+  "title": "Drug treatment of ischemic heart diseases",
+  "source": "Lec 4 (ischemic heart).pdf (Medicine 2025 › Semester 3 › CVS › Pharma › Lectures)",
+  "mnem": [
+    {"k": "mnem", "t": "Need vs supply", "b": "Angina = O₂ <b>delivery</b> inadequate for myocardial <b>requirement</b>; drugs ↓ need or ↑ supply."},
+    {"k": "mnem", "t": "Who works on which side", "b": "↓ requirement: <b>nitrates, CCBs, β blockers</b>. ↑ delivery (↓ vasospasm): <b>nitrates, CCBs</b>."},
+    {"k": "mnem", "t": "Nitrate chain", "b": "Prodrug of <b>NO</b> → venodilation → ↓ preload → ↓ cardiac work → ↓ O₂ requirement."},
+    {"k": "mnem", "t": "Nitroglycerin vs isosorbide", "b": "Nitroglycerin: sublingual, transdermal, IV. Isosorbide: oral extended release for chronic use."},
+    {"k": "mnem", "t": "A-N-B saves lives", "b": "<b>Aspirin, nitroglycerin, β blockers</b> ↓ mortality in stable angina."},
+    {"k": "mnem", "t": "Nifedipine for the spasm", "b": "All CCBs can be used; <b>nifedipine</b> is important in vasospastic angina."},
+    {"k": "mnem", "t": "Rano = late Na", "b": "Ranolazine blocks the <b>late inward Na⁺ current</b> → ↓ Ca²⁺ accumulation → ↑ diastolic coronary flow."},
+    {"k": "mnem", "t": "Carvedilol = isosorbide", "b": "Clinically equivalent in <b>angina of effort</b>."},
+    {"k": "trap", "t": "Nitrates: veins or arteries?", "b": "Mainly <b>venodilation</b> → ↓ preload."},
+    {"k": "trap", "t": "Sildenafil with a nitrate?", "b": "Excessive fall in BP; may cause death from CV causes, including MI."},
+    {"k": "trap", "t": "β blocker for Prinzmetal angina?", "b": "<b>Contraindicated</b> in vasospastic angina."},
+    {"k": "trap", "t": "Ranolazine and long QT?", "b": "It ↑ QT: avoid in long QT syndrome or with QT-prolonging drugs."},
+    {"k": "trap", "t": "Acute attack, stable or vasospastic: which drug?", "b": "<b>Nitroglycerin</b>."},
+    {"k": "trap", "t": "Repeated nitrates lose effect. Why?", "b": "<b>Tachyphylaxis</b>."}
+  ],
+  "written": [
+    {"q": "Compare stable and vasospastic angina and outline the drug strategies.", "m": "Stable/classic (angina of effort) is due to coronary atherosclerotic occlusion; vasospastic/variant (Prinzmetal) to a reversible decrease in coronary flow. Strategies: ↓ O₂ requirement by ↓ TPR, CO or both (nitrates, CCBs, β blockers); ↑ O₂ delivery by ↓ vasospasm (nitrates, CCBs).", "r": "Lecture › Rationale for use"},
+    {"q": "Describe the mechanism, preparations and side effects of nitrates.", "m": "Prodrugs of NO → venodilation → ↓ preload → ↓ cardiac work → ↓ O₂ requirement; ↓ infarct size and post-MI mortality. Nitroglycerin: sublingual, transdermal, IV; isosorbide: oral extended release for chronic use. Side effects: flushing, headache, orthostatic hypotension, reflex tachycardia, fluid retention. Cautions: tachyphylaxis, cardiovascular toxicity with sildenafil.", "r": "Lecture › Nitrates"},
+    {"q": "Interpret: why is sildenafil dangerous in a patient taking nitrates?", "m": "Sildenafil inhibits PDE5 → ↑ cGMP → vasodilation. With nitrates or other potent vasodilators the fall in BP is excessive and may lead to death from cardiovascular causes, including myocardial infarct.", "r": "Lecture › Clinical correlate, sildenafil"},
+    {"q": "Describe the role of β blockers and carvedilol in angina.", "m": "Used in angina of effort (↓ O₂ requirement); contraindicated in vasospastic angina; carvedilol is clinically equivalent to isosorbide in angina of effort; β blockers decrease mortality in stable angina.", "r": "Lecture › β blockers and carvedilol"},
+    {"q": "Describe the role of calcium channel blockers in angina.", "m": "All CCBs can be used; they ↓ O₂ requirement and ↑ delivery by ↓ vasospasm. Nifedipine is important for vasospastic angina.", "r": "Lecture › Calcium channel blockers"},
+    {"q": "Describe the mechanism and adverse effects of ranolazine.", "m": "Ischemia ↑ intracellular Na⁺, which prevents Ca²⁺ exit through the Na⁺/Ca²⁺ exchanger (Ca²⁺ overload). Ranolazine blocks the late inward Na⁺ current → ↓ Ca²⁺ accumulation → ↓ end-diastolic pressure, improved diastolic coronary flow. Side effects: constipation, nausea, ↑ QT; contraindicated in long QT syndrome or with QT-prolonging drugs.", "r": "Lecture › Ranolazine"},
+    {"q": "Enumerate the drugs that decrease mortality in stable angina and the drug of choice for an acute attack.", "m": "Aspirin, nitroglycerin and β blockers decrease mortality. Nitroglycerin is preferred for acute management of both stable and vasospastic angina.", "r": "Lecture › Clinical correlate"}
+  ],
+  "flags": [
+    "'β-blockers are contraindicated in vasospastic angina??' and 'Cardiovascular toxicity with sildenafil???' carry question marks on the slides; kept without the marks.",
+    "The line '1st line agent for chronic angina' stands alone on the ranolazine slides without saying which drug it refers to; the book reports it as unattributed.",
+    "The five drug pairs (nifedipine + β blockers, verapamil + β blockers, nitrates + β blockers, nitrates + verapamil, nitrates + nifedipine) appear with no heading or marks to say which are recommended or to avoid; the book lists them neutrally and points to the additive AV block of verapamil + β blockers from the antiarrhythmics lecture.",
+    "The ranolazine contraindication (long QT, QT-prolonging drugs) ends with a question mark on the slide.",
+    "'Drugs that decrease mortality in stable angina include aspirin, nitroglycerin and β blockers': nitroglycerin in this list is kept as the lecture states it; worth confirming.",
+    "The beta-blocker slide heading 'BETA BLOCKERS AND CARVEDILOL' appears after its bullets in the PDF text; the book assumes the bullets 'Used in angina of effort', the vasospastic contraindication and carvedilol belong to it."
+  ]
+}

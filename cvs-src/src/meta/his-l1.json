@@ -1,0 +1,38 @@
+{
+  "id": "his-l1",
+  "title": "Cardiovascular system lecture 1",
+  "source": "lecture 1.pdf, Dr. Amira Fahmy (Medicine 2025 › Semester 3 › CVS › Histology › Lectures)",
+  "mnem": [
+    {"k": "mnem", "t": "Diads at Z", "b": "Cardiac muscle: one T tubule + one SR expansion at the <b>Z line</b>; skeletal muscle at the <b>A–I junction</b>."},
+    {"k": "mnem", "t": "Transverse holds, lateral talks", "b": "Transverse portion of the intercalated disc: <b>zonula adherens</b> and <b>desmosomes</b>. Lateral portion: <b>gap junctions</b>."},
+    {"k": "mnem", "t": "Purkinje: pale and plump", "b": "<b>Pale</b> (mitochondria, glycogen), <b>plump</b> (large diameter), <b>poor</b> in myofibrils, <b>plenty</b> of gap junctions."},
+    {"k": "mnem", "t": "Conduct, distribute, regulate", "b": "Elastic arteries <b>conduct</b>, muscular arteries <b>distribute</b>, arterioles <b>regulate</b> blood pressure."},
+    {"k": "num", "t": "0.1 mm", "b": "Diameter of an arteriole."},
+    {"k": "num", "t": "50 or more", "b": "Fenestrated elastic laminae in the media of the aorta."},
+    {"k": "num", "t": "1–5", "b": "Layers of smooth muscle in the media of an arteriole."},
+    {"k": "num", "t": "1–2", "b": "Nuclei in a Purkinje fiber."},
+    {"k": "trap", "t": "Is the internal elastic lamina absent in the aorta?", "b": "No: <b>present but not apparent</b>. It is absent in the arteriole."},
+    {"k": "trap", "t": "Is the cardiac SR better developed than skeletal SR?", "b": "No: it is <b>poorly developed</b>. The <b>T tubules</b> are larger."},
+    {"k": "trap", "t": "Do Purkinje fibers have fewer mitochondria?", "b": "No: <b>many</b> mitochondria and glycogen; it is the <b>myofibrils</b> that are few."},
+    {"k": "trap", "t": "Is the pericardium connective tissue only?", "b": "No: connective tissue <b>and mesothelium</b>."},
+    {"k": "trap", "t": "Which layer does atherosclerosis affect?", "b": "The <b>intima</b>: fats in the myointimal cells, plus collagen."},
+    {"k": "trap", "t": "Can cardiac muscle regenerate?", "b": "No: <b>no satellite cells</b> and no division; repair is by a <b>fibrous scar</b>."}
+  ],
+  "written": [
+    {"q": "Describe the structure and function of the three layers of the heart wall.", "m": "Endocardium: endothelium of simple squamous epithelium (smooth lining for efficient blood flow) on connective tissue; the subendocardium, a thin loose CT layer between endocardium and myocardium, houses the Purkinje fibers and conducting system. Myocardium: cardiac muscle fibers, striated and involuntary; contraction. Epicardium (visceral pericardium): mesothelium on CT with nerves, vessels and adipocytes; protection.", "r": "Lecture 1 › Cardiac layers, Endocardium, Myocardium, Epicardium"},
+    {"q": "Describe the electron microscopic structure of the cardiac muscle fiber.", "m": "Cytoplasm packed with organelles reflecting high metabolic activity: mitochondria more abundant than in skeletal muscle; SER poorly developed; T tubules larger than in skeletal muscle; diads (one T tubule + one SR expansion) at the Z line, not at the A–I junction; inclusions of glycogen granules (at the poles of the nucleus) and lipochrome pigment (increases with age); intercalated discs.", "r": "Lecture 1 › Myocardium E/M"},
+    {"q": "Describe the structure and function of the intercalated disc.", "m": "A step-like junction forming end-to-end attachments between adjacent cardiomyocytes. Transverse portion: zonula adherens (anchors actin filaments, transmits contractile force) and desmosomes (bind cells, prevent separation during forceful contraction). Lateral portion: large gap junctions that let ions and action potentials pass directly, so the cells act as a functional syncytium.", "r": "Lecture 1 › Intercalated discs"},
+    {"q": "Compare Purkinje fibers with contractile cardiac muscle fibers.", "m": "Purkinje fibers lie in the subendocardial CT as terminal branches of the AV bundle; they are large in diameter, in groups, with 1–2 nuclei, few myofibrils, many mitochondria and glycogen (so pale) and more gap junctions; specialized for rapid, efficient impulse propagation. Contractile cardiomyocytes form the myocardium, are smaller, have more myofibrils, acidophilic sarcoplasm and are specialized for contraction.", "r": "Lecture 1 › Purkinje fibers"},
+    {"q": "Enumerate the components of the three tunics of a blood vessel.", "m": "Intima: endothelium, sub-endothelial loose CT with myointimal cells, internal elastic lamina. Media: circular smooth muscle with gap junctions, elastic fibers, external elastic lamina. Adventitia: fibroelastic CT with fibroblasts, type I collagen, elastic fibers, nerves and vasa vasorum.", "r": "Lecture 1 › General structure of blood vessels"},
+    {"q": "Describe the histological structure of the aorta and correlate it with its function.", "m": "Thick wall, wide lumen. Intima: endothelium on basal lamina, sub-endothelial loose CT, IEL present but not apparent. Media very thick: 50 or more concentric fenestrated elastic laminae with smooth muscle in between; EEL not apparent. Adventitia: fibroblasts, type I collagen, elastic fibers, vasa vasorum, nerves. The large lumen and elastin let it expand when the heart ejects and recoil in diastole, conducting blood and minimizing pressure fluctuations so flow is continuous.", "r": "Lecture 1 › Elastic arteries"},
+    {"q": "Describe the structure of a medium-sized (muscular) artery.", "m": "Thick wall, narrow rounded patent lumen. Intima: endothelium, subendothelium, prominent internal elastic lamina. Media thick, mainly smooth muscle under autonomic control, less elastic than elastic arteries. Prominent external elastic lamina. Thin adventitia with vasa vasorum and nerves. Function: controls blood flow to different parts of the body.", "r": "Lecture 1 › Muscular arteries"},
+    {"q": "Interpret: atherosclerosis narrows the coronary arteries.", "m": "Fats (atheroma) accumulate with age in the myointimal cells of the intima of large and medium arteries, with collagen deposition; the intima thickens (one of the first signs), the lumen narrows and blood flow falls, causing ischemia or death of the organ. In the coronaries this is ischemic heart disease.", "r": "Lecture 1 › Clinical correlation"},
+    {"q": "Interpret: an aortic aneurysm can be life-threatening.", "m": "It is a permanent dilatation (ballooning) of the aorta due to weakness of the arterial wall, for example in genetic connective tissue disorders such as Marfan syndrome, and it may rupture.", "r": "Lecture 1 › Aortic aneurysm"}
+  ],
+  "flags": [
+    "The arteriole function and structure–function slide came out garbled in the text read; the book reconstructs it as 'maintains a relatively low blood pressure at the capillary beds; delivers blood to the capillaries' and 'relatively narrow lumen and muscular wall; smooth muscle tonus offers resistance to blood flow'. Check against the slide.",
+    "The lecture gives no direct description of the contractile cardiomyocyte in the Purkinje comparison; the book's 'smaller', 'more myofibrils' and 'fewer gap junctions' column is inferred from the lecture's Purkinje list and its MCQ (answer: less myofibrils).",
+    "'Sarcoplasmic Reticulum: SER is poorly developed' is kept as the lecture wrote it.",
+    "The parietal pericardium is described as lining 'the wall of thoracic cavity'; the lecture's figure labels a dense fibrous layer. Kept as written."
+  ]
+}

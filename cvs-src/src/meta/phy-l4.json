@@ -1,0 +1,46 @@
+{
+  "id": "phy-l4",
+  "title": "Cardiac Output & Venous Return",
+  "source": "CVS Med-4 COP VR.pdf (Medicine 2025 › Semester 3 › CVS › Physiology › Lectures) · Cardiovascular Physiology Lecture (4), Dr. Sahar Greish",
+  "mnem": [
+    {"k": "num", "t": "5 L/min", "b": "Resting cardiac output = SV × HR = 70 mL × 70/min."},
+    {"k": "num", "t": "3.2 L/min/m²", "b": "Cardiac index = cardiac output ÷ body surface area."},
+    {"k": "num", "t": "120 − 50 = 70 mL", "b": "SV = <b>EDV − ESV</b>."},
+    {"k": "num", "t": "60%", "b": "Ejection fraction = SV ÷ EDV = 70 ÷ 120; a <b>sensitive indicator of myocardial contractility</b>."},
+    {"k": "num", "t": "×6 · ×2 · +30% · +30% · +20%", "b": "COP in exercise · pregnancy · hot environment · after meals · recumbent vs standing."},
+    {"k": "num", "t": "150–170 mL → 250–300 mmHg", "b": "LV-EDV giving the strongest contraction and the LV systolic pressure reached; above 170 mL both fall."},
+    {"k": "num", "t": "0 mmHg · +7 mmHg", "b": "Central venous pressure · mean systemic filling pressure (heart stopped, no flow)."},
+    {"k": "mnem", "t": "Carry, Control, Exchange, Collect, Store", "b": "Arteries, arterioles, capillaries, venules, veins."},
+    {"k": "mnem", "t": "HAF pushes it up", "b": "<b>H</b>yperthyroidism, <b>A</b>nemia, <b>F</b>ever raise the COP."},
+    {"k": "mnem", "t": "Pre fills, After fights", "b": "SV is <b>directly</b> proportional to preload and contractility, <b>inversely</b> to afterload."},
+    {"k": "mnem", "t": "Two suck, four push", "b": "Thoracic and cardiac suction lower <b>CVP</b>; muscle pump, arterial pulsations, venomotor tone and blood volume raise <b>PVP</b>."},
+    {"k": "mnem", "t": "Rate, Force, Conduction, Oxygen", "b": "The four cardiac effects: ↑↑ sympathetic, ↓↓ parasympathetic."},
+    {"k": "mnem", "t": "cAMP up two ways", "b": "Glucagon <b>raises the level</b> of cAMP; caffeine <b>inhibits its breakdown</b>."},
+    {"k": "trap", "t": "Does more filling always mean a stronger beat?", "b": "Only <b>within limits</b>: above 170 mL LV-EDV contractility and systolic pressure fall."},
+    {"k": "trap", "t": "↑ Afterload: what happens to ESV?", "b": "ESV <b>rises</b> and SV falls."},
+    {"k": "trap", "t": "Does the parasympathetic supply the whole heart?", "b": "No — <b>atria only</b>; the sympathetic supplies the whole heart."},
+    {"k": "trap", "t": "More negative right atrial pressure: does VR keep rising?", "b": "No — the veins <b>collapse</b> and the vascular function curve levels off (the knee)."}
+  ],
+  "written": [
+    {"q": "Define cardiac output, stroke volume, cardiac index and ejection fraction, with their normal values.", "m": "COP: volume pumped by each ventricle per minute = SV × HR, about 5 L/min at rest. SV: blood ejected per beat = EDV − ESV = 120 − 50 = 70 mL. Cardiac index: COP ÷ body surface area = 3.2 L/min/m². EF: SV ÷ EDV = 70/120 = 60%, a sensitive indicator of myocardial contractility.", "r": "Cardiac output › Definitions"},
+    {"q": "Enumerate the physiological variations of the cardiac output.", "m": "Age: adults more than children (more blood volume). Sex: females less than males (less blood volume). Muscular exercise: ↑ about 6 folds (↑ HR and SV). Pregnancy: ↑ about 2 folds. Hot environment: ↑ about 30%. After meals: ↑ about 30%. Recumbent position: ↑ about 20% than standing (↑ VR). Anxiety and excitement: ↑ (catecholamines).", "r": "Variations of the COP › A. Physiological"},
+    {"q": "Enumerate the pathological conditions that increase and decrease the cardiac output.", "m": "Increase (hyperdynamic circulation): hyperthyroidism (↑ metabolic rate), anemia, fever. Decrease: hypothyroidism, heart failure, rapid arrhythmias, coronary thrombosis and myocardial infarction, decreased blood volume as in shock and hemorrhage.", "r": "Variations of the COP › B. Pathological"},
+    {"q": "State the Frank–Starling law of the heart and describe how increased venous return increases the stroke volume.", "m": "Within limits, the force of contraction is directly proportional to the initial muscle length. ↑ VR → ↑ right atrial pressure → ↑ force moving blood into the ventricle → right ventricle expands → pumps more blood to the lungs → more blood to the left atrium and ventricle, expanding its walls → more force of contraction → more blood ejected into the aorta, ↑ SV. LV-EDV up to 150–170 mL raises LV systolic pressure to 250–300 mmHg; above 170 mL contractility and pressure decrease.", "r": "Regulation of the COP › Preload"},
+    {"q": "Compare preload and afterload.", "m": "Preload: the volume that stretches the ventricle at the end of diastole; related to EDV; depends on VR, LV-EDV and LV-EDP; force of contraction directly proportional. Afterload: the resistance against which the ventricles contract to open the aortic or pulmonary valves; related to aortic and pulmonary pressures; force of contraction inversely proportional.", "r": "Regulation of the COP › Preload, Afterload"},
+    {"q": "Compare the sympathetic and parasympathetic supply of the heart.", "m": "Sympathetic: origin T1–T4, relay in 3 cervical and upper 4 thoracic ganglia, supplies the whole heart; ↑↑ HR, force, conduction and O₂ utilization. Parasympathetic: origin dorsal vagal nucleus, relay in terminal ganglia, supplies the atria only; ↓↓ HR, contractility, conductivity and O₂ consumption.", "r": "Regulation of the COP › Autonomic nervous system"},
+    {"q": "Enumerate hormones and drugs that affect the force of cardiac contraction, with their mechanisms.", "m": "Glucagon: ↑ force by ↑ cAMP in cardiac muscle. Thyroxine and catecholamines: ↑ force and HR. Xanthines (caffeine): ↑ force by inhibiting cAMP breakdown. Digitalis: ↑ force by ↑ Ca²⁺ entry. Procainamide and barbiturates: ↓ myocardial contraction.", "r": "Regulation of the COP › Hormonal and drugs"},
+    {"q": "Enumerate the factors affecting venous return.", "m": "1. Thoracic suction (inspiration lowers CVP; deep inspiration ↑ VR, expiration ↓ VR). 2. Cardiac suction (rapid ejection: AV ring pulled down; rapid filling: blood leaves the atria; both ↓ CVP). 3. Muscle pump (↑ PVP; important in exercise). 4. Arterial pulsations (↑ PVP). 5. Venomotor tone (sympathetic venoconstriction ↑ PVP). 6. Blood volume (↑ PVP).", "r": "Venous return › Factors affecting VR"},
+    {"q": "Describe the vascular function curve and the equilibrium point.", "m": "It relates CVP to VR: an inverse relationship, because VR is driven by the gradient from the periphery to the right atrium. At negative right atrial pressures the veins collapse and VR levels off (the knee). VR is zero at the mean systemic filling pressure (+7 mmHg); ↑ blood volume or venoconstriction shift the curve right, ↓ volume or venodilation left. CO equals VR only at the operating point, where it crosses the ventricular function curve.", "r": "Cardiac function curves › Vascular function curve"},
+    {"q": "Interpret the effect of increased preload, afterload and contractility on the pressure–volume loop.", "m": "↑ Preload: ↑ SV. ↑ Afterload (↑ aortic pressure): ↓ SV, ↑ ESV. ↑ Contractility: ↑ SV, ↑ EF, ↓ ESV.", "r": "Changes in ventricular pressure–volume loops (Figure 1-26)"}
+  ],
+  "flags": [
+    "Pregnancy: the lecture says COP increases 'by about 2 folds'. Most textbooks give a much smaller rise (about 30–50%). Kept the lecture's figure.",
+    "Venous return is defined as blood entering the 'right ventricle' per minute; textbooks usually say right atrium. Kept the lecture's wording.",
+    "Parasympathetic supply is 'atria only' yet the same table lists decreased contractility. Kept as written.",
+    "EF 70/120 is 58%; the lecture rounds to 60%. The live figure shows 58% for non-lecture values and the lecture's '60%' for the lecture values.",
+    "The COP distribution percentages (cerebral 15, coronary 5, renal 25, GI 25, skeletal muscle 25, skin 5) were read from a textbook figure whose text came out of order in the PDF; check the pairing against the slide.",
+    "A venous-pressure slide shows '+7 −2' in a figure; only +7 (mean systemic filling pressure) is explained in the text, so −2 was not used.",
+    "Live figures: the Starling curve shape, the changed pressure–volume loops and the function-curve shapes are schematic; only the lecture's numbers (120/50/70 mL, 150–170 mL, 250–300 mmHg, +7 mmHg) are exact. The knee of the vascular curve is drawn at −2 mmHg without a label.",
+    "The lecture's ILO says 'hoe it is measured' (typo for how); slide footers mention 'CVS-lecture 2-dentistry faculty', apparently left over from another course."
+  ]
+}

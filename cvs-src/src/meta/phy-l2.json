@@ -1,0 +1,40 @@
+{
+  "id": "phy-l2",
+  "title": "Cardiac properties II",
+  "source": "CVS Med-2.pdf (Medicine 2025 › Semester 3 › CVS › Physiology › Lectures) · Cardiovascular Physiology Lecture (2): Cardiac Properties – II, Dr. Sahar Greish",
+  "mnem": [
+    {"k": "num", "t": "0.05 m/s", "b": "Conduction velocity in the <b>AV node</b>, the slowest in the heart."},
+    {"k": "num", "t": "0.1 s", "b": "The <b>AV-nodal delay</b> between atrial and ventricular contraction."},
+    {"k": "num", "t": "1 m/s", "b": "Spread across the <b>atria</b>, helped by the three internodal tracts."},
+    {"k": "num", "t": "4 m/s", "b": "<b>His–Purkinje</b> conduction; cells ~40 μm wide."},
+    {"k": "num", "t": "0.3–1 m/s", "b": "From <b>endocardium to epicardium</b>."},
+    {"k": "num", "t": "~2 mm", "b": "Width of the <b>SA node</b>."},
+    {"k": "num", "t": "100 nmol/L", "b": "Resting [Ca²⁺]ᵢ; above it SERCA starts to sequester Ca²⁺."},
+    {"k": "num", "t": "3 Na⁺ : 1 Ca²⁺", "b": "Stoichiometry of the <b>Na⁺–Ca²⁺ exchanger</b>."},
+    {"k": "mnem", "t": "Right paces, left delays", "b": "<b>Right</b> vagus to the SA node; <b>left</b> vagus to the AV node."},
+    {"k": "mnem", "t": "Pre pushes, after resists", "b": "↑ preload → <b>more</b> shortening; ↑ afterload (aortic pressure) → <b>less</b> shortening."},
+    {"k": "mnem", "t": "Calcium strengthens, potassium weakens", "b": "↑ Ca²⁺ in ECF is positive inotropic; ↑ K⁺ in ECF is negative."},
+    {"k": "trap", "t": "Is excitability zero in the relative refractory period?", "b": "No: zero only in the <b>absolute</b> refractory period; in the relative it is improved but subnormal."},
+    {"k": "trap", "t": "Do fewer gap junctions mean faster conduction?", "b": "No. The AVN has <b>fewer</b> gap junctions (delay); Purkinje fibres have <b>more</b> highly permeable ones (speed)."},
+    {"k": "trap", "t": "Does parasympathetic stimulation decrease ventricular contractility?", "b": "No: contractility falls in the <b>atria only</b>."},
+    {"k": "trap", "t": "Which pump removes most cytosolic Ca²⁺ at relaxation?", "b": "<b>SERCA</b> back into the SR, with <b>NCX</b> extruding the Ca²⁺ that entered; the sarcolemmal Ca²⁺-ATPase is minor."}
+  ],
+  "written": [
+    {"q": "Define excitability and describe the excitability changes during the cardiac action potential.", "m": "The ability of cardiac muscle to generate an AP in response to adequate stimulation. In the absolute refractory period excitability is zero; in the relative refractory period it is improved but still subnormal. Because the refractory period is long, cardiac muscle cannot be tetanized.", "r": "Lecture 2 › Excitability"},
+    {"q": "Explain the mechanism of conduction in cardiac muscle.", "m": "Gap junctions form low-resistance junctions allowing transfer of small ions and current; all cells are electrically connected (functional syncytium). An AP in one cell sends local currents through gap junctions that depolarize adjacent cells, which fire their own AP, so a wave of depolarization spreads cell to cell. The rate depends partly on gap junction resistance; ischaemia may increase it and slow or abolish conduction.", "r": "Lecture 2 › Conduction mechanism in cardiac muscle"},
+    {"q": "Enumerate the parts of the conducting pathway of the heart with the conduction velocity in each.", "m": "SAN → atrial muscle and three internodal tracts (~1 m/s) → AV node (~0.05 m/s, delay ~0.1 s) → bundle of His, left and right bundle branches and Purkinje fibres (~4 m/s) → endocardium to epicardium (0.3–1 m/s).", "r": "Lecture 2 › Conduction pathways"},
+    {"q": "Describe the AV node and the significance of the AV-nodal delay.", "m": "The only conducting route through the non-conducting annulus fibrosus; similar in structure to the SAN, near the interatrial septum, innervated by sympathetic and left vagal nerves. Small cells in a complex arrangement (fewer gap junctions) conduct at ~0.05 m/s, giving a delay of ~0.1 s between atrial and ventricular contraction. Sympathetic stimulation shortens the delay; vagal stimulation lengthens it.", "r": "Lecture 2 › The atrioventricular node"},
+    {"q": "Why is conduction through the AV bundle normally one-way?", "m": "The atrial muscle is separated from the ventricular muscle by a continuous fibrous barrier acting as an insulator, except at the AV bundle. This prevents re-entry of impulses from the ventricles to the atria, allowing only forward conduction.", "r": "Lecture 2 › One-way conduction"},
+    {"q": "Describe excitation–contraction coupling and relaxation of cardiac muscle.", "m": "During the plateau, Ca²⁺ enters through L-type channels in the sarcolemma and T-tubules; the rise in [Ca²⁺] opens Ca²⁺-sensitive release channels in the SR (calcium-induced calcium release); entry and release together initiate contraction. Relaxation: when [Ca²⁺]ᵢ rises above ~100 nmol/L, SERCA pumps Ca²⁺ back into the SR; the Ca²⁺ that entered is expelled by the Na⁺–Ca²⁺ exchanger (3 Na⁺ in per Ca²⁺ out), with a minor role for the sarcolemmal Ca²⁺-ATPase.", "r": "Lecture 2 › Excitation–contraction coupling and relaxation"},
+    {"q": "How do preload, contractility and afterload affect ventricular systolic performance?", "m": "They set the extent of myocardial fibre shortening. Preload (Frank–Starling, length–tension): ↑ preload → more shortening. Contractility: ↑ → more shortening. Afterload (aortic pressure): ↑ afterload → less shortening.", "r": "Lecture 2 › Preload, contractility, afterload"},
+    {"q": "Enumerate the factors affecting myocardial contractility.", "m": "Positive inotropic: sympathetic stimulation via β₁ receptors, catecholamines, mild heat, ↑ Ca²⁺ in ECF, digitalis. Negative inotropic: parasympathetic stimulation (decreases atrial contractility), mild cold, ischemia, bacterial toxins, ↑ K⁺ in ECF, ether, chloroform.", "r": "Lecture 2 › Factors affecting contractility"},
+    {"q": "Compare the sympathetic and parasympathetic effects on heart rate, conduction velocity and contractility.", "m": "Sympathetic (β₁, ↑ I_Ca): ↑ heart rate, ↑ conduction velocity, ↑ contractility (with phosphorylation of phospholamban). Parasympathetic (M₂, ↓ I_Ca, ↑ I_K-ACh): ↓ heart rate, ↓ conduction velocity, ↓ contractility in the atria only.", "r": "Lecture 2 › Autonomic table"}
+  ],
+  "flags": [
+    "Autonomic table (last content slide): the text extract is garbled. The book reads it as sympathetic: β₁, ↑ I_Ca (heart rate also '↑ I_f', extracted as '↑10'), contractility with phosphorylation of phospholamban; parasympathetic: M₂, ↓ I_Ca, ↑ I_K-ACh (extracted as '↑ Ach'), contractility ↓ in atria only. Check these mechanism cells against the slide image.",
+    "Endocardium-to-epicardium velocity: the figure says 0.3 m/s, the text says 0.3–1 m/s. The book uses 0.3–1 m/s in text and '0.3 m/s' on the figure chip.",
+    "Refractory periods: the lecture gives only the definitions (ARP excitability zero, RRP improved but subnormal) and a figure. The book's statement that the ARP covers depolarization, the plateau and the first part of repolarization, and the live figure's ARP/RRP boundaries, are read from that figure schematically; check against the slide.",
+    "The live conduction figure uses schematic times for each station; only the velocities and the ~0.1 s AV delay come from the lecture. Sympathetic and vagal changes are shown as 'shorter/longer' without numbers.",
+    "The SAN/AVN comparison row on rate (sympathetic faster, vagal slower) comes from lecture 1's chronotropic factors, not from lecture 2."
+  ]
+}

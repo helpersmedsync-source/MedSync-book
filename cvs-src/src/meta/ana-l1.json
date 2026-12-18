@@ -1,0 +1,135 @@
+{
+ "id": "ana-l1",
+ "title": "Anatomy of the heart and pericardium",
+ "source": "L1 Anatomy of heart and pericardium_Print.pdf (Medicine 2025 › Semester 3 › CVS › Anatomy › Lectures)",
+ "mnem": [
+  {
+   "k": "mnem",
+   "t": "All Physicians Take Money",
+   "b": "<b>A</b>ortic right 2nd ICS · <b>P</b>ulmonary left 2nd ICS · <b>T</b>ricuspid lower sternum · <b>M</b>itral apex."
+  },
+  {
+   "k": "mnem",
+   "t": "Tri for three, bi for two",
+   "b": "Tricuspid side: <b>3</b> papillary muscles; bicuspid side: usually <b>2</b>."
+  },
+  {
+   "k": "mnem",
+   "t": "Arteries ahead, veins behind",
+   "b": "The <b>transverse sinus</b> lies between the great arteries and the great veins."
+  },
+  {
+   "k": "num",
+   "t": "3 layers",
+   "b": "Fibrous, parietal serous, visceral serous: the only serous membrane with three."
+  },
+  {
+   "k": "num",
+   "t": "50 cc",
+   "b": "Serous fluid in the pericardial cavity."
+  },
+  {
+   "k": "num",
+   "t": "5th ICS · 9 cm",
+   "b": "The apex: left 5th intercostal space at the midclavicular line."
+  },
+  {
+   "k": "num",
+   "t": "4 pulmonary veins",
+   "b": "Upper and lower, right and left, into the left atrium."
+  },
+  {
+   "k": "num",
+   "t": "50 · 30 · 20",
+   "b": "MI: LAD 50%, RCA 30%, circumflex 20%."
+  },
+  {
+   "k": "num",
+   "t": "T1–T5",
+   "b": "Cardiac pain returns with the sympathetics to these segments."
+  },
+  {
+   "k": "trap",
+   "t": "Inferior border mostly LV?",
+   "b": "<b>No</b>: mostly the <b>RV</b>. The inferior surface is the LV."
+  },
+  {
+   "k": "trap",
+   "t": "Aortic valve heard on the left?",
+   "b": "<b>No</b>: at the <b>right 2nd ICS</b>, although its orifice lies behind the left sternal margin."
+  },
+  {
+   "k": "trap",
+   "t": "Bundle of His supplied by the RCA?",
+   "b": "<b>No</b>: by the <b>LAD</b>. The AV node is the RCA."
+  },
+  {
+   "k": "trap",
+   "t": "Anterior cardiac veins into the coronary sinus?",
+   "b": "<b>No</b>: directly into the <b>right atrium</b>."
+  },
+  {
+   "k": "trap",
+   "t": "Pericardial cavity between fibrous and parietal?",
+   "b": "<b>No</b>: between the <b>parietal and visceral</b> serous layers."
+  }
+ ],
+ "written": [
+  {
+   "q": "Compare the fibrous and serous pericardium.",
+   "m": "Fibrous: outer, very strong; attached below to the central tendon of the diaphragm and above to the adventitia of the great vessels at the sternal angle; keeps the heart in the middle mediastinum. Serous: a closed sac inside the fibrous sac, invaginated by the heart into a parietal layer (lining the fibrous) and a visceral layer (epicardium); they are continuous around the great vessels and enclose the pericardial cavity with about 50 cc of fluid.",
+   "r": "Lecture › The pericardium"
+  },
+  {
+   "q": "Describe the transverse and oblique pericardial sinuses and give the importance of the transverse sinus.",
+   "m": "Transverse: behind the ascending aorta and pulmonary trunk, in front of the SVC and pulmonary veins; separates great arteries from great veins and allows surgical isolation of the aorta and pulmonary trunk. Oblique: blind inverted U-shaped space behind the heart bounded by the reflection around the 4 pulmonary veins and IVC.",
+   "r": "Lecture › Pericardial sinuses"
+  },
+  {
+   "q": "Enumerate the surfaces and borders of the heart and the chambers forming each.",
+   "m": "Anterior (sternocostal) surface: RV. Posterior surface (base): LA. Inferior (diaphragmatic) surface: LV. Right border: RA. Left border: mainly LV. Superior border: both auricles and the conus arteriosus. Inferior border: mostly RV. Apex: tip of LV in the left 5th ICS.",
+   "r": "Lecture › External features"
+  },
+  {
+   "q": "Describe the surface anatomy of the heart borders.",
+   "m": "Point 1: lower border of the 2nd left costal cartilage 1 cm from the sternum; point 2: upper border of the 3rd right cartilage 1 cm from the sternum; point 3: 6th right cartilage 1 cm from the sternum; point 4: apex, left 5th ICS at the midclavicular line (9 cm). Upper border 1–2; right border 2–3 with slight right convexity; lower border 3–4 crossing the midline at the xiphisternal joint; left border 4–1.",
+   "r": "Lecture › Surface anatomy"
+  },
+  {
+   "q": "Describe the interior of the right atrium.",
+   "m": "Rough anterior part with the auricle and pectinate muscles (from the fetal atrium); smooth sinus venarum receiving the SVC and IVC; crista terminalis between them from SVC to IVC with the SA node at its upper end; valves partly bounding the IVC and coronary sinus orifices; fossa ovalis on the septum (remnant of the foramen ovale) with its edge the limbus ovalis; tricuspid orifice to the RV.",
+   "r": "Lecture › Internal features › Right atrium"
+  },
+  {
+   "q": "Give the surface anatomy of the heart valves and their auscultation areas.",
+   "m": "Pulmonary: behind upper border of 3rd left cartilage and sternum; heard left 2nd ICS. Aortic: behind left sternal margin opposite 3rd left ICS; heard right 2nd ICS. Mitral: behind left half of sternum opposite 4th left cartilage; heard at the apex. Tricuspid: lowest, behind the sternum opposite 4th right ICS; heard over the lower body of the sternum.",
+   "r": "Lecture › Surface anatomy of the orifices; Auscultation"
+  },
+  {
+   "q": "Describe the origin, course and branches of the right coronary artery.",
+   "m": "From the anterior aortic sinus; runs in the coronary sulcus supplying the RA and RV; branches: SA nodal (around the base of the SVC), right marginal (along the lower border to the apex), AV nodal (from its distal end, into the interatrial septum), posterior interventricular (terminal, posterior IV sulcus, posterior third of the septum). Ends by anastomosing with the circumflex.",
+   "r": "Lecture › Arterial supply"
+  },
+  {
+   "q": "A patient has an infarct of the anterior two-thirds of the septum and the bundle of His. Interpret.",
+   "m": "Occlusion of the LAD (anterior interventricular artery), which supplies the anterior LV wall, anterior two-thirds of the septum, the bundle of His and the apex; it is the commonest site of occlusion (50% of MIs).",
+   "r": "Lecture › Arterial supply; Clinical correlate"
+  },
+  {
+   "q": "Enumerate the veins of the heart and where each drains.",
+   "m": "Coronary sinus (posterior coronary sulcus, into the RA) with tributaries: great cardiac (anterior IV sulcus with LAD), middle cardiac (posterior IV sulcus), small cardiac (coronary sulcus with RCA), oblique vein of the LA, posterior vein of the LV. Anterior cardiac veins open directly into the RA. Venae cordis minimi open into all chambers.",
+   "r": "Lecture › Venous drainage"
+  },
+  {
+   "q": "Describe the conducting system of the heart and its blood supply.",
+   "m": "SA node (upper crista terminalis; SA nodal branch of RCA) → internodal fibres → AV node (interatrial septum near the coronary sinus opening; slows the impulse; RCA) → bundle of His (LAD) → right and left bundle branches (right in the moderator band) → subendocardial Purkinje fibres, starting at the apex.",
+   "r": "Lecture › Conducting system"
+  }
+ ],
+ "flags": [
+  "The fossa ovalis / tricuspid paragraph on the right-atrium slide is garbled in the PDF text (two columns interleaved); the book reconstructs it as: fossa ovalis = remnant of the foramen ovale (fetal opening letting IVC blood pass to the left atrium), edge = limbus (annulus) ovalis, and the tricuspid orifice joins RA to RV. Please check against the slide.",
+  "The lecture says sympathetic fibres come from the \"upper 4-5 thoracic segments\" but that cardiac pain returns to \"T1-T5\"; both are kept as written.",
+  "The heart-wall layers (myocardium, endocardium) appear only as labels in the lecture figure; the book uses them in the layer figure without extra facts.",
+  "Auscultation points are taken from the figure on the auscultation slide (right 2nd ICS aortic, left 2nd ICS pulmonary, lower body of sternum tricuspid, apex mitral)."
+ ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "phy-l3",
+  "title": "Cardiac cycle",
+  "source": "CVS Med-3.pdf (Medicine 2025 › Semester 3 › CVS › Physiology › Lectures) · Cardiovascular Physiology Lecture (3): Cardiac Cycle, Dr. Sahar Greish",
+  "mnem": [
+    {"k": "num", "t": "0.8 s", "b": "Duration of one <b>cardiac cycle</b>."},
+    {"k": "num", "t": "120 mL", "b": "<b>End-diastolic volume</b>: ventricular volume after filling."},
+    {"k": "num", "t": "70 mL", "b": "<b>Stroke volume</b>: ejected in one beat."},
+    {"k": "num", "t": "50 mL", "b": "<b>End-systolic volume</b>: left after systole (120 − 70)."},
+    {"k": "num", "t": "60%", "b": "<b>Ejection fraction</b> = SV/EDV = 70/120, as the lecture gives it."},
+    {"k": "num", "t": "80 mmHg", "b": "Aortic pressure the ventricle reaches at the end of <b>isovolumic contraction</b>."},
+    {"k": "num", "t": "2–3 mmHg", "b": "Diastolic pressure during <b>filling</b> on the pressure–volume loop."},
+    {"k": "mnem", "t": "4 · 1 · 2 · 3", "b": "Heart sounds from atrial systole round: <b>S4</b> atrial systole, <b>S1</b> isovolumetric contraction, <b>S2</b> isovolumetric relaxation, <b>S3</b> rapid filling."},
+    {"k": "mnem", "t": "Shut, shout", "b": "S1 is the <b>mitral</b> valve shutting; S2 is the <b>aortic</b> valve shutting."},
+    {"k": "mnem", "t": "P-QRS-ST-T, then silence", "b": "Atrial systole P/PR · isovolumetric contraction QRS · rapid ejection ST · reduced ejection T · no ECG event in E, F, G."},
+    {"k": "mnem", "t": "EDV − ESV = SV", "b": "120 − 50 = <b>70 mL</b>; SV/EDV = ejection fraction; SV × HR = cardiac output."},
+    {"k": "trap", "t": "Does ventricular volume change during isovolumetric contraction?", "b": "No: <b>all valves are closed</b>, so only pressure rises."},
+    {"k": "trap", "t": "Is the ventricle empty at the end of systole?", "b": "No: about <b>50 mL</b> remains, the end-systolic volume."},
+    {"k": "trap", "t": "Does aortic pressure peak in reduced ejection?", "b": "No: it peaks in <b>rapid</b> ejection and starts to fall in reduced ejection."},
+    {"k": "trap", "t": "Which phase gives the third heart sound?", "b": "<b>Rapid ventricular filling</b>; atrial systole gives the fourth."}
+  ],
+  "written": [
+    {"q": "Define the cardiac cycle and enumerate its phases.", "m": "The sequence of mechanical events that occur in the heart in one heart beat; duration 0.8 s; two major phases, systole and diastole. Events: 1. atrial systole, 2. isovolumetric ventricular contraction, 3. rapid ventricular ejection, 4. reduced ventricular ejection, 5. isovolumetric ventricular relaxation, 6. rapid ventricular filling, 7. reduced ventricular filling (diastasis).", "r": "Lecture 3 › Cardiac cycle"},
+    {"q": "Describe the state of the chambers and valves in each phase of the cardiac cycle.", "m": "Atrial systole: atria contract, ventricles relaxed, AV open, semilunar closed. Isovolumetric contraction: ventricles contract, all valves closed, pressure rises. Rapid and reduced ejection: ventricles contract, AV closed, semilunar open. Isovolumetric relaxation: ventricles relaxed, all valves closed, pressure drops. Rapid and reduced filling: ventricles relaxed, AV open, semilunar closed. The atria are relaxed in every phase except atrial systole.", "r": "Lecture 3 › Events of cardiac cycle"},
+    {"q": "Correlate the ECG and the heart sounds with the phases of the cardiac cycle.", "m": "Atrial systole: P wave and PR interval, fourth heart sound. Isovolumetric contraction: QRS complex, first heart sound (mitral valve closes). Rapid ejection: ST segment. Reduced ejection: T wave. Isovolumetric relaxation: second heart sound (aortic valve closes). Rapid filling: third heart sound (mitral valve opens).", "r": "Lecture 3 › Phase table"},
+    {"q": "Describe the major events of the ejection phases.", "m": "Rapid ejection: the aortic valve opens, ventricles eject blood into the arteries, ventricular pressure reaches its maximum, ventricular volume decreases, aortic pressure increases and reaches its maximum. Reduced ejection: ventricles eject at a slower rate, ventricular volume reaches its minimum, aortic pressure starts to fall as blood runs off into the arteries.", "r": "Lecture 3 › Phase table"},
+    {"q": "Define stroke volume, cardiac output, end-diastolic volume, end-systolic volume and ejection fraction, with normal values.", "m": "SV: blood ejected by the ventricle in one beat, ~70 mL. Cardiac output: volume ejected per minute, SV × heart rate. EDV: ventricular volume after filling, ~120 mL. ESV: volume left at the end of systole, 120 − 70 = 50 mL. Ejection fraction: SV/EDV = 70/120 = 60%.", "r": "Lecture 3 › Definitions"},
+    {"q": "Interpret the left ventricular pressure–volume loop.", "m": "Phase I, filling (A→B): from the ESV, ~50 mL at 2–3 mmHg, to the EDV, ~120 mL (+70 mL). Phase II, isovolumic contraction (B→C): volume unchanged (all valves closed), pressure rises to equal aortic pressure, ~80 mmHg. Phase III, ejection (C→D): the aortic valve opens, systolic pressure rises higher while volume falls. Phase IV, isovolumic relaxation (D→A): the aortic valve closes, pressure falls to the diastolic level with no volume change, ~50 mL left at 2–3 mmHg.", "r": "Lecture 3 › The pressure–volume loop"},
+    {"q": "Compare isovolumetric contraction and isovolumetric relaxation.", "m": "Both: all valves closed, volume constant. Contraction: ventricles contract, pressure rises, starts with mitral closure (S1) and ends with aortic opening, QRS on ECG. Relaxation: ventricles relaxed, pressure drops, starts with aortic closure (S2) and ends with mitral opening.", "r": "Lecture 3 › Events of cardiac cycle"}
+  ],
+  "flags": [
+    "Ejection fraction: the lecture gives 70/120 = 60%; the exact quotient is 58%. Kept as 60% and labelled 'as the lecture gives it'.",
+    "In the phase table both atrial systole (A) and reduced filling/diastasis (G) are described as the 'final phase of ventricular filling'; the extraction order of the table is garbled. The book gives 'final phase of ventricular filling' to atrial systole and 'final phase of passive filling' to diastasis; check against the slide.",
+    "The phase table puts the ST segment in rapid ejection and the T wave in reduced ejection; kept as given.",
+    "The cycle figure's volume axis text reads '160' and '70', while the definitions give EDV ~120 and ESV 50 mL. The book and the live figure use 120/50 from the text; check the figure.",
+    "The live cycle figure uses schematic phase durations within the lecture's 0.8 s; the lecture gives no duration for each phase. Its pressure peak (~120 mmHg) is read from the figure's pressure axis, and the atrial contribution to filling is drawn as 30% (from lecture 1).",
+    "The pressure–volume loop text gives no value for peak systolic pressure (only 'rises even higher'); the figure's ~120 mmHg peak and point D at ~100 mmHg are schematic."
+  ]
+}

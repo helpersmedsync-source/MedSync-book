@@ -1,0 +1,38 @@
+{
+  "id": "mic-l4",
+  "title": "Plague",
+  "source": "Plague lecture.pdf (Medicine 2025 › Semester 3 › CVS › Microbiology › Lectures)",
+  "mnem": [
+    {"k": "mnem", "t": "Safety pin", "b": "<b>Bipolar staining</b> of <i>Yersinia pestis</i> with Giemsa: two dark ends, like a safety pin."},
+    {"k": "mnem", "t": "Fried egg", "b": "The colony of <i>Y. pestis</i> on <b>blood agar</b> after 48–72 hours; it does not grow on ordinary media."},
+    {"k": "mnem", "t": "F1 = the antiphagocytic one", "b": "Envelope protein <b>fraction 1</b>: like a capsule, antiphagocytic, and the antigen detected by fluorescent staining."},
+    {"k": "mnem", "t": "Bubo = the node nearest the bite", "b": "Bubonic plague comes from the <b>flea bite</b> and swells the lymph node near it: enlarged, red, painful."},
+    {"k": "mnem", "t": "Two vaccines, two kinds", "b": "<b>Haffkine's</b> vaccine is <b>heat killed</b>; the <b>EU strain</b> is <b>live attenuated</b>."},
+    {"k": "mnem", "t": "Rodent → flea → human", "b": "Small rodents are the reservoir; fleas ingest the bacteria, and when the infected rodent dies they bite humans or other animals."},
+    {"k": "num", "t": "3 species", "b": "<i>Y. pestis</i> (plague), <i>Y. enterocolitica</i> (gastroenteritis), <i>Y. pseudotuberculosis</i>."},
+    {"k": "num", "t": "3 clinical forms", "b": "Bubonic, septicemic and pneumonic plague."},
+    {"k": "num", "t": "48–72 hours", "b": "Fried-egg colonies of <i>Y. pestis</i> appear on blood agar."},
+    {"k": "trap", "t": "Is Y. pestis capsulated?", "b": "The lecture calls it <b>non-capsulated</b>, yet names an <b>envelope protein F1</b> that is 'like a capsule' and a <b>capsular F1 antigen</b> detected by fluorescent staining. Learn both wordings."},
+    {"k": "trap", "t": "Is it motile?", "b": "No: <b>non-motile</b> and a <b>non-spore former</b>."},
+    {"k": "trap", "t": "Which factor causes DIC?", "b": "The <b>endotoxin</b>, in septicemic plague — not the coagulase, which produces blood clotting."},
+    {"k": "trap", "t": "Will it grow on ordinary media?", "b": "No: <b>blood agar</b>, fried egg appearance after 48–72 hours."},
+    {"k": "trap", "t": "Which form is airborne?", "b": "<b>Pneumonic</b> plague, by inhalation of droplets from a highly contagious individual."},
+    {"k": "trap", "t": "Which sample for which form?", "b": "Bubonic: <b>lymph node aspirate</b> · pneumonic: <b>sputum</b> · septicemic: <b>blood culture</b>."}
+  ],
+  "written": [
+    {"q": "Recognize the criteria of Yersinia pestis.", "m": "A gram-negative coccobacillus that shows bipolar staining with Giemsa stain (the safety pin appearance), non-motile, non-spore forming and non-capsulated. It is one of three Yersinia species of medical importance, with Y. enterocolitica (gastroenteritis) and Y. pseudotuberculosis.", "r": "Lecture › Yersinia; Yersinia pestis"},
+    {"q": "Enumerate the virulence factors of Yersinia pestis and state the role of each.", "m": "Envelope protein fraction 1 (F1): like a capsule, antiphagocytic, evades the host's immune system. Plasminogen activating protease: helps dissemination by degrading fibrin and extracellular proteins. Coagulase: produces blood clotting. Endotoxin: inflammation and fever. Adhesin: attachment of the organism to its target cell. Pesticin. A virulence plasmid found only in virulent strains, and exotoxins.", "r": "Lecture › Yersinia pestis virulence factors"},
+    {"q": "Describe the modes of transmission of plague and explain how it spreads so rapidly.", "m": "It is transmitted to man either directly or through the insect vector, the flea. The main reservoirs in nature are small rodents; fleas feed on infected rodents and ingest the bacteria, and when an infected rodent dies the fleas bite humans or other animals. Pneumonic plague is also spread airborne, by inhalation of infected droplets from a highly contagious individual, and by direct contact.", "r": "Lecture › Vector transmission; Pneumonic plague"},
+    {"q": "Enumerate and describe the three clinical forms of plague.", "m": "Bubonic: transmitted from the rodent by flea bite or direct contact; the lymph node near the site of the bite becomes enlarged, red and painful. Septicemic: from a flea bite or direct contact and as a complication of bubonic plague; the endotoxin of Y. pestis causes disseminated intravascular coagulation (Black Death). Pneumonic: develops by inhalation of infected droplets from a highly contagious individual, or as a complication of bubonic plague, primary or secondary, with airborne transmission.", "r": "Lecture › Three forms of human plague"},
+    {"q": "Describe the laboratory diagnosis of plague.", "m": "The sample follows the form: aspiration of the lymph node in bubonic plague, sputum in pneumonic plague, blood culture in septicemic plague. Smears from the samples show coccobacilli with bipolar staining. Culture on blood agar shows a fried egg appearance after 48–72 hours; it does not grow on ordinary media. Direct detection of the capsular F1 antigen is done by fluorescent staining.", "r": "Lecture › Laboratory diagnosis of plague"},
+    {"q": "Describe the prophylaxis of plague.", "m": "Immunization with Haffkine's vaccine (a heat-killed vaccine); a live attenuated vaccine called the EU strain is also available; and anti-flea and anti-rat measures.", "r": "Lecture › Prophylaxis of Plague"},
+    {"q": "Compare bubonic, septicemic and pneumonic plague in a table.", "m": "Bubonic: flea bite from a rodent or direct contact; enlarged, red, painful lymph node; lymph node aspirate. Septicemic: flea bite, direct contact or a complication of bubonic plague; endotoxin-driven disseminated intravascular coagulation; blood culture. Pneumonic: inhalation of droplets from a highly contagious individual or complication of bubonic plague; pneumonia, airborne spread; sputum.", "r": "Lecture › Three forms; Laboratory diagnosis"}
+  ],
+  "flags": [
+    "The lecture calls Y. pestis 'non-capsulated' but lists an 'Envelope Protein Fraction 1 (F1)' that is 'like capsule', and the diagnosis slide names the 'capsular F1 Ag'. The contradiction is in the lecture and is flagged rather than corrected.",
+    "The virulence-factor slide is laid out as a diagram and its text runs together; the pairing of each factor with its role (pesticin and the virulence plasmid in particular, where no role is given) follows the slide's layout. Pesticin's function is not stated in the lecture.",
+    "The slides on septicemic and pneumonic plague have badly scrambled text ('coBpnmubopeulicanmic otiopnic lan gpfroulae m guor e', 'It develop or infected & inhalation highly by individual contagious droplets from'). The book reads these as: both forms may arise by flea bite or direct contact and as a complication of bubonic plague, and pneumonic plague may be primary or secondary. Please check against the slide.",
+    "The lecture gives no treatment for plague (only prophylaxis), so the book gives none.",
+    "The six multiple-choice questions on the 'lecture's own questions' page are copied from the lecture's own quiz slides, which do not mark the answers; the answers given are the ones the lecture's content supports."
+  ]
+}

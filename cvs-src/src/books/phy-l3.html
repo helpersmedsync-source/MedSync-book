@@ -1,0 +1,313 @@
+<section class="page" data-t="The cardiac cycle" data-g="steps" data-p="Part 01 · One heart beat">
+  <div class="part"><div class="pn">01</div><div><small>PART 01</small><b>One heart beat</b><span>Definition · 0.8 s · seven events · the live diagram</span></div></div>
+  <h3><i>1.1</i>What the cardiac cycle is</h3>
+  <p>The <mark>sequence of mechanical events</mark> that occur in the heart in <b>one heart beat</b>. Its duration is <mark>0.8 seconds</mark>, and it has two major phases: <b>1. systole</b> and <b>2. diastole</b>.</p>
+  <p style="font-size:.9em">The parts of the heart beat in orderly sequence: contraction of the atria (<b>atrial systole</b>) is followed by contraction of the ventricles (<b>ventricular systole</b>), and during <b>diastole</b> all four chambers are relaxed.</p>
+  <h3><i>1.2</i>Seven events, in order</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each event in order</span><em data-k="n"></em></div>
+    <ol class="stp"><li><b>A</b> · Atrial systole</li><li><b>B</b> · Isovolumetric ventricular contraction</li><li><b>C</b> · Rapid ventricular ejection</li><li><b>D</b> · Reduced ventricular ejection</li><li><b>E</b> · Isovolumetric ventricular relaxation</li><li><b>F</b> · Rapid ventricular filling</li><li><b>G</b> · Reduced ventricular filling (diastasis)</li></ol>
+  </div>
+</section>
+
+<section class="page" data-t="Cardiac cycle · live" data-g="live figure" data-p="Part 01 · One heart beat">
+  <h3><i>1.3</i>Everything on one clock</h3>
+  <div class="ix" data-ix="cvs_phya_cycle" data-start="w">
+    <div class="cap"><span>Live · play, drag or jump to a phase</span><em>left heart, schematic timing</em></div>
+    <canvas class="plot" data-k="cv" style="aspect-ratio:1/.74"></canvas>
+    <div class="row"><button class="btn gh" data-a="play" style="flex:0 0 auto">Pause</button><input type="range" min="0" max="799" value="0" data-k="t" aria-label="Time in the cycle" style="flex:1"></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-j="0">A</button><button class="chip sm" data-j="1">B</button><button class="chip sm" data-j="2">C</button><button class="chip sm" data-j="3">D</button><button class="chip sm" data-j="4">E</button><button class="chip sm" data-j="5">F</button><button class="chip sm" data-j="6">G</button></div>
+    <div class="row" style="justify-content:center"><div class="seg"><button data-v="w">Wiggers diagram</button><button data-v="p">Pressure–volume loop</button></div></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</section>
+
+<section class="page" data-t="Valves in every phase" data-g="recall" data-p="Part 02 · Phase by phase">
+  <div class="part"><div class="pn">02</div><div><small>PART 02</small><b>Phase by phase</b><span>Chambers and valves · ECG and sounds · major events</span></div></div>
+  <h3><i>2.1</i>Chambers and valves</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Phase</th><th>Atria</th><th>Ventricles</th><th>AV valves</th><th>Semilunar</th></tr>
+      <tr><td class="k">A · Atrial systole</td><td>Contract</td><td>Relaxed</td><td>Open</td><td>Closed</td></tr>
+      <tr><td class="k">B · Isovolumetric contraction</td><td>Relaxed</td><td>Contract</td><td>Closed</td><td>Closed</td></tr>
+      <tr><td class="k">C · Rapid ejection</td><td>Relaxed</td><td>Contract</td><td>Closed</td><td>Open</td></tr>
+      <tr><td class="k">D · Reduced ejection</td><td>Relaxed</td><td>Contract</td><td>Closed</td><td>Open</td></tr>
+      <tr><td class="k">E · Isovolumetric relaxation</td><td>Relaxed</td><td>Relaxed</td><td>Closed</td><td>Closed</td></tr>
+      <tr><td class="k">F · Rapid filling</td><td>Relaxed</td><td>Relaxed</td><td>Open</td><td>Closed</td></tr>
+      <tr><td class="k">G · Reduced filling</td><td>Relaxed</td><td>Relaxed</td><td>Open</td><td>Closed</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note">In the two <b>isovolumetric</b> phases every valve is shut: pressure <b>rises</b> in contraction and <b>drops</b> in relaxation while the volume cannot change.</div>
+</section>
+
+<section class="page" data-t="Which valves are open?" data-g="sorting game" data-p="Part 02 · Phase by phase">
+  <h3><i>2.2</i>Open, open, or all shut?</h3>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · which valves are open?</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Which valves are open?</small><b data-k="card" style="font-size:1.05em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">AV valves only</button><button class="chip sm" data-b="1">Semilunar only</button><button class="chip sm" data-b="2">All closed</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Rapid ejection",1,"The ventricles contract and eject: semilunar open, AV closed."],
+["Isovolumetric contraction",2,"All valves closed; pressure rises, volume constant."],
+["Atrial systole",0,"AV valves open, semilunar closed: the atria top up the ventricles."],
+["Isovolumetric relaxation",2,"All valves closed; pressure drops, volume constant."],
+["Reduced filling (diastasis)",0,"Ventricles relaxed, AV valves open."],
+["Reduced ejection",1,"Ejection continues at a slower rate."],
+["Rapid filling",0,"The mitral valve has just opened: passive filling."]
+]</script>
+  </div>
+  <h3><i>2.3</i>The four valve events</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each valve event in order</span><em data-k="n"></em></div>
+    <ol class="stp"><li><b>Mitral valve closes</b>: start of isovolumetric contraction · S1</li><li><b>Aortic valve opens</b>: start of rapid ejection</li><li><b>Aortic valve closes</b>: start of isovolumetric relaxation · S2 · dicrotic notch</li><li><b>Mitral valve opens</b>: start of rapid filling · S3</li></ol>
+  </div>
+</section>
+
+<section class="page" data-t="ECG and heart sounds" data-g="recall" data-p="Part 02 · Phase by phase">
+  <h3><i>2.4</i>What the ECG and the stethoscope show in each phase</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Phase</th><th>ECG</th><th>Heart sound</th></tr>
+      <tr><td class="k">A · Atrial systole</td><td>P wave · PR interval</td><td>Fourth heart sound</td></tr>
+      <tr><td class="k">B · Isovolumetric contraction</td><td>QRS complex</td><td>First heart sound</td></tr>
+      <tr><td class="k">C · Rapid ejection</td><td>ST segment</td><td>None</td></tr>
+      <tr><td class="k">D · Reduced ejection</td><td>T wave</td><td>None</td></tr>
+      <tr><td class="k">E · Isovolumetric relaxation</td><td>None</td><td>Second heart sound</td></tr>
+      <tr><td class="k">F · Rapid filling</td><td>None</td><td>Third heart sound</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note">Count the sounds round the cycle from the start: <b>S4</b> in atrial systole, <b>S1</b> as the mitral valve closes, <b>S2</b> as the aortic valve closes, <b>S3</b> in rapid filling.</div>
+</section>
+
+<section class="page" data-t="Major events" data-g="reveal cards" data-p="Part 02 · Phase by phase">
+  <h3><i>2.5</i>The major events: say them, then reveal</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>A · Atrial systole</small><span>Atria contract: the <b>final phase of ventricular filling</b>.</span></div>
+    <div class="rvc" data-rv><small>B · Isovolumetric contraction</small><span>Ventricles contract, ventricular pressure increases; volume is <b>constant</b> (all valves closed).</span></div>
+    <div class="rvc" data-rv><small>C · Rapid ejection</small><span>Ventricles eject blood into the arteries; ventricular pressure <b>reaches its maximum</b>; volume decreases; aortic pressure increases and <b>reaches its maximum</b>.</span></div>
+    <div class="rvc" data-rv><small>D · Reduced ejection</small><span>Ejection at a slower rate; ventricular volume <b>reaches its minimum</b>; aortic pressure starts to fall as blood runs off into the arteries.</span></div>
+    <div class="rvc" data-rv><small>E · Isovolumetric relaxation</small><span>Ventricles relaxed, ventricular pressure decreases; volume is <b>constant</b> (all valves closed).</span></div>
+    <div class="rvc" data-rv><small>F · Rapid filling</small><span>Ventricles relaxed and fill <b>passively</b> with blood from the atria; volume increases; pressure is low and constant.</span></div>
+    <div class="rvc" data-rv><small>G · Reduced filling (diastasis)</small><span>Ventricles relaxed: the final phase of passive filling before the next atrial systole.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Systole or diastole?" data-g="sorting game" data-p="Part 02 · Phase by phase">
+  <h3><i>2.6</i>Place each event</h3>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · in which phase?</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Which phase?</small><b data-k="card" style="font-size:1.05em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">A · Atrial systole</button><button class="chip sm" data-b="1">B · Isovol. contraction</button><button class="chip sm" data-b="2">C · Rapid ejection</button><button class="chip sm" data-b="3">D · Reduced ejection</button><button class="chip sm" data-b="4">E · Isovol. relaxation</button><button class="chip sm" data-b="5">F · Rapid filling</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["The QRS complex",1,"QRS appears in isovolumetric ventricular contraction."],
+["The third heart sound",5,"S3: rapid ventricular filling, after the mitral valve opens."],
+["Aortic pressure reaches its maximum",2,"Rapid ejection: both ventricular and aortic pressures peak."],
+["The fourth heart sound",0,"S4 belongs to atrial systole."],
+["Ventricular volume reaches its minimum",3,"At the end of reduced ejection."],
+["The aortic valve closes",4,"Start of isovolumetric relaxation, with S2."],
+["The T wave",3,"T wave in reduced ejection."],
+["The P wave",0,"P wave and PR interval in atrial systole."],
+["The mitral valve closes",1,"Start of isovolumetric contraction, with S1."],
+["The ST segment",2,"ST segment in rapid ejection."]
+]</script>
+  </div>
+  <div class="note">Systole is the ventricles' work: <b>B, C, D</b>. Diastole is <b>E, F, G</b>, with atrial systole <b>A</b> topping up the ventricles at its very end.</div>
+</section>
+
+<section class="page" data-t="Volumes and fractions" data-g="reveal cards" data-p="Part 03 · Volumes">
+  <div class="part"><div class="pn">03</div><div><small>PART 03</small><b>Volumes</b><span>Stroke volume · cardiac output · EDV · ESV · ejection fraction</span></div></div>
+  <h3><i>3.1</i>Four volumes and a fraction</h3>
+  <div class="big2"><div><small>EDV</small><b>120</b><small>mL</small></div><div><small>ESV</small><b>50</b><small>mL</small></div></div>
+  <div class="ix"><div class="cap"><span>Recall · say it, then tap</span><em></em></div>
+    <div class="rvc" data-rv><small>Stroke volume (SV)</small><span>The amount of blood ejected by the ventricle in <b>one beat</b>: <b>~70 mL</b>.</span></div>
+    <div class="rvc" data-rv><small>Cardiac output</small><span>The volume ejected <b>per minute</b>: <b>SV × heart rate</b>.</span></div>
+    <div class="rvc" data-rv><small>End-diastolic volume (EDV)</small><span>Ventricular volume <b>after filling</b>: <b>~120 mL</b>.</span></div>
+    <div class="rvc" data-rv><small>End-systolic volume (ESV)</small><span>What is <b>left</b> at the end of systole: 120 − 70 = <b>50 mL</b>.</span></div>
+    <div class="rvc" data-rv><small>Ejection fraction</small><span>The proportion of EDV that is ejected: SV ÷ EDV = 70 ÷ 120 = <b>60%</b> (as the lecture gives it).</span></div>
+  </div>
+  <div class="note">One subtraction links them all: <b>EDV − ESV = SV</b>, so 120 − 50 = 70 mL.</div>
+</section>
+
+<section class="page" data-t="Pressure–volume loop · live" data-g="live figure" data-p="Part 04 · The pressure–volume loop">
+  <div class="part"><div class="pn">04</div><div><small>PART 04</small><b>The pressure–volume loop</b><span>Four phases · four corners · the work of one beat</span></div></div>
+  <h3><i>4.1</i>Ride round the loop</h3>
+  <div class="ix" data-ix="cvs_phya_cycle" data-start="p">
+    <div class="cap"><span>Live · play, drag or switch the view</span><em>schematic</em></div>
+    <canvas class="plot" data-k="cv" style="aspect-ratio:1/.66"></canvas>
+    <div class="row"><button class="btn gh" data-a="play" style="flex:0 0 auto">Pause</button><input type="range" min="0" max="799" value="0" data-k="t" aria-label="Time in the cycle" style="flex:1"></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-j="0">A</button><button class="chip sm" data-j="1">B</button><button class="chip sm" data-j="2">C</button><button class="chip sm" data-j="3">D</button><button class="chip sm" data-j="4">E</button><button class="chip sm" data-j="5">F</button><button class="chip sm" data-j="6">G</button></div>
+    <div class="row" style="justify-content:center"><div class="seg"><button data-v="p">Pressure–volume loop</button><button data-v="w">Wiggers diagram</button></div></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+  <div class="note">Left ventricular pressure against volume: one beat, one loop. Chips <b>A–G</b> are the seven events; corners <b>A–D</b> are the lecture's letters for the loop.</div>
+</section>
+
+<section class="page" data-t="Four phases of the loop" data-g="recall" data-p="Part 04 · The pressure–volume loop">
+  <h3><i>4.2</i>Phase by phase round the loop</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Phase</th><th>Volume</th><th>Pressure</th></tr>
+      <tr><td class="k">I · Filling (A → B)</td><td>From ~50 mL (ESV) up to ~120 mL (EDV): +70 mL</td><td>Diastolic, 2–3 mmHg</td></tr>
+      <tr><td class="k">II · Isovolumic contraction (B → C)</td><td>No change: all valves closed</td><td>Rises to equal aortic pressure, ~80 mmHg</td></tr>
+      <tr><td class="k">III · Ejection (C → D)</td><td>Decreases: the aortic valve has opened</td><td>Systolic pressure rises even higher with more contraction</td></tr>
+      <tr><td class="k">IV · Isovolumic relaxation (D → A)</td><td>No change: ~50 mL left in the ventricle</td><td>Falls back to the diastolic level, 2–3 mmHg</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>What happens at point D?</small><span>The end of ejection: the <b>aortic valve closes</b>, and pressure falls without any change in volume.</span></div>
+    <div class="rvc" data-rv><small>Why is phase II vertical?</small><span>The <b>volume does not change</b> because all valves are closed; only pressure rises.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Which side of the loop?" data-g="sorting game" data-p="Part 04 · The pressure–volume loop">
+  <h3><i>4.3</i>Name the side of the loop</h3>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · which loop phase?</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Which phase of the loop?</small><b data-k="card" style="font-size:1.05em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">I · Filling</button><button class="chip sm" data-b="1">II · Isovol. contraction</button><button class="chip sm" data-b="2">III · Ejection</button><button class="chip sm" data-b="3">IV · Isovol. relaxation</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Volume rises from 50 to 120 mL at 2–3 mmHg",0,"Venous blood flows in from the left atrium."],
+["Pressure rises to about 80 mmHg, volume unchanged",1,"Until it equals aortic pressure."],
+["The aortic valve is open and volume falls",2,"Blood flows from the ventricle into the aorta."],
+["The aortic valve has just closed; pressure falls, volume unchanged",3,"Back to the starting point, about 50 mL."],
+["Starts at the end-systolic volume",0,"Filling begins at ~50 mL."],
+["Systolic pressure rises even higher",2,"Still more contraction while blood leaves."]
+]</script>
+  </div>
+  <div class="note">Read the loop like a clock face drawn anticlockwise: <b>bottom</b> filling, <b>right</b> side contraction, <b>top</b> ejection, <b>left</b> side relaxation. Its width is the <b>stroke volume</b>, 120 − 50 = 70 mL.</div>
+</section>
+
+<section class="page" data-t="The isovolumetric twins" data-g="recall" data-p="Part 05 · Master comparison">
+  <div class="part"><div class="pn">05</div><div><small>PART 05</small><b>Master comparison</b><span>Isovolumetric twins · ejection and filling pairs</span></div></div>
+  <h3><i>5.1</i>Isovolumetric contraction against relaxation</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Isovolumetric contraction</th><th>Isovolumetric relaxation</th></tr>
+      <tr><td class="k">Letter · loop phase</td><td>B · phase II</td><td>E · phase IV</td></tr>
+      <tr><td class="k">Ventricles</td><td>Contract</td><td>Relaxed</td></tr>
+      <tr><td class="k">Valves</td><td>All closed</td><td>All closed</td></tr>
+      <tr><td class="k">Starts when</td><td>Mitral valve closes</td><td>Aortic valve closes</td></tr>
+      <tr><td class="k">Ends when</td><td>Aortic valve opens</td><td>Mitral valve opens</td></tr>
+      <tr><td class="k">Pressure</td><td>Rises</td><td>Drops</td></tr>
+      <tr><td class="k">Heart sound</td><td>First</td><td>Second</td></tr>
+      <tr><td class="k">ECG</td><td>QRS complex</td><td>None</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Ejection and filling pairs" data-g="recall" data-p="Part 05 · Master comparison">
+  <h3><i>5.2</i>Rapid against reduced</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Rapid</th><th>Reduced</th></tr>
+      <tr><td class="k">Ejection · ventricular pressure</td><td>Reaches its maximum</td><td>Falls as ejection slows</td></tr>
+      <tr><td class="k">Ejection · ventricular volume</td><td>Decreases</td><td>Reaches its minimum</td></tr>
+      <tr><td class="k">Ejection · aortic pressure</td><td>Increases to its maximum</td><td>Starts to fall as blood runs off into the arteries</td></tr>
+      <tr><td class="k">Ejection · ECG</td><td>ST segment</td><td>T wave</td></tr>
+      <tr><td class="k">Filling · how</td><td>Passive, from the atria, after the mitral valve opens</td><td>Diastasis: the last passive filling</td></tr>
+      <tr><td class="k">Filling · heart sound</td><td>Third</td><td>None</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note">In both pairs the <b>rapid</b> phase comes first, straight after a valve opens: the aortic valve for ejection, the mitral valve for filling.</div>
+</section>
+
+<section class="page" data-t="Rapid revision · phases" data-g="recall" data-p="Part 06 · Rapid revision">
+  <div class="part"><div class="pn">06</div><div><small>PART 06</small><b>Rapid revision</b><span>One-line answers, the numbers and the traps</span></div></div>
+  <h3><i>6.1</i>The phases</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Define the cardiac cycle</td><td>The sequence of mechanical events in the heart in one heart beat</td></tr>
+      <tr><td class="k">Its duration?</td><td><b>0.8 s</b></td></tr>
+      <tr><td class="k">The order of chamber contraction?</td><td>Atrial systole → ventricular systole → diastole (all four relaxed)</td></tr>
+      <tr><td class="k">The two phases with all valves closed?</td><td>Isovolumetric contraction and isovolumetric relaxation</td></tr>
+      <tr><td class="k">In which phase do both ventricular and aortic pressures peak?</td><td>Rapid ejection</td></tr>
+      <tr><td class="k">When does ventricular volume reach its minimum?</td><td>Reduced ejection</td></tr>
+      <tr><td class="k">How do the ventricles fill in rapid filling?</td><td>Passively, with blood from the atria</td></tr>
+      <tr><td class="k">Which phase is the final phase of ventricular filling?</td><td>Atrial systole</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision · signals" data-g="recall" data-p="Part 06 · Rapid revision">
+  <h3><i>6.2</i>Sounds, waves, volumes and the loop</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Heart sound of atrial systole?</td><td>Fourth</td></tr>
+      <tr><td class="k">Valve event with the first heart sound?</td><td>Mitral valve closes (isovolumetric contraction)</td></tr>
+      <tr><td class="k">Valve event with the second heart sound?</td><td>Aortic valve closes (isovolumetric relaxation)</td></tr>
+      <tr><td class="k">ECG wave during reduced ejection?</td><td>T wave</td></tr>
+      <tr><td class="k">Stroke volume and EDV?</td><td>~70 mL · ~120 mL</td></tr>
+      <tr><td class="k">How is cardiac output calculated?</td><td>SV × heart rate</td></tr>
+      <tr><td class="k">Ejection fraction, as the lecture gives it?</td><td>70 ÷ 120 = <b>60%</b></td></tr>
+      <tr><td class="k">Pressure at which isovolumic contraction ends?</td><td>~80 mmHg, equal to aortic pressure</td></tr>
+      <tr><td class="k">Pressure during filling on the loop?</td><td>2–3 mmHg</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Numbers and mnemonics" data-g="reveal cards" data-p="Part 06 · Rapid revision">
+  <h3><i>6.3</i>The numbers ladder</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>0.8 s</small><span>One cardiac cycle.</span></div>
+    <div class="rvc" data-rv><small>120 mL</small><span>End-diastolic volume.</span></div>
+    <div class="rvc" data-rv><small>70 mL</small><span>Stroke volume.</span></div>
+    <div class="rvc" data-rv><small>50 mL</small><span>End-systolic volume.</span></div>
+    <div class="rvc" data-rv><small>60%</small><span>Ejection fraction (70/120).</span></div>
+    <div class="rvc" data-rv><small>80 mmHg</small><span>Aortic pressure the ventricle must reach to open the aortic valve.</span></div>
+    <div class="rvc" data-rv><small>2–3 mmHg</small><span>Diastolic pressure during filling.</span></div>
+  </div>
+  <h3><i>6.4</i>Mnemonics</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>"Shut, shout" for S1 and S2</small><span>Each sound is a valve <b>shutting</b>: S1 the mitral (start of B), S2 the aortic (start of E).</span></div>
+    <div class="rvc" data-rv><small>4 · 1 · 2 · 3</small><span>Round the cycle from atrial systole: <b>S4</b> (A), <b>S1</b> (B), <b>S2</b> (E), <b>S3</b> (F).</span></div>
+    <div class="rvc" data-rv><small>"P-QRS-ST-T, then silence"</small><span>A, B, C, D carry the ECG; E, F, G have none.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Classic exam traps" data-g="reveal cards" data-p="Part 06 · Rapid revision">
+  <h3><i>6.5</i>Classic exam traps</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Does ventricular volume change in isovolumetric contraction?</small><span><b>No.</b> All valves are closed: only pressure rises.</span></div>
+    <div class="rvc" data-rv><small>Are the AV valves open during ejection?</small><span><b>No.</b> During ejection the AV valves are <b>closed</b> and the semilunar valves open.</span></div>
+    <div class="rvc" data-rv><small>Is the ventricle empty at the end of systole?</small><span><b>No.</b> About <b>50 mL</b> remains: the end-systolic volume.</span></div>
+    <div class="rvc" data-rv><small>Is the third heart sound heard in atrial systole?</small><span><b>No.</b> S3 is <b>rapid filling</b>; atrial systole gives <b>S4</b>.</span></div>
+    <div class="rvc" data-rv><small>Does aortic pressure peak in reduced ejection?</small><span><b>No.</b> It peaks in <b>rapid</b> ejection, then starts to fall in reduced ejection.</span></div>
+    <div class="rvc" data-rv><small>Is ventricular filling mostly due to atrial contraction?</small><span><b>No.</b> The ventricles fill passively in rapid and reduced filling; atrial systole is only the final phase (the atria pump about 30% of venous return, lecture 1).</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Quick quiz" data-g="10 questions" data-p="Quick quiz">
+  <h3><i>✓</i>Quick quiz: the cardiac cycle</h3>
+  <p style="font-size:.9em;color:var(--ink-2)">Ten questions, one at a time. Every answer is on the pages you just turned.</p>
+  <div class="ix" data-ix="quiz"><div data-k="qs"></div><div class="score" data-k="sc"></div>
+    <div class="row" style="justify-content:center;margin-top:.3em"><button class="btn gh" data-a="reset">Try again</button></div>
+    <script type="application/json">[
+["The duration of one cardiac cycle is",["0.1 s","0.3 s","0.8 s","1.2 s"],2,"0.8 seconds."],
+["All four valves are closed during",["Atrial systole","Rapid ejection","Isovolumetric relaxation","Rapid filling"],2,"And during isovolumetric contraction."],
+["The first heart sound occurs with",["Opening of the aortic valve","Closure of the mitral valve","Closure of the aortic valve","Opening of the mitral valve"],1,"Mitral valve closes at the start of isovolumetric contraction."],
+["The QRS complex coincides with",["Atrial systole","Isovolumetric ventricular contraction","Reduced ejection","Rapid filling"],1,"QRS in isovolumetric contraction; T wave in reduced ejection."],
+["Ventricular volume reaches its minimum at the end of",["Isovolumetric contraction","Rapid ejection","Reduced ejection","Isovolumetric relaxation"],2,"Volume is minimal at the end of reduced ejection."],
+["The third heart sound occurs during",["Atrial systole","Isovolumetric relaxation","Rapid ventricular filling","Reduced ejection"],2,"S3 with rapid ventricular filling."],
+["With an EDV of 120 mL and a stroke volume of 70 mL, the end-systolic volume is",["20 mL","50 mL","70 mL","190 mL"],1,"120 − 70 = 50 mL."],
+["The ejection fraction given in the lecture is",["40%","50%","60%","70%"],2,"SV/EDV = 70/120 = 60%."],
+["On the pressure–volume loop, during isovolumic contraction the ventricular pressure rises to about",["2–3 mmHg","25 mmHg","80 mmHg","200 mmHg"],2,"Until it equals aortic pressure, about 80 mmHg."],
+["Cardiac output equals",["SV × heart rate","EDV − ESV","SV ÷ EDV","EDV × heart rate"],0,"The volume ejected per minute."]
+]</script></div>
+</section>

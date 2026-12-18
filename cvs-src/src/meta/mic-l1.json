@@ -1,0 +1,42 @@
+{
+  "id": "mic-l1",
+  "title": "Rheumatic fever and infective endocarditis",
+  "source": "Rheumatic fever and Infective Endocarditis.pdf (Medicine 2025 › Semester 3 › CVS › Microbiology › Lectures)",
+  "mnem": [
+    {"k": "mnem", "t": "J♥NES", "b": "The five major criteria: <b>J</b>oints (polyarthritis), <b>♥</b> carditis, <b>N</b>odules, <b>E</b>rythema marginatum, <b>S</b>: chorea."},
+    {"k": "mnem", "t": "2, or 1 + 2", "b": "Rheumatic fever = <b>2 major</b> or <b>1 major + 2 minor</b> criteria, plus evidence of prior <i>S. pyogenes</i> infection."},
+    {"k": "mnem", "t": "HACEK", "b": "<b>H</b>aemophilus aphrophilus, <b>A</b>ctinobacillus actinomycetemcomitans, <b>C</b>ardiobacterium hominis, <b>E</b>ikenella corrodens, <b>K</b>ingella kingae: subacute endocarditis."},
+    {"k": "mnem", "t": "Murmur + fever", "b": "Suspect <b>infective endocarditis</b> until proved otherwise."},
+    {"k": "num", "t": "2–3 weeks", "b": "Rheumatic fever follows the start of pharyngitis."},
+    {"k": "num", "t": "5–15 years", "b": "Typical age of rheumatic fever."},
+    {"k": "num", "t": "At least 2", "b": "Blood culture specimens for endocarditis, collected at different times."},
+    {"k": "num", "t": "40% bile · 6.5% NaCl", "b": "<i>Enterococcus</i> hydrolyses esculin; bile esculin agar turns black."},
+    {"k": "trap", "t": "Is rheumatic fever an infection of the heart?", "b": "No: a <b>type II hypersensitivity</b> (anti-M-protein antibodies cross-react with sarcolemma)."},
+    {"k": "trap", "t": "Can rheumatic fever follow a skin infection?", "b": "No, it follows <b>pharyngitis</b>. AGN follows pharyngitis or skin infection."},
+    {"k": "trap", "t": "Arthralgia or polyarthritis: which is major?", "b": "<b>Polyarthritis</b>. Arthralgia is a minor criterion."},
+    {"k": "trap", "t": "Is CRP specific for streptococcal infection?", "b": "No: CRP and ESR are <b>non-specific</b>. ASO, anti-DNase, antihyaluronidase, antistreptokinase are specific."},
+    {"k": "trap", "t": "Acute endocarditis: normal or abnormal valve?", "b": "<b>Normal valve</b> in a healthy person; subacute needs an abnormal valve."},
+    {"k": "trap", "t": "TSS from S. pyogenes follows strep throat?", "b": "No: infections of the <b>skin or wounds</b>."}
+  ],
+  "written": [
+    {"q": "Define bacteremia, septicemia and toxemia.", "m": "Bacteremia: presence of viable bacteria in blood. Septicemia: microbial infection of the blood that causes illness. Toxemia: bacteria remain fixed at a site of infection but release toxins into the blood.", "r": "Lecture › opening definitions"},
+    {"q": "Describe the etiology and pathogenesis of rheumatic fever.", "m": "A hypersensitivity reaction caused by Strept. pyogenes (group A). Antibodies against the M protein of certain (rheumatogenic) strains cross-react with glycoprotein antigens in the heart, joints and other tissues; against the sarcolemma they fix complement and cause damage. It is a type II (antibody-mediated) autoimmune response; genetic susceptibility plays a major role.", "r": "Lecture › Rheumatic fever › Etiology, Pathogenesis"},
+    {"q": "Enumerate the factors that increase a child's chance of developing rheumatic fever.", "m": "Family history (certain genes); type of bacteria (rheumatogenic strains); environmental factors in developing countries such as overcrowding and bad social habits; poor immunity due to malnutrition.", "r": "Lecture › Rheumatic fever › risk factors"},
+    {"q": "Enumerate the Jones criteria and state how they are used in diagnosis.", "m": "Major: polyarthritis, carditis, chorea, erythema marginatum, subcutaneous nodules. Minor: fever, arthralgia, prolonged PR interval, elevated ESR, elevated CRP. Two major, or one major plus two minor, suggest the diagnosis, in addition to laboratory evidence of prior S. pyogenes infection (positive throat culture or rapid streptococcal antigen test, rising ASO titre).", "r": "Lecture › Jones criteria, Diagnosis"},
+    {"q": "Enumerate the laboratory tests used to diagnose rheumatic fever.", "m": "Specific: ASO (antistreptolysin O), anti-DNase, antihyaluronidase, antistreptokinase. Non-specific: C-reactive protein, elevated ESR.", "r": "Lecture › Laboratory diagnosis"},
+    {"q": "Compare acute and subacute infective endocarditis.", "m": "Acute: normal valve, aggressive, days to weeks, healthy persons, toxic presentation with progressive valve destruction and metastatic infection; Staph. aureus, Strept. pyogenes. Subacute: abnormal valve, not aggressive, weeks to months, congenital or rheumatic heart disease, mild toxicity, rarely metastatic; streptococci of low virulence (viridans), Enterococcus, HACEK.", "r": "Lecture › Types of endocarditis"},
+    {"q": "Describe the pathogenesis and course of infective endocarditis.", "m": "Endothelial damage, microorganism adherence, then platelet–fibrin thrombi (vegetations) that bury the bacteria and hide them from defences and drugs. Vegetations form roughened spots where more bacteria lodge, adding layers. Fragments (emboli) break off and lodge in small vessels of brain (stroke), kidneys, lungs or abdominal organs.", "r": "Lecture › Infective endocarditis › Pathogenesis, Course"},
+    {"q": "Enumerate the causes of culture-negative endocarditis.", "m": "Slow-growing fastidious gram-negative bacilli; fungal infection; viral infections; unusual organisms including chlamydia, Brucella and L-form bacteria; blood culture done after antibiotic therapy.", "r": "Lecture › Culture negative endocarditis"},
+    {"q": "Describe the distinguishing features, pathogenesis and prevention of Enterococcus endocarditis.", "m": "Group D gram-positive cocci in chains, PYR positive, catalase negative, varied hemolysis, hydrolyse esculin in 40% bile and 6.5% NaCl. Bile/salt tolerance allows survival in bowel and gall bladder; during GI or GU procedures it enters the blood and reaches damaged valves (subacute endocarditis, often elderly). Prevention: prophylactic penicillin and gentamicin before intestinal or urinary manipulation in patients with damaged valves.", "r": "Lecture › Enterococcus faecalis/faecium"},
+    {"q": "Describe toxic shock syndrome: causative organisms and effects.", "m": "A multisystem disease; toxins act as superantigens stimulating massive cytokine release from T cells and macrophages. Causes: TSST-1 enterotoxin of Staph. aureus (menstruating women using tampons; children or men with wound infections) and Strept. pyogenes toxins after skin or wound infections. Effects: abundant inflammatory signalling, massive lymphocyte death and tissue destruction, multiorgan failure, toxic shock and death.", "r": "Lecture › Toxic shock syndrome"}
+  ],
+  "flags": [
+    "Opening definitions: the lecture says 'Bacteremia refers specifically to bacterial septicemia', which reads as circular; the book uses only 'presence of viable bacteria in blood'.",
+    "Rheumatic fever definition says joints '(large joint approximately)': the intended word is unclear; the book says 'large joints (polyarthritis)'.",
+    "The RF/AGN table (Table II-2-11) gives '2 weeks post pharyngitis' while the text says 'two to three weeks'; both kept in their places.",
+    "The case-vignette table for subacute endocarditis is jumbled in the PDF text; the book pairs viridans with dental procedures, E. faecalis with biliary/urinary infection and GU manipulation in elderly men, and Staph. epidermidis with prosthetic valve surgery ('OR IV drug user' after Staph. epidermidis was not used). Please check against the slide.",
+    "HACEK is placed under subacute endocarditis organisms; the PDF text runs the columns together, so confirm the column.",
+    "Enterococcus treatment: 'For some low-level vancomycin-resistant strains use ampicillin, gentamicin, or streptomycin' is kept as written.",
+    "'Rheumatogrnic' in the lecture is taken as 'rheumatogenic'."
+  ]
+}

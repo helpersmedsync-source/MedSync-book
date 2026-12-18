@@ -1,0 +1,37 @@
+{
+  "id": "pha-l2",
+  "title": "Drug treatment of hyperlipidemia",
+  "source": "Lec 2 (hyperlipidemia).pdf (Medicine 2025 › Semester 3 › CVS › Pharma › Lectures)",
+  "mnem": [
+    {"k": "mnem", "t": "Goal: ↓ LDL", "b": "Hypercholesterolemia → atherosclerosis → CV and cerebrovascular disease; the goal is <b>↓ LDL and plaque</b>."},
+    {"k": "num", "t": "≥ 50%", "b": "LDL-C lowering by <b>high-intensity</b> statins (atorvastatin, rosuvastatin at their highest doses)."},
+    {"k": "mnem", "t": "Statin chain", "b": "↓ HMG-CoA reductase → ↓ liver cholesterol → <b>↑ LDL receptors</b> → ↓ plasma LDL; ↓ VLDL → ↓ TGs."},
+    {"k": "mnem", "t": "CK and LFT", "b": "Statin monitoring: <b>creatine kinase</b> for myopathy, <b>liver function tests</b> for hepatotoxicity."},
+    {"k": "mnem", "t": "Resins bind everything", "b": "Sequestrants bind bile salts and <b>oral drugs</b> (warfarin, thiazides, digoxin) and ↓ fat-soluble vitamins."},
+    {"k": "mnem", "t": "Niacin's three Hs", "b": "<b>H</b>DL up, <b>h</b>epatotoxicity, <b>h</b>yperglycemia; flushing eased by <b>aspirin</b>."},
+    {"k": "mnem", "t": "FIBrates FIght triglycerides", "b": "PPARα → ↑ lipoprotein lipase → ↓ VLDL and IDL; gallstones and myositis."},
+    {"k": "mnem", "t": "Ezetimibe + statin", "b": "Ezetimibe blocks absorption, the liver compensates, the statin blocks synthesis: <b>synergy</b>."},
+    {"k": "mnem", "t": "Two lipases", "b": "Fibrates <b>↑ lipoprotein lipase</b>; orlistat <b>inhibits pancreatic lipase</b>."},
+    {"k": "mnem", "t": "Cholesterol · TGs · both", "b": "Cholesterol: sequestrants, ezetimibe. TGs: fibrates. Both: <b>statins, niacin</b>."},
+    {"k": "trap", "t": "Statin + gemfibrozil?", "b": "<b>↑ rhabdomyolysis</b>; CYP450 inhibitors also enhance statin toxicity."},
+    {"k": "trap", "t": "Cholestyramine in hypertriglyceridemia?", "b": "<b>Contraindicated</b>: it can ↑ VLDL and TGs."},
+    {"k": "trap", "t": "Do add-on non-statins improve CV outcomes?", "b": "<b>Not shown</b>; mostly used when a statin is not tolerated."},
+    {"k": "trap", "t": "Orlistat: a lipid drug?", "b": "Its use is <b>weight loss</b>; oily stools, diarrhea, ↓ fat-soluble vitamins."}
+  ],
+  "written": [
+    {"q": "Enumerate the groups of hypolipidemic drugs with an example of each.", "m": "HMG-CoA reductase inhibitors (atorvastatin, rosuvastatin); lipoprotein lipase activators / PPARα activators (gemfibrozil, fenofibrate); lipolysis and triglyceride synthesis inhibitors (niacin); inhibitors of intestinal cholesterol absorption (ezetimibe); bile acid sequestrants (cholestyramine, colestipol).", "r": "Lecture › Hypolipidemic drugs"},
+    {"q": "Describe the mechanism, side effects and interactions of statins.", "m": "HMG-CoA reductase inhibition → ↓ liver cholesterol → ↑ LDL-receptor expression → ↓ plasma LDL; ↓ VLDL synthesis → ↓ triglyceridemia. High-intensity (atorvastatin, rosuvastatin at top doses) lower LDL-C by ≥ 50%. Side effects: myalgia, myopathy (check CK), rhabdomyolysis, hepatotoxicity (check LFTs). Interactions: gemfibrozil ↑ rhabdomyolysis; CYP450 inhibitors enhance toxicity.", "r": "Lecture › HMG-CoA reductase inhibitors"},
+    {"q": "Describe the mechanism of bile acid sequestrants and their adverse effects.", "m": "Complexation of bile salts in the gut → ↓ enterohepatic recirculation → ↑ hepatic synthesis of new bile salts → ↓ liver cholesterol → ↑ LDL receptors → ↓ blood LDL. Side effects: ↑ VLDL and TGs, GI disturbances, malabsorption of lipid-soluble vitamins. Interactions with oral drugs (warfarin, thiazides, digoxin). Contraindicated in hypertriglyceridemia.", "r": "Lecture › Bile acid sequestrants"},
+    {"q": "Enumerate the actions and side effects of niacin.", "m": "Inhibits VLDL synthesis → ↓ VLDL, ↓ LDL, ↑ HDL. Side effects: flushing, pruritus, burning pain (use aspirin), hepatotoxicity, hyperglycemia.", "r": "Lecture › Nicotinic acid"},
+    {"q": "Interpret: why are ezetimibe and statins given together?", "m": "Ezetimibe prevents intestinal cholesterol absorption (↓ LDL), but the liver compensates by increasing cholesterol synthesis; statins block this, so the two drugs have a synergistic LDL-lowering effect.", "r": "Lecture › Ezetimibe"},
+    {"q": "Describe the mechanism, use and side effects of fibrates.", "m": "Gemfibrozil and fenofibrate bind PPARα and increase lipoprotein lipase expression → ↓ VLDL and IDL, modest ↓ LDL, ↑ HDL in most patients. Used in hypertriglyceridemia. Side effects: gallstones, myositis.", "r": "Lecture › Fibrates"},
+    {"q": "Compare the drugs used for raised cholesterol, raised triglycerides and both.", "m": "↑ Cholesterol: cholestyramine, colestipol, ezetimibe. ↑ Triglycerides: gemfibrozil, fenofibrate. ↑ Both: statins, niacin.", "r": "Lecture › Summary slide"},
+    {"q": "Describe orlistat.", "m": "Used for weight loss; inhibits pancreatic lipase → ↓ triglyceride breakdown in the intestine. Side effects: oily stools (steatorrhea), diarrhea, ↓ absorption of lipid-soluble vitamins.", "r": "Lecture › Orlistat"}
+  ],
+  "flags": [
+    "The bile acid sequestrant side effect '↑ VLDL and triglycerides??' carries question marks on the slide; kept as listed.",
+    "Probucol appears on the pathway figure without a slide or stated mechanism; the book names it but gives no action.",
+    "The '90%' bile-acid recycling figure and niacin's action on lipolysis (HS-L, FFAs) come from the pathway diagram only, whose text is scrambled in the PDF; check the figure.",
+    "The pathway diagram's arrows and labels did not come through as text, so the book's map is redrawn from the drug mechanisms on the slides, not traced from the lecture figure."
+  ]
+}

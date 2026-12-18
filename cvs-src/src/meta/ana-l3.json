@@ -1,0 +1,132 @@
+{
+ "id": "ana-l3",
+ "title": "Main vessels in the body",
+ "source": "L3 Main vessels in the body.pdf (Medicine 2025 › Semester 3 › CVS › Anatomy › Lectures)",
+ "mnem": [
+  {
+   "k": "mnem",
+   "t": "VIT C and D",
+   "b": "Subclavian branches: <b>V</b>ertebral, <b>I</b>nternal thoracic, <b>T</b>hyrocervical, <b>C</b>ostocervical, <b>D</b>orsal scapular."
+  },
+  {
+   "k": "mnem",
+   "t": "BCS off the arch",
+   "b": "<b>B</b>rachiocephalic trunk, left common <b>C</b>arotid, left <b>S</b>ubclavian."
+  },
+  {
+   "k": "mnem",
+   "t": "Cephalic is lateral",
+   "b": "Cephalic lateral, basilic medial, median cubital between them."
+  },
+  {
+   "k": "num",
+   "t": "4 parts",
+   "b": "Ascending, arch, descending thoracic, abdominal aorta."
+  },
+  {
+   "k": "num",
+   "t": "C3/C4",
+   "b": "Common carotid divides into internal and external carotid."
+  },
+  {
+   "k": "num",
+   "t": "9 pulse points",
+   "b": "3 head and neck, 3 upper limb, 3 lower limb."
+  },
+  {
+   "k": "num",
+   "t": "50%",
+   "b": "Dilation above normal diameter that defines an aneurysm."
+  },
+  {
+   "k": "num",
+   "t": "1st and 3rd cartilage",
+   "b": "SVC forms behind the right 1st; enters the RA deep to the right 3rd."
+  },
+  {
+   "k": "trap",
+   "t": "Right common carotid from the arch?",
+   "b": "<b>No</b>: from the brachiocephalic trunk."
+  },
+  {
+   "k": "trap",
+   "t": "Aortic knuckle on the right border?",
+   "b": "<b>No</b>: on the left, made by the arch."
+  },
+  {
+   "k": "trap",
+   "t": "Popliteal aneurysm compresses which nerve?",
+   "b": "The <b>tibial</b> nerve: weak plantarflexion, paraesthesia of foot and posterolateral leg."
+  },
+  {
+   "k": "trap",
+   "t": "Small saphenous joins the femoral?",
+   "b": "<b>No</b>: the popliteal vein behind the knee."
+  },
+  {
+   "k": "trap",
+   "t": "Main femoral head supply is the lateral circumflex?",
+   "b": "<b>No</b>: the <b>medial</b> circumflex femoral."
+  }
+ ],
+ "written": [
+  {
+   "q": "Enumerate the parts of the aorta and the branches of the ascending aorta and arch.",
+   "m": "Ascending aorta (from the LV; three aortic sinuses; right and left coronary arteries), arch (brachiocephalic trunk, left common carotid, left subclavian), descending thoracic aorta, abdominal aorta.",
+   "r": "Lecture › Aorta"
+  },
+  {
+   "q": "Describe the arch of the aorta and its radiological importance.",
+   "m": "Continuation of the ascending aorta, behind the lower manubrium on the left of the trachea; begins and ends at the plane of the sternal angle, just inferior to the left brachiocephalic vein. Its three branches arise directly posterior to the left brachiocephalic vein, an important radiological landmark; the arch makes the aortic knuckle on the left border of the heart shadow.",
+   "r": "Lecture › Arch of aorta; Heart shadow"
+  },
+  {
+   "q": "Enumerate the structures forming the right and left borders of the heart shadow.",
+   "m": "Right (top to bottom): right brachiocephalic vein, SVC, right atrium, sometimes the IVC. Left: aortic knuckle, left margin of the pulmonary trunk, left auricle, left ventricle and apex.",
+   "r": "Lecture › Heart shadow"
+  },
+  {
+   "q": "Describe the origin, course and branches of the subclavian artery.",
+   "m": "Right from the brachiocephalic trunk, left from the arch; divided into 3 parts by scalenus anterior; continues as the axillary at the lateral border of the 1st rib. Branches: vertebral, internal thoracic, thyrocervical trunk, costocervical trunk, dorsal scapular (VIT C and D).",
+   "r": "Lecture › Subclavian artery"
+  },
+  {
+   "q": "Describe the axillary and brachial arteries.",
+   "m": "Axillary: from the 1st rib to the posterior edge of teres major, 3 parts by pectoralis minor; branches lateral thoracic, subscapular, anterior and posterior circumflex humeral. Brachial: continuation at the lower border of teres major, ends at the neck of the radius by dividing into radial and ulnar; branches profunda brachii, superior and inferior ulnar collateral.",
+   "r": "Lecture › Upper limb arteries"
+  },
+  {
+   "q": "Interpret the flexion deformity of the hand after a supracondylar injury to the brachial artery.",
+   "m": "Complete occlusion or laceration of the brachial artery causes ischaemic necrosis of forearm muscles; the fibres are replaced by scar that shortens, producing Volkmann's ischaemic contracture.",
+   "r": "Lecture › Clinical correlate: brachial artery"
+  },
+  {
+   "q": "Enumerate the arteries of the lower limb and their territories.",
+   "m": "Obturator: medial thigh. Femoral: thigh; profunda femoris with medial circumflex femoral (head of femur), lateral circumflex femoral and perforating arteries (posterior thigh). Popliteal: knee. Anterior tibial with deep fibular nerve, continuing as dorsalis pedis. Posterior tibial with tibial nerve behind the medial malleolus, ending as medial and lateral plantar arteries. Fibular: lateral compartment.",
+   "r": "Lecture › Lower limb arteries"
+  },
+  {
+   "q": "Explain avascular necrosis of the femoral head after a neck fracture.",
+   "m": "Most blood to the femoral head comes from the medial circumflex femoral artery and ascends along the femoral neck; a neck fracture can interrupt it.",
+   "r": "Lecture › Clinical correlate"
+  },
+  {
+   "q": "Enumerate the nine pulse points.",
+   "m": "Superficial temporal (in front of the ear), common carotid (front edge of sternocleidomastoid), facial (lower margin of mandible); axillary, brachial (bend of elbow medial to biceps), radial (wrist); femoral (groin), popliteal (behind the knee), dorsalis pedis (front of the foot below the ankle).",
+   "r": "Lecture › Pulse points"
+  },
+  {
+   "q": "Describe the superficial veins of the upper and lower limbs and their clinical use.",
+   "m": "Cephalic: lateral arm, pierces the deltopectoral fascia to the axillary vein. Basilic: medial arm, joins the brachial venae comitantes at teres major to form the axillary vein. Median cubital: used for venipuncture and cannulas. Great saphenous: medial leg and thigh to the femoral vein below the inguinal ligament. Small saphenous: posterior leg to the popliteal vein behind the knee.",
+   "r": "Lecture › Superficial veins"
+  }
+ ],
+ "flags": [
+  "The objectives list the pulmonary trunk, inferior vena cava, azygos and hemiazygos veins, but the lecture text gives no description of them (and says \"refer to previous sections\" for the descending and abdominal aorta), so the book covers them only as the lecture tables do.",
+  "The lecture writes \"Basilar vein\" for the medial arm vein; the book reads it as the basilic vein (as in the lecture's own table).",
+  "The axillary artery is said to end at the \"posterior edge\" of teres major but the brachial to begin at its \"lower border\"; both kept.",
+  "The vein table lists a \"long thoracic\" vein draining abdominal and thoracic muscles; omitted from the book as unclear.",
+  "The arterial table rows for the common and external iliac arteries are garbled in the PDF text; the book uses only the internal iliac row (pelvic viscera, genitalia, rectum).",
+  "The ligamentum arteriosum and left recurrent laryngeal nerve on the arch figure are taken from the lecture figure labels."
+ ]
+}

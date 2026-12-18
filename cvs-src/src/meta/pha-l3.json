@@ -1,0 +1,44 @@
+{
+  "id": "pha-l3",
+  "title": "Antiarrhythmics",
+  "source": "Lec 3 pharma (Antiarrythmic).pdf (Medicine 2025 › Semester 3 › CVS › Pharma › Lectures)",
+  "mnem": [
+    {"k": "mnem", "t": "Na, β, K, Ca", "b": "Classes <b>I–IV</b>: Na⁺ channel blockers, β blockers, K⁺ channel blockers, Ca²⁺ channel blockers; V miscellaneous."},
+    {"k": "mnem", "t": "IA ↑, IB ↓, IC =", "b": "APD in class I: <b>IA</b> prolongs (K⁺ block), <b>IB</b> shortens, <b>IC</b> no effect."},
+    {"k": "mnem", "t": "Phases by class", "b": "Fast fibres: class I → phase 0, class III → phase 3. Slow fibres: class IV → phases 0 and 4, class II → phase 4."},
+    {"k": "mnem", "t": "ECG = AP", "b": "QRS = phases 0–1, ST = phase 2, T wave = phase 3."},
+    {"k": "num", "t": "Amiodarone t½ > 80 days", "b": "Large Vd, binds extensively to tissues; mimics classes I–IV."},
+    {"k": "num", "t": "Adenosine t½ < 10 s", "b": "IV; DOC for paroxysmal SVT; antagonized by theophylline and caffeine."},
+    {"k": "num", "t": "30%", "b": "Incidence of procainamide's <b>SLE-like syndrome</b>, more in slow acetylators."},
+    {"k": "mnem", "t": "Amiodarone top to toe", "b": "<b>Lung</b> fibrosis, blue phototoxic <b>skin</b>, corneal deposits (<b>eye</b>), hepatic necrosis (<b>liver</b>), <b>thyroid</b> dysfunction."},
+    {"k": "mnem", "t": "Two digoxin displacers", "b": "<b>Quinidine</b> and <b>verapamil</b> displace digoxin from tissue-binding sites."},
+    {"k": "mnem", "t": "Torsades fix", "b": "Correct <b>K⁺</b>, correct <b>Mg²⁺</b>, stop <b>QT-prolonging</b> drugs; magnesium is used for torsades."},
+    {"k": "mnem", "t": "AF: rate and clot", "b": "Ventricular <b>rate control</b> (β blockers, CCBs, digoxin) and <b>anticoagulation</b>."},
+    {"k": "trap", "t": "Do antiarrhythmics act on phases 1 and 2?", "b": "No significant effect on those currents."},
+    {"k": "trap", "t": "Antacids with quinidine?", "b": "↑ absorption of the weak base → greatly ↑ toxicity."},
+    {"k": "trap", "t": "Flecainide after MI?", "b": "<b>Proarrhythmic</b>: ↑ sudden death post-MI and as VT prophylaxis."},
+    {"k": "trap", "t": "Which K⁺ level is arrhythmogenic?", "b": "<b>Both</b> hyperkalemia and hypokalemia."},
+    {"k": "trap", "t": "Lidocaine by mouth?", "b": "No: <b>IV</b> because of first-pass metabolism; mexiletine is oral."}
+  ],
+  "written": [
+    {"q": "Describe the phases of the action potential of fast-response fibres and the antiarrhythmic class acting on each.", "m": "Phase 0: Na⁺ channels open, fast Na⁺ entry (class I slows/blocks). Phase 1: Na⁺ channels inactivated; transient outward K⁺ and inward Cl⁻ make the notch (no significant drug effect). Phase 2: plateau, Ca-L influx balanced by IK (no significant effect). Phase 3: repolarization as IK increases (class III slows). Phase 4: resting potential maintained by Na⁺/K⁺-ATPase. A slow Na⁺ window current runs during phases 0–3.", "r": "Lecture › Cardiac action potential"},
+    {"q": "Compare fast-response and slow-response fibres.", "m": "Fast (muscle, His–Purkinje): phase 0 by fast Na⁺; class I acts on it. Slow (SA, AV nodes): no appreciable Na⁺ current; depolarization by ICa-L and ICa-T (class IV slows phase 0); spontaneous phase 4 pacemaker potential (If, ICa-T, IK) slowed by classes II and IV. Fastest phase 4 slope sets the pacemaker (SA node).", "r": "Lecture › Slow-response fibres"},
+    {"q": "Define refractoriness and explain the ERP and RRP.", "m": "The inability to respond to a stimulus. ERP: no stimulus of any magnitude elicits a response; lasts into late phase 3 because Na⁺ channels are inactivated; prolonged by K⁺ channel blockers. RRP: a strong stimulus can elicit an out-of-sync response, so arrhythmias may occur. ERP/APD measures refractoriness; ↓ ERP favours premature impulses.", "r": "Lecture › Refractoriness"},
+    {"q": "Enumerate the Vaughan Williams classes with their mechanism and examples.", "m": "I Na⁺ channel blockers: IA quinidine, procainamide, disopyramide (↑ APD, ERP); IB lidocaine, mexiletine, phenytoin (↓ APD); IC flecainide, propafenone (no APD change). II β blockers: propranolol, acebutolol, esmolol (↓ phase 4). III K⁺ channel blockers: amiodarone, sotalol (↑ APD, ERP). IV Ca²⁺ channel blockers: verapamil, diltiazem (↓ phase 0 and 4). Unclassified: adenosine, magnesium.", "r": "Lecture › Antiarrhythmics classification"},
+    {"q": "Describe the adverse effects and drug interactions of quinidine.", "m": "Adverse: cinchonism (GI, tinnitus, ocular dysfunction, CNS excitation), hypotension, ↑ QRS and QT with syncope (torsades). Interactions: hyperkalemia enhances effects and vice versa; displaces digoxin from tissue binding sites; antacids increase absorption of this weak base, increasing toxicity. Extra actions: muscarinic block (↑ HR, AV conduction) and α block (vasodilation, reflex tachycardia).", "r": "Lecture › Quinidine"},
+    {"q": "Compare lidocaine and mexiletine.", "m": "Both class IB: block inactivated Na⁺ channels, preferring ischemic tissue; ↓ APD. Uses: post-MI, open-heart surgery, digoxin toxicity (emergency ventricular arrhythmia). Lidocaine IV (first-pass metabolism), CNS toxicity (seizures), least cardiotoxic; mexiletine oral, same uses.", "r": "Lecture › Class IB"},
+    {"q": "Enumerate the actions, uses and side effects of amiodarone.", "m": "Mimics classes I–IV; ↑ APD and ERP in all tissues; any arrhythmia; t½ > 80 days, extensive tissue binding. Side effects: pulmonary fibrosis, blue skin, phototoxicity, corneal deposits, hepatic necrosis, thyroid dysfunction.", "r": "Lecture › Class III"},
+    {"q": "Interpret: a patient on sotalol develops torsades. Explain and describe the treatment.", "m": "Sotalol blocks IK (class III) and β receptors; torsades is its side effect, more likely with long QT. Class IA and III drugs, thioridazine and TCAs cause torsades. Treatment: correct hypokalemia and hypomagnesemia, stop QT-prolonging drugs; magnesium is used for torsades.", "r": "Lecture › Sotalol, clinical correlate"},
+    {"q": "Describe adenosine as an antiarrhythmic.", "m": "Activates adenosine receptors → Gi-coupled ↓ cAMP → ↓ SA and AV nodal activity. DOC for paroxysmal SVT and AV nodal arrhythmias. IV, t½ < 10 s. Side effects: flushing, sedation, dyspnea. Antagonized by theophylline and caffeine.", "r": "Lecture › Unclassified"},
+    {"q": "Explain the effect of cAMP on nodal tissue.", "m": "β₁ activation ↑ cAMP: ↑ phase 0 upstroke (↑ Ca-L), shorter APD (↑ IK), ↑ HR (↑ inward Na⁺, steeper phase 4). M₂ activation ↓ cAMP: the opposite plus an outward K⁺ current slowing phase 4 → ↓ HR. β blockers prevent cAMP formation, acting mainly on SA and AV nodes.", "r": "Lecture › ANS regulation of heart rate"}
+  ],
+  "flags": [
+    "The class summary slide (ERP, APD, PR) lost its arrows in the PDF text. The book gives IA ↑ERP ↑APD, IB ↓ERP ↓APD, IC normal, III ↑ERP ↑APD, IV ↑PR ↑ERP: IA, IC and III match the lecture's text, but the IB ERP and the class IV ERP directions are inferred; check the slide.",
+    "IB shortens APD for two different reasons on two slides: 'opens K channels' (summary) and 'block of the slow Na window current' (IB slide). Both are kept.",
+    "Class II drugs differ between slides: the opening diagram lists propranolol, atenolol, sotalol; the class II slide lists propranolol (nonselective), acebutolol and esmolol (cardioselective). Both are shown.",
+    "Na⁺ channel text: 'Inactivation of the h gate is slower; therefore, it stays open longer' and 'recovery slows as membrane voltage increases' are kept as worded.",
+    "Digoxin and atropine appear only on the opening diagram (and digoxin in interactions and AF rate control); there is no slide on their mechanism.",
+    "The lecture spells 'Mexielitine'; corrected to mexiletine. The Kaplan/First Aid page numbers on the objectives slide are blank.",
+    "The AP live figure shapes and the nodal rate readout are schematic, not lecture values."
+  ]
+}

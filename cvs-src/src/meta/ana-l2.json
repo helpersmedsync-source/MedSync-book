@@ -1,0 +1,131 @@
+{
+ "id": "ana-l2",
+ "title": "Development and anomalies of the heart",
+ "source": "L2 Development and anomalies of the heart_BUC Modified.pdf (Medicine 2025 › Semester 3 › CVS › Anatomy › Lectures)",
+ "mnem": [
+  {
+   "k": "mnem",
+   "t": "Tired Boys Prefer A Sofa",
+   "b": "Dilatations cranial to caudal: <b>T</b>runcus, <b>B</b>ulbus, <b>P</b>rimitive ventricle, <b>A</b>trium, <b>S</b>inus venosus."
+  },
+  {
+   "k": "mnem",
+   "t": "VUC in each horn",
+   "b": "<b>V</b>itelline, <b>U</b>mbilical, common <b>C</b>ardinal veins."
+  },
+  {
+   "k": "mnem",
+   "t": "Fallot = PROVe",
+   "b": "<b>P</b>ulmonary stenosis, <b>R</b>V hypertrophy, <b>O</b>verriding aorta, <b>V</b>SD."
+  },
+  {
+   "k": "num",
+   "t": "End of week 3",
+   "b": "The heart starts functioning."
+  },
+  {
+   "k": "num",
+   "t": "Weeks 4–5",
+   "b": "Venous left-to-right shunts make the right sinus horn dominant."
+  },
+  {
+   "k": "num",
+   "t": "25%",
+   "b": "Probe-patent foramen ovale in normal people."
+  },
+  {
+   "k": "num",
+   "t": "Age 30",
+   "b": "A small secundum ASD may stay silent this long."
+  },
+  {
+   "k": "num",
+   "t": "3 patencies",
+   "b": "Foramen ovale, IV foramen and ductus arteriosus keep a baby with transposition alive."
+  },
+  {
+   "k": "trap",
+   "t": "Septum secundum left of septum primum?",
+   "b": "<b>No</b>: immediately to its <b>right</b>."
+  },
+  {
+   "k": "trap",
+   "t": "Ostium primum forms by breakdown?",
+   "b": "<b>No</b>: the ostium <b>secundum</b> does; the primum is the gap below septum primum."
+  },
+  {
+   "k": "trap",
+   "t": "Most common ASD is primum?",
+   "b": "<b>No</b>: <b>secundum</b>."
+  },
+  {
+   "k": "trap",
+   "t": "RV hypertrophy is the main defect in Fallot?",
+   "b": "<b>No</b>: it is secondary; <b>pulmonary stenosis</b> is most important."
+  },
+  {
+   "k": "trap",
+   "t": "Which defect always has a membranous VSD?",
+   "b": "<b>Persistent truncus arteriosus</b>."
+  }
+ ],
+ "written": [
+  {
+   "q": "Describe the formation and subdivisions of the heart tube.",
+   "m": "Mesenchyme in the cardiogenic area (between septum transversum and prochordal plate) forms two endothelial tubes that fuse craniocaudally through lateral folding; the caudal ends stay unfused. Unequal growth gives five dilatations cranial to caudal: truncus arteriosus, bulbus cordis, primitive ventricle, primitive atrium, sinus venosus. The tube forms the endocardium; splanchnic mesoderm forms myocardium and epicardium.",
+   "r": "Lecture › Formation and subdivisions of the heart tube"
+  },
+  {
+   "q": "Describe the formation of the cardiac loop.",
+   "m": "Bulbus cordis and ventricle grow rapidly while both ends are fixed, so the tube invaginates into the pericardial cavity and bends into a U (bulboventricular loop: bulbus cephalic, ventricle caudal limb). The atrium and sinus venosus shift cranially to lie dorsal and cranial to the truncus, bulbus and ventricle (spiralled S). The bulboventricular sulcus disappears, the atrium projects forwards as the auricles, and the AV junction stays narrow as the AV canal.",
+   "r": "Lecture › Formation of the cardiac loop"
+  },
+  {
+   "q": "Describe the development of the interatrial septum.",
+   "m": "Septum primum grows down from the atrial roof a little left of the sinus venosus opening towards the septum intermedium, leaving the ostium primum. As it fuses with the AV septum its upper part breaks down (ostium secundum). Septum secundum grows down immediately to its right and overlaps the foramen secundum; the oblique channel between the two incomplete septa is the foramen ovale.",
+   "r": "Lecture › Formation of the interatrial septum"
+  },
+  {
+   "q": "Enumerate the fate of the parts of the sinus venosus.",
+   "m": "Right horn: sinus venarum. Right common cardinal vein: intrapericardial SVC. End of right vitelline vein: terminal IVC. Right umbilical vein: disappears. Body and left horn: coronary sinus. Left common cardinal vein: oblique vein of the LA. Right venous valve: crista terminalis, IVC and coronary sinus valves. Left venous valve: fuses with the interatrial septum.",
+   "r": "Lecture › Summary of fate of sinus venosus"
+  },
+  {
+   "q": "Enumerate the sources of the adult right and left atria.",
+   "m": "RA: right half of the primitive atrium (auricle, rough part); right sinus horn plus right half of the AV canal (smooth part); right venous valve (crista terminalis, valves); interatrial septum. LA: left half of the primitive atrium (rough auricle); absorbed pulmonary veins (smooth posterior part); left half of the AV canal; interatrial septum.",
+   "r": "Lecture › Adult atria"
+  },
+  {
+   "q": "Describe the development of the interventricular septum.",
+   "m": "Muscular part: median ridge from the floor of the primitive ventricle near the apex, with a concave free upper edge. Bulbar part: fused right and left bulbar ridges, separating infundibulum from aortic vestibule. Membranous part: closes the interventricular foramen between the free edge of the muscular part and the lower margin of the bulbar part.",
+   "r": "Lecture › Formation of interventricular septum"
+  },
+  {
+   "q": "Compare primum and secundum atrial septal defects.",
+   "m": "Secundum: most common; excessive resorption of septum primum and/or small septum secundum; small defects may be silent to age 30. Primum: less common; septum primum fails to fuse with the endocardial cushions; may be combined with cushion defects, a membranous VSD and an AV canal defect. Both shunt left to right (non-cyanotic).",
+   "r": "Lecture › Atrial septal defect"
+  },
+  {
+   "q": "Interpret the development of late cyanosis in a patient with a VSD.",
+   "m": "A membranous VSD shunts left to right (non-cyanotic) but raises flow and pressure to the lungs, causing pulmonary hypertension with proliferation of the intima and media of pulmonary arteries and arterioles. When pulmonary resistance exceeds systemic, the shunt reverses right to left with late cyanosis: the Eisenmenger complex.",
+   "r": "Lecture › Ventricular septal defect"
+  },
+  {
+   "q": "Enumerate the defects of tetralogy of Fallot and explain its embryological cause.",
+   "m": "Pulmonary stenosis (most important), membranous VSD, right ventricular hypertrophy (secondary), overriding aorta. Cause: the aorticopulmonary septum fails to align and shifts anteriorly to the right, related to failure of neural crest migration into the truncus; right-to-left shunt with cyanosis, boot-shaped heart on imaging.",
+   "r": "Lecture › Anomalies of the AP septum"
+  },
+  {
+   "q": "Compare transposition of the great vessels and persistent truncus arteriosus.",
+   "m": "Transposition: AP septum fails to spiral, so the aorta arises from the RV and pulmonary trunk from the LV; severe cyanosis at birth; survival needs a patent foramen ovale, IV foramen and ductus arteriosus. Persistent truncus: only partial AP septum, one vessel receiving both ventricles; cyanosis; always with a membranous VSD.",
+   "r": "Lecture › Anomalies of the AP septum"
+  }
+ ],
+ "flags": [
+  "The slide on the muscular part of the interventricular septum is garbled in the PDF text (two columns interleaved); the book reconstructs it as a median ridge from the floor of the primitive ventricle near the apex, rising almost to the AV cushions, with a concave free upper edge and an interventricular foramen above it. Please check against the slide.",
+  "Ectopia cordis is listed and shown as a photograph only; the lecture gives no definition, so the book adds none.",
+  "The lecture says dextrocardia is caused if the heart bends \"to the left instead of to the right\"; kept as written.",
+  "The fate table says the left umbilical and vitelline veins have a \"loose connection with the sinus\"; kept as written.",
+  "The loop widget is a schematic animation of the lecture steps; its shapes are illustrative, not to scale."
+ ]
+}

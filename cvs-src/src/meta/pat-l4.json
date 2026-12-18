@@ -1,0 +1,40 @@
+{
+  "id": "pat-l4",
+  "title": "Heart failure and ischaemic heart disease",
+  "source": "L4 CVS.pdf (Medicine 2025 › Semester 3 › CVS › Pathology › Lectures) · cover title: Pathology of CVS part II",
+  "mnem": [
+    {"k": "mnem", "t": "PE, VF, Diphtheria, Tamponade", "b": "Acute heart failure: massive <b>pulmonary embolism</b> · coronary occlusion with <b>VF</b> · <b>diphtheritic</b> toxic myocarditis · haemopericardium with <b>tamponade</b>."},
+    {"k": "mnem", "t": "ALRP", "b": "MI complications: <b>A</b>rrhythmia (commonest) · acute <b>L</b>VF and sudden death · <b>R</b>upture (LV free wall) · <b>P</b>ericarditis."},
+    {"k": "mnem", "t": "Contract · fill · valve", "b": "Systolic = <b>contractile</b> failure · diastolic = cannot <b>relax and fill</b> · valve = e.g. <b>endocarditis</b>."},
+    {"k": "mnem", "t": "Left = lungs, right = everywhere else", "b": "LVF: lungs, kidneys, brain. RVF: <b>chronic venous congestion all over the body</b> and ascites."},
+    {"k": "num", "t": "98%", "b": "Reduced coronary flow due to atherosclerosis."},
+    {"k": "num", "t": "> 70%", "b": "Critical stenosis: angina at predictable levels of exertion."},
+    {"k": "num", "t": "20 to 40 minutes", "b": "Ischaemia needed before damage becomes irreversible (coagulation necrosis)."},
+    {"k": "num", "t": "45 to 54 years", "b": "Commonest age of MI, in males."},
+    {"k": "num", "t": "4 to 5 ×", "b": "MI in males compared with females; risk equal at 70."},
+    {"k": "trap", "t": "Does angina kill myocytes?", "b": "<b>No:</b> transient ischaemia, insufficient to cause myocyte death."},
+    {"k": "trap", "t": "Commonest complication of acute MI?", "b": "<b>Arrhythmia</b>, not rupture."},
+    {"k": "trap", "t": "Commonest site of myocardial rupture?", "b": "<b>LV free wall</b>: haemopericardium and tamponade."},
+    {"k": "trap", "t": "Massive LV hypertrophy: systolic or diastolic failure?", "b": "<b>Diastolic</b>: inability to relax and fill."},
+    {"k": "trap", "t": "Neck veins and leg oedema: which ventricle?", "b": "<b>Right.</b> PND and orthopnoea are left."}
+  ],
+  "written": [
+    {"q": "Define heart failure and mention the mechanisms by which it occurs.", "m": "A state in which the ventricular myocardium fails to maintain a circulation adequate for the needs of the body despite adequate venous filling pressure. Mechanisms: systolic dysfunction (inadequate contractile function: IHD, hypertension); diastolic dysfunction (inability to relax and fill: massive LVH, myocardial fibrosis, constrictive pericarditis); valve dysfunction (e.g. endocarditis).", "r": "Heart failure › definition"},
+    {"q": "Enumerate the causes of acute heart failure.", "m": "Causal factors develop suddenly, leading to sudden death: 1) massive pulmonary embolism; 2) sudden occlusion of a big coronary artery leading to VF; 3) acute toxic myocarditis, as in diphtheria; 4) haemopericardium with cardiac tamponade.", "r": "Heart failure › acute"},
+    {"q": "Compare the clinical picture of left and right ventricular failure.", "m": "LVF: lungs show chronic venous congestion then pulmonary oedema, sometimes pleural effusion; dyspnoea on exertion then at rest, paroxysmal nocturnal dyspnoea, orthopnoea; kidneys: GFR falls with salt and water retention, generalized oedema may develop; brain: cerebral hypoxia, irritability and restlessness. RVF: chronic venous congestion all over the body (congested neck veins, bilateral lower limb oedema, enlarged tender liver) and ascites.", "r": "Heart failure › LVF and RVF"},
+    {"q": "Define ischaemic heart disease and enumerate its causes.", "m": "Disorders of the heart from an imbalance between cardiac perfusion and myocardial oxygen demand; also called coronary artery disease. Causes: (a) reduced coronary flow, the most important: atherosclerosis (98%), occlusive coronary thrombosis, coronary embolism from the aortic valve, coronary spasm; (b) increased demand: markedly increased heart rate, hypertension (myocardial hypertrophy); (c) decreased O₂-carrying capacity (anaemia, CO poisoning) and diminished oxygenation (pneumonia, CHF).", "r": "IHD › definition and causes"},
+    {"q": "Describe angina pectoris and its clinical presentation.", "m": "A clinical syndrome of IHD from transient myocardial ischaemia insufficient to cause myocyte death, with paroxysmal substernal pain, probably from ischaemia-induced release of adenosine, bradykinin and other molecules that stimulate autonomic afferents. Occurs predictably at certain levels of exertion with lesions occluding more than 70% of the lumen (critical stenosis); precipitated by exertion, emotional stress or exercise; relieved by rest or sublingual nitroglycerine; crushing or squeezing substernal pain radiating down the left arm or to the left jaw (referred pain).", "r": "IHD › angina"},
+    {"q": "Explain the pathogenesis of myocardial infarction and the myocardial response to ischaemia.", "m": "Sudden thrombotic occlusion of coronaries stenosed by atherosclerosis; vasospasm and platelet aggregation can contribute. Early changes (potentially reversible): aerobic glycolysis stops, ATP drops, metabolites such as lactic acid accumulate. Late changes (at least 20 to 40 minutes, irreversible): coagulation necrosis. Necrotic cells release CK, LDH and troponin I, which help diagnosis.", "r": "IHD › myocardial infarction"},
+    {"q": "Enumerate the complications of transmural myocardial infarction.", "m": "1) Arrhythmias, the most common, from ischaemic injury or irritation of the conduction system; 2) acute left ventricular failure and sudden death from contractile dysfunction; 3) myocardial rupture, left ventricular free wall the most common, giving haemopericardium and cardiac tamponade; 4) pericarditis.", "r": "IHD › MI complications"},
+    {"q": "Compare angina pectoris and myocardial infarction.", "m": "Angina: transient ischaemia, no myocyte death, critical stenosis (more than 70%), precipitated by exertion or emotion and relieved by rest or nitroglycerine. MI: necrosis of heart muscle from ischaemia lasting at least 20 to 40 minutes, sudden thrombotic occlusion of a stenosed coronary, coagulation necrosis with release of CK, LDH and troponin I; complications include arrhythmia, acute LVF, rupture and pericarditis.", "r": "IHD › angina and MI"}
+  ],
+  "flags": [
+    "The lecture's cover title is 'Pathology of CVS part II' although it is L4; the book title was taken from its ILOs.",
+    "The slide listing the causes of left and right ventricular failure is an image with no readable text, so causes of LVF/RVF are not in the book. A human should add them from the slide.",
+    "LVF lungs: the lecture writes 'show the picture of cvs followed by pulmonary edema'; 'cvs' was read as chronic venous congestion.",
+    "Early myocardial response: the lecture says 'aerobic glycolysis stops'; kept as written (the usual wording is that aerobic metabolism stops and anaerobic glycolysis takes over).",
+    "Hypertension is listed under systolic dysfunction, while massive LV hypertrophy is under diastolic; kept as written.",
+    "Slides with only images (cardiac function, slide 19 and others) could not be used.",
+    "The 'IHD: supply against demand' figure is a schematic; its supply and demand bars are illustrative, not measured values from the lecture."
+  ]
+}

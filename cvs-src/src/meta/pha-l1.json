@@ -1,0 +1,44 @@
+{
+  "id": "pha-l1",
+  "title": "Antihypertensives",
+  "source": "lec 1 (antihypertensive).pdf (Medicine 2025 › Semester 3 › CVS › Pharma › Lectures)",
+  "mnem": [
+    {"k": "num", "t": "140/90 mmHg, 3 occasions", "b": "Sustained BP above <b>140/90</b>, measured on <b>3 occasions</b>, diagnoses hypertension."},
+    {"k": "mnem", "t": "BP = CO × TPR", "b": "Every antihypertensive lowers <b>TPR</b>, <b>CO</b> or <b>body fluid volume</b>."},
+    {"k": "mnem", "t": "T-A-C first", "b": "<b>Thiazides, ACEIs, long-acting CCBs</b>: equally effective first-line therapy."},
+    {"k": "mnem", "t": "−pril, −sartan, −dipine", "b": "ACE inhibitor · AT1 receptor blocker · dihydropyridine CCB."},
+    {"k": "mnem", "t": "Two homeostatic replies", "b": "↓ BP → <b>reflex tachycardia</b> (↑ sympathetic) and <b>edema</b> (↑ renin)."},
+    {"k": "mnem", "t": "Pregnancy pairs", "b": "Chronic: <b>methyldopa or labetalol</b>. Preeclampsia: <b>labetalol or hydralazine</b>."},
+    {"k": "mnem", "t": "Emergency IV trio", "b": "<b>Nitroprusside, labetalol, fenoldopam</b> for end-organ damage."},
+    {"k": "mnem", "t": "Cyanide antidote chain", "b": "Nitrite → <b>MetHb</b> binds CN → <b>thiosulfate</b> makes thiocyanate → <b>methylene blue</b> restores oxyhemoglobin."},
+    {"k": "mnem", "t": "Side effect into use", "b": "Minoxidil → <b>baldness</b> (hypertrichosis); diazoxide → <b>insulinoma</b> (↓ insulin release)."},
+    {"k": "trap", "t": "Does the hormonal loop answer a rise in BP?", "b": "No: it responds <b>only to decreases</b> in mean BP."},
+    {"k": "trap", "t": "Postural hypotension: arteriolar or venular dilation?", "b": "<b>Venular</b>, mainly from α1 blockade or ↓ sympathetic tone."},
+    {"k": "trap", "t": "Which CCBs lower cardiac output?", "b": "Only <b>verapamil and diltiazem</b>; all CCBs lower TPR."},
+    {"k": "trap", "t": "Do ARBs or aliskiren cause bradykinin build-up?", "b": "No: only <b>ACEIs</b> prevent bradykinin degradation."},
+    {"k": "trap", "t": "TCAs with clonidine?", "b": "TCAs <b>↓</b> the antihypertensive effect of α2 agonists."},
+    {"k": "trap", "t": "Why caution with β blockers in diabetics?", "b": "Altered glycemia and <b>masked tachycardia</b> of hypoglycemia."},
+    {"k": "num", "t": "Bosentan: ETA", "b": "Oral <b>ETA</b> antagonist for pulmonary hypertension; contraindicated in pregnancy."}
+  ],
+  "written": [
+    {"q": "Describe the autonomic feedback loop that controls blood pressure.", "m": "BP = TPR × CO. A rise in mean BP elicits baroreceptor discharge → ↑ PANS activity (bradycardia) and ↓ SANS activity (↓ HR, ↓ force of contraction, ↓ vasoconstriction) → ↓ CO and ↓ TPR restore BP. A fall in BP does the reverse: ↓ PANS, ↑ SANS → ↑ CO and ↑ TPR.", "r": "Lecture › Autonomic feedback loop"},
+    {"q": "Describe the hormonal feedback loop of blood pressure.", "m": "Activated only by decreases in mean BP, which reduce renal blood flow → renin release → angiotensins. Angiotensin II ↑ aldosterone (Na⁺ and water retention → ↑ blood volume → ↑ venous return → ↑ CO) and causes vasoconstriction (↑ TPR).", "r": "Lecture › Hormonal feedback loop"},
+    {"q": "Enumerate the classes of antihypertensive drugs with their subgroups.", "m": "1) Diuretics: thiazides and congeners, loop, potassium-sparing. 2) Sympatholytics: centrally acting antiadrenergics, α blockers, β blockers, α-β blockers. 3) Vasodilators: NO releasers, K⁺ channel openers, CCBs, D1-dopamine agonists. 4) Angiotensin inhibitors and antagonists: ACE inhibitors, angiotensin receptor antagonists.", "r": "Lecture › Classification of antihypertensive drugs"},
+    {"q": "Compare ACE inhibitors, ARBs and aliskiren.", "m": "ACEIs (−prils) block formation of angiotensin II; aliskiren (renin inhibitor) blocks formation of angiotensin I; ARBs (−sartans) block AT1 receptors. All prevent AT1 stimulation → ↓ aldosterone, vasodilation. Only ACEIs prevent bradykinin degradation. Uses: mild-to-moderate hypertension; ACEI/ARBs protect in diabetic nephropathy and CHF. Side effects: dry cough (ACEIs), hyperkalemia, acute renal failure in bilateral renal artery stenosis, angioedema. Contraindicated in pregnancy.", "r": "Lecture › ACEIs and ARBs"},
+    {"q": "Enumerate the uses and side effects of α1 blockers.", "m": "Prazosin, doxazosin, terazosin: ↓ arteriolar and venous resistance, reflex tachycardia. Uses: hypertension (good lipid profile: ↑ HDL, ↓ LDL) and BPH (↓ urinary sphincter tone). Side effects: first-dose syncope, orthostatic hypotension, urinary incontinence.", "r": "Lecture › α1 blockers"},
+    {"q": "Compare clonidine and methyldopa.", "m": "Both α2 agonists: ↓ sympathetic outflow, ↓ TPR and ↓ HR; both for mild-to-moderate hypertension; both cause CNS depression and edema. Clonidine: opiate withdrawal. Methyldopa: a prodrug, hypertension in pregnancy, positive Coombs test. TCAs ↓ their antihypertensive effect.", "r": "Lecture › α2 agonists"},
+    {"q": "Compare verapamil/diltiazem with the dihydropyridines.", "m": "All block L-type Ca²⁺ channels and ↓ TPR; verapamil and diltiazem also ↓ CO. All: hypertension and angina; verapamil and diltiazem also antiarrhythmic. Side effects: reflex tachycardia and gingival hyperplasia (dipines); constipation (verapamil).", "r": "Lecture › Calcium-channel blockers"},
+    {"q": "Interpret: a patient on nitroprusside develops signs of cyanide poisoning. Describe the antidote.", "m": "Sodium or amyl nitrite forms methemoglobin, which binds CN as cyanomethemoglobin and prevents inhibition of complex IV. Sodium thiosulfate converts it to the less toxic thiocyanate (SCN) and MetHb; methylene blue converts MetHb to oxyhemoglobin.", "r": "Lecture › Nitroprusside, clinical correlate"},
+    {"q": "Enumerate the suitable antihypertensives in comorbid conditions.", "m": "Angina: β blockers, CCBs. Diabetes: ACEIs, ARBs. Heart failure: ACEIs, ARBs, β blockers. Post-MI: β blockers. BPH: α blockers. Dyslipidemias: α blockers, CCBs. Chronic kidney disease: ACEIs, ARBs. First line: thiazides, ACEIs or long-acting CCBs.", "r": "Lecture › Indications in comorbid conditions"},
+    {"q": "Describe the drug treatment of pulmonary hypertension.", "m": "Bosentan: oral ETA receptor antagonist (endothelin-1 constricts via ET-A and ET-B); vasodilator side effects (headache, flushing, hypotension); contraindicated in pregnancy. Epoprostenol (PGI₂) by infusion pump. Sildenafil inhibits type V PDE → ↑ cGMP → pulmonary artery relaxation.", "r": "Lecture › Pulmonary hypertension"}
+  ],
+  "flags": [
+    "The thiazide, β-blocker and 'β & α1 blockers' slides carry almost no readable text (probably images): the book has only the thiazide one-liner, the β-blocker side effects and cautions, and labetalol from the clinical correlates. Check the slides for the missing β-blocker drugs, mechanism and the labetalol/carvedilol content.",
+    "ACEI side effects on the slide carry question marks: 'Dry cough (ACEIs)???', 'Hyperkalemia??', 'Angioedema (SH moiety ?)'. The book lists them without the marks; ask what the lecturer meant.",
+    "The 'Potential sites of action' figure is scrambled in the text: the book places α2 agonists at the CNS, β blockers at the heart and kidney, diuretics at the kidney, and ACE inhibitors on angiotensin formation. The figure text also lists β blockers (and ACE inhibitors) near the CNS/kidney labels; check against the slide.",
+    "The vasodilator mechanism table lists 'α- blockers: Phenoxybenzamine' next to 'D1-agonist fenoldopam'; kept as given.",
+    "A heading reads 'Orthostatic Vasodilators' (garbled in the PDF text); the book uses the content (vasodilator specificity, postural hypotension from venular dilation) without that heading.",
+    "The lecture spells 'Insolinoma' (insulinoma) and 'antagonsists'; corrected spelling only.",
+    "The BP = CO × PVR live figure uses schematic bar heights (not lecture numbers); the reflex responses shown are only those the lecture lists as side effects."
+  ]
+}

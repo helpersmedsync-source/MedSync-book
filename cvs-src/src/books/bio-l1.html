@@ -1,0 +1,435 @@
+<section class="page" data-t="Plasma lipids and normal levels" data-g="recall table" data-p="Part 01 · Plasma lipids">
+  <div class="part"><div class="pn">01</div><div><small>PART 01</small><b>Plasma lipids</b><span>Normal levels · how cholesterol travels · LDL and HDL</span></div></div>
+  <h3><i>1.1</i>What is in the plasma</h3>
+  <p>Total plasma lipid: <mark>400–700 mg/dL</mark>. Sample after a <mark>12-hour fast</mark>, to minimize variability in the triglyceride level. Also present: fat-soluble vitamins, carotenoids and steroid hormones.</p>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Plasma lipid</th><th>Normal level</th></tr>
+      <tr><td class="k">Cholesterol</td><td>120–200 mg/dL</td></tr>
+      <tr><td class="k">Triacylglycerols</td><td>50–150 mg/dL</td></tr>
+      <tr><td class="k">Phospholipids</td><td>150–250 mg/dL</td></tr>
+      <tr><td class="k">Free fatty acids</td><td>10–20 mg/dL</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · normal or high?</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Fasting plasma result</small><b data-k="card" style="font-size:1.05em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip" data-b="0">Within normal</button><button class="chip" data-b="1">Above normal</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Cholesterol 180 mg/dL",0,"Normal 120–200 mg/dL."],
+["Cholesterol 260 mg/dL",1,"Above 240 mg/dL is hypercholesterolemia."],
+["Triacylglycerols 120 mg/dL",0,"Normal 50–150 mg/dL."],
+["Triacylglycerols far above 150 mg/dL, milky fasting plasma",1,"Think of type I hypertriglyceridemia."],
+["Free fatty acids 15 mg/dL",0,"Normal 10–20 mg/dL."]
+]</script>
+  </div>
+</section>
+
+<section class="page" data-t="LDL and HDL" data-g="tap the map" data-p="Part 01 · Plasma lipids">
+  <h3><i>1.2</i>How cholesterol travels</h3>
+  <p>Cholesterol circulates as <mark>lipoproteins</mark>: most with <b>LDL (~75%)</b>, a smaller amount with HDL, little with VLDL. Order: <mark>LDL &gt; HDL &gt; VLDL</mark>.</p>
+  <div class="ix" data-ix="hl" data-start="ldl">
+    <div class="cap"><span>Live · tap a carrier</span><em>orange = selected</em></div>
+    <svg class="map pw" viewBox="0 0 360 120">
+      <g class="n"><rect x="10" y="40" width="84" height="40" rx="10"/><text x="52" y="64" text-anchor="middle">Liver</text></g>
+      <g class="n"><rect x="266" y="40" width="84" height="40" rx="10"/><text x="308" y="64" text-anchor="middle">Tissues</text></g>
+      <g class="n bad" data-on="ldl ratio"><rect x="128" y="10" width="104" height="26" rx="13"/><text x="180" y="27" text-anchor="middle">LDL · "bad"</text></g>
+      <g class="n good" data-on="hdl ratio"><rect x="128" y="84" width="104" height="26" rx="13"/><text x="180" y="101" text-anchor="middle">HDL · "good"</text></g>
+      <path class="ed" d="M94 50C110 30 118 23 128 23M232 23c14 0 24 8 34 24"/><path d="M262 44l4 4 1-6" fill="none" stroke="#c3c9d6" stroke-width="1.8"/>
+      <path class="ed" d="M266 72c-14 20-22 25-34 25M128 97c-14 0-24-8-34-24"/><path d="M98 76l-4-4-1 6" fill="none" stroke="#c3c9d6" stroke-width="1.8"/>
+      <text class="rg" x="180" y="64" text-anchor="middle">LDL / HDL &gt; 4 = HIGH RISK</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="ldl">LDL</button><button class="chip sm" data-v="hdl">HDL</button><button class="chip sm" data-v="ratio">The ratio</button></div>
+    <div class="msg" data-for="ldl"><b>LDL, "bad cholesterol":</b> carries cholesterol <b>from the liver to the tissues</b>. It is <b>atherogenic</b>, and it carries most of the plasma cholesterol (~75%).</div>
+    <div class="msg" data-for="hdl"><b>HDL, "good cholesterol":</b> carries cholesterol <b>from the tissues to the liver</b>.</div>
+    <div class="msg" data-for="ratio">An <b>LDL/HDL ratio above 4</b> indicates a high risk of cardiovascular disease.</div>
+  </div>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · LDL or HDL?</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Which lipoprotein?</small><b data-k="card" style="font-size:1.05em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip" data-b="0">LDL</button><button class="chip" data-b="1">HDL</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Carries cholesterol from tissues to the liver",1,"The good cholesterol."],
+["Atherogenic",0,"Carries cholesterol from the liver to the tissues."],
+["Carries about 75% of plasma cholesterol",0,"LDL > HDL > VLDL."],
+["Taken up by macrophages to form foam cells",0,"Excessive LDL uptake drives atherosclerosis."]
+]</script>
+  </div>
+</section>
+
+<section class="page" data-t="What cholesterol is for" data-g="reveal cards" data-p="Part 02 · Cholesterol metabolism">
+  <div class="part"><div class="pn">02</div><div><small>PART 02</small><b>Cholesterol metabolism</b><span>Uses · the pathway · HMG-CoA reductase · statins</span></div></div>
+  <h3><i>2.1</i>Four uses</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap to reveal each one</span><em data-k="n"></em></div>
+    <ol class="stp"><li><b>Cell membrane</b> synthesis</li><li><b>Steroid hormones</b> (adrenal, ovaries, testes)</li><li><b>Vitamin D</b></li><li><b>Bile acids</b> (liver)</li></ol>
+  </div>
+  <h3><i>2.2</i>Where cells get it</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Most cells</small><span>Obtain cholesterol from <b>LDL or HDL</b>.</span></div>
+    <div class="rvc" data-rv><small>De novo synthesis</small><span>Some is synthesized de novo, mainly in the <b>liver cytoplasm</b>, from <b>acetyl-CoA</b>.</span></div>
+    <div class="rvc" data-rv><small>The rate-limiting enzyme</small><span><b>HMG-CoA reductase</b>, in the <b>SER</b>. It produces mevalonate.</span></div>
+    <div class="rvc" data-rv><small>The reducing power</small><span><b>NADPH</b> is used along the pathway.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="The synthesis pathway" data-g="tap the map" data-p="Part 02 · Cholesterol metabolism">
+  <h3><i>2.3</i>From acetyl-CoA to cholesterol</h3>
+  <div class="ix" data-ix="hl" data-start="rl">
+    <div class="cap"><span>Live · tap a question</span><em>orange = the answer</em></div>
+    <svg class="map pw" viewBox="0 0 360 200">
+      <g class="n"><rect x="6" y="4" width="96" height="20" rx="6"/><text x="54" y="17" text-anchor="middle">Acetyl-CoA (2C)</text></g>
+      <g class="n"><rect x="6" y="30" width="96" height="20" rx="6"/><text x="54" y="43" text-anchor="middle">Acetoacetyl-CoA (4C)</text></g>
+      <g class="n" data-on="rl"><rect x="6" y="56" width="96" height="20" rx="6"/><text x="54" y="69" text-anchor="middle">HMG-CoA (6C)</text></g>
+      <g class="n" data-on="rl reg stat"><rect x="6" y="84" width="96" height="22" rx="11"/><text x="54" y="98" text-anchor="middle">HMG-CoA reductase</text></g>
+      <g class="n" data-on="rl"><rect x="6" y="114" width="96" height="20" rx="6"/><text x="54" y="127" text-anchor="middle">Mevalonate (6C)</text></g>
+      <g class="n" data-on="fpp"><rect x="6" y="140" width="96" height="20" rx="6"/><text x="54" y="153" text-anchor="middle">Farnesyl PP (15C)</text></g>
+      <path class="ed" d="M54 24v6M54 50v6M54 76v8M54 106v8M54 134v6M102 150h28"/>
+      <g class="n"><rect x="130" y="140" width="92" height="20" rx="6"/><text x="176" y="153" text-anchor="middle">Squalene (30C)</text></g>
+      <g class="n"><rect x="130" y="112" width="92" height="20" rx="6"/><text x="176" y="125" text-anchor="middle">Lanosterol (30C)</text></g>
+      <g class="n" data-on="use reg"><rect x="130" y="84" width="92" height="20" rx="6"/><text x="176" y="97" text-anchor="middle">Cholesterol (27C)</text></g>
+      <path class="ed" d="M176 140v-8M176 112v-8M130 94h-28"/>
+      <g class="n good" data-on="reg"><rect x="130" y="4" width="92" height="20" rx="6"/><text x="176" y="17" text-anchor="middle">Insulin: activates</text></g>
+      <g class="n bad" data-on="reg"><rect x="130" y="30" width="92" height="20" rx="6"/><text x="176" y="43" text-anchor="middle">Glucagon: inhibits</text></g>
+      <g class="n bad" data-on="stat"><rect x="130" y="56" width="92" height="20" rx="6"/><text x="176" y="69" text-anchor="middle">Statins: compete</text></g>
+      <path class="ed" d="M130 14h-14v76h-14M130 40h-14M130 66h-14"/>
+      <g class="n" data-on="use"><rect x="250" y="56" width="104" height="18" rx="6"/><text x="302" y="68" text-anchor="middle">Cell membranes</text></g>
+      <g class="n" data-on="use"><rect x="250" y="78" width="104" height="18" rx="6"/><text x="302" y="90" text-anchor="middle">Steroid hormones</text></g>
+      <g class="n" data-on="use"><rect x="250" y="100" width="104" height="18" rx="6"/><text x="302" y="112" text-anchor="middle">Vitamin D</text></g>
+      <g class="n" data-on="use"><rect x="250" y="122" width="104" height="18" rx="6"/><text x="302" y="134" text-anchor="middle">Bile acids (liver)</text></g>
+      <path class="ed" d="M222 94h14v-29h14M236 94v-7h14M236 94v15h14M236 109v22h14"/>
+      <g class="n" data-on="fpp"><rect x="6" y="176" width="100" height="20" rx="6"/><text x="56" y="189" text-anchor="middle">Coenzyme Q (ETC)</text></g>
+      <g class="n" data-on="fpp"><rect x="114" y="176" width="116" height="20" rx="6"/><text x="172" y="189" text-anchor="middle">Dolichol PP</text></g>
+      <g class="n" data-on="fpp"><rect x="238" y="176" width="116" height="20" rx="6"/><text x="296" y="189" text-anchor="middle">Protein prenylation</text></g>
+      <path class="ed" d="M30 160v16M80 160v8h92v8M90 168h206v8"/>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="rl">Rate-limiting step</button><button class="chip sm" data-v="reg">Who regulates it?</button><button class="chip sm" data-v="stat">Statins</button><button class="chip sm" data-v="fpp">Farnesyl PP</button><button class="chip sm" data-v="use">The products</button></div>
+    <div class="msg" data-for="rl"><b>HMG-CoA → mevalonate</b>, by <b>HMG-CoA reductase</b>: the rate-limiting enzyme, located in the SER.</div>
+    <div class="msg" data-for="reg"><b>Insulin activates</b> the enzyme, <b>glucagon inhibits</b> it. <b>Cholesterol</b> suppresses the enzyme's gene expression and increases its degradation.</div>
+    <div class="msg" data-for="stat"><b>Statins competitively inhibit</b> HMG-CoA reductase.</div>
+    <div class="msg" data-for="fpp"><b>Farnesyl pyrophosphate</b> is an important intermediate: needed for <b>coenzyme Q</b> synthesis (ETC), for <b>dolichol PP</b> in N-linked glycosylation of proteins, and for <b>protein prenylation</b>.</div>
+    <div class="msg" data-for="use"><b>Cholesterol</b> goes to cell membranes, steroid hormones (adrenal, ovaries, testes), vitamin D and bile acids (liver).</div>
+  </div>
+</section>
+
+<section class="page" data-t="Regulating the key enzyme" data-g="sorting game" data-p="Part 02 · Cholesterol metabolism">
+  <h3><i>2.4</i>Up or down?</h3>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · what does it do to HMG-CoA reductase?</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Effect on HMG-CoA reductase</small><b data-k="card" style="font-size:1.05em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip" data-b="0">Stimulates</button><button class="chip" data-b="1">Inhibits or represses</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Insulin",0,"Insulin activates HMG-CoA reductase."],
+["Glucagon",1,"Glucagon inhibits it."],
+["Statins",1,"Competitive inhibition."],
+["High cellular cholesterol",1,"Suppresses gene expression and increases enzyme degradation."]
+]</script>
+  </div>
+  <h3><i>2.5</i>Two ways cholesterol shuts its own pathway</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>At the gene</small><span>Cholesterol <b>suppresses HMG-CoA reductase gene expression</b>: the gene is repressed.</span></div>
+    <div class="rvc" data-rv><small>At the protein</small><span>Cholesterol <b>increases degradation</b> of the enzyme.</span></div>
+  </div>
+  <div class="note">So a cell well supplied with cholesterol makes <b>less</b> of the enzyme and keeps it for a shorter time.</div>
+</section>
+
+<section class="page" data-t="Statin drugs" data-g="tap in order" data-p="Part 02 · Cholesterol metabolism">
+  <h3><i>2.6</i>Statins</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>How do statins act?</small><span>They <b>competitively inhibit</b> HMG-CoA reductase.</span></div>
+    <div class="rvc" data-rv><small>Are they safe?</small><span>Generally <b>effective and safe</b>.</span></div>
+    <div class="rvc" data-rv><small>What must be monitored?</small><span><b>Liver function tests</b>, checked after <b>2–3 months</b>.</span></div>
+  </div>
+  <h3><i>2.7</i>Why statins can cause muscle symptoms</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each step in order</span><em data-k="n"></em></div>
+    <ol class="stp"><li>Statins block HMG-CoA reductase, so less mevalonate and less <b>farnesyl PP</b></li><li>Farnesyl PP is needed to make <b>coenzyme Q</b>, part of the ETC</li><li>Less coenzyme Q → <b>less ATP</b> in muscles</li><li>Possible <b>muscle symptoms</b></li></ol>
+  </div>
+</section>
+
+<section class="page" data-t="Hypercholesterolemia" data-g="tap in order" data-p="Part 03 · Atherosclerosis">
+  <div class="part"><div class="pn">03</div><div><small>PART 03</small><b>Atherosclerosis</b><span>Hypercholesterolemia · risk factors · mechanism · complications · vitamin E</span></div></div>
+  <h3><i>3.1</i>Hypercholesterolemia</h3>
+  <p><b>Definition:</b> a cholesterol level <mark>above 240 mg/dL</mark>.</p>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · seven causes</span><em data-k="n"></em></div>
+    <ol class="stp"><li>Familial hyperlipoproteinemia</li><li>Dietary causes</li><li>Diabetes</li><li>Obesity</li><li>Obstructive jaundice</li><li>Nephrosis</li><li>Hypothyroidism</li></ol>
+  </div>
+  <h3><i>3.2</i>What atherosclerosis is</h3>
+  <ul>
+    <li>A <mark>chronic disease</mark> with deposition of <b>cholesteryl plaques</b> and accumulation of <b>inflammatory cells</b> in the <b>intima of medium and large arteries</b>.</li>
+    <li>The plaques may lead to <b>thrombus</b> formation and blockage of blood flow. Most commonly affected: the <b>abdominal aorta</b> and the <b>coronary arteries</b>.</li>
+  </ul>
+</section>
+
+<section class="page" data-t="Risk factors" data-g="sorting game" data-p="Part 03 · Atherosclerosis">
+  <h3><i>3.3</i>Can the patient change it?</h3>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · modifiable or not?</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Risk factor for atherosclerosis</small><b data-k="card" style="font-size:1.05em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip" data-b="0">Modifiable</button><button class="chip" data-b="1">Non-modifiable</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Hyperlipidemia",0,"Modifiable."],
+["Increasing age",1,"Non-modifiable."],
+["Diabetes mellitus",0,"Modifiable; it also glycates LDL."],
+["Male gender and postmenopausal females",1,"Non-modifiable."],
+["Hypertension",0,"Modifiable."],
+["Family history",1,"Non-modifiable."],
+["Smoking",0,"Modifiable."],
+["Homocystinuria",1,"Non-modifiable."],
+["Obesity and sedentary lifestyle",0,"Modifiable."],
+["Oral contraceptive use",0,"Modifiable."]
+]</script>
+  </div>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Risk factors</th><th>Which</th></tr>
+      <tr><td class="k">Modifiable</td><td>Hyperlipidemia, diabetes mellitus, hypertension, smoking, obesity, sedentary lifestyle, oral contraceptive use</td></tr>
+      <tr><td class="k">Non-modifiable</td><td>Increasing age, male gender and postmenopausal females, family history, homocystinuria</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="How the plaque forms" data-g="tap in order" data-p="Part 03 · Atherosclerosis">
+  <h3><i>3.4</i>Too much LDL taken up by macrophages</h3>
+  <div class="ix"><div class="cap"><span>Recall · three reasons for excessive uptake</span><em></em></div>
+    <div class="rvc" data-rv><small>1 · Amount</small><span><b>High plasma LDL</b> levels.</span></div>
+    <div class="rvc" data-rv><small>2 · Oxidation</small><span><b>Modified, oxidized LDL</b>, due to reactive oxygen species.</span></div>
+    <div class="rvc" data-rv><small>3 · Sugar</small><span><b>Glycated LDL</b>, especially in diabetes.</span></div>
+  </div>
+  <h3><i>3.5</i>The sequence of events</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each step in order</span><em data-k="n"></em></div>
+    <ol class="stp"><li>LDL accumulates in the vessel wall</li><li>Macrophages ingest LDL → <b>foam cells</b> form</li><li>Foam cells stimulate release of <b>growth factors</b></li><li><b>Smooth muscle proliferation</b></li><li>An <b>atheromatous plaque (atheroma)</b> forms</li><li>The lumen narrows → predisposes to <b>thrombosis</b></li></ol>
+  </div>
+</section>
+
+<section class="page" data-t="Complications and vitamin E" data-g="picker" data-p="Part 03 · Atherosclerosis">
+  <h3><i>3.6</i>Four complications</h3>
+  <div class="ix" data-ix="pick"><div class="cap"><span>Live · pick an organ</span><em></em></div>
+    <div class="chips"><button class="chip sm" data-v="h">Heart</button><button class="chip sm" data-v="b">Brain</button><button class="chip sm" data-v="k">Kidney</button><button class="chip sm" data-v="w">Arterial wall</button></div>
+    <div class="msg" data-for="h"><b>Unstable angina.</b></div>
+    <div class="msg" data-for="b"><b>Stroke</b> or <b>transient ischemic attacks</b>.</div>
+    <div class="msg" data-for="k"><b>Renal thrombosis</b> → activation of the <b>RAAS</b> → hypertension.</div>
+    <div class="msg" data-for="w"><b>Degeneration of the arterial wall</b> → <b>aneurysm</b> formation.</div>
+  </div>
+  <h3><i>3.7</i>The role of vitamin E</h3>
+  <p>Oxidation of LDL at sites of endothelial injury is a <mark>major trigger</mark> for macrophage uptake and plaque formation.</p>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>What vitamin E does</small><span>A <b>lipid-soluble antioxidant</b>: protects LDL from oxidation and prevents peroxidation of membrane lipids. Some studies show it may protect against atherosclerosis progression.</span></div>
+    <div class="rvc" data-rv><small>Do vitamins C and A do the same?</small><span><b>No.</b> They do not give the same protective effect, despite being antioxidants.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Cardiac markers on a timeline" data-g="live figure" data-p="Part 04 · Diagnosis of myocardial infarction">
+  <div class="part"><div class="pn">04</div><div><small>PART 04</small><b>Diagnosis of myocardial infarction</b><span>CK-MB · troponins · AST · LDH</span></div></div>
+  <h3><i>4.1</i>When does each marker rise and fall?</h3>
+  <p>The markers are used <mark>in combination</mark> to confirm MI, assess its timing and monitor progression.</p>
+  <div class="ix" data-ix="hl" data-start="ck">
+    <div class="cap"><span>Live · tap a marker</span><em>time after necrosis, stretched scale</em></div>
+    <svg class="map" viewBox="0 0 360 160">
+      <path d="M70 138H344M70 134v8M134 134v8M189 134v8M219 134v8M251 134v8M292 134v8M308 134v8M340 134v8" stroke="#b9bfcc" fill="none"/>
+      <text class="lbl s" x="70" y="152" text-anchor="middle">0</text><text class="lbl s" x="134" y="152" text-anchor="middle">3 h</text><text class="lbl s" x="189" y="152" text-anchor="middle">12 h</text><text class="lbl s" x="219" y="152" text-anchor="middle">1 d</text><text class="lbl s" x="251" y="152" text-anchor="middle">2 d</text><text class="lbl s" x="292" y="152" text-anchor="middle">5 d</text><text class="lbl s" x="309" y="152" text-anchor="middle">1 wk</text><text class="lbl s" x="340" y="152" text-anchor="middle">2 wk</text>
+      <text class="lbl" x="4" y="22">CK-MB</text><text class="lbl" x="4" y="48">Troponin I</text><text class="lbl" x="4" y="74">Troponin T</text><text class="lbl" x="4" y="100">AST</text><text class="lbl" x="4" y="126">LDH</text>
+      <g class="zn" data-on="ck early"><rect x="134" y="12" width="104" height="14" rx="7"/></g>
+      <g class="zn" data-on="ti early"><rect x="134" y="38" width="190" height="14" rx="7"/></g>
+      <g class="zn" data-on="tt early late"><rect x="134" y="64" width="206" height="14" rx="7"/></g>
+      <g class="zn" data-on="ast"><rect x="189" y="90" width="103" height="14" rx="7"/></g>
+      <g class="zn" data-on="ldh"><rect x="189" y="116" width="129" height="14" rx="7"/></g>
+      <g fill="#c0392b" style="pointer-events:none"><circle cx="219" cy="19" r="3.4"/><rect x="219" y="94" width="32" height="6" rx="3"/><rect x="251" y="120" width="18" height="6" rx="3"/></g>
+      <path d="M134 45h55M134 71h55" stroke="#fff" stroke-width="2" stroke-dasharray="3 3" style="pointer-events:none"/>
+      <text class="lbl s" x="342" y="126">→</text>
+      <text class="lbl s" x="70" y="8">red = peak · dashed = rise window</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="ck">CK-MB</button><button class="chip sm" data-v="ti">Troponin I</button><button class="chip sm" data-v="tt">Troponin T</button><button class="chip sm" data-v="ast">AST</button><button class="chip sm" data-v="ldh">LDH</button><button class="chip sm" data-v="early">Earliest risers</button><button class="chip sm" data-v="late">Lasts longest</button></div>
+    <div class="msg" data-for="ck"><b>CK-MB:</b> more specific for cardiac muscle. Rises within <b>3–4 h</b>, peaks at <b>24 h</b>, normal within <b>36 h</b>.</div>
+    <div class="msg" data-for="ti"><b>Troponin I:</b> rises within <b>3–12 h</b>; stays elevated <b>5–10 days</b>.</div>
+    <div class="msg" data-for="tt"><b>Troponin T:</b> rises within <b>3–12 h</b>; stays elevated <b>up to 2 weeks</b>. Troponins are structural proteins, more specific for myocardial injury than CK-MB.</div>
+    <div class="msg" data-for="ast"><b>AST:</b> rises after <b>12 h</b>, peaks at <b>1–2 days</b>, normal by <b>day 5</b>.</div>
+    <div class="msg" data-for="ldh"><b>LDH:</b> rises after <b>12 h</b>, peaks at <b>2–3 days</b>, normal after <b>1 week or more</b>.</div>
+    <div class="msg" data-for="early"><b>First to rise:</b> CK-MB (3–4 h) and the troponins (3–12 h). AST and LDH wait until 12 h.</div>
+    <div class="msg" data-for="late"><b>Longest elevated:</b> troponin T, up to 2 weeks.</div>
+  </div>
+</section>
+
+<section class="page" data-t="Which marker?" data-g="sorting game" data-p="Part 04 · Diagnosis of myocardial infarction">
+  <h3><i>4.2</i>The four markers from memory</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Rises</th><th>Peaks</th><th>Back to normal</th></tr>
+      <tr><td class="k">CK-MB</td><td>3–4 h</td><td>24 h</td><td>36 h</td></tr>
+      <tr><td class="k">Troponins I and T</td><td>3–12 h</td><td>—</td><td>I: 5–10 days · T: up to 2 weeks</td></tr>
+      <tr><td class="k">AST</td><td>After 12 h</td><td>1–2 days</td><td>By day 5</td></tr>
+      <tr><td class="k">LDH</td><td>After 12 h</td><td>2–3 days</td><td>After 1 week or more</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · name the marker</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Which marker?</small><b data-k="card" style="font-size:1.05em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">CK-MB</button><button class="chip sm" data-b="1">Troponins</button><button class="chip sm" data-b="2">AST</button><button class="chip sm" data-b="3">LDH</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Highly specific for myocardial injury, more than CK-MB",1,"Structural proteins of cardiac muscle."],
+["Peaks at 24 h and is normal within 36 h",0,"Rises within 3–4 h."],
+["Peaks at 1–2 days, normal by day 5",2,"Rises after 12 h."],
+["Peaks at 2–3 days, normal after a week or more",3,"Rises after 12 h."],
+["Still elevated 10 days after the infarct",1,"Troponin I 5–10 days, troponin T up to 2 weeks."]
+]</script>
+  </div>
+</section>
+
+<section class="page" data-t="Hyperlipidemias · type I" data-g="reveal cards" data-p="Part 05 · Hyperlipidemias">
+  <div class="part"><div class="pn">05</div><div><small>PART 05</small><b>Hyperlipidemias</b><span>Definition · type I · type IIa</span></div></div>
+  <h3><i>5.1</i>What a hyperlipidemia is</h3>
+  <ul>
+    <li>Blood <b>cholesterol, triacylglycerols, or both</b> are elevated, from <b>overproduction</b> of lipoproteins or defects in their <b>metabolism and degradation</b>.</li>
+    <li>High blood lipids, especially <mark>LDL</mark>, raise the risk of atherosclerosis, MI and stroke. They may be <b>primary (genetic)</b> or <b>secondary</b> to other diseases.</li>
+  </ul>
+  <h3><i>5.2</i>Type I hypertriglyceridemia</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Cause</small><span>A rare inherited <b>absence of lipoprotein lipase</b>: triglyceride in chylomicrons is not hydrolyzed, so <b>chylomicrons accumulate</b> and TG is very high.</span></div>
+    <div class="rvc" data-rv><small>Five clinical features</small><span><b>Pancreatitis</b>, recurrent abdominal pain, xanthomas, hepatosplenomegaly, intolerance to fatty foods.</span></div>
+    <div class="rvc" data-rv><small>Diagnosis</small><span><b>Fasting chylomicronemia</b>; serum or plasma appears <b>milky or turbid</b>. Normal TG is below 150 mg/dL.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Type IIa · familial hypercholesterolemia" data-g="picker" data-p="Part 05 · Hyperlipidemias">
+  <h3><i>5.3</i>Type IIa hypercholesterolemia</h3>
+  <p>Also called <mark>familial hypercholesterolemia</mark>, <b>autosomal dominant</b>. A defect in <b>LDL receptors</b> impairs LDL uptake and degradation, so plasma <b>LDL cholesterol rises markedly</b>, raising the risk of atherosclerosis and coronary artery disease.</p>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · four clinical manifestations</span><em data-k="n"></em></div>
+    <ol class="stp"><li><b>Tendon xanthomas</b>, especially the Achilles tendon</li><li><b>Xanthelasma</b>: lipid deposits in the eyelids</li><li>Subcutaneous <b>tuberous xanthomas</b> over the elbows</li><li><b>Corneal arcus</b></li></ol>
+  </div>
+  <div class="ix" data-ix="pick"><div class="cap"><span>Live · type I or type IIa?</span><em></em></div>
+    <div class="chips"><button class="chip sm" data-v="a">Milky plasma, pancreatitis</button><button class="chip sm" data-v="b">Achilles xanthoma, corneal arcus</button></div>
+    <div class="msg" data-for="a"><b>Type I hypertriglyceridemia:</b> no lipoprotein lipase, chylomicrons accumulate.</div>
+    <div class="msg" data-for="b"><b>Type IIa (familial) hypercholesterolemia:</b> defective LDL receptors, LDL accumulates.</div>
+  </div>
+</section>
+
+<section class="page" data-t="Master comparison · two diseases" data-g="recall table" data-p="Part 06 · Master comparison">
+  <div class="part"><div class="pn">06</div><div><small>PART 06</small><b>Master comparison</b><span>Type I and IIa · the numbers in one place</span></div></div>
+  <h3><i>6.1</i>Type I against type IIa</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Type I</th><th>Type IIa</th></tr>
+      <tr><td class="k">Other name</td><td>Hypertriglyceridemia</td><td>Familial hypercholesterolemia</td></tr>
+      <tr><td class="k">Defect</td><td>Absent lipoprotein lipase</td><td>Defective LDL receptors</td></tr>
+      <tr><td class="k">What accumulates</td><td>Chylomicrons: very high TG</td><td>LDL cholesterol</td></tr>
+      <tr><td class="k">Inheritance</td><td>Rare, inherited</td><td>Autosomal dominant</td></tr>
+      <tr><td class="k">Signs</td><td>Pancreatitis, abdominal pain, xanthomas, hepatosplenomegaly, fat intolerance</td><td>Tendon xanthomas, xanthelasma, tuberous xanthomas, corneal arcus</td></tr>
+      <tr><td class="k">Clue in the lab</td><td>Milky, turbid fasting plasma</td><td>Marked rise in LDL; atherosclerosis risk</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Master comparison · the numbers" data-g="recall table" data-p="Part 06 · Master comparison">
+  <h3><i>6.2</i>Every cut-off in one table</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Value</th><th>Number</th></tr>
+      <tr><td class="k">Total plasma lipid</td><td>400–700 mg/dL</td></tr>
+      <tr><td class="k">Fast before a lipid profile</td><td>12 hours</td></tr>
+      <tr><td class="k">Hypercholesterolemia</td><td>Cholesterol above 240 mg/dL</td></tr>
+      <tr><td class="k">High cardiovascular risk</td><td>LDL/HDL ratio above 4</td></tr>
+      <tr><td class="k">Share of cholesterol on LDL</td><td>About 75%</td></tr>
+      <tr><td class="k">Normal triglyceride</td><td>Below 150 mg/dL</td></tr>
+      <tr><td class="k">Check liver function on a statin</td><td>After 2–3 months</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision · lipids and cholesterol" data-g="recall" data-p="Part 07 · Rapid revision">
+  <div class="part"><div class="pn">07</div><div><small>PART 07</small><b>Rapid revision</b><span>Spot answers, numbers, mnemonics and the traps</span></div></div>
+  <h3><i>7.1</i>Lipids and cholesterol</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Why fast 12 hours before a lipid profile?</td><td>To minimize variability in the <b>triglyceride</b> level</td></tr>
+      <tr><td class="k">Order of cholesterol carriers?</td><td><b>LDL &gt; HDL &gt; VLDL</b></td></tr>
+      <tr><td class="k">Four uses of cholesterol?</td><td>Cell membranes, steroid hormones, vitamin D, bile acids</td></tr>
+      <tr><td class="k">Rate-limiting enzyme of cholesterol synthesis, and where?</td><td><b>HMG-CoA reductase</b>, in the SER</td></tr>
+      <tr><td class="k">Its product?</td><td><b>Mevalonate</b></td></tr>
+      <tr><td class="k">Three uses of farnesyl PP?</td><td>Coenzyme Q synthesis, dolichol PP for N-glycosylation, protein prenylation</td></tr>
+      <tr><td class="k">Why can statins cause muscle symptoms?</td><td>Less <b>coenzyme Q</b> → less ATP in muscle</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision · disease" data-g="recall" data-p="Part 07 · Rapid revision">
+  <h3><i>7.2</i>Atherosclerosis, MI and the hyperlipidemias</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap an answer</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Question</th><th>Answer</th></tr>
+      <tr><td class="k">Where in the artery does atherosclerosis occur?</td><td>The <b>intima</b> of medium and large arteries</td></tr>
+      <tr><td class="k">Three reasons macrophages take up too much LDL?</td><td>High plasma LDL, <b>oxidized</b> LDL, <b>glycated</b> LDL</td></tr>
+      <tr><td class="k">What is a foam cell?</td><td>A <b>macrophage</b> that has ingested LDL</td></tr>
+      <tr><td class="k">How does renal thrombosis cause hypertension?</td><td>It activates the <b>RAAS</b></td></tr>
+      <tr><td class="k">Which antioxidant vitamin protects LDL?</td><td><b>Vitamin E</b>, not C or A</td></tr>
+      <tr><td class="k">Most specific marker of myocardial injury?</td><td>The <b>troponins</b></td></tr>
+      <tr><td class="k">Defect in type I and in type IIa?</td><td>Type I: no <b>lipoprotein lipase</b> · type IIa: defective <b>LDL receptors</b></td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Mnemonics and numbers" data-g="reveal cards" data-p="Part 07 · Rapid revision">
+  <h3><i>7.3</i>The mnemonic vault</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>LDL: Lousy · HDL: Healthy</small><span>LDL carries cholesterol <b>out</b> to the tissues; HDL brings it <b>home</b> to the liver.</span></div>
+    <div class="rvc" data-rv><small>Insulin builds, glucagon brakes</small><span>Insulin activates HMG-CoA reductase; glucagon inhibits it.</span></div>
+    <div class="rvc" data-rv><small>MSVB</small><span>Cholesterol makes <b>M</b>embranes, <b>S</b>teroids, <b>V</b>itamin D, <b>B</b>ile acids.</span></div>
+    <div class="rvc" data-rv><small>Troponin stays, CK-MB goes</small><span>CK-MB is back to normal in 36 h; troponin T stays up to 2 weeks.</span></div>
+  </div>
+  <h3><i>7.4</i>The numbers ladder</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>120–200 · 50–150</small><span>Normal cholesterol · normal triacylglycerols (mg/dL).</span></div>
+    <div class="rvc" data-rv><small>150–250 · 10–20</small><span>Phospholipids · free fatty acids (mg/dL).</span></div>
+    <div class="rvc" data-rv><small>&gt; 240 · &gt; 4</small><span>Hypercholesterolemia · LDL/HDL ratio of high risk.</span></div>
+    <div class="rvc" data-rv><small>3–4 h · 24 h · 36 h</small><span>CK-MB rises, peaks, normalizes.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Classic exam traps" data-g="reveal cards" data-p="Part 07 · Rapid revision">
+  <h3><i>7.5</i>Classic exam traps</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Does HDL carry most plasma cholesterol?</small><span><b>No.</b> LDL carries about 75%.</span></div>
+    <div class="rvc" data-rv><small>Do statins destroy HMG-CoA reductase?</small><span><b>No.</b> They <b>competitively inhibit</b> it. It is cholesterol that increases its degradation.</span></div>
+    <div class="rvc" data-rv><small>Is CK-MB more specific than troponin?</small><span><b>No.</b> Troponins are more specific for myocardial injury than CK-MB.</span></div>
+    <div class="rvc" data-rv><small>Do vitamins C and A protect LDL like vitamin E?</small><span><b>No</b>, despite being antioxidants.</span></div>
+    <div class="rvc" data-rv><small>Is type I caused by defective LDL receptors?</small><span><b>No.</b> Type I lacks <b>lipoprotein lipase</b>; LDL receptors are type IIa.</span></div>
+    <div class="rvc" data-rv><small>Does insulin inhibit cholesterol synthesis?</small><span><b>No.</b> Insulin <b>activates</b> HMG-CoA reductase; glucagon inhibits it.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Quick quiz" data-g="10 questions" data-p="Quick quiz">
+  <h3><i>✓</i>Quick quiz: which one is it?</h3>
+  <p style="font-size:.9em;color:var(--ink-2)">Ten questions, one at a time. Every answer is on the pages you just turned.</p>
+  <div class="ix" data-ix="quiz"><div data-k="qs"></div><div class="score" data-k="sc"></div>
+    <div class="row" style="justify-content:center;margin-top:.3em"><button class="btn gh" data-a="reset">Try again</button></div>
+    <script type="application/json">[
+["Most plasma cholesterol is carried by",["HDL","LDL","VLDL","Chylomicrons"],1,"About 75%; order LDL > HDL > VLDL."],
+["An LDL/HDL ratio above which value indicates high cardiovascular risk?",["2","3","4","6"],2,"LDL is atherogenic; HDL returns cholesterol to the liver."],
+["The rate-limiting enzyme of cholesterol synthesis is",["HMG-CoA synthase","HMG-CoA reductase","Lipoprotein lipase","Squalene synthase"],1,"In the SER; it produces mevalonate."],
+["HMG-CoA reductase is activated by",["Glucagon","Insulin","Cholesterol","Statins"],1,"Glucagon inhibits it; cholesterol represses its gene and increases its degradation."],
+["Muscle symptoms on statins are explained by reduced synthesis of",["Bile acids","Coenzyme Q","Vitamin D","Dolichol"],1,"Less coenzyme Q, less ATP in muscles."],
+["Hypercholesterolemia is defined as cholesterol above",["150 mg/dL","200 mg/dL","240 mg/dL","400 mg/dL"],2,"Normal cholesterol is 120–200 mg/dL."],
+["Which vitamin protects LDL from oxidation?",["Vitamin A","Vitamin C","Vitamin D","Vitamin E"],3,"A lipid-soluble antioxidant; C and A do not give the same protection."],
+["Which marker is most specific for myocardial injury?",["CK-MB","AST","LDH","Troponin"],3,"Structural proteins of cardiac muscle."],
+["A marker that rises after 12 h, peaks at 2–3 days and normalizes after a week or more is",["CK-MB","AST","LDH","Troponin I"],2,"AST peaks at 1–2 days and is normal by day 5."],
+["Tendon xanthomas, xanthelasma and corneal arcus in an autosomal dominant disorder suggest",["Type I hypertriglyceridemia","Type IIa familial hypercholesterolemia","Vitamin E deficiency","Obstructive jaundice"],1,"Defective LDL receptors raise LDL markedly."]
+]</script>
+  </div>
+</section>

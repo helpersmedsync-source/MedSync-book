@@ -1,0 +1,41 @@
+{
+  "id": "pat-l2",
+  "title": "Valvular lesions and congenital heart disease",
+  "source": "L1 and 2 cvs.pdf, lecture L2 (Medicine 2025 › Semester 3 › CVS › Pathology › Lectures)",
+  "mnem": [
+    {"k": "mnem", "t": "Fallot: VOPR", "b": "High <b>V</b>SD · <b>O</b>verriding (dextroposed) aorta · <b>P</b>ulmonary stenosis · <b>R</b>ight ventricular hypertrophy."},
+    {"k": "mnem", "t": "The D's are acyanotic", "b": "Patent <b>D</b>uctus, atrial septal <b>D</b>efect, ventricular septal <b>D</b>efect: all left-to-right."},
+    {"k": "mnem", "t": "MS is a queue", "b": "<b>LA → lungs → RV → veins</b>: dilated LA with thrombosis, CVC lung and pulmonary hypertension, RVH, generalized venous congestion."},
+    {"k": "mnem", "t": "Two causes hit all four", "b": "<b>Chronic rheumatic valvulitis</b> and <b>infective endocarditis</b> cause MS, MI, AS and AI; look for the other clue."},
+    {"k": "mnem", "t": "Syphilis = leaking aortic valve", "b": "<b>Syphilitic aortitis</b> is a cause of aortic incompetence only."},
+    {"k": "mnem", "t": "AI: dilate, thicken, fail", "b": "Left ventricular <b>dilatation → hypertrophy → failure</b>; death from left heart failure with pulmonary oedema."},
+    {"k": "num", "t": "5th–8th week", "b": "Of intrauterine life: the heart develops and is liable to congenital anomaly."},
+    {"k": "num", "t": "3 groups", "b": "Of congenital heart disease: left-to-right (acyanotic), right-to-left (cyanotic), no shunt (coarctation)."},
+    {"k": "num", "t": "3 causes of death", "b": "Adult coarctation: cerebral haemorrhage, rupture of the aorta, heart failure."},
+    {"k": "num", "t": "4 complications", "b": "Of congenital heart disease: cyanosis, SBE, heart failure, pulmonary hypertension."},
+    {"k": "trap", "t": "Which way does a persistent ductus shunt?", "b": "<b>Aorta → pulmonary artery</b> (left to right); pulmonary artery → aorta is the fetal direction."},
+    {"k": "trap", "t": "Is coarctation of the aorta cyanotic?", "b": "<b>No</b>: it is the congenital group with <b>no shunt</b>."},
+    {"k": "trap", "t": "Fallot has left or right ventricular hypertrophy?", "b": "<b>Right</b> ventricular hypertrophy. LVH belongs to coarctation and the aortic lesions."},
+    {"k": "trap", "t": "Which valve lesion has the most causes?", "b": "<b>Mitral incompetence</b>: rheumatic, infective, prolapse, papillary muscle dysfunction or rupture, congestive cardiomyopathy."}
+  ],
+  "written": [
+    {"q": "Define stenosis and incompetence of a heart valve.", "m": "Stenosis: the orifice is narrowed; the valve cannot open completely, impeding forward blood flow. Incompetence: failure of the valve to close completely, allowing reversed blood flow (regurgitation). Abnormal valves are more susceptible to infection; mitral and aortic valves are most commonly affected.", "r": "L2 › Valvular lesions"},
+    {"q": "Enumerate the pathological conditions leading to valve disease.", "m": "Congenital. Functional: ventricular hypertrophy (incompetence); ischaemic fibrosis of the left ventricle reducing papillary muscle function. Inflammatory: rheumatic and infective endocarditis. Degenerative: ageing degeneration of the leaflets; calcification (e.g. aortic stenosis).", "r": "L2 › Pathological conditions leading to valve diseases"},
+    {"q": "Enumerate the causes and effects of mitral stenosis.", "m": "Causes: chronic rheumatic valvulitis, infective endocarditis. Effects: dilated left atrium with thrombosis; CVC lung leading to pulmonary hypertension; right ventricular hypertrophy; generalized venous congestion. Gross: adhesions with fish-mouth appearance, or shortening of the papillary muscle with a funnel-shaped valve.", "r": "L2 › Mitral stenosis"},
+    {"q": "Enumerate the causes, effects and causes of death of mitral incompetence.", "m": "Causes: chronic rheumatic heart disease, infective endocarditis, mitral valve prolapse, papillary muscle dysfunction or rupture, congestive cardiomyopathy. Effects: dilated and hypertrophied left ventricle, dilated left atrium, CVC lung → pulmonary hypertension → right ventricular hypertrophy. Death: congestive heart failure and embolic manifestations from left atrial thrombosis.", "r": "L2 › Mitral incompetence"},
+    {"q": "Compare aortic stenosis and aortic incompetence (causes and effects).", "m": "AS causes: chronic rheumatic valvulitis, infective endocarditis, senile calcific aortic stenosis, congenital (rare); effects: LVH, coronary artery insufficiency, cerebral vascular accidents with syncopal attacks. AI causes: chronic rheumatic valvulitis, infective endocarditis, syphilitic aortitis, congenital; effects: LV dilatation → hypertrophy → failure, coronary insufficiency, cerebrovascular accidents; death from left heart failure with pulmonary oedema.", "r": "L2 › Aortic stenosis; Aortic incompetence"},
+    {"q": "Classify congenital heart diseases and give their etiology.", "m": "Etiology (teratogenic factors): idiopathic; viral infection (rubella, coxsackie); drugs (thalidomide); chromosomal abnormalities (Mongolism, Turner's syndrome). The heart develops in the 5th–8th week of intrauterine life. Classification: I acyanotic, left-to-right shunt (PDA, ASD, VSD); II cyanotic, right-to-left shunt (Fallot's tetralogy, transposition of great vessels, Eisenmenger's complex); III no shunt (coarctation of the aorta).", "r": "L2 › Congenital heart diseases"},
+    {"q": "Describe the effects of a left-to-right shunt.", "m": "Blood is shunted from left to right because left-sided pressure is higher. The pulmonary vessels are at first dilated, but later react by vasoconstriction of the pulmonary arterioles, leading to pulmonary hypertension with right side hypertrophy and failure.", "r": "L2 › CHD with left-to-right shunt"},
+    {"q": "Enumerate the components and effects of Fallot's tetralogy.", "m": "High VSD, dextroposition of the aorta, pulmonary stenosis, right ventricular hypertrophy. Effects: prolonged cyanosis, secondary polycythaemia and clubbing of the fingers.", "r": "L2 › Fallot's tetralogy"},
+    {"q": "Describe the clinical manifestations and causes of death of adult-type coarctation of the aorta.", "m": "Narrowing distal to the ductus arteriosus. Hypertension in the head and upper limbs, hypotension and ischaemia in the abdominal organs and lower limbs; upper limb pulse stronger than lower limb; LV hypertrophy. Causes of death: cerebral haemorrhage, rupture of the aorta, heart failure.", "r": "L2 › Coarctation of aorta"},
+    {"q": "Enumerate the complications of congenital heart disease.", "m": "Cyanosis, subacute bacterial endocarditis, heart failure, pulmonary hypertension.", "r": "L2 › Complications of CHD"}
+  ],
+  "flags": [
+    "Mitral stenosis gross: the lecture says 'shortening of papillary muscle with funnel shaped valve', while lecture 1 attributes the funnel shape to thickened, fused and shortened chordae tendineae. Kept as written in each book.",
+    "Eisenmenger's complex is only named in the cyanotic group; the lecture gives no description, so the book does not describe it (and the shunt figure has no Eisenmenger option).",
+    "Coarctation: only the adult type (distal to the ductus) is described; no infantile type is given.",
+    "Mitral stenosis has no cause of death listed in the lecture, nor does aortic stenosis; the master table shows a dash for these.",
+    "The shunt figure's time slider illustrates the lecture's three stages of a left-to-right shunt (dilatation, arteriolar vasoconstriction with pulmonary hypertension, right side hypertrophy and failure); it shows no shunt reversal, which the lecture does not describe.",
+    "Image-only slides (valve pictures, PDA/ASD/VSD diagrams) could not be read; the book relies on the slide text."
+  ]
+}

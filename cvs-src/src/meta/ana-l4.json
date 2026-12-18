@@ -1,0 +1,115 @@
+{
+ "id": "ana-l4",
+ "title": "Development of the aortic arches and foetal circulation",
+ "source": "L4 Development ofAortic arches and foetal circulation.pdf (Medicine 2025 › Semester 3 › CVS › Anatomy › Lectures)",
+ "mnem": [
+  {
+   "k": "mnem",
+   "t": "My Stapes Can Sit Down",
+   "b": "Arches I–VI minus V: <b>M</b>axillary, <b>S</b>tapedial, <b>C</b>arotids, <b>S</b>ubclavian + arch of aorta, <b>D</b>uctus + pulmonary arteries."
+  },
+  {
+   "k": "mnem",
+   "t": "Venous, Ovale, Arteriosus",
+   "b": "The three fetal shunts in the order blood meets them."
+  },
+  {
+   "k": "mnem",
+   "t": "Right goes up a floor",
+   "b": "Right recurrent laryngeal climbs from arch VI to arch IV (subclavian); the left stays on VI (ductus)."
+  },
+  {
+   "k": "num",
+   "t": "6 pairs, 5 arteries",
+   "b": "Arch arteries I, II, III, IV and VI; the fifth disappears."
+  },
+  {
+   "k": "num",
+   "t": "Weeks 4–5",
+   "b": "Pharyngeal arches and their arteries develop."
+  },
+  {
+   "k": "num",
+   "t": "A few hours",
+   "b": "Normal closure of the ductus arteriosus after birth."
+  },
+  {
+   "k": "num",
+   "t": "3 months",
+   "b": "Anatomical closure of the ductus and foramen ovale."
+  },
+  {
+   "k": "trap",
+   "t": "Ductus from the right sixth arch?",
+   "b": "<b>No</b>: the distal <b>left</b> sixth arch."
+  },
+  {
+   "k": "trap",
+   "t": "Right recurrent laryngeal under the aortic arch?",
+   "b": "<b>No</b>: under the <b>right subclavian</b>."
+  },
+  {
+   "k": "trap",
+   "t": "Most IVC blood goes to the RV?",
+   "b": "<b>No</b>: through the <b>foramen ovale</b> to the LA."
+  },
+  {
+   "k": "trap",
+   "t": "Fossa ovalis from septum secundum?",
+   "b": "<b>No</b>: septum primum forms the fossa; septum secundum's edge forms the annulus."
+  },
+  {
+   "k": "trap",
+   "t": "Ductus closes in preductal coarctation?",
+   "b": "It usually stays <b>patent</b>."
+  }
+ ],
+ "written": [
+  {
+   "q": "Compare vasculogenesis and angiogenesis.",
+   "m": "Vasculogenesis: formation of new vessels by coalescence (assembly) of angioblasts, specialised mesenchymal cells. Angiogenesis: formation of new vessels by budding and branching from pre-existing vessels. Both from mesoderm-derived mesenchyme.",
+   "r": "Lecture › Pharyngeal arch arteries"
+  },
+  {
+   "q": "Describe the parts of the primitive aorta and the formation of the aortic sac.",
+   "m": "Each primitive aorta has a ventral aorta (ventral to the foregut), a first aortic arch artery (in the first pharyngeal arch) and a dorsal aorta (dorsal to the gut). After the heart tubes fuse, the ventral aortae partially fuse into the aortic sac; the unfused parts form its right and left horns.",
+   "r": "Lecture › Primitive aortae"
+  },
+  {
+   "q": "Enumerate the derivatives of the aortic arch arteries.",
+   "m": "I: part of the maxillary artery. II: part of the stapedial artery. III: common carotids (part) and internal carotids. IV: right subclavian (part) on the right, arch of the aorta (part) on the left. V: regresses. VI: pulmonary arteries (part) and the ductus arteriosus on the left.",
+   "r": "Lecture › Important derivatives of the aortic arches"
+  },
+  {
+   "q": "Explain why the left recurrent laryngeal nerve hooks around the aortic arch while the right hooks around the right subclavian artery.",
+   "m": "Both nerves hook around arch VI. On the right the distal arch VI regresses, so the nerve moves up to hook around the right subclavian (arch IV). On the left arch VI persists as the ductus arteriosus (ligamentum arteriosum), so the nerve stays hooked around it.",
+   "r": "Lecture › Sixth arch arteries"
+  },
+  {
+   "q": "Describe the fetal circulation.",
+   "m": "Placenta → left umbilical vein → left branch of portal vein → part via ductus venosus to IVC, part through liver to hepatic veins → IVC → RA. The greater part crosses the foramen ovale to the LA, mixes with a little pulmonary venous blood → LV → aorta → heart, head, neck, brain, upper limbs. The smaller part with SVC blood → RV → pulmonary trunk → mostly via ductus arteriosus (distal to left subclavian) to the descending aorta → lower limbs, trunk, viscera → two umbilical arteries → placenta.",
+   "r": "Lecture › Fetal circulation"
+  },
+  {
+   "q": "Enumerate the changes of the fetal circulation at birth.",
+   "m": "Placental circulation stops: left umbilical vein → ligamentum teres; ductus venosus → ligamentum venosum; umbilical arteries → umbilical ligaments. Pulmonary circulation starts with immediate functional closure of the ductus arteriosus (→ ligamentum arteriosum) and foramen ovale (septum primum → fossa ovalis, edge of septum secundum → annulus ovalis); anatomical closure usually by 3 months.",
+   "r": "Lecture › Changes at birth"
+  },
+  {
+   "q": "Describe patent ductus arteriosus.",
+   "m": "Failure of the ductus to close after birth; common in premature infants and maternal rubella. Normally it closes within a few hours by smooth muscle contraction, helped by bradykinin release and the drop in prostaglandin E; PGE and low oxygen tension keep it open in the fetus.",
+   "r": "Lecture › Patent ductus arteriosus"
+  },
+  {
+   "q": "Compare preductal and postductal coarctation of the aorta.",
+   "m": "Both are narrowings distal to the left subclavian. Preductal (infantile): less common, proximal to the ductus, which usually stays patent and supplies the lower body. Postductal (adult): more common, distal to the ductus, which closes; intercostal collaterals between the internal thoracic artery and thoracic aorta supply the lower body; upper-body hypertension, weak lower-limb pulses, rib notching on imaging.",
+   "r": "Lecture › Coarctation of the aorta"
+  }
+ ],
+ "flags": [
+  "The fate of the umbilical arteries is inconsistent in the lecture: the text says \"lateral umbilical ligaments\", the summary table says \"medial umbilical ligaments\". The book says \"umbilical ligaments\" and notes both; please confirm which wording the faculty wants.",
+  "The table of arch-artery derivatives (arches I-V) is only in a slide image (page 10); the book uses that table as printed.",
+  "The lecture text says the ductus closes \"within a few hours after birth\" in the PDA slide, but that functional closure is \"immediate\" in the changes-at-birth slide; both kept.",
+  "The arches and fetal-circulation widgets are schematic animations of the lecture steps; shapes and positions are illustrative, not to scale. Dorsal-aorta remodelling beyond what the lecture states is not drawn."
+ ]
+}

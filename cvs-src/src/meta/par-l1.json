@@ -1,0 +1,131 @@
+{
+  "id": "par-l1",
+  "title": "Parasites affecting Cardiovascular system",
+  "source": "CVS parasites final -Quality.pdf, Dr. Ghada Abdel Rahman Saad (Medicine 2025 › Semester 3 › CVS drive)",
+  "mnem": [
+    {
+      "k": "mnem",
+      "t": "The bug poops, it doesn't inject",
+      "b": "Contaminative (stercorarian) transmission: metacyclic trypomastigotes in the bug's <b>feces</b> enter the bite wound or conjunctiva."
+    },
+    {
+      "k": "mnem",
+      "t": "T-A-E: blood, cell, bug",
+      "b": "<b>T</b>rypomastigote in blood, <b>A</b>mastigote inside cells, <b>E</b>pimastigote in the bug's midgut and on NNN culture."
+    },
+    {
+      "k": "mnem",
+      "t": "B and N for Chagas",
+      "b": "<b>B</b>enznidazole and <b>N</b>ifurtimox, given early in the acute phase."
+    },
+    {
+      "k": "mnem",
+      "t": "Mega-organs",
+      "b": "Fibrosis of the muscle and nerves of hollow organs: <b>heart</b> (cardiomyopathy), <b>esophagus</b>, <b>colon</b>."
+    },
+    {
+      "k": "num",
+      "t": "10–30 days",
+      "b": "Incubation period of Chagas disease."
+    },
+    {
+      "k": "num",
+      "t": "60–80% · 10–30 years",
+      "b": "Share entering the asymptomatic chronic form, and the length of latency."
+    },
+    {
+      "k": "num",
+      "t": "20–40%",
+      "b": "Share of infected people who develop life-threatening complications."
+    },
+    {
+      "k": "num",
+      "t": "10–30%",
+      "b": "Cases with dilated cardiomyopathy."
+    },
+    {
+      "k": "num",
+      "t": "2–6 µm",
+      "b": "Size of the amastigote."
+    },
+    {
+      "k": "num",
+      "t": "2 weeks · 3 days · 30 days",
+      "b": "Xenodiagnosis: starve the bug, feed it on the patient, examine its feces and gut."
+    },
+    {
+      "k": "trap",
+      "t": "Is T. cruzi transmitted by inoculation?",
+      "b": "No: by <b>contamination</b> of the bite wound with the bug's feces."
+    },
+    {
+      "k": "trap",
+      "t": "Do trypomastigotes multiply in the blood?",
+      "b": "No: amastigotes multiply in cells, epimastigotes in the bug's midgut."
+    },
+    {
+      "k": "trap",
+      "t": "Which form grows on NNN medium?",
+      "b": "The <b>epimastigote</b>."
+    },
+    {
+      "k": "trap",
+      "t": "Romana's sign: acute or chronic?",
+      "b": "<b>Acute.</b> Megacolon, megaoesophagus and cardiomyopathy are chronic."
+    },
+    {
+      "k": "trap",
+      "t": "Why no antiparasitic drugs in the chronic phase?",
+      "b": "They kill only <b>extracellular</b> trypanosomes, not the intracellular forms."
+    }
+  ],
+  "written": [
+    {
+      "q": "Describe the life cycle of Trypanosoma cruzi.",
+      "m": "Indirect cycle. DH man; RH dogs, cats, rodents, mice; vector the winged bug Triatoma megista. The bug releases metacyclic trypomastigotes (infective stage) in its feces near the bite; they enter through the wound or mucosa (conjunctiva), invade cells and become amastigotes, which multiply asexually, become trypomastigotes and enter the blood; blood trypomastigotes infect new cells and do not replicate. The bug ingests trypomastigotes in a blood meal; they become epimastigotes and multiply in the midgut, then metacyclic trypomastigotes in the hindgut (posterior station), passed in feces: contaminative, cyclopropagative transmission.",
+      "r": "Lecture › Life cycle"
+    },
+    {
+      "q": "Enumerate the modes of infection with Trypanosoma cruzi.",
+      "m": "Contamination of the bite wound by bug feces containing metacyclic trypomastigotes; blood transfusion; congenital; organ transplantation.",
+      "r": "Lecture › American trypanosomiasis, mode of infection"
+    },
+    {
+      "q": "Differentiate between the infective and diagnostic stages of T. cruzi.",
+      "m": "Infective stage: metacyclic trypomastigote in the bug's feces. Diagnostic stages: trypomastigote in a Giemsa-stained blood film; amastigote in a tissue biopsy or aspirate (liver, spleen, chagoma, lymph node); epimastigote develops on NNN culture.",
+      "r": "Lecture › Diagnosis, To summarize"
+    },
+    {
+      "q": "Describe the clinical picture of acute Chagas disease.",
+      "m": "Occurs in children immediately after infection (IP 10–30 days): fever, headache, malaise; lymphadenopathy; mild hepatosplenomegaly; chagoma (in less than 50%), an acute inflammatory swelling at the site of entry; Romana's sign, a purplish unilateral swelling of the eyelids and conjunctiva when parasites enter through the conjunctiva; rarely severe myocarditis or meningoencephalitis.",
+      "r": "Lecture › Pathogenesis and clinical picture"
+    },
+    {
+      "q": "Interpret: chronic Chagas disease may present with cardiomyopathy and megacolon.",
+      "m": "In the chronic phase T. cruzi causes cell death with an inflammatory response, cellular destruction and fibrosis of the muscles and nerves that control the tone of hollow organs such as the heart, esophagus and colon, leading to dilated cardiomyopathy (with arrhythmia, conduction defects, heart failure), megaoesophagus and megacolon.",
+      "r": "Lecture › Chronic stage, Interpret"
+    },
+    {
+      "q": "Enumerate the methods of laboratory diagnosis of Chagas disease.",
+      "m": "Direct: Giemsa-stained thin and thick blood films (trypomastigote); histology of biopsies or aspirates (amastigote); culture on NNN (epimastigote); animal inoculation; xenodiagnosis (starved lab-bred bug fed on the patient for 3 days, feces and gut examined 30 days later). Indirect: ELISA, IHAT, IFA. Imaging: chest X-ray, echocardiogram, ECG, barium enema.",
+      "r": "Lecture › Diagnosis"
+    },
+    {
+      "q": "Outline the treatment of Chagas disease.",
+      "m": "Treatment is recommended for acute and congenital infection and the immunosuppressed, with benznidazole or nifurtimox, almost 100% effective if given soon after infection. No antiparasitic drugs in the chronic phase because they kill only extracellular trypanosomes; chronic patients get symptomatic treatment of the affected organ.",
+      "r": "Lecture › Treatment"
+    },
+    {
+      "q": "Outline the prevention and control of Chagas disease.",
+      "m": "Endemic areas: vector control (house improvement, insecticide spraying, mechanical elimination), personal protection with bed nets, screening of blood donors. Non-endemic areas: screening blood donors, testing organ, tissue or cell donors, screening newborns and children of infected mothers.",
+      "r": "Lecture › Prevention and control"
+    }
+  ],
+  "flags": [
+    "The lecture says the parasite 'exists in two morphological forms in vertebrate hosts' and also that it 'has three morphological forms'; the third (epimastigote) is the one in the bug. The book presents it as two in man plus one in the bug.",
+    "Pretest question 3 calls Chagas disease 'a parasite transmitted by vector bite', while the lecture's own answer to question 1 is contaminative transmission (feces, not the bite). The book teaches contaminative transmission.",
+    "The lecture's text does not describe the epimastigote's shape; the book's drawing of it is schematic only.",
+    "'Cyclopropagative transmission' is named but not defined in the lecture; the book's card explains it from the lecture's own description of transformation and multiplication in the bug.",
+    "The lecture spells 'Geimsa' and 'Romana's sign'; the book uses Giemsa and keeps Romana's sign."
+  ]
+}

@@ -1,0 +1,434 @@
+<section class="page" data-t="How BP is controlled" data-g="steps" data-p="Part 01 · How blood pressure is controlled">
+  <div class="part"><div class="pn">01</div><div><small>PART 01</small><b>How blood pressure is controlled</b><span>BP = TPR × CO · the two feedback loops · the drug strategy</span></div></div>
+  <h3><i>1.1</i>The autonomic feedback loop</h3>
+  <p>Blood pressure is the product of <mark>total peripheral resistance (TPR)</mark> and <mark>cardiac output (CO)</mark>. Both branches of the ANS control it through feedback; changes in mean BP are detected by <b>baroreceptors</b>, which relay to the cardiovascular centres in the brainstem.</p>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each step: BP rises</span><em data-k="n"></em></div>
+    <ol class="stp"><li>An increase in mean BP elicits <b>baroreceptor discharge</b></li><li>PANS activity increases → <b>bradycardia</b></li><li>SANS activity decreases → ↓ heart rate, ↓ force of contraction, ↓ vasoconstriction</li><li>CO and TPR fall, restoring mean BP toward normal</li><li>The reverse: a fall in BP → ↓ PANS, ↑ SANS → ↑ CO and ↑ TPR</li></ol>
+  </div>
+  <h3><i>1.2</i>The hormonal feedback loop</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each step: BP falls</span><em data-k="n"></em></div>
+    <ol class="stp"><li>Affected <b>only by decreases</b> in mean BP, which decrease renal blood flow</li><li>Decreased renal pressure releases <b>renin</b> → angiotensins form</li><li>Angiotensin II ↑ <b>aldosterone</b> → Na⁺ and water retained → ↑ blood volume → ↑ venous return → ↑ CO</li><li>Angiotensin II also causes <b>vasoconstriction</b> → ↑ TPR</li></ol>
+  </div>
+</section>
+
+<section class="page" data-t="Hypertension and the strategy" data-g="reveal cards" data-p="Part 01 · How blood pressure is controlled">
+  <h3><i>1.3</i>When is it hypertension?</h3>
+  <p>Sustained elevated blood pressure <mark>exceeding 140/90 mmHg</mark>, measured on <b>3 occasions</b> to make the diagnosis.</p>
+  <h3><i>1.4</i>The drug strategy</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Target 1</small><span><b>↓ TPR</b> (vasodilators, α1 blockers, angiotensin blockers).</span></div>
+    <div class="rvc" data-rv><small>Target 2</small><span><b>↓ CO</b> (β blockers, verapamil and diltiazem).</span></div>
+    <div class="rvc" data-rv><small>Target 3</small><span><b>↓ body fluid volume</b> (diuretics).</span></div>
+    <div class="rvc" data-rv><small>The body fights back: homeostatic response 1</small><span><b>Reflex tachycardia</b>, from ↑ sympathetic activity.</span></div>
+    <div class="rvc" data-rv><small>Homeostatic response 2</small><span><b>Edema</b>, from ↑ renin activity.</span></div>
+  </div>
+  <div class="note">These two responses explain why so many vasodilators list <b>reflex tachycardia and edema</b> as side effects: the baroreceptor and renin loops of the last page are trying to restore the pressure.</div>
+</section>
+
+<section class="page" data-t="Watch the pressure" data-g="live figure" data-p="Part 01 · How blood pressure is controlled">
+  <h3><i>1.5</i>Lower BP = CO × PVR: pick a group</h3>
+  <div class="ix" data-ix="cvs_pha_bp">
+    <div class="cap"><span>Live · pick a drug group</span><em>schematic · BP: <b data-k="bp">–</b></em></div>
+    <canvas class="plot" style="aspect-ratio:1/.56;background:#fbf7ef"></canvas>
+    <div class="chips"><button class="chip sm" data-v="none">No drug</button><button class="chip sm" data-v="diu">Diuretic</button><button class="chip sm" data-v="bb">β blocker</button><button class="chip sm" data-v="a2">α2 agonist</button><button class="chip sm" data-v="a1">α1 blocker</button><button class="chip sm" data-v="ace">ACEI / ARB</button><button class="chip sm" data-v="vd">Verapamil / diltiazem</button><button class="chip sm" data-v="dhp">Nifedipine</button><button class="chip sm" data-v="hyd">Hydralazine</button><button class="chip sm" data-v="mnx">Minoxidil</button></div>
+    <div class="chips"><button class="chip sm" data-k="rf">Show the body’s reflex</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{
+"none":[1,1,1,"<b>No drug.</b> BP is the product of cardiac output and total peripheral resistance. Each group lowers one or more of the three bars.",null],
+"diu":[0.85,1,0.82,"<b>Diuretic.</b> ↓ body fluid volume → less venous return → ↓ cardiac output. Thiazides are the diuretics commonly used in hypertension.",null],
+"bb":[0.8,1,1,"<b>β blocker.</b> Acts on the heart (and the kidney in the lecture's sites-of-action figure). Its side effect list starts with <b>cardiovascular depression</b>.",null],
+"a2":[0.85,0.85,1,"<b>α2 agonist</b> (clonidine, methyldopa). ↓ sympathetic outflow → ↓ TPR but also ↓ HR.",[0.85,0.85,1.12,"<b>edema</b> is a listed side effect of both α2 agonists."]],
+"a1":[1,0.75,1,"<b>α1 blocker</b> (prazosin, doxazosin, terazosin). ↓ arteriolar and venous resistance.",[1.15,0.75,1,"<b>reflex tachycardia</b> raises cardiac output and blunts the fall."]],
+"ace":[0.92,0.8,0.9,"<b>ACEI or ARB.</b> No AT1-receptor stimulation → vasodilation (↓ TPR) and ↓ aldosterone (less Na⁺ and water retained).",null],
+"vd":[0.85,0.8,1,"<b>Verapamil or diltiazem.</b> Block L-type Ca²⁺ channels in heart and vessels → ↓ CO and ↓ TPR.",null],
+"dhp":[1,0.75,1,"<b>Nifedipine</b> (the ‘−dipines’). ↓ TPR; unlike verapamil and diltiazem, the lecture does not list ↓ CO for them.",[1.15,0.75,1,"<b>reflex tachycardia</b> is a listed side effect of the ‘−dipines’."]],
+"hyd":[1,0.72,1,"<b>Hydralazine.</b> ↓ TPR via arteriolar dilation.",[1.15,0.72,1.12,"<b>reflex tachycardia and edema</b>, both listed side effects."]],
+"mnx":[1,0.68,1,"<b>Minoxidil.</b> Opens K⁺ channels → hyperpolarized smooth muscle → arteriolar vasodilation.",[1.15,0.68,1.12,"<b>reflex tachycardia and edema</b>, both listed side effects."]]
+}</script>
+  </div>
+  <div class="note">Bar heights are a teaching schematic, not measured values. Tap <b>Show the body’s reflex</b> with a vasodilator selected to see why it is so often combined with a β blocker or a diuretic.</div>
+</section>
+
+<section class="page" data-t="The four groups" data-g="recall" data-p="Part 02 · The drug groups">
+  <div class="part"><div class="pn">02</div><div><small>PART 02</small><b>The drug groups</b><span>Classification · where each group acts</span></div></div>
+  <h3><i>2.1</i>Classification of antihypertensive drugs</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Group</th><th>Subgroups</th></tr>
+      <tr><td class="k">1. Diuretics</td><td>Thiazides and congeners · loop diuretics · potassium-sparing diuretics</td></tr>
+      <tr><td class="k">2. Sympatholytic drugs</td><td>Centrally acting antiadrenergic agents · α adrenergic blockers · β adrenergic blockers · α-β adrenergic blockers</td></tr>
+      <tr><td class="k">3. Vasodilators</td><td>Nitric oxide releasers · potassium channel openers · calcium channel blockers · D1-dopamine receptor agonists</td></tr>
+      <tr><td class="k">4. Angiotensin inhibitors and antagonists</td><td>Angiotensin converting enzyme (ACE) inhibitors · angiotensin receptor antagonists</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <h3><i>2.2</i>Thiazide diuretics</h3>
+  <p>Thiazide diuretics are <mark>commonly used</mark> in the management of hypertension, and they are one of the three first-line choices (Part 06).</p>
+</section>
+
+<section class="page" data-t="Where each group acts" data-g="tap a site" data-p="Part 02 · The drug groups">
+  <h3><i>2.3</i>Potential sites of action</h3>
+  <div class="ix" data-ix="hl" data-start="cns">
+    <div class="cap"><span>Live · tap a site</span><em>schematic</em></div>
+    <svg class="map" viewBox="0 0 360 150">
+      <g class="zn" data-on="cns"><ellipse cx="60" cy="30" rx="38" ry="22"/></g>
+      <g class="zn" data-on="heart"><path d="M160 46c-14-16-36-4-30 14 4 12 30 30 30 30s26-18 30-30c6-18-16-30-30-14z"/></g>
+      <g class="zn" data-on="kid"><ellipse cx="60" cy="112" rx="20" ry="28"/><ellipse cx="108" cy="112" rx="20" ry="28"/></g>
+      <g class="zn" data-on="ves"><rect x="228" y="30" width="122" height="20" rx="10"/></g>
+      <g class="zn" data-on="ang"><rect x="228" y="96" width="122" height="34" rx="8"/></g>
+      <text class="lbl" x="60" y="33" text-anchor="middle" style="pointer-events:none">CNS</text>
+      <text class="lbl" x="160" y="64" text-anchor="middle" style="pointer-events:none">Heart</text>
+      <text class="lbl" x="84" y="148" text-anchor="middle">Kidneys</text>
+      <text class="lbl" x="289" y="44" text-anchor="middle" style="pointer-events:none">Blood vessels</text>
+      <text class="lbl s" x="289" y="110" text-anchor="middle" style="pointer-events:none">Angiotensin I → II</text>
+      <text class="lbl s" x="289" y="122" text-anchor="middle" style="pointer-events:none">(ACE)</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="cns">CNS</button><button class="chip sm" data-v="heart">Heart</button><button class="chip sm" data-v="kid">Kidney</button><button class="chip sm" data-v="ves">Blood vessels</button><button class="chip sm" data-v="ang">Angiotensin</button></div>
+    <div class="msg" data-for="cns"><b>CNS:</b> α2 agonists (clonidine, methyldopa) ↓ sympathetic outflow.</div>
+    <div class="msg" data-for="heart"><b>Heart:</b> β blockers.</div>
+    <div class="msg" data-for="kid"><b>Kidney:</b> diuretics and β blockers.</div>
+    <div class="msg" data-for="ves"><b>Blood vessels:</b> α1 receptor blockers, calcium channel blockers, vasodilators and AT1 receptor antagonists.</div>
+    <div class="msg" data-for="ang"><b>Angiotensin formation:</b> ACE inhibitors block the conversion of angiotensin I to angiotensin II.</div>
+  </div>
+</section>
+
+<section class="page" data-t="β blockers" data-g="reveal cards" data-p="Part 03 · Drugs altering sympathetic activity">
+  <div class="part"><div class="pn">03</div><div><small>PART 03</small><b>Drugs altering sympathetic activity</b><span>β blockers · α1 blockers · α2 agonists</span></div></div>
+  <h3><i>3.1</i>β blockers: what to watch for</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Side effect 1</small><span><b>Cardiovascular depression</b>.</span></div>
+    <div class="rvc" data-rv><small>Side effect 2</small><span><b>Fatigue</b>.</span></div>
+    <div class="rvc" data-rv><small>Side effect 3</small><span><b>Sexual dysfunction</b>.</span></div>
+    <div class="rvc" data-rv><small>Side effect 4 (lipids)</small><span><b>↑ LDLs and TGs</b>.</span></div>
+    <div class="rvc" data-rv><small>Caution 1</small><span><b>Asthma</b>.</span></div>
+    <div class="rvc" data-rv><small>Caution 2</small><span><b>Vasospastic disorders</b>.</span></div>
+    <div class="rvc" data-rv><small>Caution 3: why diabetics?</small><span>Alteration of glycemia, and <b>masking of the tachycardia</b> of hypoglycemic events.</span></div>
+  </div>
+  <div class="note">Where β blockers are the right choice: <b>angina, heart failure and post-MI</b> (Part 06). Labetalol, a combined β and α1 blocker, appears in pregnancy and in hypertensive emergencies.</div>
+</section>
+
+<section class="page" data-t="α1 blockers" data-g="recall" data-p="Part 03 · Drugs altering sympathetic activity">
+  <h3><i>3.2</i>α1 blockers: prazosin, doxazosin, terazosin</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>α1 blockers</th></tr>
+      <tr><td class="k">Effect</td><td>↓ arteriolar and venous resistance; <b>reflex tachycardia</b></td></tr>
+      <tr><td class="k">Use 1: hypertension</td><td>Advantage: a <b>good effect on the lipid profile</b> (↑ HDL, ↓ LDL)</td></tr>
+      <tr><td class="k">Use 2: BPH</td><td>↓ urinary frequency by ↓ the tone of the urinary sphincters</td></tr>
+      <tr><td class="k">Side effects</td><td><b>“First-dose” syncope</b>, orthostatic hypotension, urinary incontinence</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note">Postural (orthostatic) hypotension comes from <b>venular</b> dilation, not arteriolar, and mainly results from α1 blockade or decreased sympathetic tone.</div>
+</section>
+
+<section class="page" data-t="α2 agonists" data-g="recall" data-p="Part 03 · Drugs altering sympathetic activity">
+  <h3><i>3.3</i>α2 agonists: clonidine and methyldopa</h3>
+  <p>α2 stimulation → <mark>↓ sympathetic outflow</mark> → ↓ TPR but also ↓ HR. Methyldopa is a <b>prodrug</b>.</p>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Clonidine</th><th>Methyldopa</th></tr>
+      <tr><td class="k">Uses</td><td>Mild-to-moderate hypertension; <b>opiate withdrawal</b></td><td>Mild-to-moderate hypertension; hypertension in <b>pregnancy</b></td></tr>
+      <tr><td class="k">Side effects</td><td>CNS depression, edema</td><td><b>Positive Coombs test</b>, CNS depression, edema</td></tr>
+      <tr><td class="k">Drug interaction</td><td colspan="2">Tricyclic antidepressants <b>↓ the antihypertensive effects</b> of α2 agonists</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="ACEIs, ARBs and aliskiren" data-g="tap a drug" data-p="Part 04 · Angiotensin blockers">
+  <div class="part"><div class="pn">04</div><div><small>PART 04</small><b>Angiotensin blockers</b><span>ACEIs · ARBs · the renin inhibitor</span></div></div>
+  <h3><i>4.1</i>Three blocks on one pathway</h3>
+  <div class="ix" data-ix="hl" data-start="ace">
+    <div class="cap"><span>Live · tap a drug</span><em>orange = its target</em></div>
+    <svg class="map pw" viewBox="0 0 360 120">
+      <g class="n"><rect x="4" y="10" width="86" height="22" rx="6"/><text x="47" y="25" text-anchor="middle">Angiotensinogen</text></g>
+      <g class="n" data-on="ali"><rect x="98" y="8" width="54" height="26" rx="13"/><text x="125" y="25" text-anchor="middle">Renin</text></g>
+      <g class="n"><rect x="160" y="10" width="64" height="22" rx="6"/><text x="192" y="25" text-anchor="middle">Angiotensin I</text></g>
+      <g class="n" data-on="ace"><rect x="232" y="8" width="44" height="26" rx="13"/><text x="254" y="25" text-anchor="middle">ACE</text></g>
+      <g class="n"><rect x="284" y="10" width="72" height="22" rx="6"/><text x="320" y="25" text-anchor="middle">Angiotensin II</text></g>
+      <path class="ed" d="M90 21h8M152 21h8M224 21h8M276 21h8M320 32v14"/>
+      <g class="n" data-on="arb"><rect x="268" y="46" width="88" height="24" rx="12"/><text x="312" y="62" text-anchor="middle">AT1 receptor</text></g>
+      <path class="ed" d="M312 70v12"/>
+      <g class="n bad"><rect x="214" y="82" width="142" height="22" rx="6"/><text x="285" y="97" text-anchor="middle">Vasoconstriction · ↑ aldosterone</text></g>
+      <g class="n"><rect x="4" y="62" width="70" height="22" rx="6"/><text x="39" y="77" text-anchor="middle">Bradykinin</text></g>
+      <g class="n" data-on="ace"><rect x="96" y="60" width="66" height="26" rx="13"/><text x="129" y="77" text-anchor="middle">ACE</text></g>
+      <g class="n"><rect x="178" y="62" width="70" height="22" rx="6"/><text x="213" y="77" text-anchor="middle">Inactive</text></g>
+      <path class="ed" d="M74 73h22M162 73h16"/>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="ali">Aliskiren</button><button class="chip sm" data-v="ace">ACEIs (−prils)</button><button class="chip sm" data-v="arb">ARBs (−sartans)</button></div>
+    <div class="msg" data-for="ali"><b>Aliskiren</b> (renin inhibitor) blocks the formation of angiotensin I. Same results as ACEIs on BP mechanisms, but it <b>does not interfere with bradykinin degradation</b>.</div>
+    <div class="msg" data-for="ace"><b>ACEIs</b> (captopril, lisinopril and other “−prils”) block the formation of angiotensin II → no AT1-receptor stimulation → ↓ aldosterone, vasodilation. ACEIs also <b>prevent bradykinin degradation</b>.</div>
+    <div class="msg" data-for="arb"><b>ARBs</b> (losartan and other “−sartans”) block AT1 receptors. Same results as ACEIs on BP mechanisms; ARBs <b>do not interfere with bradykinin degradation</b>.</div>
+  </div>
+</section>
+
+<section class="page" data-t="Uses and side effects" data-g="recall" data-p="Part 04 · Angiotensin blockers">
+  <h3><i>4.2</i>Uses, side effects, contraindication</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>ACEIs, ARBs and aliskiren</th></tr>
+      <tr><td class="k">Uses</td><td>Mild-to-moderate hypertension (all); <b>protective of diabetic nephropathy</b> (ACEIs/ARBs); <b>CHF</b> (ACEIs/ARBs)</td></tr>
+      <tr><td class="k">Side effects</td><td><b>Dry cough</b> (ACEIs); hyperkalemia; <b>acute renal failure in bilateral renal artery stenosis</b>; angioedema</td></tr>
+      <tr><td class="k">Contraindication</td><td><b>Pregnancy</b></td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <h3><i>4.3</i>ACEI or ARB?</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>What separates them?</small><span>Bradykinin: <b>ACEIs prevent its degradation</b>; ARBs and aliskiren do not interfere with it.</span></div>
+    <div class="rvc" data-rv><small>Which one lists dry cough?</small><span>The <b>ACEIs</b>, the group that keeps bradykinin around.</span></div>
+  </div>
+  <div class="note">The slide marks dry cough, hyperkalemia and the angioedema mechanism with question marks. Learn the list; ask the lecturer what the marks mean.</div>
+</section>
+
+<section class="page" data-t="Arteriolar or venular" data-g="sorting game" data-p="Part 05 · Vasodilators">
+  <div class="part"><div class="pn">05</div><div><small>PART 05</small><b>Vasodilators</b><span>Specificity · mechanisms · CCBs · hydralazine · nitroprusside · K⁺ openers</span></div></div>
+  <h3><i>5.1</i>Vasodilators may have specificity</h3>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · where does it dilate?</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Arterioles, venules or both?</small><b data-k="card" style="font-size:1.05em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">Arteriolar</button><button class="chip sm" data-b="1">Venular</button><button class="chip sm" data-b="2">Both</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Ca²⁺-channel blockers",0,"The lecture lists Ca²⁺-channel blockers, hydralazine and K⁺-channel openers as arteriolar."],
+["Nitrates",1,"Nitrates are the venular dilators."],
+["Hydralazine",0,"↓ TPR via arteriolar dilation."],
+["Minoxidil",0,"A K⁺-channel opener: arteriolar vasodilation."],
+["Nitroprusside",2,"↓ TPR via dilation of both arterioles and venules."],
+["Diazoxide",0,"A K⁺-channel opener: arteriolar."],
+["α1 blockers",2,"↓ arteriolar and venous resistance; ‘the rest’ act on both."]
+]</script>
+  </div>
+  <h3><i>5.2</i>Mechanism and examples</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Mechanism of action</th><th>Examples</th></tr>
+      <tr><td class="k">Nitric oxide (NO) release</td><td>Nitroprusside, hydralazine</td></tr>
+      <tr><td class="k">K⁺ channel opener</td><td>Minoxidil, diazoxide</td></tr>
+      <tr><td class="k">Ca²⁺ channel blockers</td><td>Nifedipine …</td></tr>
+      <tr><td class="k">D1 agonist</td><td>Fenoldopam</td></tr>
+      <tr><td class="k">α blockers</td><td>Phenoxybenzamine</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Calcium-channel blockers" data-g="recall" data-p="Part 05 · Vasodilators">
+  <h3><i>5.3</i>Calcium-channel blockers (CCBs)</h3>
+  <ul>
+    <li>Block <mark>L-type Ca²⁺ channels</mark> in heart and blood vessels → ↓ intracellular Ca²⁺.</li>
+    <li>↓ CO (<b>verapamil and diltiazem</b>), ↓ TPR (<b>all</b> CCBs).</li>
+  </ul>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Verapamil, diltiazem</th><th>“−dipines” (prototype nifedipine)</th></tr>
+      <tr><td class="k">Effect</td><td>↓ CO and ↓ TPR</td><td>↓ TPR</td></tr>
+      <tr><td class="k">Uses</td><td>Hypertension, angina, <b>antiarrhythmics</b></td><td>Hypertension, angina</td></tr>
+      <tr><td class="k">Side effects</td><td><b>Constipation</b> (verapamil)</td><td><b>Reflex tachycardia</b>, <b>gingival hyperplasia</b></td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note">Notice the split: only the <b>dipines</b> list reflex tachycardia, and only <b>verapamil and diltiazem</b> also ↓ CO.</div>
+</section>
+
+<section class="page" data-t="Hydralazine and nitroprusside" data-g="recall" data-p="Part 05 · Vasodilators">
+  <h3><i>5.4</i>Two drugs acting through nitric oxide</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Hydralazine</th><th>Nitroprusside</th></tr>
+      <tr><td class="k">Action</td><td>↓ TPR via <b>arteriolar</b> dilation</td><td>↓ TPR via dilation of <b>both arterioles and venules</b></td></tr>
+      <tr><td class="k">Use</td><td>Moderate-to-severe hypertension</td><td><b>Hypertensive emergencies</b> (used IV)</td></tr>
+      <tr><td class="k">Side effects</td><td><b>SLE-like syndrome</b> and slow acetylators; edema; reflex tachycardia</td><td><b>Cyanide toxicity</b> (co-administered with nitrites and thiosulfate)</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <h3><i>5.5</i>Clinical correlate: cyanide poisoning</h3>
+  <div class="ix" data-ix="steps"><div class="cap"><span>Recall · tap each step</span><em data-k="n"></em></div>
+    <ol class="stp"><li><b>Sodium nitrite or amyl nitrite</b> promotes formation of methemoglobin (MetHb)</li><li>MetHb binds CN ions → <b>cyanomethemoglobin</b>; CN can no longer inhibit complex IV of the electron transport chain</li><li><b>Sodium thiosulfate</b> reconverts it to MetHb, forming the less toxic <b>thiocyanate</b> ion (SCN)</li><li>MetHb is converted to oxyhemoglobin with <b>methylene blue</b></li></ol>
+  </div>
+</section>
+
+<section class="page" data-t="K⁺ channel openers" data-g="recall" data-p="Part 05 · Vasodilators">
+  <h3><i>5.6</i>Minoxidil and diazoxide</h3>
+  <p>They <mark>open K⁺ channels</mark>, causing hyperpolarization of smooth muscle → <b>arteriolar</b> vasodilation.</p>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Minoxidil</th><th>Diazoxide</th></tr>
+      <tr><td class="k">Uses</td><td><b>Severe hypertension</b>; <b>baldness</b> (topical)</td><td><b>Insulinoma</b></td></tr>
+      <tr><td class="k">Own side effect</td><td><b>Hypertrichosis</b></td><td><b>Hyperglycemia</b> (↓ insulin release)</td></tr>
+      <tr><td class="k">Shared side effects</td><td colspan="2">Edema, reflex tachycardia</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note">Two side effects turned into uses: diazoxide's ↓ insulin release treats an <b>insulinoma</b>, and minoxidil's hair growth treats <b>baldness</b>.</div>
+</section>
+
+<section class="page" data-t="Comorbid conditions" data-g="sorting game" data-p="Part 06 · Choosing the drug">
+  <div class="part"><div class="pn">06</div><div><small>PART 06</small><b>Choosing the drug</b><span>Comorbid conditions · first line · pregnancy · emergencies · pulmonary hypertension</span></div></div>
+  <h3><i>6.1</i>Indications in comorbid conditions</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Indication</th><th>Suitable drug(s)</th></tr>
+      <tr><td class="k">Angina</td><td>β blockers, CCBs</td></tr>
+      <tr><td class="k">Diabetes</td><td>ACEIs, ARBs</td></tr>
+      <tr><td class="k">Heart failure</td><td>ACEIs, ARBs, β blockers</td></tr>
+      <tr><td class="k">Post-MI</td><td>β blockers</td></tr>
+      <tr><td class="k">BPH</td><td>α blockers</td></tr>
+      <tr><td class="k">Dyslipidemias</td><td>α blockers, CCBs</td></tr>
+      <tr><td class="k">Chronic kidney disease</td><td>ACEIs, ARBs</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+  <div class="note"><b>First line:</b> current recommendations are <mark>thiazide diuretics, ACEIs or long-acting CCBs</mark>, considered equally effective.</div>
+</section>
+
+<section class="page" data-t="Pregnancy and emergencies" data-g="picker" data-p="Part 06 · Choosing the drug">
+  <h3><i>6.2</i>Three special situations</h3>
+  <div class="ix" data-ix="pick"><div class="cap"><span>Live · pick a situation</span><em>the lecture's clinical correlates</em></div>
+    <div class="chips"><button class="chip sm" data-v="chr">Chronic hypertension in pregnancy</button><button class="chip sm" data-v="pre">Preeclampsia</button><button class="chip sm" data-v="em">Hypertensive emergency</button></div>
+    <div class="msg" data-for="chr"><b>Chronic (preexisting) hypertension in pregnancy</b> is often treated with <b>methyldopa or labetalol</b>.</div>
+    <div class="msg" data-for="pre"><b>Preeclampsia</b> (new-onset hypertension in pregnancy) is treated with <b>labetalol or hydralazine</b>.</div>
+    <div class="msg" data-for="em">A <b>hypertensive emergency</b> is hypertension severe enough to cause <b>end-organ damage</b>. Most commonly <b>nitroprusside, labetalol or the D1 agonist fenoldopam</b> is given intravenously.</div>
+  </div>
+  <h3><i>6.3</i>Never in pregnancy</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Which antihypertensive groups are contraindicated in pregnancy?</small><span>The angiotensin blockers (<b>ACEIs and ARBs</b>), and in pulmonary hypertension <b>bosentan</b>.</span></div>
+    <div class="rvc" data-rv><small>Which drug turns up in all three situations above?</small><span><b>Labetalol</b>, the β and α1 blocker.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Pulmonary hypertension" data-g="recall" data-p="Part 06 · Choosing the drug">
+  <h3><i>6.4</i>Treatment of pulmonary hypertension</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th></th><th>Bosentan</th><th>Epoprostenol</th><th>Sildenafil</th></tr>
+      <tr><td class="k">Mechanism</td><td><b>ETA receptor antagonist</b> (endothelin-1 is a powerful vasoconstrictor through ET-A and ET-B receptors)</td><td>Prostacyclin (PGI₂)</td><td>Inhibits <b>type V PDE</b> → ↑ cGMP → pulmonary artery relaxation</td></tr>
+      <tr><td class="k">Route</td><td>Oral</td><td>Via infusion pumps</td><td>—</td></tr>
+      <tr><td class="k">Side effects / caution</td><td>From vasodilation: headache, flushing, hypotension; <b>contraindicated in pregnancy</b></td><td>—</td><td>—</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Drug to group" data-g="sorting game" data-p="Part 07 · Put it together">
+  <div class="part"><div class="pn">07</div><div><small>PART 07</small><b>Put it together</b><span>Drug to group · side effect to drug</span></div></div>
+  <h3><i>7.1</i>Name the group</h3>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · tap the group</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Which group does it belong to?</small><b data-k="card" style="font-size:1.05em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">α1 blocker</button><button class="chip sm" data-b="1">α2 agonist</button><button class="chip sm" data-b="2">ACEI / renin inhibitor</button><button class="chip sm" data-b="3">ARB</button><button class="chip sm" data-b="4">CCB</button><button class="chip sm" data-b="5">Direct vasodilator</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Doxazosin",0,"With prazosin and terazosin."],
+["Methyldopa",1,"A prodrug; the one used in pregnancy."],
+["Lisinopril",2,"A “−pril”: blocks formation of angiotensin II."],
+["Losartan",3,"A “−sartan”: blocks AT1 receptors."],
+["Diltiazem",4,"With verapamil: ↓ CO and ↓ TPR."],
+["Minoxidil",5,"A K⁺-channel opener."],
+["Clonidine",1,"Also used in opiate withdrawal."],
+["Aliskiren",2,"The renin inhibitor: blocks formation of angiotensin I."],
+["Nifedipine",4,"The prototype dihydropyridine."],
+["Hydralazine",5,"Acts through nitric oxide; arteriolar."],
+["Terazosin",0,"An α1 blocker."],
+["Nitroprusside",5,"Acts through nitric oxide; arterioles and venules."]
+]</script>
+  </div>
+</section>
+
+<section class="page" data-t="Side effect to drug" data-g="sorting game" data-p="Part 07 · Put it together">
+  <h3><i>7.2</i>Whose side effect is it?</h3>
+  <div class="ix" data-ix="sort">
+    <div class="cap"><span>Game · tap the drug</span><em data-k="n"></em></div>
+    <div class="big2" style="grid-template-columns:1fr"><div><small>Which drug or group?</small><b data-k="card" style="font-size:1.05em"></b></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-b="0">ACEIs</button><button class="chip sm" data-b="1">Methyldopa</button><button class="chip sm" data-b="2">Hydralazine</button><button class="chip sm" data-b="3">Nitroprusside</button><button class="chip sm" data-b="4">Minoxidil</button><button class="chip sm" data-b="5">“−dipines”</button><button class="chip sm" data-b="6">α1 blockers</button></div>
+    <div class="msg" data-k="fb"></div>
+    <script type="application/json">[
+["Dry cough",0,"ACEIs prevent bradykinin degradation."],
+["Positive Coombs test",1,"Methyldopa."],
+["SLE-like syndrome in slow acetylators",2,"Hydralazine."],
+["Cyanide toxicity",3,"Given with nitrites and thiosulfate."],
+["Hypertrichosis",4,"Used topically for baldness."],
+["Gingival hyperplasia",5,"Also reflex tachycardia."],
+["“First-dose” syncope",6,"With orthostatic hypotension and urinary incontinence."],
+["Acute renal failure in bilateral renal artery stenosis",0,"Shared with the ARBs."],
+["Angioedema",0,"Listed for the angiotensin blockers."]
+]</script>
+  </div>
+  <h3><i>7.3</i>Hyperglycemia: two culprits</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Which vasodilator raises blood glucose, and how?</small><span><b>Diazoxide</b>, by ↓ insulin release.</span></div>
+    <div class="rvc" data-rv><small>Which group alters glycemia and masks hypoglycemic tachycardia?</small><span><b>β blockers</b>: a caution in diabetics.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Every group compared" data-g="recall" data-p="Part 08 · Master comparison">
+  <div class="part"><div class="pn">08</div><div><small>PART 08</small><b>Master comparison</b><span>Every group side by side</span></div></div>
+  <h3><i>8.1</i>The groups at a glance</h3>
+  <div class="ix" data-ix="recall">
+    <div class="cap"><span>Recall · tap a cell</span><em data-k="n"></em></div>
+    <table class="rt">
+      <tr><th>Group</th><th>Main action</th><th>Hallmark side effect</th></tr>
+      <tr><td class="k">β blockers</td><td>Heart and kidney</td><td>CV depression, ↑ LDL and TGs; caution in asthma</td></tr>
+      <tr><td class="k">α1 blockers</td><td>↓ arteriolar and venous resistance</td><td>First-dose syncope</td></tr>
+      <tr><td class="k">α2 agonists</td><td>↓ sympathetic outflow</td><td>CNS depression, edema; Coombs + (methyldopa)</td></tr>
+      <tr><td class="k">ACEIs</td><td>Block angiotensin II formation</td><td>Dry cough; contraindicated in pregnancy</td></tr>
+      <tr><td class="k">ARBs</td><td>Block AT1 receptors</td><td>Contraindicated in pregnancy</td></tr>
+      <tr><td class="k">CCBs</td><td>Block L-type Ca²⁺ channels</td><td>Constipation (verapamil); gingival hyperplasia (dipines)</td></tr>
+      <tr><td class="k">Hydralazine</td><td>Arteriolar dilation</td><td>SLE-like syndrome</td></tr>
+      <tr><td class="k">Nitroprusside</td><td>Arteriolar and venular dilation</td><td>Cyanide toxicity</td></tr>
+      <tr><td class="k">K⁺ openers</td><td>Hyperpolarize smooth muscle</td><td>Hypertrichosis; hyperglycemia</td></tr>
+    </table>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="hide">Hide all</button><button class="btn" data-a="show">Reveal all</button></div>
+  </div>
+</section>
+
+<section class="page" data-t="Rapid revision" data-g="reveal cards" data-p="Part 09 · Rapid revision">
+  <div class="part"><div class="pn">09</div><div><small>PART 09</small><b>Rapid revision</b><span>Numbers, mnemonics and the traps</span></div></div>
+  <h3><i>9.1</i>Numbers and mnemonics</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>140/90, 3 times</small><span>Sustained BP above 140/90 mmHg, measured on 3 occasions = hypertension.</span></div>
+    <div class="rvc" data-rv><small>T-A-C first</small><span><b>T</b>hiazides, <b>A</b>CEIs, long-acting <b>C</b>CBs: equally effective first line.</span></div>
+    <div class="rvc" data-rv><small>−pril, −sartan, −dipine</small><span>ACEI · ARB · dihydropyridine CCB.</span></div>
+    <div class="rvc" data-rv><small>Pregnancy pair and preeclampsia pair</small><span>Methyldopa or labetalol · labetalol or hydralazine.</span></div>
+    <div class="rvc" data-rv><small>Emergency IV trio</small><span><b>Nitroprusside, labetalol, fenoldopam</b>.</span></div>
+  </div>
+  <h3><i>9.2</i>Classic exam traps</h3>
+  <div class="ix"><div class="cap"><span>Recall · tap a card</span><em></em></div>
+    <div class="rvc" data-rv><small>Does the hormonal loop respond to a rise in BP?</small><span><b>No</b>, only to <b>decreases</b> in mean BP.</span></div>
+    <div class="rvc" data-rv><small>Postural hypotension: arteriolar or venular dilation?</small><span><b>Venular</b>, mainly from α1 blockade or ↓ sympathetic tone.</span></div>
+    <div class="rvc" data-rv><small>Which CCBs lower cardiac output?</small><span>Only <b>verapamil and diltiazem</b>; all CCBs lower TPR.</span></div>
+    <div class="rvc" data-rv><small>Do TCAs add to clonidine's effect?</small><span><b>No</b>, they <b>↓</b> the antihypertensive effect of α2 agonists.</span></div>
+    <div class="rvc" data-rv><small>Bosentan blocks which receptor?</small><span><b>ETA</b>, not ETB.</span></div>
+  </div>
+</section>
+
+<section class="page" data-t="Quick quiz" data-g="10 questions" data-p="Quick quiz">
+  <h3><i>✓</i>Quick quiz: which one is it?</h3>
+  <p style="font-size:.9em;color:var(--ink-2)">Ten questions, one at a time. Every answer is on the pages you just turned.</p>
+  <div class="ix" data-ix="quiz"><div data-k="qs"></div><div class="score" data-k="sc"></div>
+    <div class="row" style="justify-content:center;margin-top:.3em"><button class="btn gh" data-a="reset">Try again</button></div>
+    <script type="application/json">[
+["The hormonal (renin) feedback loop is activated by",["Increases in mean blood pressure","Decreases in mean blood pressure","Both increases and decreases","Baroreceptor discharge"],1,"Hypotension decreases renal blood flow, which releases renin."],
+["A first-dose syncope is characteristic of",["Prazosin","Clonidine","Losartan","Verapamil"],0,"α1 blockers: first-dose syncope, orthostatic hypotension, urinary incontinence."],
+["Which drug is used for opiate withdrawal?",["Methyldopa","Clonidine","Hydralazine","Minoxidil"],1,"Clonidine; methyldopa is the one used in pregnancy."],
+["ACE inhibitors differ from ARBs because ACE inhibitors",["Block AT1 receptors","Prevent bradykinin degradation","Increase aldosterone","Are safe in pregnancy"],1,"ARBs and aliskiren do not interfere with bradykinin degradation."],
+["Acute renal failure after an ACE inhibitor suggests",["Diabetic nephropathy","Bilateral renal artery stenosis","Heart failure","Hypokalemia"],1,"A listed side effect of the angiotensin blockers."],
+["Gingival hyperplasia is caused by",["Verapamil","Nifedipine","Hydralazine","Captopril"],1,"The ‘−dipines’ cause reflex tachycardia and gingival hyperplasia."],
+["Cyanide toxicity is a side effect of",["Hydralazine","Nitroprusside","Diazoxide","Fenoldopam"],1,"It is co-administered with nitrites and thiosulfate."],
+["Hyperglycemia from ↓ insulin release is caused by",["Minoxidil","Diazoxide","Nifedipine","Prazosin"],1,"Diazoxide is also used for insulinoma."],
+["The preferred antihypertensive for a patient with BPH is",["A β blocker","An α1 blocker","An ACEI","A thiazide"],1,"α1 blockers ↓ the tone of the urinary sphincters."],
+["Sildenafil lowers pulmonary pressure by",["Blocking ETA receptors","Inhibiting type V PDE and raising cGMP","Opening K⁺ channels","Acting as prostacyclin"],1,"↑ cGMP → pulmonary artery relaxation."]
+]</script>
+  </div>
+</section>

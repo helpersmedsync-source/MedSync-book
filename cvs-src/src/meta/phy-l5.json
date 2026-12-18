@@ -1,0 +1,41 @@
+{
+  "id": "phy-l5",
+  "title": "Arterial Blood Pressure",
+  "source": "CVS Med-5 ABP.pdf (Medicine 2025 › Semester 3 › CVS › Physiology › Lectures) · Cardiovascular Physiology Lecture (5), Dr. Sahar Greish",
+  "mnem": [
+    {"k": "num", "t": "120 (110–140) / 80 (60–90)", "b": "Normal systolic and diastolic pressures, mmHg."},
+    {"k": "num", "t": "40 mmHg", "b": "Pulse pressure = systolic − diastolic; reflects the <b>stroke volume</b>, other factors equal."},
+    {"k": "num", "t": "93 = 80 + 13", "b": "Mean arterial pressure = diastolic + <b>⅓ pulse pressure</b>."},
+    {"k": "num", "t": "100 · 50 · 20 · 4 · 0–2", "b": "Mean pressures: aorta · arterioles · capillaries · vena cava · right atrium."},
+    {"k": "num", "t": "15 (25/8) · 10 · 8 · 2–5", "b": "Pulmonary artery · pulmonary capillaries · pulmonary vein · left atrium."},
+    {"k": "num", "t": "4×", "b": "Tissue fluid volume compared with plasma volume: a <b>reservoir</b> for the plasma."},
+    {"k": "num", "t": "> 140 and/or > 90", "b": "Hypertension in adults; primary (essential) <b>90%</b>, secondary <b>10%</b>."},
+    {"k": "mnem", "t": "Sinus sings IX, Arch talks X", "b": "Carotid sinus → <b>glossopharyngeal</b>; aortic arch → <b>vagus</b>."},
+    {"k": "mnem", "t": "Accelerate · Decelerate · Sense", "b": "The three areas of the vasomotor centre; the sensory area is the <b>nucleus tractus solitarius</b>."},
+    {"k": "mnem", "t": "Fast · Middle · Slow", "b": "Nervous reflexes, the capillary fluid shift, then the hormones (ADH, RAS, ANP: “the slowly acting mechanism”)."},
+    {"k": "mnem", "t": "ADH holds, ANP lets go", "b": "More volume → <b>less ADH</b> (water lost) and <b>more ANP</b> (water and sodium lost)."},
+    {"k": "trap", "t": "Is mean pressure (120 + 80) ÷ 2?", "b": "No: diastolic + ⅓ pulse pressure = <b>93</b> mmHg."},
+    {"k": "trap", "t": "Are baroreceptors stimulated by a fall in BP?", "b": "No — they are stretch receptors stimulated by an <b>increase</b> in BP."},
+    {"k": "trap", "t": "Are chemoreceptors mainly for blood pressure?", "b": "No — mainly for <b>respiration</b>."},
+    {"k": "trap", "t": "Is 140/90 hypertension?", "b": "Not by the lecture's definition: it needs <b>greater than</b> 140 and/or <b>greater than</b> 90."}
+  ],
+  "written": [
+    {"q": "Define arterial blood pressure and give the four terms used to express it, with normal values.", "m": "The lateral pressure exerted by the column of blood on the wall of arteries. Systolic: maximum pressure during systole, 120 mmHg (110–140). Diastolic: minimum pressure during diastole, 80 mmHg (60–90). Pulse pressure: systolic − diastolic = 40 mmHg; reflects stroke volume if other factors are equal. Mean arterial pressure: average pressure = diastolic + ⅓ pulse pressure = 80 + 13 = 93 mmHg.", "r": "Definitions and normal values"},
+    {"q": "Describe the vasomotor centre: its site and its three areas.", "m": "Bilaterally in the reticular formation of the medulla oblongata and the lower pons. (i) Cardiac accelerator and vasoconstrictor centre: sympathetic; ↑ SA node firing, ↑ AV conduction, ↑ contractility; vasoconstriction of arterioles and venules. (ii) Cardiac decelerator centre: parasympathetic fibres in the vagus to the SA node, ↓ HR. (iii) Sensory area: nucleus tractus solitarius in the posterolateral medulla and pons, receiving impulses from baroreceptors, chemoreceptors and higher centres. Pressor and depressor areas show reciprocal innervation.", "r": "Nervous regulation › Vasomotor centre"},
+    {"q": "Describe the regulation of blood pressure by the baroreceptor mechanism.", "m": "Baroreceptors are stretch receptors stimulated by an increase in BP, in the carotid sinus (glossopharyngeal nerve) and the wall of the aortic arch (vagus nerve). ↑ BP → ↑ firing → NTS → stimulation of the cardiac decelerator centre (vagal ↓ HR) and, reciprocally, inhibition of the pressor area → ↓ HR and contractility, vasodilatation → BP falls to normal. ↓ BP does the reverse.", "r": "Nervous regulation › Baroreceptor mechanism"},
+    {"q": "Describe the chemoreceptor mechanism of the vasomotor centre.", "m": "Peripheral chemoreceptors are sensitive to lack of O₂, excess CO₂ and H⁺. A fall in BP reduces their blood flow, so O₂ falls and CO₂ and H⁺ rise; they are excited and stimulate the vasoconstrictor centre, so BP and blood flow rise. They play a major role in respiration rather than blood pressure.", "r": "Nervous regulation › Chemoreceptor mechanism"},
+    {"q": "Interpret the role of the higher centres in the control of ABP.", "m": "Cerebral cortex (limbic lobe and premotor): emotions lower or raise ABP; raises ABP before exercise. Hypothalamus: emotions lower or raise ABP; body temperature — in a hot environment, skin vasodilatation lowers peripheral resistance and ABP.", "r": "Nervous regulation › Higher centres"},
+    {"q": "Explain the capillary fluid-shift mechanism.", "m": "Tissue fluid is 4 times the plasma volume and acts as a reservoir. ↑ ABP → ↑ filtering (hydrostatic) and ↓ absorbing (osmotic) force → ↓ plasma volume → ↓ VR → ↓ COP → ↓ ABP. ↓ ABP → ↓ filtering and ↑ absorbing force → ↑ plasma volume → ↑ VR → ↑ COP → ↑ ABP.", "r": "Regulation of ABP › Capillary fluid-shift mechanism"},
+    {"q": "Describe the role of ADH and ANP in the regulation of ABP.", "m": "ADH: ↑ plasma volume → ↑ VR → stimulation of atrial volume receptors → impulses along the vagus to the hypothalamus → ↓ ADH → ↑ water excretion → ↓ plasma volume and ABP; the reverse with vomiting, diarrhea or hemorrhage. ANP: ↑ blood volume (↑ CVP, VR) stretches the atrial wall → ↑ ANP → ↑ excretion of H₂O and Na⁺ by the kidney → blood volume back to normal.", "r": "Hormonal mechanism › ADH, ANP"},
+    {"q": "Define hypertension, give its types and outline its treatment.", "m": "Systolic > 140 and/or diastolic > 90 mmHg in adults. Secondary (10%): due to known disease processes. Primary or essential (90%): complex, poorly understood processes. Treatment: lifestyle modification (stop smoking, lose weight, reduce sodium); then drugs, most commonly diuretics (↑ urine volume, ↓ blood volume) and β₁ blockers such as atenolol (↓ cardiac rate); ACE inhibitors and vasodilators in particular situations.", "r": "Hypertension › Definition, treatment"}
+  ],
+  "flags": [
+    "Several slides are figure-only and came through as titles with no readable text: 'Factors determining arterial blood pressure', the three 'Regulation of blood pressure by baroreceptor mechanism' flowcharts (only 'Stimulation of cardiac decelerator center' was legible), the second chemoreceptor slide, 'B – renin-angiotensin mechanism', the second ANP slide, 'Secondary hypertension' and the second 'Treatment of hypertension' slide. The book has no RAS pathway, no list of factors determining ABP and no causes of secondary hypertension; a human should add them from the slide images.",
+    "The ILOs mention physiological variations of ABP, but no slide text on them was found.",
+    "The baroreceptor reflex chain in the book and live figure was assembled from the lecture's own statements (stretch receptors, NTS, decelerator via vagus, pressor centre effects, reciprocal innervation) because the flowchart slides were images; check it against the slides.",
+    "The ILOs group control into rapidly acting, intermediate and long-term mechanisms; the slides only label the hormonal mechanism 'slowly acting'. The mapping nervous = fast, capillary fluid shift = intermediate is inferred.",
+    "Pressure table read from Table 4.1 in the PDF, whose text came out of order; the pairing vena cava 4 / right atrium 0–2 and large arteries 100 (120/80) matches the standard table but should be checked against the slide.",
+    "The lecture says chemoreceptor stimulation acts 'to stimulate vasoconstrictor center' and that peripheral chemoreceptors are involved; nothing on central chemoreceptors was used.",
+    "Live figures: the arterial wave shape and the reflex dynamics (heart-rate and pressure changes) are schematic; only 120/80, 40, 93 mmHg and the > 140 / > 90 definition are the lecture's numbers."
+  ]
+}

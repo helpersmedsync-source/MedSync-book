@@ -1,0 +1,41 @@
+{
+  "id": "pat-l3",
+  "title": "Atherosclerosis and hypertension",
+  "source": "L3 CVS.pdf (Medicine 2025 › Semester 3 › CVS › Pathology › Lectures) · cover title: Pathology of cardiovascular system part 1",
+  "mnem": [
+    {"k": "mnem", "t": "RACCB", "b": "Secondary hypertension: <b>R</b>enal · <b>A</b>drenal · <b>C</b>ardiovascular · <b>C</b>erebral · <b>B</b>lood."},
+    {"k": "mnem", "t": "PTFI", "b": "Cytokines from macrophages and SMCs: <b>PDGF, TNF, FGF, IL-1</b>."},
+    {"k": "mnem", "t": "Pink and smooth = benign", "b": "Hyalinosis in benign hypertension; <b>onion-skin</b> layers or <b>fibrinoid necrosis</b> in malignant."},
+    {"k": "mnem", "t": "Narrow = ischaemia, occlude = infarct", "b": "Complications of atherosclerosis; occlusion by <b>thrombosis or haemorrhage of the plaque</b>."},
+    {"k": "num", "t": "55 years", "b": "Family history: IHD in the patient or a sibling under 55."},
+    {"k": "num", "t": "45 years", "b": "Dyslipidaemia is the major risk factor under 45."},
+    {"k": "num", "t": "140/90 mmHg", "b": "Hypertension: a permanent elevation above this."},
+    {"k": "num", "t": "95% / 5%", "b": "Essential (after 40) / secondary hypertension."},
+    {"k": "num", "t": "45 · 45 · 5 · 5", "b": "Benign hypertension deaths: CHF · coronary · cerebral haemorrhage · renal failure."},
+    {"k": "num", "t": "280/180 mmHg", "b": "Example level reached in malignant hypertension."},
+    {"k": "num", "t": "Renal failure 95%", "b": "The main cause of death in malignant hypertension."},
+    {"k": "trap", "t": "Is the starting endothelial injury denuding?", "b": "<b>No, non-denuding.</b> Endothelial loss comes later, from oxidised LDL."},
+    {"k": "trap", "t": "Is a high HDL a risk factor?", "b": "<b>No, it is protective</b> (as in premenopausal females)."},
+    {"k": "trap", "t": "Is the heart enlarged in malignant hypertension?", "b": "<b>Usually within normal size.</b> Concentric LVH is benign hypertension."},
+    {"k": "trap", "t": "Is benign hypertension harmless?", "b": "<b>No.</b> Heart failure and coronary disease each cause 45% of its deaths."}
+  ],
+  "written": [
+    {"q": "Define atherosclerosis and mention its main manifestations.", "m": "From the Greek for 'hardening'; affects mainly large and medium-sized arteries; characterized by intimal lesions called atheroma (atheromatous or atherosclerotic plaques) that protrude into the vascular lumen. It is the most frequent arterial disease and causes roughly half of all deaths, manifesting as coronary artery disease and carotid atherosclerotic disease and stroke.", "r": "Atherosclerosis › definition"},
+    {"q": "Enumerate the risk factors of atherosclerosis.", "m": "Constitutional (non-modifiable): increasing age; male sex (female incidence rises after the menopause); family history of IHD in the patient or a sibling under 55. Potentially controllable: dyslipidaemia (major risk factor under 45; genetic or secondary to nephrotic syndrome, diabetes, hypothyroidism, high fat intake; LDL harmful, HDL protective), hypertension, diabetes mellitus, smoking, lack of physical exercise and stressful life patterns.", "r": "Atherosclerosis › risk factors"},
+    {"q": "Explain the pathogenesis of atherosclerosis (reaction to endothelial injury).", "m": "1) Non-denuding endothelial injury → monocytes adhere, are activated, imbibe LDL, enter the intima and become macrophages. 2) Macrophages release free radicals that oxidise LDL, which is toxic to endothelium → endothelial loss → exposure of subendothelial tissue → platelet adhesion and microthrombi. 3) Platelets release a mitogenic factor → SMC migration into the intima and proliferation. 4) Macrophages and SMCs secrete PDGF, TNF, FGF and IL-1, some mitogenic. 5) SMCs, macrophages and matrix accumulate LDL from plasma, enhanced by high blood LDL; SMCs and endothelial cells carry LDL receptors. Macrophages engulf lipid to form foam cells.", "r": "Atherosclerosis › pathogenesis"},
+    {"q": "Describe the gross and microscopic picture of an atheroma.", "m": "Gross: yellow-white elevation on the intima; the centre consists of semisolid yellow material. Microscopic: closely packed foam cells and lipid-containing smooth muscle cells.", "r": "Atherosclerosis › gross and microscopic"},
+    {"q": "Enumerate the complications of atherosclerosis.", "m": "Narrowing of the lumen → ischaemia. Complete occlusion → cut of blood supply (infarction); occlusion may be due to thrombosis or haemorrhage of the plaque.", "r": "Atherosclerosis › complications"},
+    {"q": "Define hypertension and classify it.", "m": "A permanent elevation of blood pressure above 140 mmHg systolic and 90 mmHg diastolic. By cause: primary (essential, idiopathic, 95%) and secondary or renal (5%). By severity and course: benign and malignant (either primary or secondary).", "r": "Hypertension › definition and classification"},
+    {"q": "Explain the pathogenesis of essential hypertension.", "m": "Uncertain; proposed to be high dietary sodium intake in a genetically predisposed individual. Genetic: gene defect in enzymes of aldosterone metabolism → increased aldosterone → increased salt and water resorption → plasma volume expansion. Environmental factors (stress, obesity, smoking, physical inactivity, high salt consumption) modify the impact of the genetic determinants.", "r": "Hypertension › essential"},
+    {"q": "Enumerate the causes of secondary hypertension.", "m": "Renal: chronic pyelonephritis, chronic glomerulonephritis, diabetes mellitus, some renal tumours. Adrenal: Conn's syndrome, Cushing's syndrome (ACTH), pheochromocytoma. Cardiovascular: coarctation of the aorta, arteriovenous shunts. Cerebral: increased intracranial tension (trauma, tumours, haemorrhage). Blood: especially polycythaemia.", "r": "Hypertension › secondary"},
+    {"q": "Compare benign and malignant hypertension.", "m": "Benign: very common, above 50, slow rise over years (below 200/100); concentric LV hypertrophy and LA hypertrophy; arteriolar hyalinosis, especially renal; deaths: CHF 45%, coronary 45%, cerebral haemorrhage 5%, renal failure 5%. Malignant: rare, young adults, rapid, e.g. 280/180; severe headache, retinal haemorrhages, exudates and papilloedema, renal impairment with albuminuria; heart usually normal size; hyperplastic (onion-skin) arteriolosclerosis and fibrinoid necrosis; poor prognosis, renal failure 95%.", "r": "Hypertension › benign and malignant"},
+    {"q": "Describe the microscopic vascular changes in malignant hypertension.", "m": "1) Hyperplastic arteriolosclerosis: onion-skin, concentric, laminated thickening of arteriolar walls with luminal narrowing; laminations of SMCs and thickened, reduplicated basement membrane. 2) Fibrinoid necrosis of arterioles and smallest arteries: homogeneous granular eosinophilic walls due to permeation of necrotic tissue by plasma constituents. Especially in the kidney.", "r": "Hypertension › malignant"}
+  ],
+  "flags": [
+    "The lecture's cover title is 'Pathology of cardiovascular system part 1' although it is L3; the book title 'Atherosclerosis and hypertension' was taken from its ILOs.",
+    "Benign hypertension is given as 'below 200/100'; the diastolic limit looks unusual (systolic limit 200 with diastolic 100). Kept as written.",
+    "Diabetes mellitus is listed among the renal diseases causing secondary hypertension; kept as written.",
+    "Essential hypertension is said to occur after 40, benign hypertension above 50; both kept as written.",
+    "Several slides are images only (slides 12, 15-17 and the hypertensive heart pictures); only their text could be used."
+  ]
+}

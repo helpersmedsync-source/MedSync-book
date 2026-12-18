@@ -1,0 +1,196 @@
+{
+ "id": "cvs",
+ "title": "Cardiovascular module",
+ "kicker": "MedSync Interactive Book · Year 2 · Semester 3",
+ "note": "Built from this year's CVS lectures (Medicine 2025 drive, Semester 3 › CVS). Biochemistry comes from last year's study material until this year's lecture is uploaded.",
+ "searchHint": "Try: Starling, preload, Fallot, Aschoff, statins, digoxin…",
+ "subjects": [
+  {
+   "name": "Physiology",
+   "short": "Physiology",
+   "color": "#2e86de",
+   "lectures": [
+    {
+     "id": "phy-l1",
+     "lec": "L1",
+     "title": "Cardiac properties I"
+    },
+    {
+     "id": "phy-l2",
+     "lec": "L2",
+     "title": "Cardiac properties II"
+    },
+    {
+     "id": "phy-l3",
+     "lec": "L3",
+     "title": "Cardiac cycle"
+    },
+    {
+     "id": "phy-l4",
+     "lec": "L4",
+     "title": "Cardiac output and venous return"
+    },
+    {
+     "id": "phy-l5",
+     "lec": "L5",
+     "title": "Arterial blood pressure"
+    }
+   ]
+  },
+  {
+   "name": "Anatomy",
+   "short": "Anatomy",
+   "color": "#d64545",
+   "lectures": [
+    {
+     "id": "ana-l1",
+     "lec": "L1",
+     "title": "Anatomy of the heart and pericardium"
+    },
+    {
+     "id": "ana-l2",
+     "lec": "L2",
+     "title": "Development and anomalies of the heart"
+    },
+    {
+     "id": "ana-l3",
+     "lec": "L3",
+     "title": "Main vessels in the body"
+    },
+    {
+     "id": "ana-l4",
+     "lec": "L4",
+     "title": "Development of the aortic arches and foetal circulation"
+    }
+   ]
+  },
+  {
+   "name": "Histology",
+   "short": "Histology",
+   "color": "#8a55e0",
+   "lectures": [
+    {
+     "id": "his-l1",
+     "lec": "L1",
+     "title": "The heart wall, cardiac muscle and arteries"
+    },
+    {
+     "id": "his-l2",
+     "lec": "L2",
+     "title": "Veins and capillaries"
+    }
+   ]
+  },
+  {
+   "name": "Pathology",
+   "short": "Pathology",
+   "color": "#c0392b",
+   "lectures": [
+    {
+     "id": "pat-l1",
+     "lec": "L1",
+     "title": "Degenerative valve disease, rheumatic fever and endocarditis"
+    },
+    {
+     "id": "pat-l2",
+     "lec": "L2",
+     "title": "Valvular lesions and congenital heart disease"
+    },
+    {
+     "id": "pat-l3",
+     "lec": "L3",
+     "title": "Atherosclerosis and hypertension"
+    },
+    {
+     "id": "pat-l4",
+     "lec": "L4",
+     "title": "Heart failure and ischaemic heart disease"
+    },
+    {
+     "id": "pat-l5",
+     "lec": "L5",
+     "title": "Cardiomyopathy, vasculitis, aneurysms, veins and vascular tumours"
+    }
+   ]
+  },
+  {
+   "name": "Microbiology",
+   "short": "Microbiology",
+   "color": "#1e9e62",
+   "lectures": [
+    {
+     "id": "mic-l1",
+     "lec": "L1",
+     "title": "Rheumatic fever and infective endocarditis"
+    },
+    {
+     "id": "mic-l2",
+     "lec": "L2",
+     "title": "Myocarditis and pericarditis"
+    },
+    {
+     "id": "mic-l3",
+     "lec": "L3",
+     "title": "Bloodstream infections, brucellosis and plague"
+    },
+    {
+     "id": "mic-l4",
+     "lec": "L4",
+     "title": "Plague"
+    }
+   ]
+  },
+  {
+   "name": "Pharmacology",
+   "short": "Pharmacology",
+   "color": "#16a3a3",
+   "lectures": [
+    {
+     "id": "pha-l1",
+     "lec": "L1",
+     "title": "Antihypertensives"
+    },
+    {
+     "id": "pha-l2",
+     "lec": "L2",
+     "title": "Drug treatment of hyperlipidemia"
+    },
+    {
+     "id": "pha-l3",
+     "lec": "L3",
+     "title": "Antiarrhythmics"
+    },
+    {
+     "id": "pha-l4",
+     "lec": "L4",
+     "title": "Drug treatment of ischemic heart disease"
+    }
+   ]
+  },
+  {
+   "name": "Parasitology",
+   "short": "Parasitology",
+   "color": "#b5651d",
+   "lectures": [
+    {
+     "id": "par-l1",
+     "lec": "L1",
+     "title": "Parasites affecting the cardiovascular system"
+    }
+   ]
+  },
+  {
+   "name": "Biochemistry",
+   "short": "Biochemistry",
+   "color": "#e0a422",
+   "lectures": [
+    {
+     "id": "bio-l1",
+     "lec": "L1",
+     "title": "Plasma lipids"
+    }
+   ]
+  }
+ ],
+ "libraryLine": "The written questions for every lecture. The team's pamphlets join here as they are finished."
+}
