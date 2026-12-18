@@ -46,6 +46,15 @@ def engine(name):
         t = t.replace(a, "let libTab = hasPam && Object.keys(PAM).length ? 'pam' : 'wr';")
         a = 'The pamphlet for every lecture, the written questions, and the deck.'; assert a in t
         t = t.replace(a, MODULE.get('libraryLine', a))
+    if name == 'shell.js' and MODULE.get('extras'):
+        # extra shelves after the subjects, e.g. a sample lecture for the lecturers
+        a = "  h += `<p class=\"foot\">${MODULE.note}</p>`;"; assert a in t
+        t = t.replace(a, """  for (const x of MODULE.extras || []){
+    h += `<section class="subj xtra"><h2><i style="background:${x.color}"></i>${x.title}</h2>${x.note ? `<p class="xnote">${x.note}</p>` : ''}<div class="shelf">`;
+    for (const it of x.items) h += `<a class="bk" href="${it.href}"><div class="sp" style="background:${x.color}"></div><div class="bd"><small>${it.kick}</small><b>${it.title}</b><div class="tg">${(it.tags || []).map(g => `<i>${g}</i>`).join('')}</div><em>${it.text}</em></div></a>`;
+    h += '</div></section>';
+  }
+""" + a)
     if name == 'vault.js':
         a = 'written into the 22 books, in one place. Tap'; assert a in t
         t = t.replace(a, 'written into the ${BOOKS.length} books, in one place. Tap')

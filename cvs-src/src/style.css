@@ -2,3 +2,6 @@
 .tplan{display:none}                        /* no batch study plan yet */
 [data-lib="pam"],[data-lib="dl"]{display:none} /* no pamphlets or Anki deck yet */
 [data-t="anki"]{display:none}               /* the Anki search needs a CVS deck */
+/* the lecturers' shelf: links, not books */
+a.bk{text-decoration:none}
+.xtra .xnote{margin:-4px 0 12px;color:#d9cfc0;font-size:.92em;max-width:70ch}

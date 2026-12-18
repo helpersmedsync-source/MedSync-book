@@ -192,5 +192,24 @@
    ]
   }
  ],
- "libraryLine": "The written questions for every lecture. The team's pamphlets join here as they are finished."
+ "libraryLine": "The written questions for every lecture. The team's pamphlets join here as they are finished.",
+ "extras": [
+  {
+   "title": "For the lecturers: how we'd like a lecture to look",
+   "color": "#c0392b",
+   "note": "A sample lecture to show the doctors what we're asking for: the written lecture beside a live 3D heart that changes as you read, with short Arabic notes and a question at the end.",
+   "items": [
+    {
+     "href": "demo/mitral-stenosis.html",
+     "kick": "Sample lecture",
+     "title": "Mitral stenosis",
+     "tags": [
+      "live 3D heart",
+      "read and scroll"
+     ],
+     "text": "Pathology · opens on its own page"
+    }
+   ]
+  }
+ ]
 }
