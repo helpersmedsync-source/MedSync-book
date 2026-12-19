@@ -15,6 +15,7 @@ css = (ENG / 'style.css').read_text() + '\n' + (HERE / 'reader' / 'reader.css').
 js = '\n'.join((ENG / f).read_text() for f in ['widgets.js', 'widgets2.js', 'widgets3.js', 'widgets4.js', 'widgets5.js', 'widgets6.js', 'widgets7.js', 'widgets8.js', 'widgets9.js'] if (ENG / f).exists())
 js += '\n' + '\n'.join(f.read_text() for f in sorted((HERE / 'src').glob('widgets_cvs_*.js')))
 rjs = (HERE / 'reader' / 'live.js').read_text() + '\n' + (HERE / 'reader' / 'heart3d.js').read_text() + '\n' + (HERE / 'reader' / 'reader.js').read_text()
+assert '</script' not in rjs.lower() and '</script' not in js.lower(), 'a script contains </script'
 out = REPO / 'cvs' / 'read'; out.mkdir(parents=True, exist_ok=True)
 # the 3D heart model (from the team's sample cvs/demo/mitral-stenosis.html, gzip), shared by every page
 import base64, hashlib

@@ -3919,10 +3919,18 @@ const J = {
   tof: [R([[-.26,-.16,-.06],[-.12,-.11,-.04],[-.01,-.10,-.03],[.08,-.02,-.01],[.125,.10,.02],[.10,.26,.06],[.0,.50,.10]]), BL, c => .08 + 1.3 * c.AO],
 };
 const PDA = cat([[.47,.95,-.19],[.475,.93,-.13],[.48,.90,-.07],[.485,.875,-.02]], 5);
+/* conduction system, drawn on the cut face: SA node -> internodal -> AV node -> His -> bundle branches -> Purkinje */
+const CS = {
+  atr: cat([[-.36,.62,.03],[-.30,.45,.04],[-.20,.26,.04],[-.11,.10,.03]], 8),
+  his: cat([[-.11,.10,.03],[-.05,.02,.03],[-.02,-.08,.03]], 6),
+  lbb: cat([[-.02,-.08,.03],[.03,-.25,.03],[.06,-.45,.02],[.08,-.65,.0],[.16,-.74,-.02],[.32,-.66,-.02],[.46,-.50,-.02]], 8),
+  rbb: cat([[-.02,-.08,.03],[-.05,-.28,.03],[-.07,-.50,.02],[-.12,-.66,.0],[-.26,-.66,-.01],[-.42,-.52,-.01]], 8),
+};
+const CSA = along(CS.atr), CSH = along(CS.his), CSL = along(CS.lbb), CSR = along(CS.rbb);
 const LV = [.31,-.33,-.13], COA = [.55,.74,-.30], COAX = V3.norm(V3.sub([.56,.70,-.31],[.48,.88,-.24]));
 const ASD = [0,.40,-.12], VSD = [-.01,-.24,-.04], HVSD = [0,-.10,-.03];
 /* states: p = shape, c = camera [target, r, yaw, pitch, roll], l = labels [text, point, offset] */
-const H0 = {hv:0,s:0,la:0,pv:0,pa:0,rvh:0,rvd:0,ven:0,thr:0,af:0,lung:0,cong:0,mi:0,ast:0,ai:0,lvd:0,lvh:0,asd:0,vsd:0,pda:0,coa:0,ps:0,tga:0,flow:1};
+const H0 = {veg:0,ive:0,inf:0,cond:0,hv:0,s:0,la:0,pv:0,pa:0,rvh:0,rvd:0,ven:0,thr:0,af:0,lung:0,cong:0,mi:0,ast:0,ai:0,lvd:0,lvh:0,asd:0,vsd:0,pda:0,coa:0,ps:0,tga:0,flow:1};
 const lab = {
   la:['Left atrium',[.50,.46,-.1],[.42,.36]], lv:['Left ventricle',[.47,-.36,-.1],[.42,-.42]],
   mv:['Mitral valve',[.33,-.04,.04],[.50,.04]], av:['Aortic valve',[.12,.13,.03],[-.40,.30]],
@@ -3952,6 +3960,10 @@ const ST = {
   'tof-ps':  {p:{vsd:1,hv:1,ps:1,rvh:.5}, jet:'tof', c:[[-.06,.20,.05],1.05,-.20,.14], l:[['3 · Narrow pulmonary outflow',[-.10,.12,.10],[-.38,.30]]]},
   'tof-rvh': {p:{vsd:1,hv:1,ps:1,rvh:1}, jet:'tof', c:[[-.06,-.14,0],1.30,-.10,.06], l:[['4 · Thick right ventricular wall',[-.56,-.36,0],[-.24,-.44]]]},
   tof: {p:{vsd:1,hv:1,ps:1,rvh:1}, jet:'tof', c:[[.0,.0,0],1.40,.30,.10], l:[['High VSD',[0,-.10,-.03],[-.34,.10]],['Aorta overrides',[.12,.13,.03],[.34,.34]],['Pulmonary stenosis',[-.10,.12,.10],[-.38,.36]],['RV hypertrophy',[-.56,-.36,0],[-.26,-.44]]]},
+  cond: {p:{cond:1}, rate:2.2, c:[[-.02,-.05,0],1.30,-.18,.06], l:[['SA node',[-.36,.62,.03],[-.34,.30]],['AV node',[-.11,.10,.03],[-.40,.04]],['Bundle of His',[-.05,.02,.03],[.30,.30]],['Bundle branches',[.03,-.25,.03],[.36,-.10]],['Purkinje fibres',[.32,-.66,-.02],[.30,-.36]]]},
+  veg: {p:{veg:1}, c:[[.26,.02,0],.62,.20,.30], l:[['Small vegetations on the mitral valve',[.38,-.04,.02],[.30,.30]],['and on the aortic valve',[.12,.16,.05],[-.40,.30]]]},
+  ive: {p:{ive:1}, c:[[.26,.02,0],.62,.20,.30], l:[['Large vegetations',[.41,-.06,.02],[.36,.30]]]},
+  inf: {p:{inf:1}, c:[[.20,-.20,0],1.20,.20,.10], l:[['Infarct in the left ventricular wall',[.50,-.40,-.1],[.30,-.36]]]},
   tgv: {p:{tga:1}, c:[[.0,.40,.05],1.30,.10,.14], l:[['Aorta: from the right ventricle, blue blood',[-.06,.70,.12],[-.30,.40]],['Pulmonary artery: from the left ventricle, red blood',[.20,.66,.30],[.30,-.20]]]},
 };
 const NAME = {1:'Left atrium',2:'Left ventricle',3:'Right atrium',4:'Right ventricle',5:'Aorta',6:'Pulmonary artery',7:'Pulmonary vein',8:'Superior vena cava',9:'Inferior vena cava',10:'Mitral valve',11:'Tricuspid valve',12:'Thrombus',13:'Lung'};
@@ -3962,12 +3974,15 @@ function deform(S){
   if (lv > .01){ bc.set([...LV, .62], 0); ba.set([.06 * S.lvd, .028 * S.lvh, 0, 0], 0); }
   if (S.coa > .01){ bc.set([...COA, .10], 4); ba.set([-.048 * S.coa, 0, 5, 0], 4); bx.set([...COAX, .78], 4); }
   if (S.tga > .5){ rt.set([.30,.36,.80,5, .82,.16,.14,6]); }
+  else if (S.inf > .5){ rt.set([.84,.66,.58,2], 0); }
   if (S.asd > .01){ ho.set([...ASD, .075 * S.asd], 0); hs.set([1.7,1,1,0], 0); }
   if (S.vsd > .01){ ho.set([...V3.mix(VSD, HVSD, S.hv), .07 * S.vsd], 4); hs.set([1.8,1,1,0], 4); }
   return {bc, ba, bx, rt, ho, hs};
 }
 /* parts drawn fresh every frame: valves, chordae, thrombus, ductus */
-function build(B, S, c, T){
+let H3D_beat = 0;
+function build(B, S, c, T, beat = 0){
+  H3D_beat = beat;
   B.reset();
   const s = S.s, mo = Math.max(c.MIT, .30 * S.mi), pml = .10 * s;
   B.av([.375,.035,-.04], .139, mo, Math.max(s, .15 * S.mi), [[.20,-.465+pml,-.06],[.53,-.445+pml,-.06]], -.04, 10);
@@ -3980,15 +3995,32 @@ function build(B, S, c, T){
   const pc = sc.map((v,i) => mix(v, scar[i], S.ps));
   B.semi([-.103,.085,.085], [.16,.65,.74], .092 * (1 + .3 * S.pa) * (1 - .32 * S.ps), c.AO * (1 - .72 * S.ps), pc);
   if (S.thr > .03){ const t = S.thr, w = .008 * Math.sin(T * 2.1); B.blob([.60 + .03 * S.la + w,.50,-.13], [.20*t,.135*t,.13*t], 1.3, [.44,.055,.075,.62], 4); }
+  if (S.cond > .02){ const k = S.cond, col = [.98,.80,.22,.75];
+    for (const P of [CS.atr, CS.his, CS.lbb, CS.rbb]) B.tube(P, .011 * k, col, 1, 6);
+    B.blob([-.36,.62,.03], [.035*k,.035*k,.035*k], 2, [.99,.86,.30,.8], 1, .05); B.blob([-.11,.10,.03], [.03*k,.026*k,.03*k], 3, [.99,.86,.30,.8], 1, .05);
+    /* the impulse: SA (beat .38) -> AV (.48), held at the AV node until .58, then down both branches by .68 */
+    const b = H3D_beat, imp = b < .38 || b > .70 ? null : b < .48 ? CSA.at((b - .38) / .10) : b < .58 ? [-.11,.10,.03] : b < .61 ? CSH.at((b - .58) / .03) : null;
+    const r = .045 * k, ic = [1,.97,.75,.9];
+    if (imp) B.blob(imp, [r,r,r], 5, ic, 1, .02);
+    else if (b >= .61 && b <= .70){ const u = (b - .61) / .09; B.blob(CSL.at(u), [r,r,r], 5, ic, 1, .02); B.blob(CSR.at(u), [r,r,r], 6, ic, 1, .02); } }
+  /* vegetations: rheumatic = a row of small warty beads along the closure line; infective = large friable masses */
+  if (S.veg > .02){ const k = S.veg; for (let i = 0; i < 9; i++){ const f = -1.1 + i * .275, r = .019 * k * (1 + .25 * Math.sin(i * 2.7));
+      B.blob([.375 + Math.cos(f) * .085, -.035 - .01 * Math.sin(i), -.04 + Math.sin(f) * .085], [r,r,r], 7 + i, [.97,.66,.58,.5], 3, .25);
+      B.blob([.121 + Math.cos(i * .7) * .055, .16, .018 + Math.sin(i * .7) * .055], [r*.8,r*.8,r*.8], 20 + i, [.97,.66,.58,.5], 3, .25); } }
+  if (S.ive > .02){ const k = S.ive;
+    B.blob([.41,-.06,.02], [.065*k,.05*k,.06*k], 3.3, [.70,.48,.36,.4], 4, .35); B.blob([.33,-.08,-.07], [.045*k,.04*k,.045*k], 5.1, [.70,.48,.36,.4], 4, .35);
+    B.blob([.15,.17,.05], [.045*k,.04*k,.04*k], 6.2, [.70,.48,.36,.4], 4, .35); }
   if (S.pda > .02) B.tube(PDA, v => .042 * S.pda * (1 - .25 * Math.sin(v * 3.14)), [.80,.22,.19,.70], 1, 12);
   return {n0, n1};
 }
-return {Lp, Rp, J, H0, ST, NAME, deform, build};
+return {Lp, Rp, J, H0, ST, NAME, deform, build, CS};
 })();
 
 /* ---------- the live figure ---------- */
 IX.heart3d = el => {
   const {V3, mix, cl, ease, cyc} = Live, {Lp, Rp, J, H0, ST, NAME} = H3D;
+  /* a page can add its own views in a JSON script with class "states" inside the figure: {"name":{p,c,l,jet,h,rate}} */
+  const own = el.querySelector('script.states'); if (own){ try { Object.assign(ST, JSON.parse(own.textContent)); } catch (e){ console.warn('heart states', e); } }
   const cv = el.querySelector('canvas'), lay = el.querySelector('.lay'), svg = el.querySelector('.ln'), tp = el.querySelector('.tip'), hint = el.querySelector('.h3hint');
   const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
   let stage = null, B, K, M, cur = el.dataset.start || 'n', S = {...H0}, cam = null, usr = {y:0, p:0}, drag = null, beat = 0, last = 0, T = 0, hi = 0, hiA = 0, hiT = 0, labs = [], slow = 0, fast = 0, vis = true, maxS = 1;
@@ -4013,7 +4045,7 @@ IX.heart3d = el => {
     dt = Math.min(dt, .05); T += dt;
     const st = ST[cur], g = {...H0, ...st.p};
     for (const k in g) S[k] = near(S[k], g[k], k === 'lung' ? 2.6 : 2.1, dt);
-    if (!still) beat = (beat + dt / 1.25) % 1;
+    if (!still) beat = (beat + dt / (st.rate || 1.25)) % 1;
     const c = cyc(beat), as = c.AS * (1 - S.af) + S.af * (.10 + .10 * Math.sin(T * 41) + .06 * Math.sin(T * 27));
     const W = el.clientWidth, Hh = el.clientHeight, dpr = Math.min(devicePixelRatio || 1, 2); stage.size(W, Hh, dpr); const asp = W / Hh;
     /* camera */
@@ -4024,7 +4056,7 @@ IX.heart3d = el => {
     const fit = Math.min(1, asp / .84), D = cam.r / Math.tan(.31) / fit + .15, sway = still ? 0 : 1;
     stage.sr = Math.max(1.5, cam.r * 1.35);
     stage.camera(cam.t, D, cam.y + usr.y + sway * .07 * Math.sin(T * .5), cl(cam.p + usr.p + sway * .02 * Math.sin(T * .37), -1.45, 1.45), 0, 0, asp, cam.o);
-    const {n0, n1} = H3D.build(B, S, c, T);
+    const {n0, n1} = H3D.build(B, S, c, T, beat);
     /* blood cells: the normal route, then the abnormal flow of this state in orange (or blue) */
     let n = 0; const s = S.s, put = (q, rad, col) => { const o = n * 8; K.d[o] = q[0]; K.d[o+1] = q[1]; K.d[o+2] = q[2]; K.d[o+3] = rad; K.d[o+4] = col[0]; K.d[o+5] = col[1]; K.d[o+6] = col[2]; K.d[o+7] = 1; n++; };
     for (const b of cells){
@@ -4050,7 +4082,9 @@ IX.heart3d = el => {
       put([p[0] + Math.cos(an) * rr, p[1] + Math.sin(an) * rr, p[2] + Math.sin(an * 1.3) * rr], .021 * f, col);
     }
     K.c = n;
-    hiA = near(hiA, T < hiT ? 1 : 0, 7, dt); if (T > hiT + .6 && hiA < .02) hi = 0; if (T > hiT) tip('');
+    if (T >= hiT && st.h){ hi = st.h; hiA = near(hiA, .55 + .1 * Math.sin(T * 3), 4, dt); }
+    else { hiA = near(hiA, T < hiT ? 1 : 0, 7, dt); if (T > hiT + .6 && hiA < .02) hi = 0; }
+    if (T > hiT) tip('');
     const w = {VS:c.VS, AS:as, LA:Math.max(S.la, .0), PVN:S.pv, PASZ:S.pa - .7 * S.ps, RVW:S.rvh, RVC:S.rvd, VEN:S.ven, SHORT:S.s};
     const dfm = H3D.deform(S);
     const L = [{g:M.heart, w, det:1, mix:S.rvh, ...dfm}, {g:stage.D, dyn:1, det:.55, from:0, to:n0}, {g:stage.D, dyn:1, det:.55, from:n0, to:n1}, {g:stage.D, dyn:1, det:.8, from:n1, to:stage.D.ni}, {g:K, cells:1, det:0}];

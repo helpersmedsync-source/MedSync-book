@@ -1,4 +1,4 @@
-// Render-free check of the 3D heart states: node tools/check_heart.mjs <model.gz> <state> <out.bin> [beat]
+// Render-free check of the 3D heart states: node tools/check_heart.mjs <model.gz> <state> <out.bin> [beat] [page.html with its own states]
 // Applies morphs, bulges, tints and holes the way the shaders do, adds the per-frame parts, and writes
 // a mesh for tools/render_heart.py (numpy rasterizer). Also prints label anchors and the camera.
 import fs from 'fs';
@@ -6,7 +6,8 @@ const dir = new URL('../reader/', import.meta.url).pathname;
 globalThis.IX = {};
 eval(fs.readFileSync(dir + 'live.js', 'utf8') + '\n;globalThis.Live=Live;');
 eval(fs.readFileSync(dir + 'heart3d.js', 'utf8') + '\n;globalThis.H3D=H3D;');
-const [,, model, k, out, beatArg] = process.argv;
+const [,, model, k, out, beatArg, page] = process.argv;
+if (page){ const m = fs.readFileSync(page, 'utf8').match(/<script type="application\/json" class="states">([\s\S]*?)<\/script>/); if (m) Object.assign(H3D.ST, JSON.parse(m[1].replace(/([\[,:\s-])\.(\d)/g, '$10.$2'))); }
 const M = await Live.load(fs.readFileSync(model));
 const st = H3D.ST[k]; if (!st) { console.error('no state', k); process.exit(1); }
 const S = {...H3D.H0, ...st.p}, c = Live.cyc(+(beatArg ?? .75));
@@ -37,7 +38,7 @@ const keep = []; for (let t = 0; t < I.length; t += 3){ let cut = false;
   if (!cut) keep.push(I[t], I[t+1], I[t+2]); }
 // per-frame parts
 const Dy = {f:new Float32Array(16000*13), ix:new Uint32Array(60000), st:13, nv:0, ni:0}, B = new Live.Build(Dy);
-H3D.build(B, S, c, 1);
+H3D.build(B, S, c, 1, +(beatArg ?? .75));
 const nv2 = Dy.nv, P2 = new Float32Array(nv2*3), C2 = new Uint8Array(nv2*4), R2 = new Uint8Array(nv2);
 for (let i = 0; i < nv2; i++){ for (let q = 0; q < 3; q++) P2[i*3+q] = Dy.f[i*13+q]; for (let q = 0; q < 3; q++) C2[i*4+q] = Math.min(255, Dy.f[i*13+6+q]*255); C2[i*4+3] = 255; R2[i] = Dy.f[i*13+12]; }
 const I2 = Dy.ix.slice(0, Dy.ni).map(x => x + n);
