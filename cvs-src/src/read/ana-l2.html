@@ -1,0 +1,478 @@
+<!-- Anatomy L2 · Development and anomalies of the heart
+     Source: "L2 Development and anomalies of the heart_BUC Modified.pdf" (Medicine 2025 › Semester 3 › CVS › Anatomy › Lectures).
+     Reading-book format: the figs block holds the figures, the main block the text. See cvs-src/reader/reader.js. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The adult heart · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"l2-avs": {"p":{}, "c":[[0,.04,0],1.10,0,.16], "l":[["Tricuspid orifice (right AV half)",[-.40,.035,-.03],[-.36,.34]],["Mitral orifice (left AV half)",[.375,.035,-.04],[.34,-.34]]]},
+"l2-ias": {"p":{}, "c":[[0,.38,-.12],.70,1.15,.22], "l":[["Interatrial septum",[0,.40,-.12],[-.34,.36]],["Left atrium",[.40,.42,-.1],[.30,.36]],["Right atrium",[-.40,.40,-.1],[-.36,-.30]]]},
+"l2-ra": {"p":{}, "h":3, "c":[[-.30,.10,0],1.55,-.45,.08], "l":[["Right atrium",[-.40,.40,-.1],[-.34,.12]],["Superior vena cava",[-.43,.92,.02],[-.30,.34]],["Inferior vena cava",[-.42,-.92,-.25],[-.30,-.30]]]},
+"l2-la": {"p":{}, "h":1, "c":[[.45,.35,-.1],1.10,.70,.18], "l":[["Left atrium",[.37,.39,-.16],[-.34,.34]],["Pulmonary veins",[.85,.38,-.11],[.30,-.34]]]},
+"l2-out": {"p":{}, "c":[[0,.14,.05],.95,0,.14], "l":[["Conus arteriosus (infundibulum) of RV",[-.103,.085,.085],[-.36,-.36]],["Aortic vestibule of LV",[.121,.10,.018],[.34,.36]]]},
+"l2-ivs": {"p":{}, "c":[[-.01,-.22,-.05],.75,.40,.12], "l":[["Interventricular septum",[-.01,-.24,-.04],[-.34,.36]],["Left ventricle",[.40,-.40,-.1],[.30,-.36]],["Right ventricle",[-.40,-.36,-.06],[-.36,-.36]]]},
+"l2-rv": {"p":{}, "h":4, "c":[[-.12,-.06,0],1.30,-.22,.10], "l":[["Inflowing rough part",[-.30,-.35,-.1],[-.34,-.36]],["Outflowing smooth part (infundibulum)",[-.103,.085,.085],[-.20,.38]]]},
+"l2-lv": {"p":{}, "h":2, "c":[[.18,-.08,0],1.30,.30,.10], "l":[["Inflowing rough part",[.31,-.33,-.13],[.32,-.36]],["Outflowing smooth part (aortic vestibule)",[.121,.10,.018],[-.10,.38]]]},
+"l2-ap": {"p":{}, "c":[[.05,.55,.1],1.15,0,.12], "l":[["Aorta",[0,.50,.10],[-.36,.30]],["Pulmonary trunk",[.07,.46,.31],[.34,-.30]]]},
+"l2-eis": {"p":{"vsd":1,"hv":1,"pa":.9,"rvh":.8}, "jet":"tof", "c":[[-.04,.08,0],1.42,.06,.08], "l":[["Shunt now right to left (blue)",[0,-.10,-.03],[.36,-.30]],["Wide pulmonary artery",[.12,.58,.42],[-.40,.28]],["Thick right ventricular wall",[-.56,-.36,0],[-.26,-.44]]]},
+"l2-tof1": {"p":{"vsd":1,"hv":1,"ps":1,"rvh":.5}, "jet":"tof", "c":[[-.06,.20,.05],1.05,-.20,.14], "l":[["1 · Pulmonary stenosis",[-.10,.12,.10],[-.38,.30]]]},
+"l2-tof2": {"p":{"vsd":1,"hv":1,"ps":.5}, "jet":"tof", "c":[[0,-.06,-.05],.70,.35,.12], "l":[["2 · Membranous IV septal defect",[0,-.10,-.03],[-.36,.36]]]},
+"l2-tof3": {"p":{"vsd":1,"hv":1,"ps":1,"rvh":1}, "jet":"tof", "c":[[-.06,-.14,0],1.30,-.10,.06], "l":[["3 · Right ventricular hypertrophy",[-.56,-.36,0],[-.24,-.44]]]},
+"l2-tof4": {"p":{"vsd":1,"hv":1,"ps":1,"rvh":1}, "jet":"tof", "c":[[.05,.10,0],1.05,.30,.12], "l":[["4 · Overriding aorta",[.12,.13,.03],[.34,.34]],["VSD",[0,-.10,-.03],[-.36,-.20]]]},
+"l2-tof": {"p":{"vsd":1,"hv":1,"ps":1,"rvh":1}, "jet":"tof", "c":[[0,0,0],1.40,.30,.10], "l":[["Pulmonary stenosis",[-.10,.12,.10],[-.38,.36]],["Membranous VSD",[0,-.10,-.03],[-.34,.10]],["RV hypertrophy",[-.56,-.36,0],[-.26,-.44]],["Overriding aorta",[.12,.13,.03],[.34,.34]]]},
+"l2-tgv3": {"p":{"tga":1,"asd":1,"vsd":1,"pda":1}, "c":[[.02,.30,0],1.45,.30,.14], "l":[["1 · Patent foramen ovale",[0,.40,-.12],[-.38,.20]],["2 · Patent IV foramen",[-.01,-.24,-.04],[-.34,-.34]],["3 · Patent ductus arteriosus",[.48,.90,-.08],[.30,.34]]]},
+"l2-pta": {"p":{"vsd":1,"hv":1}, "c":[[0,-.06,-.05],.75,.35,.12], "l":[["Membranous VSD (always present)",[0,-.10,-.03],[-.36,.36]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-loop" data-cap="The heart tube · drag the slider through the stages">
+  <div class="ix" data-ix="cvs_ana_loop">
+    <div class="cap"><span>Live · drag through the stages</span><em>ventral view, schematic</em></div>
+    <canvas class="plot" data-k="cv" style="aspect-ratio:1/.62"></canvas>
+    <div class="sl"><span>Stage</span><span data-k="pv"></span></div>
+    <input type="range" min="0" max="100" value="0" data-k="t" aria-label="Stage of heart tube development">
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{"stages": [[0, "Two tubes", "Two endothelial heart tubes"], [25, "A single tube", "A single primitive heart tube; the caudal end stays bifurcated"], [40, "Five dilatations", "Five dilatations"], [55, "Looping", "Bulboventricular loop"], [75, "S-shaped", "Spiraled S"], [92, "A common chamber", "Common chamber, auricles, AV canal"]]}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-tube" data-cap="The five dilatations of the heart tube, cranial to caudal, and what each forms">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 240">
+      <rect x="10" y="4" width="120" height="24" rx="7" fill="#0b1f45"/><text x="70" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Heart tube</text>
+      <text class="lbl s" x="70" y="40" text-anchor="middle">cranial (arterial end)</text>
+      <g class="zn" data-on="tr all"><rect x="20" y="46" width="100" height="30" rx="8"/></g>
+      <g class="zn" data-on="bc all"><rect x="20" y="82" width="100" height="30" rx="8"/></g>
+      <g class="zn" data-on="pv all"><rect x="20" y="118" width="100" height="30" rx="8"/></g>
+      <g class="zn" data-on="pa all"><rect x="20" y="154" width="100" height="30" rx="8"/></g>
+      <g class="zn" data-on="sv all"><rect x="20" y="190" width="100" height="30" rx="8"/></g>
+      <text class="lbl s" x="70" y="234" text-anchor="middle">caudal (venous end)</text>
+      <text class="lbl" x="70" y="64" text-anchor="middle">1 Truncus arteriosus</text>
+      <text class="lbl" x="70" y="100" text-anchor="middle">2 Bulbus cordis</text>
+      <text class="lbl" x="70" y="136" text-anchor="middle">3 Primitive ventricle</text>
+      <text class="lbl" x="70" y="172" text-anchor="middle">4 Primitive atrium</text>
+      <text class="lbl" x="70" y="208" text-anchor="middle">5 Sinus venosus</text>
+      <path d="M124 61H140M124 97H140M124 133H140M124 169H140M124 205H140" stroke="#9aa5b8" stroke-width="1.2" fill="none"/>
+      <text class="lbl s" x="144" y="58">Aorticopulmonary septum divides it</text><text class="lbl s" x="144" y="68">into the aorta and pulmonary trunk</text>
+      <text class="lbl s" x="144" y="94">Lower part → into primitive ventricle</text><text class="lbl s" x="144" y="104">Upper part → infundibulum (RV), aortic vestibule (LV)</text>
+      <text class="lbl s" x="144" y="130">Inflowing rough parts</text><text class="lbl s" x="144" y="140">of both ventricles</text>
+      <text class="lbl s" x="144" y="166">Rt half → auricle, anterior rough part of RA</text><text class="lbl s" x="144" y="176">Lt half → rough left auricle</text>
+      <text class="lbl s" x="144" y="202">Rt horn → smooth part of RA (sinus venarum)</text><text class="lbl s" x="144" y="212">Body + Lt horn → coronary sinus</text>
+      <text class="lbl s" x="144" y="222">Each horn: vitelline, umbilical, common cardinal v.</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All five</button><button class="chip sm" data-v="tr">Truncus</button><button class="chip sm" data-v="bc">Bulbus</button><button class="chip sm" data-v="pv">Ventricle</button><button class="chip sm" data-v="pa">Atrium</button><button class="chip sm" data-v="sv">Sinus venosus</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-pos" data-cap="Position of the heart tube before and after the head fold">
+  <div class="ix" data-ix="hl" data-start="b">
+    <svg class="map" viewBox="0 0 360 170">
+      <rect x="110" y="6" width="140" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Heart tube and pericardial cavity</text>
+      <g class="zn" data-on="b"><rect x="8" y="46" width="140" height="104" rx="10"/></g>
+      <g class="zn" data-on="a"><rect x="212" y="46" width="140" height="104" rx="10"/></g>
+      <text class="lbl" x="78" y="64" text-anchor="middle">Before the head fold</text>
+      <text class="lbl s" x="78" y="84" text-anchor="middle">Heart tube ventral to</text><text class="lbl s" x="78" y="95" text-anchor="middle">the pericardial cavity</text>
+      <text class="lbl s" x="78" y="112" text-anchor="middle">Caudal to septum transversum</text>
+      <text class="lbl s" x="78" y="128" text-anchor="middle">Cranial to the</text><text class="lbl s" x="78" y="139" text-anchor="middle">oropharyngeal membrane</text>
+      <text class="lbl" x="282" y="64" text-anchor="middle">After the head fold</text>
+      <text class="lbl s" x="282" y="84" text-anchor="middle">Both ventral to the foregut</text>
+      <text class="lbl s" x="282" y="100" text-anchor="middle">Cranial to septum transversum</text>
+      <text class="lbl s" x="282" y="118" text-anchor="middle">Heart tube dorsal to</text><text class="lbl s" x="282" y="129" text-anchor="middle">the pericardial cavity</text>
+      <path d="M152 98H206" stroke="#9aa5b8" stroke-width="1.6" fill="none"/><path d="M200 93L207 98L200 103" stroke="#9aa5b8" stroke-width="1.6" fill="none"/>
+      <text class="lbl" x="180" y="90" text-anchor="middle">180°</text><text class="lbl s" x="180" y="114" text-anchor="middle">rotation</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="b">Before</button><button class="chip sm" data-v="a">After</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-septa" data-cap="The four septa that partition the heart tube">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 230">
+      <rect x="110" y="4" width="140" height="26" rx="8" fill="#0b1f45"/><text x="180" y="21" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">The four septa</text>
+      <path d="M180 30V40M45 40H315M45 40V48M135 40V48M225 40V48M315 40V48" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="avs all"><rect x="5" y="48" width="80" height="40" rx="8"/></g>
+      <g class="zn" data-on="ias all sp op os ss fo"><rect x="95" y="48" width="80" height="40" rx="8"/></g>
+      <g class="zn" data-on="ivs all"><rect x="185" y="48" width="80" height="40" rx="8"/></g>
+      <g class="zn" data-on="aps all"><rect x="275" y="48" width="80" height="40" rx="8"/></g>
+      <text class="lbl" x="45" y="65" text-anchor="middle">1 AV septum</text><text class="lbl s" x="45" y="78" text-anchor="middle">(septum intermedium)</text>
+      <text class="lbl" x="135" y="65" text-anchor="middle">2 Interatrial</text><text class="lbl s" x="135" y="78" text-anchor="middle">primum + secundum</text>
+      <text class="lbl" x="225" y="65" text-anchor="middle">3 Interventricular</text><text class="lbl s" x="225" y="78" text-anchor="middle">muscular, bulbar, membr.</text>
+      <text class="lbl" x="315" y="65" text-anchor="middle">4 Aorticopulmonary</text><text class="lbl s" x="315" y="78" text-anchor="middle">spiral, truncal ridges</text>
+      <text class="lbl" x="180" y="114" text-anchor="middle">Formation of the interatrial septum</text>
+      <g class="zn" data-on="sp"><rect x="5" y="124" width="80" height="92" rx="8"/></g>
+      <g class="zn" data-on="op"><rect x="95" y="124" width="80" height="92" rx="8"/></g>
+      <g class="zn" data-on="os ss"><rect x="185" y="124" width="80" height="92" rx="8"/></g>
+      <g class="zn" data-on="fo"><rect x="275" y="124" width="80" height="92" rx="8"/></g>
+      <text class="lbl" x="45" y="142" text-anchor="middle">A</text><text class="lbl s" x="45" y="160" text-anchor="middle">Septum primum</text><text class="lbl s" x="45" y="172" text-anchor="middle">grows down from</text><text class="lbl s" x="45" y="184" text-anchor="middle">the roof; gap below</text><text class="lbl s" x="45" y="196" text-anchor="middle">= ostium primum</text>
+      <text class="lbl" x="135" y="142" text-anchor="middle">B</text><text class="lbl s" x="135" y="160" text-anchor="middle">Fuses with AV</text><text class="lbl s" x="135" y="172" text-anchor="middle">septum; upper part</text><text class="lbl s" x="135" y="184" text-anchor="middle">breaks down =</text><text class="lbl s" x="135" y="196" text-anchor="middle">ostium secundum</text>
+      <text class="lbl" x="225" y="142" text-anchor="middle">C</text><text class="lbl s" x="225" y="160" text-anchor="middle">Septum secundum</text><text class="lbl s" x="225" y="172" text-anchor="middle">to the right of</text><text class="lbl s" x="225" y="184" text-anchor="middle">primum; overlaps</text><text class="lbl s" x="225" y="196" text-anchor="middle">foramen secundum</text>
+      <text class="lbl" x="315" y="142" text-anchor="middle">D</text><text class="lbl s" x="315" y="160" text-anchor="middle">Foramen ovale:</text><text class="lbl s" x="315" y="172" text-anchor="middle">oblique channel</text><text class="lbl s" x="315" y="184" text-anchor="middle">between the 2</text><text class="lbl s" x="315" y="196" text-anchor="middle">incomplete septa</text>
+      <path d="M86 170H94M176 170H184M266 170H274" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Four septa</button><button class="chip sm" data-v="avs">AV</button><button class="chip sm" data-v="ias">Interatrial</button><button class="chip sm" data-v="sp">A</button><button class="chip sm" data-v="op">B</button><button class="chip sm" data-v="os">C</button><button class="chip sm" data-v="fo">D</button><button class="chip sm" data-v="ivs">IV</button><button class="chip sm" data-v="aps">AP</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-anom" data-cap="Classification of congenital anomalies of the heart and great vessels">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 236">
+      <rect x="95" y="4" width="170" height="26" rx="8" fill="#0b1f45"/><text x="180" y="21" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Congenital anomalies</text>
+      <path d="M180 30V40M60 40H300M60 40V48M180 40V48M300 40V48" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="pos all"><rect x="4" y="48" width="112" height="70" rx="8"/></g>
+      <g class="zn" data-on="avc all"><rect x="124" y="48" width="112" height="70" rx="8"/></g>
+      <g class="zn" data-on="ias all"><rect x="244" y="48" width="112" height="70" rx="8"/></g>
+      <g class="zn" data-on="ivs all"><rect x="64" y="132" width="112" height="70" rx="8"/></g>
+      <g class="zn" data-on="aps all"><rect x="184" y="132" width="112" height="70" rx="8"/></g>
+      <text class="lbl" x="60" y="66" text-anchor="middle">1 Position</text><text class="lbl s" x="60" y="84" text-anchor="middle">Dextrocardia</text><text class="lbl s" x="60" y="98" text-anchor="middle">Ectopia cordis</text>
+      <text class="lbl" x="180" y="66" text-anchor="middle">2 AV canal</text><text class="lbl s" x="180" y="84" text-anchor="middle">Persistent (common)</text><text class="lbl s" x="180" y="98" text-anchor="middle">AV canal</text>
+      <text class="lbl" x="300" y="66" text-anchor="middle">3 Interatrial septum</text><text class="lbl s" x="300" y="84" text-anchor="middle">ASD: secundum, primum</text><text class="lbl s" x="300" y="98" text-anchor="middle">Probe patent foramen ovale</text>
+      <text class="lbl" x="120" y="150" text-anchor="middle">4 Interventricular</text><text class="lbl s" x="120" y="168" text-anchor="middle">VSD (membranous)</text><text class="lbl s" x="120" y="182" text-anchor="middle">→ Eisenmenger complex</text>
+      <text class="lbl" x="240" y="150" text-anchor="middle">5 AP septum</text><text class="lbl s" x="240" y="166" text-anchor="middle">Tetralogy of Fallot</text><text class="lbl s" x="240" y="178" text-anchor="middle">Transposition of great vessels</text><text class="lbl s" x="240" y="190" text-anchor="middle">Persistent truncus arteriosus</text>
+      <text class="lbl s" x="180" y="224" text-anchor="middle">ASD and VSD: left-to-right, non-cyanotic · AP septum group: right-to-left, cyanotic</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All five</button><button class="chip sm" data-v="pos">Position</button><button class="chip sm" data-v="avc">AV canal</button><button class="chip sm" data-v="ias">Interatrial</button><button class="chip sm" data-v="ivs">Interventricular</button><button class="chip sm" data-v="aps">AP septum</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>ANATOMY · LECTURE 2</small>
+  <h1>Development and anomalies of the heart</h1>
+  <p>Development of Cardiovascular System</p>
+  <ul class="toc"><li><a href="#p1">1 The heart tube</a></li><li><a href="#p2">2 The definitive chambers</a></li><li><a href="#p3">3 Congenital anomalies</a></li><li><a href="#p4">4 Master comparison</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>The heart tube</b><span>Origin · formation · subdivisions · venous end · position · cardiac loop</span></div></div>
+
+<section class="rs" data-fig="tube" data-v="all">
+  <h2><i>1.1</i>Development of the heart</h2>
+  <ul>
+    <li>The heart is <b>mesodermal</b> in origin.</li>
+    <li>It develops from the <b>primitive heart tube</b>, which forms from mesenchyme in the <b>cardiogenic area</b> of the cranial end of the embryo.</li>
+    <li><b>Neural crest cells</b> migrating from the region of the hindbrain play an important role in cardiac development.</li>
+    <li>This tube forms the <b>endocardium</b> of the heart.</li>
+    <li>The <b>splanchnic mesoderm</b> surrounding the primitive heart tube forms <b>myocardium and epicardium</b>.</li>
+    <li>The heart starts functioning at the <b>end of the third week</b> of intrauterine life.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="loop" data-cap="Two endothelial tubes fuse craniocaudally · drag the slider to the start">
+  <h2><i>1.2</i>Cardiogenic area &amp; formation of the heart tube</h2>
+  <div class="card"><small>Cardiogenic area</small>An area at the <b>cranial end of the trilaminar embryonic disc</b> between the <b>septum transversum</b> and the <b>prochordal plate</b> (buccopharyngeal membrane).</div>
+  <ul class="chain">
+    <li data-fig="loop" data-cap="Two endothelial heart tubes · drag the slider to the start">The mesenchymal cells in the cardiogenic area form <b>two endothelial heart tubes</b>.</li>
+    <li data-fig="loop" data-cap="The tubes fuse into a single tube, the caudal end stays bifurcated · drag to “A single tube”">These tubes fuse with each other in a <b>craniocaudal direction</b> to form a <b>single primitive heart tube</b>; fusion of the 2 tubes occurs due to <b>lateral folding</b>.</li>
+    <li data-fig="loop" data-cap="The caudal end stays bifurcated · drag to “A single tube”">However, the <b>caudal ends</b> of the two heart tubes <b>fail to fuse</b> with each other. As a result, the caudal end of the heart tube remains <b>bifurcated</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="tube" data-v="all">
+  <h2><i>1.3</i>Subdivisions of the heart tube</h2>
+  <p>By a process of <b>unequal growth of its walls</b>, the heart tube develops along its length <b>five dilatations</b> which represent the various regions of the heart. From cranial to caudal end:</p>
+  <ol class="chain">
+    <li data-fig="tube" data-v="tr">1 · Truncus arteriosus</li>
+    <li data-fig="tube" data-v="bc">2 · Bulbus cordis</li>
+    <li data-fig="tube" data-v="pv">3 · Primitive ventricle</li>
+    <li data-fig="tube" data-v="pa">4 · Primitive atrium</li>
+    <li data-fig="tube" data-v="sv">5 · Sinus venosus</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="tube" data-v="sv" data-cap="The sinus venosus: the venous end of the tube">
+  <h2><i>1.4</i>Venous end of the heart tube</h2>
+  <ul>
+    <li>The <b>sinus venosus</b> is the venous end of this tube.</li>
+    <li>Since the fusion of the heart tube is <b>partial</b> in the region of the sinus venosus, it consists of:
+      <ul><li>a <b>central part</b> that communicates with the primitive atrium, and</li><li><b>right and left horns</b> of the sinus venosus that represent the <b>unfused caudal parts</b> of the two heart tubes.</li></ul></li>
+  </ul>
+  <div class="card"><small>Each horn receives three primitive veins</small><ol type="a"><li><b>Vitelline</b> vein from the yolk sac</li><li><b>Umbilical</b> vein from the placenta</li><li><b>Common cardinal</b> vein from the body wall</li></ol></div>
+</section>
+
+<section class="rs" data-fig="pos" data-v="b">
+  <h2><i>1.5</i>Position of the heart tube in relation to the pericardial cavity</h2>
+  <ul class="chain">
+    <li data-fig="pos" data-v="b"><b>Before</b> the formation of the head fold, the endothelial heart tube lies <b>ventral to the pericardial cavity</b>, caudal to the septum transversum and cranial to the oropharyngeal membrane.</li>
+    <li data-fig="pos" data-v="b" data-cap="The head fold turns the pericardial cavity and heart tube through 180°">During formation of the head fold, the pericardial cavity and heart tube undergo <b>180° rotation</b>.</li>
+    <li data-fig="pos" data-v="a">Therefore, <b>after</b> the formation of the head fold, the pericardial cavity and heart tube come to lie <b>ventral to the foregut</b> and <b>cranial to the septum transversum</b>, with the heart tube lying <b>dorsal to the pericardial cavity</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="loop" data-cap="The cardiac loop · drag the slider from “Looping” to “A common chamber”">
+  <h2><i>1.6</i>Formation of the cardiac loop</h2>
+  <ol class="chain">
+    <li data-fig="loop" data-cap="Bulbus cordis and primitive ventricle grow rapidly · drag to “Looping”">As development progresses, the sacculated heart tube, particularly the <b>bulbus cordis and primitive ventricle</b>, grows rapidly.</li>
+    <li data-fig="loop" data-cap="The U-shaped cardiac loop · drag to “Looping”">Since the <b>arterial and venous ends</b> of the heart tube are <b>fixed</b>, it gradually invaginates into the pericardial cavity and bends in a <b>‘U’ shaped</b> manner forming a <b>cardiac loop</b>.</li>
+    <li data-fig="loop" data-cap="The bulboventricular loop · drag to “Looping”">The <b>bulbus cordis</b> forms the <b>cephalic limb</b> of the loop and the <b>primitive ventricle</b> forms the <b>caudal limb</b>. This part is called the <b>bulboventricular loop</b>.</li>
+    <li data-fig="loop" data-cap="The “spiraled S” · drag to “S-shaped”">At the same time both the <b>atrium and sinus venosus shift in a cranial direction</b> until both lie <b>dorsal and cranial</b> to the truncus arteriosus, bulbus cordis and ventricle. The heart tube now becomes <b>“spiraled S” shaped</b>.</li>
+    <li data-fig="loop" data-cap="A common chamber · drag to the end">The <b>bulboventricular sulcus disappears</b>, and bulbus cordis and primitive ventricle together form a <b>common chamber</b>.</li>
+    <li data-fig="loop" data-cap="The auricles · drag to the end">The atrial chamber that lies behind the truncus arteriosus expands and projects forwards on either side of the truncus arteriosus as <b>auricles</b>.</li>
+    <li data-fig="loop" data-cap="The AV canal · drag to the end">The atrioventricular junction remains <b>narrow</b> and forms the <b>atrioventricular canal</b>.</li>
+  </ol>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>The definitive chambers of the heart</b><span>The four septa · sinus venosus · adult atria · bulbus cordis · adult ventricles</span></div></div>
+
+<section class="rs" data-fig="septa" data-v="all">
+  <h2><i>2.1</i>Development of the definitive chambers</h2>
+  <p>The primitive heart tube has a <b>single lumen</b>. This lumen is partitioned into four definitive chambers by the formation of <b>four septa</b>:</p>
+  <ol>
+    <li data-fig="septa" data-v="avs">Atrioventricular septum</li>
+    <li data-fig="septa" data-v="ias">Interatrial septum</li>
+    <li data-fig="septa" data-v="ivs">Interventricular septum</li>
+    <li data-fig="septa" data-v="aps">Aorticopulmonary septum</li>
+  </ol>
+  <div class="nb" data-fig="heart" data-v="n" data-cap="The adult heart: four definitive chambers"><b>In addition</b> to the formation of septa, other embryological events such as <b>regression and absorption of the sinus venosus into the right atrium</b> and <b>absorption of pulmonary veins into the left atrium</b> also help in the formation of the definitive chambers of the heart.</div>
+</section>
+
+<section class="rs" data-fig="septa" data-v="avs">
+  <h2><i>2.2</i>Formation of the atrioventricular septum = septum intermedium</h2>
+  <ol class="chain">
+    <li>Two thickenings appear, one on the <b>dorsal wall</b> and one on the <b>ventral wall</b> of the atrioventricular (AV) canal.</li>
+    <li>These are called <b>endocardial cushions</b>.</li>
+    <li data-fig="heart" data-v="l2-avs" data-cap="The AV canal divided into right and left halves">They grow towards each other and fuse together to form the <b>AV septum</b> (also called <b>septum intermedium</b>) that divides the AV canal into <b>right and left AV halves</b>.</li>
+    <li data-fig="heart" data-v="l2-avs" data-cap="Their ventricular openings: the tricuspid and mitral orifices">The greater parts of the right and left halves of the AV canal become <b>absorbed</b>, each into the corresponding atrium, while their ventricular openings become the <b>tricuspid and mitral orifices</b>.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="septa" data-v="ias">
+  <h2><i>2.3</i>Formation of the interatrial septum</h2>
+  <p>The interatrial septum is formed by two vertical septa: <b>septum primum</b> and <b>septum secundum</b>.</p>
+  <div class="cards">
+    <div class="card" data-fig="septa" data-v="sp"><small>Septum primum</small><ul>
+      <li>Starts developing from the <b>roof</b> of the primitive atrial chamber a little <b>to the left</b> of the opening of the sinus venosus.</li>
+      <li>It is <b>crescent shaped</b>. It grows downward towards the septum intermedium (AV septum).</li>
+      <li>The opening between the lower edge of septum primum and septum intermedium is called <b>ostium primum</b>.</li>
+      <li data-fig="septa" data-v="op">As septum primum fuses with the AV septum (septum intermedium), the <b>upper part</b> of septum primum <b>breaks down</b>. The opening thus formed is called <b>ostium secundum</b>.</li></ul></div>
+    <div class="card" data-fig="septa" data-v="os"><small>Septum secundum</small><ul>
+      <li>A second <b>crescent-shaped</b> septum now arises from the roof of the primitive atrial chamber <b>immediately to the right</b> of septum primum. It is called septum secundum.</li>
+      <li>It grows downward towards the septum intermedium till it <b>overlaps the foramen secundum</b>.</li>
+      <li data-fig="septa" data-v="fo">Now the two atria communicate by the <b>oblique channel</b> which lies between the 2 incomplete septa, which is known as the <b>foramen ovale</b>.</li></ul></div>
+  </div>
+  <p data-fig="heart" data-v="l2-ias" data-cap="The adult interatrial septum, seen from the left side, between the two atria">The result in the adult heart: the interatrial septum between the right and left atria.</p>
+</section>
+
+<section class="rs" data-fig="tube" data-v="sv" data-cap="The sinus venosus: body and two horns">
+  <h2><i>2.4</i>Fate of the sinus venosus</h2>
+  <ul class="chain">
+    <li>Initially, the sinus venosus is a <b>separate chamber</b> of the heart.</li>
+    <li>It consists of a small transverse part called the <b>body</b> and two horns, <b>right and left</b>.</li>
+    <li>At first the sinus venosus opens into the primitive atrium by the <b>sinoatrial orifice</b> and its two horns are of <b>equal size</b>.</li>
+    <li data-fig="heart" data-v="l2-ra" data-cap="The right side receives most of the venous blood: right atrium, SVC and IVC">However, due to the <b>left-to-right shunts</b> of blood which occur in the venous system during the <b>fourth and fifth weeks</b> of development, most of the venous blood is drained into the <b>right horn</b> of the sinus venosus.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l2-ra" data-cap="Right atrium (lit), superior and inferior venae cavae">
+  <h2><i>2.5</i>Summary of fate of the sinus venosus</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Part of sinus venosus</th><th>Fate</th></tr>
+    <tr data-fig="heart" data-v="l2-ra" data-cap="The smooth part of the right atrium (sinus venarum)"><td>The right horn</td><td>Smooth part of right atrium (sinus venarum)</td></tr>
+    <tr data-fig="heart" data-v="l2-ra" data-cap="The superior vena cava"><td>Right common cardinal vein</td><td>Intrapericardial part of SVC</td></tr>
+    <tr data-fig="heart" data-v="l2-ra" data-cap="The inferior vena cava, opening into the right atrium"><td>Termination of right vitelline vein</td><td>Terminal part of IVC opening into right atrium</td></tr>
+    <tr data-fig="tube" data-v="sv"><td>Right umbilical vein</td><td>Disappears</td></tr>
+    <tr data-fig="tube" data-v="sv" data-cap="Body and left horn → coronary sinus (not shown in the 3D model)"><td>The body and left horn</td><td>Coronary sinus</td></tr>
+    <tr data-fig="tube" data-v="sv"><td>Left common cardinal vein</td><td>Oblique vein of left atrium</td></tr>
+    <tr data-fig="tube" data-v="sv"><td>Left umbilical and vitelline veins</td><td>Loose connection with the sinus</td></tr>
+    <tr data-fig="heart" data-v="l2-ra" data-cap="Right atrium: the right venous valve forms the crista terminalis and the IVC and coronary sinus valves (not modelled)"><td>Right venous valve</td><td>Crista terminalis, valve of IVC and valve of coronary sinus</td></tr>
+    <tr data-fig="heart" data-v="l2-ias" data-cap="The interatrial septum"><td>Left venous valve</td><td>Fuses with the interatrial septum</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l2-ra" data-cap="The adult right atrium (lit)">
+  <h2><i>2.6</i>The adult right atrium is formed from</h2>
+  <ul class="chain">
+    <li data-fig="tube" data-v="pa">The <b>right half of the primitive atrium</b> → forms the <b>auricle</b> and the <b>anterior rough part</b> of the right atrium (atrium proper).</li>
+    <li data-fig="heart" data-v="l2-ra" data-cap="The smooth part of the right atrium, between the venae cavae">The <b>right horn of the sinus venosus</b> and the added part of the <b>right half of the AV canal</b> → form the <b>smooth part</b> of the right atrium (sinus venarum and most ventral smooth part).</li>
+    <li>The <b>right venous valve</b> → crista terminalis, valve of inferior vena cava and valve of coronary sinus.</li>
+    <li data-fig="heart" data-v="l2-ias" data-cap="The interatrial septum">The <b>interatrial septum</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l2-la" data-cap="The left atrium (lit) and the pulmonary veins opening into it">
+  <h2><i>2.7</i>Absorption of pulmonary veins into the left atrium</h2>
+  <ul class="chain">
+    <li>Initially, a <b>single</b> embryonic primordial pulmonary vein develops as an outgrowth of the <b>posterior left atrial wall</b>, just to the left of the septum primum. It then divides into <b>right and left</b> pulmonary veins.</li>
+    <li data-fig="heart" data-v="l2-la" data-cap="Four pulmonary veins open into the left atrium">Gradually, as the atrium expands, the parts of the pulmonary veins nearest to the atrium are <b>absorbed into the atrium</b>. As a result, <b>four separate veins</b>, two from each side, come to open into the left atrium.</li>
+  </ul>
+  <div class="card"><small>Thus, the adult left atrium is formed from</small><ol>
+    <li data-fig="tube" data-v="pa">The <b>left half of the primitive atrium</b> → forms the rough <b>left auricle</b>.</li>
+    <li data-fig="heart" data-v="l2-la" data-cap="Absorbed pulmonary veins: the posterior smooth part of the left atrium">The <b>absorbed portions of pulmonary veins</b> → <b>posterior smooth part</b>.</li>
+    <li data-fig="heart" data-v="l2-avs" data-cap="The left half of the AV canal (mitral orifice)">The added part of the <b>left half of the atrioventricular canal</b>.</li>
+    <li data-fig="heart" data-v="l2-ias" data-cap="The interatrial septum">The <b>interatrial septum</b>.</li></ol></div>
+</section>
+
+<section class="rs" data-fig="tube" data-v="bc">
+  <h2><i>2.8</i>Bulbus cordis</h2>
+  <ul>
+    <li>Its <b>lower part</b> is incorporated into the primitive ventricle.</li>
+    <li data-fig="heart" data-v="l2-out" data-cap="The smooth outflowing parts: infundibulum of the RV and aortic vestibule of the LV">Its <b>upper part</b> will form the <b>smooth outflowing parts</b> of both ventricles, namely the <b>conus arteriosus (infundibulum)</b> of the right ventricle and the <b>aortic vestibule</b> of the left ventricle.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="septa" data-v="ivs">
+  <h2><i>2.9</i>Formation of the interventricular septum</h2>
+  <p>The interventricular septum develops from three parts: <b>1. Muscular part · 2. Bulbar part · 3. Membranous part.</b> These three parts develop from <b>three different sources</b>.</p>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="l2-ivs" data-cap="The interventricular septum between the two ventricles"><small>1 · Muscular part</small><ul>
+      <li>Develops from the <b>floor of the primitive ventricle</b> as a <b>median muscular ridge</b> that grows upward from the floor of the primitive ventricle (<b>near its apex</b>) and reaches almost up to the <b>AV cushions</b>. It forms the muscular part of the IV septum.</li>
+      <li>It has an <b>upper concave free edge</b>.</li>
+      <li>An <b>interventricular foramen</b> exists between the free edge of the muscular part of the interventricular septum and the fused endocardial cushions.</li></ul></div>
+    <div class="card" data-fig="septa" data-v="ivs"><small>2 · Bulbar part</small><ul>
+      <li>Two <b>bulbar ridges</b>, right and left, develop in the <b>distal part of the bulbus cordis</b> and grow towards the developing muscular part.</li>
+      <li data-fig="heart" data-v="l2-out" data-cap="The bulbar part separates the infundibulum from the aortic vestibule">The two ridges fuse together to form the bulbar part of the interventricular septum that now separates the <b>infundibulum</b> from the <b>aortic vestibule</b>.</li></ul></div>
+    <div class="card" data-fig="heart" data-v="l2-ivs" data-cap="The upper part of the interventricular septum"><small>3 · Membranous part</small>The <b>interventricular foramen</b>, located between the upper free edge of the muscular part of the interventricular septum and the lower margin of the bulbar part, becomes filled with the <b>membranous part</b> of the interventricular septum.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l2-rv" data-cap="The right ventricle (lit)">
+  <h2><i>2.10</i>Adult right and left ventricles are formed from</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="l2-rv" data-cap="The right ventricle: rough inflowing part and smooth infundibulum"><small>Right ventricle</small><ul><li><b>Inflowing rough part</b> develops from the <b>primitive ventricle</b>.</li><li><b>Outflowing smooth part (infundibulum)</b> develops from the <b>bulbus cordis</b>.</li></ul></div>
+    <div class="card" data-fig="heart" data-v="l2-lv" data-cap="The left ventricle: rough inflowing part and smooth aortic vestibule"><small>Left ventricle</small><ul><li><b>Inflowing rough part</b> develops from the <b>primitive ventricle</b>.</li><li><b>Outflowing smooth part (aortic vestibule)</b> develops from the <b>bulbus cordis</b>.</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="septa" data-v="aps">
+  <h2><i>2.11</i>Formation of the aorticopulmonary septum</h2>
+  <ul class="chain">
+    <li data-fig="heart" data-v="l2-ap" data-cap="The truncus is divided into the aorta and the pulmonary trunk">The aorticopulmonary septum is a <b>spiral septum</b> that divides the <b>truncus arteriosus</b> into the <b>aorta and pulmonary trunk</b>. It develops from <b>two truncal ridges</b>.</li>
+    <li data-fig="tube" data-v="tr">The truncal ridges develop due to proliferation of mesenchymal cells derived from <b>neural crest cells</b> that migrate into the walls of the truncus arteriosus.</li>
+    <li data-fig="heart" data-v="l2-ap" data-cap="Aorta and pulmonary trunk">The truncal ridges grow and fuse with each other to form the <b>spiral septum</b>.</li>
+  </ul>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Congenital anomalies of the heart and great vessels</b><span>Position · AV canal · interatrial · interventricular · aorticopulmonary septum</span></div></div>
+
+<section class="rs" data-fig="anom" data-v="all">
+  <h2><i>3.1</i>Classification</h2>
+  <ol>
+    <li data-fig="anom" data-v="pos">Anomalies of <b>position</b></li>
+    <li data-fig="anom" data-v="avc">Anomalies of the <b>atrioventricular canal</b></li>
+    <li data-fig="anom" data-v="ias">Anomalies of the <b>interatrial septum</b></li>
+    <li data-fig="anom" data-v="ivs">Anomalies of the <b>interventricular septum</b></li>
+    <li data-fig="anom" data-v="aps">Anomalies of the <b>aorticopulmonary septum</b></li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="anom" data-v="pos">
+  <h2><i>3.2</i>Anomalies of position</h2>
+  <div class="cards">
+    <div class="card"><small>Dextrocardia</small><ul><li>The heart lies on the <b>right side</b> of the thorax instead of the left.</li><li>It is caused if the heart bends <b>to the left instead of to the right</b>.</li><li>It may be an anomaly by itself or part of <b>situs inversus</b>.</li></ul></div>
+    <div class="card"><small>Ectopia cordis</small>Listed as an anomaly of position (shown as a picture on the slide).</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="anom" data-v="avc">
+  <h2><i>3.3</i>Anomalies of the atrioventricular canal: persistent (common) AV canal</h2>
+  <p>This anomaly is due to <b>failure of formation or fusion</b> of the atrioventricular <b>endocardial cushions</b>. It is usually associated with:</p>
+  <ol><li>Persistent <b>foramen primum</b></li><li>Persistent <b>interventricular foramen</b></li></ol>
+</section>
+
+<section class="rs" data-fig="heart" data-v="asd" data-cap="Atrial septal defect: blood crosses from the left atrium to the right (orange)">
+  <h2><i>3.4</i>Anomalies of the interatrial septum: atrial septal defect (ASD)</h2>
+  <ul>
+    <li>ASD is one of several congenital heart defects. It is <b>more common in female</b> births than in male.</li>
+    <li>Postnatally, ASDs result in <b>left-to-right shunting</b> and are <b>non-cyanotic</b> conditions.</li>
+    <li>Two clinically important ASDs are the <b>secundum</b> and <b>primum</b> types.</li>
+  </ul>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="asd" data-cap="An atrial septal defect with left-to-right shunt (orange); the model shows one hole, not the type"><small>1 · Secundum-type ASD</small><ul><li>The <b>most common</b> ASD.</li><li>Caused by either an <b>excessive resorption of the septum primum (SP)</b> or an <b>underdevelopment and reduced size of the septum secundum (SS)</b>, or both.</li><li>If the ASD is small, clinical symptoms may be delayed as late as <b>age 30</b>.</li></ul></div>
+    <div class="card" data-fig="anom" data-v="ias"><small>2 · Primum-type ASD</small><ul><li><b>Less common</b> than secundum ASD.</li><li>Results from a <b>failure of the septum primum to fuse with the endocardial cushions</b> and may be combined with defects of the endocardial cushions.</li><li>If the endocardial cushion is involved, a primum ASD can also be associated with a defect of the <b>membranous interventricular septum</b> and the <b>atrioventricular canal</b>.</li></ul></div>
+    <div class="card" data-fig="heart" data-v="l2-ias" data-cap="The interatrial septum, where septum secundum and septum primum adhere after birth"><small>3 · Probe patency of foramen ovale</small><ul><li>Present in <b>25% of normal persons</b> without any transseptal blood flow.</li><li>Results from <b>incomplete adhesion</b> between the SS and the SP after birth.</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="vsd" data-cap="Ventricular septal defect: blood crosses from the left ventricle to the right (orange)">
+  <h2><i>3.5</i>Anomalies of the interventricular septum: ventricular septal defect (VSD)</h2>
+  <ul>
+    <li>VSD is the <b>most common</b> of the congenital heart defects, being <b>more common in males</b> than in females.</li>
+    <li>The most common form is a <b>membranous VSD</b>, associated with the <b>failure of neural crest cells to migrate</b> into the endocardial cushions.</li>
+  </ul>
+  <ol class="chain">
+    <li data-fig="heart" data-v="vsd" data-cap="Left-to-right shunt through the VSD (orange)">A membranous VSD is caused by the <b>failure of the membranous interventricular (IV) septum to develop</b>, and it results in <b>left-to-right shunting</b> of blood through the IV foramen.</li>
+    <li>Patients with left-to-right shunting complain of <b>excessive fatigue upon exertion</b>.</li>
+    <li data-fig="heart" data-v="l2r" data-cap="Increased flow to the lungs: wide pulmonary artery, thick right ventricle">Left-to-right shunting of blood is <b>noncyanotic</b> but causes increased blood flow and pressure to the lungs (<b>pulmonary hypertension</b>).</li>
+    <li data-fig="heart" data-v="l2r">Pulmonary hypertension causes marked <b>proliferation of the tunica intima and media</b> of pulmonary muscular arteries and arterioles.</li>
+    <li data-fig="heart" data-v="l2-eis" data-cap="Eisenmenger complex: the shunt reverses, right to left (blue)">Ultimately, the pulmonary resistance becomes <b>higher than systemic resistance</b> and causes <b>right-to-left shunting</b> of blood and <b>late cyanosis</b>. At this stage, the condition is called <b>Eisenmenger complex</b>.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="anom" data-v="aps">
+  <h2><i>3.6</i>Anomalies of the aorticopulmonary (AP) septum</h2>
+  <ul>
+    <li>There are <b>3 classic cyanotic</b> congenital heart abnormalities that occur with defects in the development of the aorticopulmonary (AP) septum.</li>
+    <li>They are related to the <b>failure of neural crest cells to migrate into the truncus arteriosus</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l2-tof" data-cap="Tetralogy of Fallot: the four defects together">
+  <h2><i>3.7</i>1 · Tetralogy of Fallot (most common)</h2>
+  <ul>
+    <li>Occurs when the AP septum <b>fails to align properly</b> and <b>shifts anteriorly to the right</b>.</li>
+    <li data-fig="heart" data-v="l2-tof" data-cap="Blue blood from the right ventricle crosses into the aorta">This causes <b>right-to-left shunting</b> of blood with resultant <b>cyanosis</b> that is usually present <b>sometime after birth</b>.</li>
+    <li data-fig="heart" data-v="l2-tof3" data-cap="The enlarged (hypertrophied) right ventricle">Imaging typically shows a <b>boot-shaped heart</b> due to the enlarged right ventricle.</li>
+  </ul>
+  <p><b>There are 4 major defects in tetralogy of Fallot:</b></p>
+  <ol class="chain">
+    <li data-fig="heart" data-v="l2-tof1">1 · <b>Pulmonary stenosis</b> (most important)</li>
+    <li data-fig="heart" data-v="l2-tof2">2 · <b>Membranous interventricular septal defect</b></li>
+    <li data-fig="heart" data-v="l2-tof3">3 · <b>Right ventricular hypertrophy</b> (develops secondarily)</li>
+    <li data-fig="heart" data-v="l2-tof4" data-cap="The overriding aorta sits over the VSD">4 · <b>Overriding aorta</b> (receives blood from both ventricles)</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="heart" data-v="tgv" data-cap="Transposition, shown by colour: the aorta carries blue blood (from the right ventricle), the pulmonary trunk red blood (from the left)">
+  <h2><i>3.8</i>2 · Transposition of great vessels</h2>
+  <ul>
+    <li>Occurs when the AP septum <b>fails to develop in a spiral fashion</b> and results in the <b>aorta arising from the right ventricle</b> and the <b>pulmonary trunk arising from the left ventricle</b>.</li>
+    <li>This causes <b>right-to-left shunting</b> of blood with resultant cyanosis.</li>
+    <li>Transposition is the most common cause of <b>severe cyanosis that persists immediately at birth</b>.</li>
+  </ul>
+  <div class="card" data-fig="heart" data-v="l2-tgv3" data-cap="The three patencies that allow shunting of blood"><small>Infants born alive with this defect usually have 3 patencies</small><ol><li>Patent foramen ovale</li><li>Patent interventricular foramen</li><li>Patent ductus arteriosus</li></ol>to allow shunting of blood; otherwise the condition is <b>incompatible with life</b>.</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l2-pta" data-cap="Persistent truncus arteriosus is always accompanied by a membranous VSD (the 3D model cannot show the single trunk)">
+  <h2><i>3.9</i>3 · Persistent truncus arteriosus</h2>
+  <ul>
+    <li>Occurs when there is only <b>partial development</b> of the AP septum.</li>
+    <li>This results in a condition where <b>only one large vessel</b> leaves the heart, which receives blood from both the right and left ventricles.</li>
+    <li>This causes <b>right-to-left shunting</b> of blood with resultant cyanosis.</li>
+    <li data-fig="heart" data-v="l2-pta">This defect is <b>always accompanied by a membranous VSD</b>.</li>
+  </ul>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Master comparison</b><span>Everything above, side by side</span></div></div>
+
+<section class="rs" data-fig="tube" data-v="all">
+  <h2><i>4.1</i>Where the adult chambers come from</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Adult chamber</th><th>Rough part</th><th>Smooth part</th><th>Also</th></tr>
+    <tr data-fig="heart" data-v="l2-ra" data-cap="The right atrium (lit)"><td>Right atrium</td><td>Right half of primitive atrium (auricle, anterior rough part)</td><td>Right sinus horn + added right half of AV canal (sinus venarum, most ventral smooth part)</td><td>Right venous valve → crista terminalis, IVC and coronary sinus valves · interatrial septum</td></tr>
+    <tr data-fig="heart" data-v="l2-la" data-cap="The left atrium (lit)"><td>Left atrium</td><td>Left half of primitive atrium (left auricle)</td><td>Absorbed pulmonary veins (posterior smooth part)</td><td>Added left half of AV canal · interatrial septum</td></tr>
+    <tr data-fig="heart" data-v="l2-rv" data-cap="The right ventricle (lit)"><td>Right ventricle</td><td>Primitive ventricle (inflowing)</td><td>Bulbus cordis (infundibulum, outflowing)</td><td>–</td></tr>
+    <tr data-fig="heart" data-v="l2-lv" data-cap="The left ventricle (lit)"><td>Left ventricle</td><td>Primitive ventricle (inflowing)</td><td>Bulbus cordis (aortic vestibule, outflowing)</td><td>–</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="anom" data-v="all">
+  <h2><i>4.2</i>The congenital anomalies</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Anomaly</th><th>Cause in the lecture</th><th>Shunt / key points</th></tr>
+    <tr data-fig="anom" data-v="pos"><td>Dextrocardia</td><td>Heart bends to the left instead of to the right</td><td>Heart on the right side; alone or part of situs inversus</td></tr>
+    <tr data-fig="anom" data-v="avc"><td>Persistent AV canal</td><td>Failure of formation or fusion of AV endocardial cushions</td><td>With persistent foramen primum and IV foramen</td></tr>
+    <tr data-fig="heart" data-v="asd" data-cap="Atrial septal defect (orange: left-to-right shunt)"><td>Secundum ASD</td><td>Excessive resorption of SP and/or small SS</td><td>Most common ASD; L→R, non-cyanotic; small ones silent to age 30</td></tr>
+    <tr data-fig="anom" data-v="ias"><td>Primum ASD</td><td>SP fails to fuse with endocardial cushions</td><td>Less common; may involve membranous IV septum and AV canal</td></tr>
+    <tr data-fig="heart" data-v="l2-ias" data-cap="The interatrial septum"><td>Probe patent foramen ovale</td><td>Incomplete adhesion of SS with SP after birth</td><td>25% of normal persons; no transseptal flow</td></tr>
+    <tr data-fig="heart" data-v="vsd" data-cap="Ventricular septal defect (orange: left-to-right shunt)"><td>Membranous VSD</td><td>Membranous IV septum fails to develop (neural crest fails to migrate into cushions)</td><td>Most common CHD; L→R → pulmonary hypertension → R→L, late cyanosis (Eisenmenger complex)</td></tr>
+    <tr data-fig="heart" data-v="l2-tof" data-cap="Tetralogy of Fallot"><td>Tetralogy of Fallot</td><td>AP septum fails to align, shifts anteriorly to the right</td><td>Most common of the 3; R→L, cyanosis sometime after birth; boot-shaped heart</td></tr>
+    <tr data-fig="heart" data-v="tgv" data-cap="Transposition of great vessels"><td>Transposition of great vessels</td><td>AP septum fails to develop in a spiral fashion</td><td>R→L; severe cyanosis immediately at birth; needs 3 patencies</td></tr>
+    <tr data-fig="heart" data-v="l2-pta" data-cap="The membranous VSD that always accompanies persistent truncus"><td>Persistent truncus arteriosus</td><td>Only partial development of AP septum</td><td>One large vessel from both ventricles; R→L; always with membranous VSD</td></tr>
+  </table></div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

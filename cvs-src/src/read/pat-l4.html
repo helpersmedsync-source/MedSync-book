@@ -1,0 +1,283 @@
+<!-- Pathology L4 · Heart failure and ischaemic heart disease
+     Source: "L4 CVS.pdf" (Medicine 2025 › Semester 3 › CVS › Pathology › Lectures), cover title "Pathology of CVS part II", Associate Prof. Marwa Mosaad Shakweer.
+     Reading-book format: the figs block holds the figures, the main block the text. See cvs-src/reader/reader.js. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"dia":{"p":{"lvh":1},"c":[[.18,-.15,0],1.20,.30,.10],"l":[["Massive left ventricular hypertrophy",[.58,-.30,-.04],[.26,-.40]]]},
+"pe":{"p":{},"h":6,"c":[[.02,.42,.1],1.30,-.10,.14],"l":[["Pulmonary artery",[.07,.46,.31],[-.36,.34]]]},
+"lvf":{"p":{"lvd":1,"pv":1,"lung":.45,"cong":1},"h":2,"c":[[.20,-.10,0],1.30,.25,.10],"l":[["Left ventricle (failing)",[.55,-.35,-.05],[.28,-.40]]]},
+"lvf-lung":{"p":{"lvd":1,"pv":1,"lung":1,"cong":1},"h":13,"c":[[0,.45,-.6],2.75,.04,.06],"l":[["Congested lungs",[1.35,.75,-.35],[.24,.40]],["Pulmonary veins",[1.10,.43,-.06],[.30,-.36]]]},
+"rvf":{"p":{"rvd":1,"ven":1},"h":4,"c":[[-.06,-.10,0],1.36,-.20,.06],"l":[["Right ventricle (failing)",[-.56,-.36,0],[-.26,-.42]]]},
+"rvf-ven":{"p":{"rvd":1,"ven":1},"c":[[-.02,.10,0],1.42,-.16,.06],"l":[["Wide superior vena cava",[-.43,.92,.02],[-.34,.24]],["Wide inferior vena cava",[-.42,-.92,-.25],[-.34,-.12]]]},
+"chf":{"p":{"lvd":1,"rvd":1,"pv":1,"ven":1},"c":[[0,.12,0],1.42,.06,.08],"l":[["Left ventricle",[.55,-.35,-.05],[.32,-.40]],["Right ventricle",[-.56,-.36,0],[-.30,-.42]]]},
+"tachy":{"p":{},"rate":.42,"c":[[0,.12,0],1.36,.10,.10],"l":[["Markedly increased heart rate",[.16,-.74,-.02],[.26,-.36]]]},
+"hyp":{"p":{"lvh":1},"c":[[.18,-.15,0],1.20,.30,.10],"l":[["Myocardial hypertrophy",[.58,-.30,-.04],[.28,-.40]]]},
+"inf-cond":{"p":{"inf":1,"cond":1},"rate":2.2,"c":[[.05,-.12,0],1.30,.05,.06],"l":[["Conduction system",[-.05,.02,.03],[-.36,.32]],["Infarct",[.50,-.40,-.1],[.30,-.38]]]},
+"inf-lvf":{"p":{"inf":1},"h":2,"c":[[.20,-.20,0],1.20,.20,.10],"l":[["Infarcted left ventricle",[.50,-.40,-.1],[.30,-.36]]]},
+"inf-rup":{"p":{"inf":1},"c":[[.30,-.25,0],1.00,.45,.06],"l":[["Left ventricular free wall",[.55,-.35,-.05],[.28,-.38]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-hf" data-cap="Heart failure: acute and chronic">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 210">
+      <rect x="120" y="8" width="120" height="30" rx="8" fill="#0b1f45"/><text x="180" y="27" text-anchor="middle" style="font:700 10px Poppins,sans-serif;fill:#fff">Heart failure</text>
+      <path d="M180 38V50M90 50H270M90 50V60M270 50V60" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="ac all"><rect x="8" y="60" width="164" height="40" rx="8"/></g>
+      <g class="zn" data-on="ch all"><rect x="188" y="60" width="164" height="40" rx="8"/></g>
+      <text class="lbl" x="90" y="77" text-anchor="middle">Acute</text><text class="lbl s" x="90" y="90" text-anchor="middle">causal factors develop suddenly</text>
+      <text class="lbl" x="270" y="77" text-anchor="middle">Chronic</text><text class="lbl s" x="270" y="90" text-anchor="middle">causal factors develop slowly</text>
+      <text class="lbl s" x="90" y="120" text-anchor="middle">1 Massive pulmonary embolism</text>
+      <text class="lbl s" x="90" y="134" text-anchor="middle">2 Sudden occlusion of big coronary artery → VF</text>
+      <text class="lbl s" x="90" y="148" text-anchor="middle">3 Acute toxic myocarditis (diphtheria)</text>
+      <text class="lbl s" x="90" y="162" text-anchor="middle">4 Hemopericardium with cardiac tamponade</text>
+      <text class="lbl" x="90" y="186" text-anchor="middle">→ sudden death</text>
+      <text class="lbl s" x="270" y="120" text-anchor="middle">1 Left sided HF (LVF)</text>
+      <text class="lbl s" x="270" y="134" text-anchor="middle">2 Right sided HF (RVF)</text>
+      <text class="lbl s" x="270" y="148" text-anchor="middle">3 Congestive (biventricular) HF</text>
+      <text class="lbl" x="270" y="186" text-anchor="middle">↓ cardiac output → tissue hypoxia</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Both</button><button class="chip sm" data-v="ac">Acute</button><button class="chip sm" data-v="ch">Chronic</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-ihd" data-cap="Causes of ischaemic heart disease">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 210">
+      <rect x="95" y="8" width="170" height="30" rx="8" fill="#0b1f45"/><text x="180" y="27" text-anchor="middle" style="font:700 10px Poppins,sans-serif;fill:#fff">Ischaemic heart disease: causes</text>
+      <path d="M180 38V50M62 50H298M62 50V60M180 50V60M298 50V60" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="a all"><rect x="4" y="60" width="116" height="44" rx="8"/></g>
+      <g class="zn" data-on="b all"><rect x="124" y="60" width="112" height="44" rx="8"/></g>
+      <g class="zn" data-on="c all"><rect x="240" y="60" width="116" height="44" rx="8"/></g>
+      <text class="lbl" x="62" y="78" text-anchor="middle">(a) ↓ Coronary</text><text class="lbl" x="62" y="91" text-anchor="middle">blood flow</text>
+      <text class="lbl" x="180" y="78" text-anchor="middle">(b) ↑ Myocardial</text><text class="lbl" x="180" y="91" text-anchor="middle">O₂ demand</text>
+      <text class="lbl" x="298" y="78" text-anchor="middle">(c) ↓ O₂-carrying</text><text class="lbl" x="298" y="91" text-anchor="middle">capacity of blood</text>
+      <text class="lbl s" x="62" y="124" text-anchor="middle">most important factor</text>
+      <text class="lbl s" x="62" y="140" text-anchor="middle">1 Atherosclerosis (98%)</text>
+      <text class="lbl s" x="62" y="154" text-anchor="middle">2 Occlusive coronary thrombosis</text>
+      <text class="lbl s" x="62" y="168" text-anchor="middle">3 Coronary embolism (aortic valve)</text>
+      <text class="lbl s" x="62" y="182" text-anchor="middle">4 Coronary spasm</text>
+      <text class="lbl s" x="180" y="140" text-anchor="middle">1 Markedly ↑ heart rate</text>
+      <text class="lbl s" x="180" y="154" text-anchor="middle">2 Hypertension</text>
+      <text class="lbl s" x="180" y="166" text-anchor="middle">(myocardial hypertrophy)</text>
+      <text class="lbl s" x="298" y="140" text-anchor="middle">Anaemia, CO poisoning</text>
+      <text class="lbl s" x="298" y="158" text-anchor="middle">Diminished oxygenation:</text>
+      <text class="lbl s" x="298" y="170" text-anchor="middle">pneumonia, CHF</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All three</button><button class="chip sm" data-v="a">↓ Flow</button><button class="chip sm" data-v="b">↑ Demand</button><button class="chip sm" data-v="c">↓ O₂ carriage</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-isch" data-cap="Coronary supply against myocardial oxygen demand (schematic)">
+  <div class="ix" data-ix="cvs_patb_ischemia" data-start="rest">
+    <div class="cap"><span>Live · supply and demand</span><em>schematic</em></div>
+    <canvas class="plot" style="aspect-ratio:1/.56;background:#fbf7ef"></canvas>
+    <div class="row"><label class="sld">Stenosis<input type="range" min="0" max="95" value="80" data-k="st" aria-label="Stenosis"><b data-k="sv"></b></label></div>
+    <div class="chips"><button class="chip sm" data-v="rest">Rest</button><button class="chip sm" data-v="ex">Exertion</button><button class="chip sm" data-v="occ">Thrombosis</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{
+"rest":"<b>Rest.</b> Angina is relieved by rest or sublingual nitroglycerine.",
+"exLo":"<b>Exertion.</b> Lesions that occlude more than 70% of a vessel lumen are a critical stenosis.",
+"exHi":"<b>Critical stenosis on exertion: angina.</b> Transient myocardial ischaemia, insufficient to cause myocyte death.",
+"occ1":"<b>Sudden thrombotic occlusion. Early changes (potentially reversible):</b> aerobic glycolysis stops, ATP drops, metabolites (e.g. lactic acid) accumulate.",
+"occ2":"<b>Late changes:</b> at least 20 to 40 minutes, irreversible damage.",
+"occ3":"<b>Coagulation necrosis.</b> Necrotic myocardial cells release CK, LDH and troponin I (c-TnI)."
+}</script>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PATHOLOGY · LECTURE 4</small>
+  <h1>Heart failure and ischaemic heart disease</h1>
+  <p>Pathology of CVS part II · Associate Prof. Marwa Mosaad Shakweer · Pathology, ASU/BUC</p>
+  <ul class="toc"><li><a href="#p1">1 Heart failure</a></li><li><a href="#p2">2 Left and right ventricular failure</a></li><li><a href="#p3">3 Ischaemic heart disease and angina</a></li><li><a href="#p4">4 Myocardial infarction</a></li><li><a href="#p5">5 Master comparison</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Heart failure</b><span>Definition · mechanisms · acute and chronic heart failure</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="n" data-cap="The ventricles pump the circulation">
+  <h2><i>1.1</i>Definition</h2>
+  <p>Heart failure is a state in which the <b>ventricular myocardium fails to maintain a circulation adequate for the needs of the body</b> despite <b>adequate venous filling pressure</b>.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="inf" data-cap="Systolic dysfunction, e.g. in ischaemic heart disease (pale ischaemic left ventricle)">
+  <h2><i>1.2</i>How the heart fails</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="inf" data-cap="Systolic dysfunction, e.g. in ischaemic heart disease (pale ischaemic left ventricle)"><small>1 · Systolic dysfunction</small>i.e., <b>inadequate myocardial contractile function</b>, in ischemic heart disease or hypertension.</div>
+    <div class="card" data-fig="heart" data-v="dia" data-cap="Diastolic dysfunction, e.g. massive left ventricular hypertrophy"><small>2 · Diastolic dysfunction</small>i.e., <b>inability of the heart to adequately relax and fill</b>, as in massive left ventricular hypertrophy, myocardial fibrosis, or constrictive pericarditis.</div>
+    <div class="card" data-fig="heart" data-v="ive" data-cap="Valve dysfunction, e.g. due to endocarditis (vegetations on the mitral valve)"><small>3 · Valve dysfunction</small>e.g., due to endocarditis.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="hf" data-v="ac">
+  <h2><i>1.3</i>Acute heart failure</h2>
+  <p>The causal factors <b>develop suddenly or rapidly</b>, leading to <b>sudden death</b>.</p>
+  <p><b>Causes</b></p>
+  <ol>
+    <li data-fig="heart" data-v="pe" data-cap="Massive pulmonary embolism: the pulmonary artery">Massive pulmonary embolism</li>
+    <li data-fig="heart" data-v="inf-cond" data-cap="Sudden occlusion of a big coronary artery leading to VF (the model has no coronary arteries)">Sudden occlusion of big coronary artery leading to <b>VF</b></li>
+    <li data-fig="hf" data-v="ac">Acute toxic myocarditis, as in <b>diphtheria</b></li>
+    <li data-fig="hf" data-v="ac">Hemopericardium with <b>cardiac tamponade</b></li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="hf" data-v="ch">
+  <h2><i>1.4</i>Chronic heart failure</h2>
+  <p>Occurs when the causal factors <b>develop slowly</b>.</p>
+  <p>In chronic HF, <b>cardiac output is diminished</b> and <b>tissue hypoxia</b> results.</p>
+  <p><b>Types</b></p>
+  <ol>
+    <li data-fig="heart" data-v="lvf" data-cap="Left sided heart failure: the left ventricle">Left sided HF (<b>Left ventricular failure</b>)</li>
+    <li data-fig="heart" data-v="rvf" data-cap="Right sided heart failure: the right ventricle">Right sided HF (<b>Right ventricular failure</b>)</li>
+    <li data-fig="heart" data-v="chf" data-cap="Congestive (biventricular) heart failure: both ventricles">Congestive (<b>Biventricular</b>) HF</li>
+  </ol>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Left and right ventricular failure</b><span>The lungs, kidneys and brain in LVF · venous congestion in RVF</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="lvf" data-cap="Left ventricular failure">
+  <h2><i>2.1</i>Left ventricular failure (LVF)</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="lvf-lung" data-cap="LVF: the lungs are congested"><small>The lungs</small>Show the picture of <b>CVC</b> followed by <b>pulmonary edema</b>. Sometimes <b>pleural effusion</b>.
+      <ol><li><b>Dyspnea on exertion</b>, then shortness of breath even at rest.</li>
+      <li><b>Paroxysmal nocturnal dyspnea</b>, i.e. sudden onset of respiratory distress which wakes the patient from sleep. In advanced cases the patient becomes unable to sleep at all in the recumbent position, i.e. <b>orthopnea</b>.</li></ol></div>
+    <div class="card" data-fig="heart" data-v="lvf" data-cap="Left ventricular failure"><small>Kidneys</small>The <b>GFR falls</b> due to decreased RBF, with <b>salt and water retention</b>. Generalized edema may develop.</div>
+    <div class="card" data-fig="heart" data-v="lvf" data-cap="Left ventricular failure"><small>The brain</small><b>Cerebral hypoxia</b> leads to <b>irritability and restlessness</b>.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="rvf" data-cap="Right ventricular failure">
+  <h2><i>2.2</i>Right ventricular failure (RVF)</h2>
+  <ol>
+    <li data-fig="heart" data-v="rvf-ven" data-cap="RVF: the venae cavae widen (venous congestion)"><b>Chronic venous congestion all over the body</b>
+      <ul><li>Congested neck veins</li><li>Bilateral lower limb edema</li><li>Enlarged tender liver</li></ul></li>
+    <li data-fig="heart" data-v="rvf-ven" data-cap="RVF: the venae cavae widen (venous congestion)"><b>Ascites</b></li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="heart" data-v="chf" data-cap="Left and right sided failure">
+  <h2><i>2.3</i>Left sided and right sided heart failure: the slide's pictures</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="lvf-lung" data-cap="Left sided heart failure"><small>Left sided heart failure</small><ul><li>Paroxysmal nocturnal dyspnea</li><li>Elevated pulmonary capillary wedge pressure</li><li>Pulmonary congestion: cough, crackles, wheezes, blood-tinged sputum, tachypnea</li><li>Restlessness</li><li>Confusion</li><li>Orthopnea</li><li>Tachycardia</li><li>Exertional dyspnea</li><li>Fatigue</li><li>Cyanosis</li></ul></div>
+    <div class="card" data-fig="heart" data-v="rvf-ven" data-cap="Right sided heart failure"><small>Right sided heart failure (cor pulmonale)</small><ul><li>Fatigue</li><li>↑ Peripheral venous pressure</li><li>Ascites</li><li>Enlarged liver &amp; spleen</li><li>May be secondary to chronic pulmonary problems</li><li>Distended jugular veins</li><li>Anorexia &amp; complaints of GI distress</li><li>Weight gain</li><li>Dependent edema</li></ul></div>
+  </div>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Ischaemic heart disease and angina</b><span>Definition · causes · angina pectoris and its presentation</span></div></div>
+
+<section class="rs" data-fig="isch" data-v="rest">
+  <h2><i>3.1</i>Ischaemic heart diseases (IHD)</h2>
+  <ul>
+    <li>IHD are disorders of the heart resulting from <b>an imbalance between cardiac blood supply (perfusion) and myocardial oxygen demand</b>.</li>
+    <li>Since narrowing or obstruction of the coronary arterial system is the most common cause of myocardial anoxia, the alternate term is <b>coronary artery disease (CAD)</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="ihd" data-v="all">
+  <h2><i>3.2</i>Causes of IHD</h2>
+  <div class="card" data-fig="ihd" data-v="a"><small>(a) Reduction of coronary blood flow</small>The <b>most important factor</b>. It may be caused by:
+    <ol>
+      <li data-fig="isch" data-v="rest" data-cap="Atherosclerosis narrows the coronary lumen (schematic)">Atherosclerosis (<b>98%</b>)</li>
+      <li data-fig="isch" data-v="occ" data-cap="Occlusive coronary thrombosis (schematic)">Occlusive coronary thrombosis</li>
+      <li data-fig="ihd" data-v="a">Coronary embolism from the aortic valve</li>
+      <li data-fig="ihd" data-v="a">Coronary spasm</li>
+    </ol></div>
+  <div class="card" data-fig="ihd" data-v="b" style="margin-top:10px"><small>(b) Increased myocardial demands for oxygen</small>
+    <ol>
+      <li data-fig="heart" data-v="tachy" data-cap="Markedly increased heart rate">Markedly increased heart rate</li>
+      <li data-fig="heart" data-v="hyp" data-cap="Hypertension: myocardial hypertrophy">Hypertension (due to myocardial hypertrophy)</li>
+    </ol></div>
+  <div class="card" data-fig="ihd" data-v="c" style="margin-top:10px"><small>(c) Decreased oxygen-carrying capacity of blood</small>e.g., anaemia, carbon monoxide poisoning, and <b>diminished oxygenation</b> (e.g., pneumonia, CHF).</div>
+</section>
+
+<section class="rs" data-fig="isch" data-v="ex" data-cap="Exertion with a critical stenosis: demand exceeds supply (schematic)">
+  <h2><i>3.3</i>Angina pectoris (chest pain)</h2>
+  <ul>
+    <li>Angina is a clinical syndrome of IHD resulting from <b>transient myocardial ischemia</b> (<b>insufficient to cause myocyte death</b>).</li>
+    <li>It is characterized by <b>paroxysmal substernal pain</b>.</li>
+    <li>The pain probably is a consequence of the ischemia-induced release of <b>adenosine, bradykinin</b>, and other molecules that stimulate the <b>autonomic afferents</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="isch" data-v="ex" data-cap="Critical stenosis: more than 70% of the lumen occluded (schematic)">
+  <h2><i>3.4</i>Clinical presentation of angina</h2>
+  <ul>
+    <li data-fig="isch" data-v="ex" data-cap="Critical stenosis: more than 70% of the lumen occluded (schematic)">Occurring <b>predictably at certain levels of exertion</b> (lesions that occlude <b>more than 70%</b> of a vessel lumen = <b>critical stenosis</b>).</li>
+    <li data-fig="isch" data-v="rest" data-cap="Relieved by rest (schematic)">It is <b>precipitated</b> by exertion, emotional stress or exercise, and is <b>relieved</b> by rest or <b>sublingual nitroglycerine</b>.</li>
+    <li data-fig="isch" data-v="ex" data-cap="Angina on exertion (schematic)">Pain is classically described as a <b>crushing or squeezing substernal sensation</b> that radiates down the <b>left arm</b> or to the <b>left jaw</b> (referred pain).</li>
+  </ul>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Myocardial infarction</b><span>Definition · pathogenesis · myocardial response · enzymes · complications</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="inf" data-cap="Myocardial infarction: pale infarcted left ventricular wall">
+  <h2><i>4.1</i>II · Myocardial infarction</h2>
+  <ul>
+    <li>It is also commonly referred to as <b>"heart attack"</b>.</li>
+    <li><b>Definition:</b> it is <b>necrosis of heart muscles resulting from ischemia</b>.</li>
+    <li>It is common in <b>males between 45–54 years</b>.</li>
+    <li>It is <b>4–5 times</b> common in males as in females; risk becomes <b>equal in both sexes at 70 years</b>.</li>
+    <li>Risk factors as atherosclerosis "AS".</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="isch" data-v="occ" data-cap="Sudden thrombotic occlusion of a stenosed coronary (schematic)">
+  <h2><i>4.2</i>Pathogenesis</h2>
+  <ul>
+    <li>It is due to <b>sudden thrombotic occlusion</b> of atherosclerotic stenosed coronaries by atherosclerosis.</li>
+    <li><b>Vasospasm</b> and <b>platelet aggregation</b> can contribute.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="isch" data-v="occ" data-cap="The ischaemia clock: early changes, then irreversible damage after 20 to 40 minutes (schematic)">
+  <h2><i>4.3</i>Myocardial response to ischemia</h2>
+  <ul class="chain">
+    <li data-fig="isch" data-v="occ" data-cap="Early changes: ATP falls, lactic acid accumulates (schematic)"><b>1 · Early changes (potentially reversible)</b><br>Biochemical: <b>aerobic glycolysis stops</b>, leading to a <b>drop in adenosine triphosphate (ATP)</b> and <b>accumulation of metabolites</b> (e.g., lactic acid) in the cardiac myocytes.</li>
+    <li><b>2 · Late changes</b> (at least <b>20 to 40 minutes</b>, <b>irreversible damage</b>) leading to <b>coagulation necrosis</b>.</li>
+  </ul>
+  <div class="card"><small>Enzymes</small>Necrotic myocardial cells release enzymes which are helpful in <b>diagnosing MI</b>:
+    <ul><li>Creatine kinase (<b>CK</b>)</li><li>Lactate dehydrogenase (<b>LDH</b>)</li><li>Myocardial protein Troponin I (<b>c-TnI</b>)</li></ul></div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="inf" data-cap="Transmural infarction of the left ventricle">
+  <h2><i>4.4</i>Complications of transmural infarction</h2>
+  <ol class="chain">
+    <li data-fig="heart" data-v="inf-cond" data-cap="Arrhythmia: ischemic injury or irritation to the conduction system (yellow)"><b>1 · Arrhythmia</b> (abnormalities in the normal heart rhythm): the <b>most common complication in acute MI</b>. These occur due to ischemic injury or irritation to the conduction system.</li>
+    <li data-fig="heart" data-v="inf-lvf" data-cap="Acute left ventricular failure: contractile dysfunction of the infarcted ventricle"><b>2 · Acute left ventricular failure and sudden death</b>, due to contractile dysfunction.</li>
+    <li data-fig="heart" data-v="inf-rup" data-cap="Myocardial rupture: the left ventricular free wall"><b>3 · Myocardial rupture</b><br>Left ventricular free wall rupture (<b>most common</b>) → hemopericardium and cardiac tamponade.</li>
+    <li data-fig="heart" data-v="inf" data-cap="Pericarditis (the model has no pericardium)"><b>4 · Pericarditis</b></li>
+  </ol>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Master comparison</b><span>The lecture's facts, side by side</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="chf" data-cap="Left and right sided failure">
+  <h2><i>5.1</i>Left against right ventricular failure</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th></th><th>Left ventricular failure</th><th>Right ventricular failure</th></tr>
+    <tr data-fig="heart" data-v="lvf-lung" data-cap="LVF: congested lungs"><td>Main picture</td><td>Lungs: CVC → pulmonary edema, sometimes pleural effusion; dyspnea on exertion → at rest; PND; orthopnea</td><td>Chronic venous congestion all over the body: congested neck veins, bilateral lower limb edema, enlarged tender liver; ascites</td></tr>
+    <tr data-fig="heart" data-v="lvf"><td>Kidneys</td><td>GFR falls (↓ RBF), salt and water retention, generalized edema may develop</td><td>–</td></tr>
+    <tr data-fig="heart" data-v="lvf"><td>Brain</td><td>Cerebral hypoxia → irritability and restlessness</td><td>–</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="isch" data-v="ex" data-cap="Angina (exertion) and infarction (thrombosis), schematic">
+  <h2><i>5.2</i>Angina pectoris against myocardial infarction</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th></th><th>Angina pectoris</th><th>Myocardial infarction</th></tr>
+    <tr data-fig="isch" data-v="ex"><td>Ischaemia</td><td>Transient, insufficient to cause myocyte death</td><td>Necrosis of heart muscle; late changes after at least 20–40 min are irreversible (coagulation necrosis)</td></tr>
+    <tr data-fig="isch" data-v="occ"><td>Coronary lesion</td><td>Critical stenosis: more than 70% of the lumen</td><td>Sudden thrombotic occlusion of atherosclerotic stenosed coronaries; vasospasm and platelet aggregation can contribute</td></tr>
+    <tr data-fig="isch" data-v="rest"><td>Course</td><td>Precipitated by exertion, emotional stress or exercise; relieved by rest or sublingual nitroglycerine</td><td>Enzymes released: CK, LDH, c-TnI; complications: arrhythmia, acute LVF and sudden death, rupture, pericarditis</td></tr>
+  </table></div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

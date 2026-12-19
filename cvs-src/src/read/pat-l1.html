@@ -1,0 +1,366 @@
+<!-- Pathology L1 · Degenerative valve disease, rheumatic fever and endocarditis
+     Source: "L1 and 2 cvs.pdf", lecture L1 (Medicine 2025 › Semester 3 › CVS › Pathology › Lectures), Assistant Prof. Marwa Mosaad.
+     Reading-book format: the figs block holds the figures, the main block the text. See cvs-src/reader/reader.js. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"cas": {"p":{"ast":1}, "c":[[.14,.08,0],.62,.30,.20], "l":[["Calcified, stiff aortic cusps",[.121,.13,.03],[-.40,.30]]]},
+"cas-lvh": {"p":{"ast":1,"lvh":1}, "c":[[.18,-.02,0],1.05,.30,.16], "l":[["Narrow, calcified aortic valve",[.12,.13,.03],[-.40,.34]],["Concentric hypertrophy of the left ventricle",[.58,-.30,-.04],[.30,-.40]]]},
+"mvp": {"p":{"mi":.8}, "jet":"mi", "c":[[.32,.02,0],.92,.14,.14], "l":[["Floppy mitral leaflets",[.36,-.06,.04],[-.44,.10]],["Blood leaks back into the left atrium",[.50,.30,-.10],[.34,.34]]]},
+"crv": {"p":{"s":1,"la":.3}, "c":[[.30,-.10,0],.92,.14,.16], "l":[["Thick, fused leaflets: fish-mouth opening",[.34,-.06,.05],[-.40,.24]],["Short, thick chordae tendineae",[.25,-.27,-.06],[.36,-.34]]]},
+"sbe": {"p":{"ive":.55}, "c":[[.26,.02,0],.62,.20,.30], "l":[["Less bulky vegetations: mitral valve",[.40,-.05,.02],[.34,.30]],["and aortic valve",[.12,.16,.05],[-.40,.30]]]},
+"myo": {"p":{"lvd":1,"rvd":.7}, "c":[[0,.12,0],1.36,.10,.10], "l":[["Dilated left ventricle",[.50,-.40,-.1],[.34,-.40]],["Dilated right ventricle",[-.56,-.36,0],[-.30,-.42]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-rf" data-cap="Rheumatic fever: from a streptococcal sore throat to acute rheumatic heart disease (the lecture's diagram)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 236">
+      <rect x="100" y="6" width="160" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Rheumatic fever: pathogenesis</text>
+      <g class="zn" data-on="strep all"><rect x="8" y="42" width="130" height="44" rx="8"/></g>
+      <g class="zn" data-on="imm all"><rect x="168" y="42" width="184" height="44" rx="8"/></g>
+      <text class="lbl" x="73" y="60" text-anchor="middle">Sore throat</text><text class="lbl s" x="73" y="74" text-anchor="middle">β-haemolytic streptococcus</text>
+      <text class="lbl" x="260" y="60" text-anchor="middle">Immune response (lymph node)</text><text class="lbl s" x="260" y="74" text-anchor="middle">B lymphocytes → antistrep antibodies</text>
+      <path d="M138 64H166M260 86V100M180 100H260M180 100V108" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="dep all"><rect x="50" y="108" width="260" height="44" rx="8"/></g>
+      <text class="lbl" x="180" y="126" text-anchor="middle">Blood vessel → deposition of cross-reactive antibody</text><text class="lbl s" x="180" y="140" text-anchor="middle">antibodies against M proteins bind myocardium &amp; valves</text>
+      <path d="M180 152V164M60 172H300M60 172V182M180 164V182M300 172V182" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <text class="lbl s" x="196" y="166">Acute rheumatic heart disease</text>
+      <g class="zn" data-on="veg all"><rect x="6" y="182" width="108" height="40" rx="8"/></g>
+      <g class="zn" data-on="asch all"><rect x="126" y="182" width="108" height="40" rx="8"/></g>
+      <g class="zn" data-on="peri all"><rect x="246" y="182" width="108" height="40" rx="8"/></g>
+      <text class="lbl" x="60" y="206" text-anchor="middle">Vegetations</text>
+      <text class="lbl" x="180" y="200" text-anchor="middle">Myocardial</text><text class="lbl" x="180" y="212" text-anchor="middle">Aschoff body</text>
+      <text class="lbl" x="300" y="200" text-anchor="middle">Fibrinous</text><text class="lbl" x="300" y="212" text-anchor="middle">pericarditis</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="strep">Sore throat</button><button class="chip sm" data-v="imm">Immune response</button><button class="chip sm" data-v="dep">Antibody deposition</button><button class="chip sm" data-v="veg">Vegetations</button><button class="chip sm" data-v="asch">Aschoff body</button><button class="chip sm" data-v="peri">Pericarditis</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-jones" data-cap="WHO criteria for rheumatic fever based on revised Jones criteria (the lecture's table)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 210">
+      <rect x="60" y="6" width="240" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9px Poppins,sans-serif;fill:#fff">WHO criteria · revised Jones criteria</text>
+      <g class="zn" data-on="maj all"><rect x="8" y="42" width="166" height="160" rx="10"/></g>
+      <g class="zn" data-on="min all"><rect x="186" y="42" width="166" height="160" rx="10"/></g>
+      <text class="lbl" x="91" y="60" text-anchor="middle">MAJOR CRITERIA</text><text class="lbl" x="269" y="60" text-anchor="middle">MINOR CRITERIA</text>
+      <g class="zn" data-on="card maj all"><rect x="18" y="70" width="146" height="22" rx="6"/></g>
+      <g class="zn" data-on="joint maj all"><rect x="18" y="96" width="146" height="22" rx="6"/></g>
+      <g class="zn" data-on="chorea maj all"><rect x="18" y="122" width="146" height="22" rx="6"/></g>
+      <g class="zn" data-on="skin maj all"><rect x="18" y="148" width="146" height="22" rx="6"/></g>
+      <g class="zn" data-on="skin maj all"><rect x="18" y="174" width="146" height="22" rx="6"/></g>
+      <text class="lbl s" x="91" y="84" text-anchor="middle">Carditis</text><text class="lbl s" x="91" y="110" text-anchor="middle">Polyarthritis</text><text class="lbl s" x="91" y="136" text-anchor="middle">Chorea</text>
+      <text class="lbl s" x="91" y="162" text-anchor="middle">Erythema marginatum</text><text class="lbl s" x="91" y="188" text-anchor="middle">Subcutaneous nodules</text>
+      <g class="zn" data-on="min all"><rect x="196" y="70" width="146" height="22" rx="6"/></g>
+      <g class="zn" data-on="joint min all"><rect x="196" y="96" width="146" height="22" rx="6"/></g>
+      <g class="zn" data-on="min all"><rect x="196" y="122" width="146" height="22" rx="6"/></g>
+      <g class="zn" data-on="min all"><rect x="196" y="148" width="146" height="22" rx="6"/></g>
+      <text class="lbl s" x="269" y="84" text-anchor="middle">Fever</text><text class="lbl s" x="269" y="110" text-anchor="middle">Polyarthralgia</text>
+      <text class="lbl s" x="269" y="136" text-anchor="middle">Labs: elevated ESR or leukocyte count</text><text class="lbl s" x="269" y="162" text-anchor="middle">ECG: prolonged P-R interval</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="maj">Major</button><button class="chip sm" data-v="min">Minor</button><button class="chip sm" data-v="card">Carditis</button><button class="chip sm" data-v="joint">Joints</button><button class="chip sm" data-v="skin">Skin</button><button class="chip sm" data-v="chorea">Chorea</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-types" data-cap="Types of endocarditis, as listed in the lecture">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 214">
+      <rect x="110" y="6" width="140" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Types of endocarditis</text>
+      <g class="zn" data-on="rhe all"><rect x="10" y="42" width="340" height="26" rx="7"/></g>
+      <g class="zn" data-on="inf all"><rect x="10" y="74" width="340" height="44" rx="7"/></g>
+      <g class="zn" data-on="nbte all"><rect x="10" y="124" width="340" height="26" rx="7"/></g>
+      <g class="zn" data-on="ave all"><rect x="10" y="156" width="340" height="26" rx="7"/></g>
+      <g class="zn" data-on="carc all"><rect x="10" y="188" width="340" height="22" rx="7"/></g>
+      <text class="lbl" x="20" y="59">1 · Rheumatic endocarditis</text>
+      <text class="lbl" x="20" y="90">2 · Infective endocarditis</text><text class="lbl s" x="34" y="106">acute · or subacute bacterial endocarditis</text>
+      <text class="lbl" x="20" y="141">3 · Nonbacterial thrombotic endocarditis</text><text class="lbl s" x="340" y="141" text-anchor="end">SLE</text>
+      <text class="lbl" x="20" y="173">4 · Atypical verrucous endocarditis</text><text class="lbl s" x="340" y="173" text-anchor="end">TB</text>
+      <text class="lbl" x="20" y="203">5 · Valvular lesions in carcinoid syndrome</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All five</button><button class="chip sm" data-v="rhe">Rheumatic</button><button class="chip sm" data-v="inf">Infective</button><button class="chip sm" data-v="nbte">Nonbacterial thrombotic</button><button class="chip sm" data-v="ave">Atypical verrucous</button><button class="chip sm" data-v="carc">Carcinoid</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-sbe" data-cap="Subacute bacterial endocarditis: fate and complications">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 236">
+      <rect x="80" y="6" width="200" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">SBE · fate and complications</text>
+      <g class="zn" data-on="loc all"><rect x="6" y="42" width="170" height="54" rx="8"/></g>
+      <g class="zn" data-on="emb all"><rect x="6" y="104" width="170" height="124" rx="8"/></g>
+      <g class="zn" data-on="cap all"><rect x="184" y="42" width="170" height="86" rx="8"/></g>
+      <g class="zn" data-on="gn all"><rect x="184" y="136" width="170" height="40" rx="8"/></g>
+      <g class="zn" data-on="tox all"><rect x="184" y="184" width="170" height="44" rx="8"/></g>
+      <text class="lbl" x="16" y="59">1 · Local</text><text class="lbl s" x="16" y="73">heal with scarring → deformity</text><text class="lbl s" x="16" y="85">preexisting lesions more severe</text>
+      <text class="lbl" x="16" y="121">2 · Embolic manifestations</text>
+      <text class="lbl s" x="16" y="137">A · detached parts of vegetations</text><text class="lbl s" x="26" y="149">→ aseptic infarctions</text><text class="lbl s" x="26" y="161">(septic emboli → pyaemic abscesses)</text>
+      <text class="lbl s" x="16" y="179">B · mycotic aneurysm: cerebral,</text><text class="lbl s" x="26" y="191">superior mesenteric, renal and</text><text class="lbl s" x="26" y="203">limb arteries</text><text class="lbl s" x="26" y="215">(infected emboli via vasa vasorum)</text>
+      <text class="lbl" x="194" y="59">3 · Capillary lesions</text><text class="lbl s" x="194" y="73">due to microemboli</text>
+      <text class="lbl s" x="194" y="89">a · skin: splinter haemorrhages</text><text class="lbl s" x="204" y="101">or Osler's nodules</text><text class="lbl s" x="194" y="117">b · petechial haemorrhages</text>
+      <text class="lbl" x="194" y="153">4 · Glomerulonephritis</text><text class="lbl s" x="204" y="167">→ renal failure</text>
+      <text class="lbl" x="194" y="201">5 · General manifestations</text><text class="lbl s" x="204" y="215">of toxaemia</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="loc">Local</button><button class="chip sm" data-v="emb">Embolic</button><button class="chip sm" data-v="cap">Capillary</button><button class="chip sm" data-v="gn">Kidney</button><button class="chip sm" data-v="tox">Toxaemia</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PATHOLOGY · LECTURE 1</small>
+  <h1>Degenerative valve disease, rheumatic fever and endocarditis</h1>
+  <p>Assistant Prof. Marwa Mosaad · Department of Pathology, BUC/ASU</p>
+  <ul class="toc"><li><a href="#p1">1 Degenerative valve disease</a></li><li><a href="#p2">2 Rheumatic heart disease</a></li><li><a href="#p3">3 Endocarditis</a></li><li><a href="#p4">4 Myocarditis</a></li><li><a href="#p5">5 Master comparison</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Degenerative valve disease</b><span>Calcific aortic stenosis · mitral valve prolapse</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="cas" data-cap="Calcific aortic stenosis: stiff, calcified aortic cusps that barely open">
+  <h2><i>1.1</i>Calcific aortic stenosis</h2>
+  <p>Calcific aortic degeneration is the <b>most common cause of aortic stenosis</b>.</p>
+  <div class="cards">
+    <div class="card"><small>Causes</small><ol><li>Progressive <b>age-associated degenerative</b> changes</li><li><b>Healing by scarring followed by calcification</b> of aortic valve, such as in RHD, endocarditis, hypertension and hypercholesterolaemia</li></ol></div>
+    <div class="card"><small>Morphologic features</small><ul><li>The aortic cusps show <b>calcified nodules</b></li><li><b>Fibrous thickening</b> of the cusps or <b>fusion of commissures</b></li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="cas-lvh" data-cap="Outflow obstruction: the left ventricle undergoes concentric hypertrophy">
+  <h2><i>1.2</i>Effects of calcific aortic stenosis</h2>
+  <ul>
+    <li data-fig="heart" data-v="cas">The symptoms appear <b>many years later</b>, when the heart cannot compensate and the stenosis is quite severe.</li>
+    <li data-fig="heart" data-v="cas-lvh">The major effect is <b>obstruction to the outflow</b>, resulting in <b>concentric hypertrophy of the left ventricle</b>.</li>
+  </ul>
+  <div class="nb"><b>Treatment:</b> aortic valve replacement.</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="mvp" data-cap="Mitral valve prolapse: floppy leaflets; the slide shows blood leaking back into the left atrium (orange)">
+  <h2><i>1.3</i>Mitral valve prolapse</h2>
+  <ul>
+    <li>It is <b>myxomatous degeneration</b> of the mitral valve.</li>
+    <li>One or both mitral leaflets are <b>“floppy”</b> and prolapse: they <b>balloon back into the left atrium during systole</b>.</li>
+    <li>Mitral valve prolapse is a primary form of myxomatous mitral degeneration affecting some <b>0.5% to 2.4% of adults</b>.</li>
+  </ul>
+  <div class="card"><small>Etiology</small><ul><li><b>Marfan syndrome</b> (due to fibrillin-1 mutations)</li><li><b>Secondary myxomatous change</b> results from chronic injury to the valve myofibroblasts induced by chronically aberrant hemodynamic forces</li></ul></div>
+  <div class="nb"><b>The slide's drawing</b> (normal closed mitral valve vs prolapsed mitral valve) marks two features of the prolapsed valve: <b>“Redundant &amp; thick”</b> and <b>“Elongated &amp; thin”</b>.</div>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Rheumatic heart disease</b><span>Rheumatic fever · pancarditis · acute and chronic valve lesions · extracardiac manifestations</span></div></div>
+
+<section class="rs" data-fig="rf" data-v="all">
+  <h2><i>2.1</i>Rheumatic fever: definition</h2>
+  <p>It is a <b>systemic acute non-suppurative immune-mediated multisystem inflammatory disease</b> that occurs <b>2–3 weeks after infection</b>, usually pharyngeal (rarely others like skin), with <b>group A β-haemolytic streptococci</b>.</p>
+  <p>It is characterized by <b>polyarthritis, skin lesions</b> and <b>serous membrane, brain, blood vessels and cardiac</b> involvement.</p>
+</section>
+
+<section class="rs" data-fig="rf" data-v="dep">
+  <h2><i>2.2</i>Pathogenesis</h2>
+  <p>Acute rheumatic fever is a <b>hypersensitivity reaction</b> classically attributed to <b>antibodies directed against M proteins</b> of certain streptococcal strains that <b>bind to proteins in the myocardium and cardiac valves</b> and cause injury.</p>
+  <p><b>The lecture's diagram</b></p>
+  <ul class="chain">
+    <li data-fig="rf" data-v="strep">Sore throat: β-haemolytic streptococcus</li>
+    <li data-fig="rf" data-v="imm">Immune response in the lymph node: B lymphocytes, antistrep antibodies</li>
+    <li data-fig="rf" data-v="dep">Blood vessel → deposition of cross-reactive antibody → acute rheumatic heart disease</li>
+    <li data-fig="rf" data-v="all">Vegetations · myocardial Aschoff body · fibrinous pericarditis</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="rf" data-v="strep">
+  <h2><i>2.3</i>Predisposing factors</h2>
+  <ul>
+    <li><b>Age:</b> 5–15 years, and very rare in middle age.</li>
+    <li><b>Sex:</b> equal incidence.</li>
+    <li>Two to three weeks after <b>tonsillitis or pharyngitis</b> by group A β-haemolytic streptococci.</li>
+    <li><b>Socioeconomic factors</b>, i.e. overcrowding.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="jones" data-v="min" data-cap="Minor criteria: fever, joint pain, raised ESR or leukocytes, ECG change">
+  <h2><i>2.4</i>Clinical manifestations</h2>
+  <ul>
+    <li>Fever, arthralgia, ECG changes, raised E.S.R., leucocytosis.</li>
+    <li>Elevated <b>antistreptolysin O titre</b> and <b>C reactive protein</b> in blood.</li>
+  </ul>
+  <div class="nb" data-fig="heart" data-v="veg" data-cap="The heart suffers the most disabling, often irreversible damage"><b>NB:</b> Rheumatic fever <b>licks the joints but bites the heart</b>. Although the joints are the most frequent site affected, the involvement is <b>reversible</b>, but the heart suffers the most disabling, often <b>irreversible</b> damage.</div>
+</section>
+
+<section class="rs" data-fig="rf" data-v="all" data-cap="Local manifestations: rheumatic fever affects all three layers of the heart">
+  <h2><i>2.5</i>Local manifestations · A · Cardiac: “pancarditis”</h2>
+  <div class="cards">
+    <div class="card" data-fig="rf" data-v="peri" data-cap="Pericarditis (the lecture's diagram: fibrinous pericarditis)"><small>(1) Pericarditis</small>Either <b>serofibrinous</b>, or serous pericarditis in the form of <b>fibrin threads on both pericardial layers</b>. <span style="color:#8c92a2">(Slide picture: “Bread and Butter” pericarditis.)</span></div>
+    <div class="card" data-fig="rf" data-v="asch" data-cap="Myocarditis: the Aschoff body"><small>(2) Myocarditis</small><b>Aschoff nodules</b> (granulomas: <b>central fibrinoid necrosis surrounded by macrophages</b>).</div>
+    <div class="card" data-fig="heart" data-v="veg" data-cap="Endocarditis: small vegetations along the closure line of the mitral valve"><small>(3) Endocarditis</small>Inflammation of <b>mitral valve</b> (acute stage) followed by <b>fibrosis</b> (stenosis or incompetence / chronic stage).</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="veg" data-cap="Acute rheumatic endocarditis: a row of small beads along the lines of closure">
+  <h2><i>2.6</i>Acute rheumatic endocarditis</h2>
+  <p><b>Vegetations:</b> at <b>lines of closure</b> (small, beaded, <b>firmly adherent</b>, <b>don't send emboli</b>).</p>
+  <div class="nb"><b>Note on the slide's picture:</b> the numerous small rheumatic vegetations on the line of closure of the mitral valve. These are evanescent in most. In recurrent rheumatic fever the same lesions recur with vigor and become sticky, fibrotic, and chronic degeneration takes place to result in <b>mitral stenosis</b>.</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="crv" data-cap="Chronic rheumatic valvulitis: thick, fused mitral leaflets pulled down by short, thick chordae">
+  <h2><i>2.7</i>Chronic rheumatic valvulitis</h2>
+  <ul>
+    <li>Fibrocalcific thickening of the valve</li>
+    <li>Intercommissural adhesions</li>
+    <li><b>Fish mouth</b> or <b>button hole</b> appearance</li>
+    <li>The chordae tendineae become <b>thickened, fused and shortened</b>, leading to constant traction on the valve and <b>funnel shape</b> appearance of the valve.</li>
+  </ul>
+  <p><b>Complications</b></p>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="ms" data-cap="Mitral stenosis"><small>MS</small>Mitral stenosis</div>
+    <div class="card" data-fig="heart" data-v="mi" data-cap="Mitral incompetence: blood leaks back into the left atrium (orange)"><small>MI</small>Mitral incompetence</div>
+    <div class="card" data-fig="heart" data-v="ms-gvc" data-cap="Congestive heart failure"><small>CHF</small>Congestive heart failure</div>
+    <div class="card" data-fig="heart" data-v="ive" data-cap="Infective endocarditis: large vegetations"><small>IE</small>Infective endocarditis</div>
+  </div>
+  <div class="nb"><b>Slide pictures · valves in chronic rheumatic heart disease:</b> valve leaflet thickening; shortening, thickening and fusion of tendinous cords; fish mouth mitral stenosis (shown beside a fish's mouth and a button hole). A later slide sets pictures of <b>ARV</b> and <b>CRV</b> side by side.</div>
+</section>
+
+<section class="rs" data-fig="jones" data-v="maj" data-cap="Extracardiac manifestations: the joints, skin and brain">
+  <h2><i>2.8</i>B · Extracardiac manifestations</h2>
+  <ol>
+    <li data-fig="jones" data-v="joint" data-cap="Joints: polyarthritis (major) and polyarthralgia (minor)"><b>Joints and adjacent musculo-fascial tissues:</b> <b>fleeting arthritis</b> with effusion, muscle pain and weakness. It affects <b>large joints</b>, e.g. knees, elbows, wrists and shoulders.</li>
+    <li data-fig="rf" data-v="peri" data-cap="Serous membranes"><b>Serous membranes:</b> pericardial and sometimes pleural effusion.</li>
+    <li data-fig="jones" data-v="skin" data-cap="Skin: erythema marginatum and subcutaneous nodules"><b>Skin rash</b> known as <b>erythema marginatum</b> (with central pale area and red margin). <b>Small subcutaneous palpable nodules</b> may be present over the body prominences subjected to pressure, for example the tibial surface.</li>
+    <li data-fig="jones" data-v="chorea" data-cap="Central nervous system: chorea"><b>Central nervous system</b> involvement may appear in the form of <b>chorea</b>. This is involuntary, purposeless, rapid movement.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="jones" data-v="all">
+  <h2><i>2.9</i>WHO criteria for rheumatic fever based on revised Jones criteria</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Major criteria</th><th>Minor criteria</th></tr>
+    <tr data-fig="jones" data-v="card"><td>Carditis</td><td>Fever</td></tr>
+    <tr data-fig="jones" data-v="joint"><td>Polyarthritis</td><td>Polyarthralgia</td></tr>
+    <tr data-fig="jones" data-v="chorea"><td>Chorea</td><td>Labs: elevated ESR or leukocyte count</td></tr>
+    <tr data-fig="jones" data-v="skin"><td>Erythema marginatum</td><td>ECG: prolonged P-R interval</td></tr>
+    <tr data-fig="jones" data-v="skin"><td>Subcutaneous nodules</td><td>–</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="rf" data-v="all">
+  <h2><i>2.10</i>Acute rheumatic fever at a glance (the slide's summary picture)</h2>
+  <div class="cards">
+    <div class="card" data-fig="rf" data-v="strep"><small>Cause</small>Beta-haemolytic streptococci from the throat</div>
+    <div class="card" data-fig="rf" data-v="all"><small>Heart</small>Valvulitis (whoosh swish gurgle etc.) · pericarditis (rrrub rrrub) · myocarditis (LUB DUB gub) · sterile vegetations · Aschoff nodule</div>
+    <div class="card" data-fig="jones" data-v="maj"><small>Elsewhere</small>Fever · erythema marginatum · subcutaneous nodules · arthritis / arthralgias · Sydenham's chorea (St. Vitus's dance)</div>
+    <div class="card" data-fig="jones" data-v="min"><small>Blood</small>ASO titres · high sed rate</div>
+  </div>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Endocarditis</b><span>Types · infective endocarditis · acute and subacute forms · fate and complications</span></div></div>
+
+<section class="rs" data-fig="types" data-v="all">
+  <h2><i>3.1</i>Endocarditis and its types</h2>
+  <p>Endocarditis means <b>inflammation of the heart valves as well as the mural endocardium</b>.</p>
+  <p><b>Types of endocarditis</b> (as listed in the lecture):</p>
+  <ol>
+    <li data-fig="types" data-v="rhe">Rheumatic endocarditis</li>
+    <li data-fig="types" data-v="inf">Infective endocarditis, which may be acute or subacute bacterial endocarditis</li>
+    <li data-fig="types" data-v="nbte">Nonbacterial thrombotic endocarditis · SLE</li>
+    <li data-fig="types" data-v="ave">Atypical verrucous endocarditis · TB</li>
+    <li data-fig="types" data-v="carc">Valvular lesions in carcinoid syndrome</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="heart" data-v="ive" data-cap="Infective vegetations: thrombotic masses laden with organisms">
+  <h2><i>3.2</i>Infective endocarditis</h2>
+  <p>It is characterized by <b>colonization or invasion of the heart valves by a microbiologic agent</b>, thus leading to thrombotic masses laden with organisms, so-called <b>infective vegetation</b>.</p>
+  <p data-fig="types" data-v="inf">It is subdivided clinically into <b>acute</b> and <b>subacute</b> forms based on the <b>severity of the clinical course</b>, which is attributable to the <b>virulence of the responsible microbe</b> and <b>whether underlying cardiac disease is present or not</b>.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="crv" data-cap="Abnormal valves are the soil for infective endocarditis">
+  <h2><i>3.3</i>Predisposing factors</h2>
+  <ol>
+    <li data-fig="heart" data-v="vsd" data-cap="Ventricular septal defect">Congenital heart diseases, most often <b>ventricular septal defect</b> and <b data-tf="heart" data-tv="pda">patent ductus arteriosus</b>.</li>
+    <li data-fig="heart" data-v="crv" data-cap="Chronic rheumatic valvulitis">Chronic rheumatic valvulitis.</li>
+    <li data-fig="heart" data-v="mvp" data-cap="Mitral valve prolapse">Mitral valve prolapse (myxomatous degeneration).</li>
+    <li data-fig="heart" data-v="cas" data-cap="Calcific aortic valve stenosis">Calcific aortic valve stenosis.</li>
+    <li>Bicuspid valve (congenital anomaly).</li>
+    <li>Intravenous drug abuse (especially the <b>right side</b>), e.g. drug addiction.</li>
+    <li>Artificial valves (prosthetic valve).</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="heart" data-v="ive" data-cap="Acute infective endocarditis: large, bulky, friable vegetations on the mitral and aortic valves">
+  <h2><i>3.4</i>(1) Acute infective endocarditis</h2>
+  <p>It refers to <b>destructive infections</b>, frequently caused by a <b>highly virulent organism</b> attacking a <b>previously normal valve</b>, and capable of causing substantial morbidity and mortality even with appropriate antibiotic therapy and/or surgery.</p>
+  <div class="cards">
+    <div class="card"><small>Age</small>50–60 years</div>
+    <div class="card"><small>Causes</small><ul><li><b>Pyogenic organisms.</b> The commonest is <b>Staphylococcus aureus</b>; less common are streptococci and pneumococci.</li><li><b>Fungal endocarditis</b> occurs after severe debilitating illness, after cardiac surgery, immunosuppressive steroid therapy or cancer therapy.</li></ul></div>
+  </div>
+  <p><b>Grossly</b></p>
+  <ul>
+    <li><b>Large, globular, bulky, friable</b> vegetation that occurs on a <b>normal valve</b>, commonly <b>mitral and aortic</b> valves; <b>erosion and perforation</b> of the valve and myocardium.</li>
+    <li data-fig="sbe" data-v="emb" data-cap="Detached vegetations travel as emboli">The infected vegetations are <b>easily detachable</b>, leading to <b>embolic manifestations</b> (pyaemic abscesses or septic infarcts).</li>
+  </ul>
+  <div class="nb"><b>Slide pictures:</b> acute <i>S. aureus</i> IE with perforation of the aortic valve and aortic valve vegetations; acute <i>S. aureus</i> IE with mitral valve ring abscess extending into myocardium.</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="sbe" data-cap="Subacute bacterial endocarditis: less bulky vegetations on the mitral and aortic valves">
+  <h2><i>3.5</i>(2) Subacute bacterial endocarditis</h2>
+  <p>It is caused by <b>low virulent organisms</b> and the heart has some <b>underlying predisposing lesion</b>. Most of the patients <b>survive</b> with appropriate therapy.</p>
+  <div class="cards">
+    <div class="card"><small>Age</small>Young age and children</div>
+    <div class="card"><small>Causes</small><ul><li><b>Non-suppurative low grade bacteria</b> (e.g. <b>Streptococcus viridans</b>).</li><li>It follows <b>tooth extraction or tonsillitis</b> followed by bacteraemia.</li><li>The organism is a normal inhabitant in the mouth and upper respiratory tract.</li><li data-fig="heart" data-v="crv" data-cap="A diseased (rheumatic) valve">The organisms settle on a <b>diseased valve</b> (e.g. rheumatic valve).</li></ul></div>
+  </div>
+  <p><b>Grossly:</b> the vegetation is <b>less bulky</b> than the acute type, <b>friable and easily detached</b>, formed mainly on <b>mitral and aortic valve</b> and <b>extending to adjacent endocardium</b>.</p>
+</section>
+
+<section class="rs" data-fig="sbe" data-v="all">
+  <h2><i>3.6</i>Fate and complications (of subacute bacterial endocarditis)</h2>
+  <ol>
+    <li data-fig="sbe" data-v="loc"><b>Local:</b> the valvular lesions <b>heal with scarring</b> leading to deformity, so the preexisting rheumatic or congenital lesions become more severe.</li>
+    <li data-fig="sbe" data-v="emb"><b>Embolic manifestations:</b>
+      <ol type="A"><li>Detached parts of the vegetations leading to <b>aseptic infarctions</b> due to the low virulence of organisms (<b>septic emboli</b> lead to distant <b>pyaemic abscesses</b>).</li>
+      <li><b>Mycotic aneurysm</b> in the <b>cerebral, superior mesenteric, renal and limb arteries</b> due to lodgment of low grade infected emboli in the arterial wall via the <b>vasa vasorum</b>.</li></ol></li>
+    <li data-fig="sbe" data-v="cap"><b>Capillary lesions</b> due to microemboli leading to:
+      <ol type="a"><li>Skin lesions in the form of <b>splinter haemorrhages</b> or <b>Osler's nodules</b>.</li>
+      <li><b>Petechial haemorrhages</b> in the skin, retina, conjunctiva, serous sacs and mucous membranes.</li></ol></li>
+    <li data-fig="sbe" data-v="gn"><b>Glomerulonephritis</b> → renal failure.</li>
+    <li data-fig="sbe" data-v="tox"><b>General manifestations of toxaemia.</b></li>
+  </ol>
+  <div class="nb" data-fig="sbe" data-v="cap"><b>Slide pictures:</b> splinter haemorrhages, Osler node, and <b>petechiae</b>: (1) nonspecific; (2) often located on palpebral conjunctiva, buccal and palatal mucosa and the extremities.</div>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Myocarditis</b><span>Causes and clinical picture</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="myo" data-cap="Myocarditis may end in dilated cardiomyopathy: dilated ventricles">
+  <h2><i>4.1</i>Myocarditis</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="n" data-cap="The heart beating"><small>Causes</small><ul><li><b>Infectious:</b> Coxsackie A and B viruses, Chagas disease</li><li><b>Immune</b> causes</li></ul></div>
+    <div class="card" data-fig="heart" data-v="myo"><small>Clinically</small>The patient may be <b>asymptomatic</b>, or may suffer from <b>acute heart failure</b> or even <b>dilated cardiomyopathy</b>.</div>
+  </div>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Master comparison</b><span>The facts above, side by side</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="veg" data-cap="Rheumatic vegetations: small beads; tap a row to compare">
+  <h2><i>5.1</i>Vegetations: rheumatic vs infective</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Vegetation</th><th>Valve</th><th>Appearance</th><th>Emboli</th></tr>
+    <tr data-fig="heart" data-v="veg"><td>Acute rheumatic endocarditis</td><td>Mitral valve, at lines of closure</td><td>Small, beaded, firmly adherent</td><td>Don't send emboli</td></tr>
+    <tr data-fig="heart" data-v="ive"><td>Acute infective endocarditis</td><td>Normal valve, commonly mitral and aortic</td><td>Large, globular, bulky, friable; erosion and perforation of valve and myocardium</td><td>Easily detachable → pyaemic abscesses or septic infarcts</td></tr>
+    <tr data-fig="heart" data-v="sbe"><td>Subacute bacterial endocarditis</td><td>Diseased valve; mainly mitral and aortic, extending to adjacent endocardium</td><td>Less bulky than acute, friable</td><td>Easily detached → aseptic infarctions (septic emboli → pyaemic abscesses)</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="types" data-v="inf">
+  <h2><i>5.2</i>Acute vs subacute infective endocarditis</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th></th><th>Acute</th><th>Subacute bacterial</th></tr>
+    <tr data-fig="heart" data-v="ive"><td>Organism</td><td>Highly virulent: Staph. aureus (commonest), streptococci, pneumococci; fungi</td><td>Low virulent, non-suppurative: e.g. Strep. viridans, after tooth extraction or tonsillitis</td></tr>
+    <tr data-fig="heart" data-v="crv"><td>Valve</td><td>Previously normal valve</td><td>Underlying predisposing lesion (diseased valve)</td></tr>
+    <tr><td>Age</td><td>50–60 years</td><td>Young age and children</td></tr>
+    <tr data-fig="heart" data-v="sbe"><td>Vegetation</td><td>Large, globular, bulky, friable</td><td>Less bulky, friable, extends to adjacent endocardium</td></tr>
+    <tr data-fig="sbe" data-v="emb"><td>Emboli</td><td>Pyaemic abscesses or septic infarcts</td><td>Aseptic infarctions; mycotic aneurysm</td></tr>
+    <tr><td>Outcome</td><td>Substantial morbidity and mortality even with therapy</td><td>Most survive with appropriate therapy</td></tr>
+  </table></div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

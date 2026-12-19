@@ -1,0 +1,462 @@
+<!-- Pharmacology L1 · Antihypertensives. Source: "lec 1 (antihypertensive).pdf" (Medicine 2025 › Semester 3 › CVS › Pharma › Lectures), Dr. Reem Adel Elkholy. Reading-book format (see cvs-src/AUTHORING_READER.md). -->
+<div id="figs">
+<div class="fig" id="f-bp" data-cap="BP = CO × PVR · schematic bars: pick a drug group">
+  <div class="ix" data-ix="cvs_pha_bp">
+    <div class="cap"><span>Live · pick a drug group</span><em>schematic · BP: <b data-k="bp">–</b></em></div>
+    <canvas class="plot" style="aspect-ratio:1/.56;background:#fbf7ef"></canvas>
+    <div class="chips"><button class="chip sm" data-v="none">No drug</button><button class="chip sm" data-v="diu">Diuretic</button><button class="chip sm" data-v="bb">β blocker</button><button class="chip sm" data-v="a2">α2 agonist</button><button class="chip sm" data-v="a1">α1 blocker</button><button class="chip sm" data-v="ace">ACEI / ARB</button><button class="chip sm" data-v="vd">Verapamil / diltiazem</button><button class="chip sm" data-v="dhp">Nifedipine</button><button class="chip sm" data-v="hyd">Hydralazine</button><button class="chip sm" data-v="mnx">Minoxidil</button></div>
+    <div class="chips"><button class="chip sm" data-k="rf">Show the body’s reflex</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{
+"none":[1,1,1,"<b>No drug.</b> BP = CO × TPR.",null],
+"diu":[0.85,1,0.82,"<b>Diuretic.</b> ↓ body fluid volume.",null],
+"bb":[0.8,1,1,"<b>β blocker.</b> ↓ CO.",null],
+"a2":[0.85,0.85,1,"<b>α2 agonist</b> (clonidine, methyldopa). ↓ sympathetic outflow → ↓ TPR but also ↓ HR.",[0.85,0.85,1.12,"<b>edema</b> (both)."]],
+"a1":[1,0.75,1,"<b>α1 blocker</b> (prazosin, doxazosin, terazosin). ↓ arteriolar and venous resistance.",[1.15,0.75,1,"<b>reflex tachycardia</b>."]],
+"ace":[0.92,0.8,0.9,"<b>ACEI or ARB.</b> No AT1-receptor stimulation → ↓ aldosterone, vasodilation.",null],
+"vd":[0.85,0.8,1,"<b>Verapamil or diltiazem.</b> ↓ CO and ↓ TPR.",null],
+"dhp":[1,0.75,1,"<b>Nifedipine</b> (the ‘−dipines’). ↓ TPR.",[1.15,0.75,1,"<b>reflex tachycardia</b> (‘−dipines’)."]],
+"hyd":[1,0.72,1,"<b>Hydralazine.</b> ↓ TPR via arteriolar dilation.",[1.15,0.72,1.12,"<b>reflex tachycardia and edema</b>."]],
+"mnx":[1,0.68,1,"<b>Minoxidil.</b> Opens K⁺ channels → hyperpolarization of smooth muscle → arteriolar vasodilation.",[1.15,0.68,1.12,"<b>reflex tachycardia and edema</b>."]]
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"pha1-b1":{"p":{},"rate":1.9,"h":2,"c":[[0,.0,0],1.36,.16,.10],"l":[["↓ heart rate: slower beat",[.16,-.74,-.02],[-.34,-.36]],["↓ contractility · ↓ cardiac output",[.55,-.35,-.05],[.30,-.30]]]},
+"pha1-tachy":{"p":{},"rate":.65,"c":[[0,.12,0],1.36,.10,.10],"l":[["Reflex tachycardia: faster beat",[.55,-.35,-.05],[.30,-.34]]]},
+"pha1-ccb":{"p":{},"rate":1.9,"h":2,"c":[[0,.0,0],1.36,.16,.10],"l":[["Verapamil, diltiazem: reduced heart rate and/or contractility",[.55,-.35,-.05],[.26,-.34]]]},
+"pha1-pah":{"p":{"rvh":1,"pa":1},"h":4,"c":[[-.04,.08,0],1.42,-.06,.08],"l":[["RV hypertrophy",[-.56,-.36,0],[-.26,-.40]],["Pulmonary artery",[.12,.58,.42],[-.36,.30]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-cls" data-cap="Classification of antihypertensive drugs">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 190">
+      <rect x="100" y="8" width="160" height="28" rx="8" fill="#0b1f45"/><text x="180" y="26" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Antihypertensive drugs</text>
+      <path d="M180 36V48M46 48H314M46 48V58M136 48V58M224 48V58M314 48V58" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="diu all"><rect x="4" y="58" width="84" height="34" rx="8"/></g>
+      <g class="zn" data-on="sym all"><rect x="94" y="58" width="84" height="34" rx="8"/></g>
+      <g class="zn" data-on="vd all"><rect x="182" y="58" width="84" height="34" rx="8"/></g>
+      <g class="zn" data-on="ang all"><rect x="272" y="58" width="84" height="34" rx="8"/></g>
+      <text class="lbl" x="46" y="79" text-anchor="middle">1 Diuretics</text><text class="lbl" x="136" y="79" text-anchor="middle">2 Sympatholytics</text>
+      <text class="lbl" x="224" y="79" text-anchor="middle">3 Vasodilators</text><text class="lbl" x="314" y="74" text-anchor="middle">4 Angiotensin</text><text class="lbl" x="314" y="85" text-anchor="middle">inhib. &amp; antag.</text>
+      <text class="lbl s" x="46" y="110" text-anchor="middle">Thiazides &amp;</text><text class="lbl s" x="46" y="119" text-anchor="middle">congeners</text><text class="lbl s" x="46" y="134" text-anchor="middle">Loop diuretics</text><text class="lbl s" x="46" y="149" text-anchor="middle">K⁺-sparing</text>
+      <text class="lbl s" x="136" y="110" text-anchor="middle">Centrally acting</text><text class="lbl s" x="136" y="119" text-anchor="middle">antiadrenergics</text><text class="lbl s" x="136" y="134" text-anchor="middle">α blockers</text><text class="lbl s" x="136" y="149" text-anchor="middle">β blockers</text><text class="lbl s" x="136" y="164" text-anchor="middle">α-β blockers</text>
+      <text class="lbl s" x="224" y="110" text-anchor="middle">NO releasers</text><text class="lbl s" x="224" y="125" text-anchor="middle">K⁺ channel openers</text><text class="lbl s" x="224" y="140" text-anchor="middle">Ca²⁺ channel blockers</text><text class="lbl s" x="224" y="155" text-anchor="middle">D1-dopamine agonists</text>
+      <text class="lbl s" x="314" y="110" text-anchor="middle">ACE inhibitors</text><text class="lbl s" x="314" y="125" text-anchor="middle">Angiotensin receptor</text><text class="lbl s" x="314" y="134" text-anchor="middle">antagonists</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All four</button><button class="chip sm" data-v="diu">Diuretics</button><button class="chip sm" data-v="sym">Sympatholytics</button><button class="chip sm" data-v="vd">Vasodilators</button><button class="chip sm" data-v="ang">Angiotensin</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-sites" data-cap="Potential sites of action for antihypertensive drugs">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 200">
+      <rect x="90" y="6" width="180" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Potential sites of action</text>
+      <g class="zn" data-on="cns all"><rect x="10" y="44" width="164" height="58" rx="10"/></g>
+      <g class="zn" data-on="heart all"><rect x="186" y="44" width="164" height="58" rx="10"/></g>
+      <g class="zn" data-on="ves all"><rect x="10" y="112" width="164" height="82" rx="10"/></g>
+      <g class="zn" data-on="kid all"><rect x="186" y="112" width="164" height="82" rx="10"/></g>
+      <text class="lbl" x="92" y="62" text-anchor="middle">CNS</text><text class="lbl s" x="92" y="78" text-anchor="middle">β blockers</text><text class="lbl s" x="92" y="90" text-anchor="middle">α2 agonists</text>
+      <text class="lbl" x="268" y="62" text-anchor="middle">Heart</text><text class="lbl s" x="268" y="80" text-anchor="middle">β blockers</text>
+      <text class="lbl" x="92" y="130" text-anchor="middle">Blood vessels</text><text class="lbl s" x="92" y="145" text-anchor="middle">α1 receptor blockers · CCBs</text><text class="lbl s" x="92" y="157" text-anchor="middle">vasodilators</text><text class="lbl s" x="92" y="169" text-anchor="middle">AT1 receptor antagonists</text><text class="lbl s" x="92" y="181" text-anchor="middle">ACE inhibitors</text>
+      <text class="lbl" x="268" y="130" text-anchor="middle">Kidney</text><text class="lbl s" x="268" y="148" text-anchor="middle">diuretics</text><text class="lbl s" x="268" y="160" text-anchor="middle">β blockers</text><text class="lbl s" x="268" y="172" text-anchor="middle">ACE inhibitors</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All sites</button><button class="chip sm" data-v="cns">CNS</button><button class="chip sm" data-v="heart">Heart</button><button class="chip sm" data-v="ves">Blood vessels</button><button class="chip sm" data-v="kid">Kidney</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-ras" data-cap="Renin–angiotensin system and where its blockers act">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 252">
+      <rect x="120" y="4" width="160" height="24" rx="8" fill="#0b1f45"/><text x="200" y="20" text-anchor="middle" style="font:700 9px Poppins,sans-serif;fill:#fff">Renin–angiotensin system</text>
+      <g class="zn" data-on="bk ace"><rect x="4" y="52" width="112" height="44" rx="8"/></g>
+      <text class="lbl" x="60" y="46" text-anchor="middle">Bradykinin</text>
+      <text class="lbl s" x="60" y="66" text-anchor="middle">cough · natriuresis</text><text class="lbl s" x="60" y="77" text-anchor="middle">angioedema · vasodilation</text><text class="lbl s" x="60" y="88" text-anchor="middle">extracellular matrix degr.</text>
+      <path d="M60 96V112M60 128V138M200 52V62M200 78V90M200 100V112M200 128V138M200 150L150 170M200 150L260 170M150 186V214" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <path d="M232 98C262 104 262 136 232 142" stroke="#9aa5b8" stroke-width="1.2" stroke-dasharray="3 3" fill="none"/><text class="lbl s" x="262" y="122">non-ACE</text><text class="lbl s" x="262" y="131">pathways</text>
+      <rect x="35" y="112" width="50" height="16" rx="5" fill="#e7f3ea" stroke="#5aa66f"/><text class="lbl" x="60" y="123" text-anchor="middle">ACE</text>
+      <text class="lbl s" x="60" y="148" text-anchor="middle">inactive metabolite</text>
+      <text class="lbl" x="200" y="48" text-anchor="middle">Angiotensinogen</text>
+      <rect x="178" y="62" width="44" height="16" rx="5" fill="#e7f3ea" stroke="#5aa66f"/><text class="lbl" x="200" y="73" text-anchor="middle">Renin</text><text class="lbl s" x="172" y="73" text-anchor="end">kidney →</text>
+      <g class="zn" data-on="ren all"><rect x="232" y="58" width="122" height="26" rx="7"/></g><text class="lbl" x="293" y="69" text-anchor="middle">Aliskiren</text><text class="lbl s" x="293" y="79" text-anchor="middle">direct renin inhibitor</text>
+      <text class="lbl" x="200" y="98" text-anchor="middle">Angiotensin I</text>
+      <rect x="178" y="112" width="44" height="16" rx="5" fill="#e7f3ea" stroke="#5aa66f"/><text class="lbl" x="200" y="123" text-anchor="middle">ACE</text>
+      <g class="zn" data-on="ace all"><rect x="98" y="110" width="70" height="20" rx="7"/></g><text class="lbl" x="133" y="123" text-anchor="middle">ACE inhibitor</text>
+      <path d="M98 120H85M168 120H178" stroke="#b5566a" stroke-width="1.6" fill="none"/>
+      <text class="lbl" x="200" y="148" text-anchor="middle">Angiotensin II</text>
+      <rect x="130" y="170" width="40" height="16" rx="5" fill="#eef1f7" stroke="#9aa5b8"/><text class="lbl" x="150" y="181" text-anchor="middle">AT1</text>
+      <rect x="240" y="170" width="40" height="16" rx="5" fill="#eef1f7" stroke="#9aa5b8"/><text class="lbl" x="260" y="181" text-anchor="middle">AT2</text>
+      <g class="zn" data-on="arb all"><rect x="80" y="170" width="44" height="16" rx="6"/></g><text class="lbl" x="102" y="181" text-anchor="middle">ARB</text>
+      <text class="lbl s" x="150" y="199" text-anchor="middle">hypertension · vasoconstriction</text><text class="lbl s" x="150" y="208" text-anchor="middle">vascular growth</text>
+      <text class="lbl s" x="260" y="199" text-anchor="middle">vasodilation · natriuresis</text>
+      <text class="lbl" x="150" y="226" text-anchor="middle">Aldosterone</text>
+      <g class="zn" data-on="ald all"><rect x="200" y="214" width="96" height="18" rx="6"/></g><text class="lbl" x="248" y="226" text-anchor="middle">Spironolactone</text>
+      <text class="lbl s" x="150" y="243" text-anchor="middle">↓ water &amp; sodium secretion · ↑ potassium secretion</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Whole system</button><button class="chip sm" data-v="ren">Aliskiren</button><button class="chip sm" data-v="ace">ACE inhibitor</button><button class="chip sm" data-v="arb">ARB</button><button class="chip sm" data-v="ald">Spironolactone</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PHARMACOLOGY · LECTURE 1</small>
+  <h1>Antihypertensives</h1>
+  <p>Dr. Reem Adel Elkholy · Pharmacology, BUC</p>
+  <ul class="toc"><li><a href="#p1">1 Blood pressure control &amp; drug strategy</a></li><li><a href="#p2">2 Classification &amp; sites of action</a></li><li><a href="#p3">3 Diuretics &amp; drugs altering sympathetic activity</a></li><li><a href="#p4">4 ACEIs, ARBs &amp; renin inhibitor</a></li><li><a href="#p5">5 Vasodilators</a></li><li><a href="#p6">6 Clinical use &amp; pulmonary hypertension</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Blood pressure control &amp; drug strategy</b><span>Autonomic and hormonal loops · hypertension · drug strategy</span></div></div>
+
+<section class="rs" data-fig="bp" data-v="none" data-cap="Blood pressure = cardiac output × peripheral resistance (schematic bars)">
+  <h2><i>1.1</i>Antihypertensives at a glance</h2>
+  <p>The four drug groups and what they counter (title slide):</p>
+  <div class="cards">
+    <div class="card" data-fig="bp" data-v="hyd"><small>Vasodilators</small>Increased vascular resistance (narrower / stiffer blood vessels)</div>
+    <div class="card" data-fig="bp" data-v="bb"><small>Sympathetic inhibitors</small>Increased cardiac output</div>
+    <div class="card" data-fig="bp" data-v="diu"><small>Diuretics</small>Increased blood volume</div>
+    <div class="card" data-fig="bp" data-v="ace"><small>Renin-angiotensin blockers</small>Increased venous return</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="bp" data-v="none" data-cap="BP is the product of TPR and CO">
+  <h2><i>1.2</i>Autonomic feedback loop</h2>
+  <ul>
+    <li>Blood pressure is the <b>product of total peripheral resistance (TPR) and cardiac output (CO)</b>.</li>
+    <li>Both branches of the ANS are involved in the autonomic (or neural) control of blood pressure via feedback mechanisms.</li>
+    <li>Changes in mean blood pressure are detected by <b>baroreceptors</b>, which relay information to the cardiovascular centers in the brainstem controlling PANS and SANS outflow.</li>
+  </ul>
+  <ul class="chain">
+    <li><b>↑ mean BP</b> → baroreceptor discharge</li>
+    <li>↑ PANS activity → bradycardia; ↓ SANS activity → ↓ heart rate, force of contraction and vasoconstriction</li>
+    <li>↓ CO and ↓ TPR → mean BP restored toward its normal level</li>
+  </ul>
+  <p>Conversely, <b>↓ BP</b> elicits ANS neural feedback with ↓ PANS outflow and ↑ SANS activity → ↑ CO and ↑ TPR.</p>
+  <div class="card" data-fig="sites" data-v="all" data-cap="Blood pressure can be modulated at several sites"><small>Slide figure · Blood pressure control</small>Blood pressure is controlled by the interactions among the ANS (in particular the sympathetic nervous system), the renin–angiotensin system (RAS), vascular tone and blood volume. These processes can be modulated at several sites to produce hypotension:
+    <ul><li><b>Renin release:</b> ⊖ β-blockers, α-agonists, aliskiren</li><li><b>ACE:</b> ⊖ ACE inhibitors · <b>Angiotensin II:</b> ⊖ ARBs</li><li><b>Aldosterone:</b> ⊖ spironolactone · <b>Blood volume:</b> ⊖ diuretics</li><li><b>Vasomotor tone:</b> ⊖ Ca²⁺ channel blockers, K⁺ channel blockers, NO donors · <b>α receptors:</b> ⊖ α-blockers</li><li><b>Sympathetic pathway:</b> ⊖ clonidine, methyldopa, GA (general anaesthetic) · ⊖ spinal/epidural · ⊖ ganglion blockers · ⊖ adrenergic neurone-blocking drugs · <b>heart β:</b> ⊖ β-blockers</li></ul></div>
+</section>
+
+<section class="rs" data-fig="ras" data-v="all" data-cap="The hormonal loop: renin → angiotensin I → angiotensin II → aldosterone">
+  <h2><i>1.3</i>Hormonal feedback loop</h2>
+  <ul>
+    <li>Blood pressure is also regulated via the hormonal feedback loop.</li>
+    <li>The system is affected <b>only by decreases in mean blood pressure (hypotension)</b>, which result in decreased renal blood flow.</li>
+  </ul>
+  <ul class="chain">
+    <li data-fig="ras" data-v="ren" data-cap="Renin turns angiotensinogen into angiotensin I">Decreased renal pressure → release of <b>renin</b> → formation of the angiotensins</li>
+    <li data-fig="ras" data-v="ald" data-cap="Angiotensin II → aldosterone">Angiotensin II ↑ <b>aldosterone</b> release from the adrenal cortex → mineralocorticoid actions retain sodium and water → ↑ blood volume</li>
+    <li>↑ venous return → ↑ cardiac output</li>
+    <li data-fig="ras" data-v="arb" data-cap="Angiotensin II acts on AT1: vasoconstriction">Angiotensin II also causes <b>vasoconstriction</b> → ↑ TPR</li>
+  </ul>
+  <div class="card"><small>Slide figure · Renin-angiotensin system</small>Drop in blood pressure / drop in fluid volume → renin release from kidney → renin acts on angiotensinogen (liver) to form angiotensin I → ACE (angiotensin-converting enzyme) release from lungs → ACE acts on angiotensin I to form angiotensin II → angiotensin II acts on the adrenal gland to stimulate release of aldosterone → aldosterone acts on the kidneys to stimulate reabsorption of salt (NaCl) and water (H₂O). Angiotensin II also acts directly on blood vessels, stimulating vasoconstriction (narrowing).</div>
+</section>
+
+<section class="rs" data-fig="bp" data-v="none" data-cap="Hypertension: the pressure stays high">
+  <h2><i>1.4</i>Hypertension</h2>
+  <p>Sustained elevated blood pressure exceeding <b>140\90 mmHg</b>; it should be measured on <b>3 occasions</b> to diagnose hypertension.</p>
+  <div class="cards">
+    <div class="card"><small>Types &amp; etiology · Primary</small>Primary</div>
+    <div class="card"><small>Types &amp; etiology · Secondary</small><ul><li>Renal diseases</li><li>Drugs</li><li>Vascular causes</li><li>Endocrine diseases</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="bp" data-v="hyd" data-cap="A vasodilator lowers TPR · tap “Show the body’s reflex” to see the compensation">
+  <h2><i>1.5</i>Drug strategy</h2>
+  <ul>
+    <li data-fig="bp" data-v="hyd">↓ TPR</li>
+    <li data-fig="bp" data-v="bb">↓ CO</li>
+    <li data-fig="bp" data-v="diu">↓ body fluid volume</li>
+    <li>↓ BP may result in homeostatic regulation:
+      <ul><li data-fig="heart" data-v="pha1-tachy" data-cap="Reflex tachycardia: the heart beats faster">Reflex tachycardia (↑ sympathetic activity)</li><li>Edema (↑ renin activity)</li></ul></li>
+  </ul>
+  <div class="nb" data-fig="heart" data-v="pha1-tachy" data-cap="The compensatory response speeds the heart"><b>Clinical correlate · Antihypertensive drugs:</b> both the ANS (neural) and endocrine feedback loops are invoked when patients are treated with antihypertensive drugs. Such compensatory mechanisms may result in <b>tachycardia</b> and both <b>salt and water retention</b>.</div>
+  <p><b>Compensatory response to vasodilator drugs</b> (slide figure)</p>
+  <ul class="chain">
+    <li>Vasodilator drug → ↓ arterial blood pressure</li>
+    <li data-fig="ras" data-v="all" data-cap="↑ renin → angiotensin II → aldosterone">→ ↑ renin release → angiotensin II → aldosterone → ↓ renal sodium excretion and ↑ volume expansion (# diuretics; # β blockers on renin release)</li>
+    <li data-fig="heart" data-v="pha1-tachy" data-cap="↑ sympathetic discharge → faster, stronger beat">→ ↑ sympathetic discharge → ↑ cardiac contractility (# β blockers), ↑ heart rate (# β blockers), VC veins → ↑ cardiac output</li>
+    <li>Angiotensin II and sympathetic discharge → VC arteries</li>
+    <li>Volume expansion, VC arteries and ↑ cardiac output → <b>↑ arterial blood pressure</b></li>
+  </ul>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Classification &amp; sites of action</b><span>Four groups · where each acts</span></div></div>
+
+<section class="rs" data-fig="cls" data-v="all">
+  <h2><i>2.1</i>Classification of antihypertensive drugs</h2>
+  <div class="cards">
+    <div class="card" data-fig="cls" data-v="diu"><small>1 · Diuretics</small><ul><li>Thiazides and congeners</li><li>Loop diuretics</li><li>Potassium-sparing diuretics</li></ul></div>
+    <div class="card" data-fig="cls" data-v="sym"><small>2 · Sympatholytic drugs</small><ul><li>Centrally acting antiadrenergic agents</li><li>Alpha adrenergic blockers</li><li>Beta adrenergic blockers</li><li>Alpha-beta adrenergic blockers</li></ul></div>
+    <div class="card" data-fig="cls" data-v="vd"><small>3 · Vasodilators</small><ul><li>Nitric oxide releasers</li><li>Potassium channel openers</li><li>Calcium channel blockers</li><li>D1-dopamine receptor agonists</li></ul></div>
+    <div class="card" data-fig="cls" data-v="ang"><small>4 · Angiotensin inhibitors and antagonists</small><ul><li>Angiotensin Converting Enzyme (ACE) inhibitors</li><li>Angiotensin receptor antagonists</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="sites" data-v="all">
+  <h2><i>2.2</i>Potential sites of action for antihypertensive drugs</h2>
+  <div class="cards">
+    <div class="card" data-fig="sites" data-v="cns"><small>CNS</small>β blockers · α2 agonists</div>
+    <div class="card" data-fig="sites" data-v="heart"><small>Heart</small>β blockers</div>
+    <div class="card" data-fig="sites" data-v="ves"><small>Blood vessels</small>α1 receptor blockers · calcium channel blockers · vasodilators · AT1 receptor antagonists · ACE inhibitors</div>
+    <div class="card" data-fig="sites" data-v="kid"><small>Kidney</small>Diuretics · β blockers · ACE inhibitors</div>
+  </div>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Diuretics &amp; drugs altering sympathetic activity</b><span>Thiazides · β blockers · α-β blockers · α1 blockers · α2 agonists</span></div></div>
+
+<section class="rs" data-fig="bp" data-v="diu" data-cap="Diuretic: ↓ blood volume (schematic bars)">
+  <h2><i>3.1</i>Thiazide diuretics</h2>
+  <p>Thiazide diuretics are <b>commonly used in the management of hypertension</b>.</p>
+  <p>Thiazide diuretics → ↑ sodium and water excretion:</p>
+  <div class="cards">
+    <div class="card"><small>Short-term effects</small><ul class="chain"><li>↓ blood volume</li><li>↓ cardiac output</li><li>↓ blood pressure</li></ul></div>
+    <div class="card"><small>Long-term effects</small><ul class="chain"><li>↓ sodium content of smooth muscle cells</li><li>↓ muscle sensitivity to vasopressors</li><li>↓ peripheral vascular resistance</li><li>↓ blood pressure</li></ul></div>
+  </div>
+  <div class="card" data-fig="cls" data-v="diu"><small>Diuretics (slide box)</small><ul><li><b>Thiazide type:</b> hydrochlorothiazide, chlorothalidone, bendroflumethiazide, trichloromethazide</li><li><b>Potassium sparing:</b> spironolactone, amiloride, triamterene</li><li><b>Loop diuretics:</b> furosemide, ethacrynic acid, bumetanide, torasemide</li></ul></div>
+  <div class="nb"><b>Diuretics hypertension medicines:</b> diuretics are also called water / fluid pills, because they help the body remove excess sodium (salt) and water, which helps control blood pressure.</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="pha1-b1" data-cap="β1 blockade: slower, weaker beat">
+  <h2><i>3.2</i>β blockers</h2>
+  <div class="cards">
+    <div class="card"><small>Mechanism of action</small>Via GPCR:<ul class="chain"><li>Antagonist binding to receptor</li><li>No stimulation of G protein</li><li>No change in cAMP conc</li><li>No effect</li></ul></div>
+    <div class="card" data-fig="bp" data-v="bb" data-cap="β blocker: ↓ cardiac output (schematic bars)"><small>Beta blockers · mechanism of action (figure)</small>Blood pressure = cardiac output × peripheral resistance. Sympathetic activation drives both. HR and stroke volume make cardiac output; plasma volume feeds stroke volume. Renin → AT II → aldosterone → plasma volume; AT II also acts on peripheral resistance.</div>
+  </div>
+  <p><b>Sympathetic discharge</b> (figure)</p>
+  <div class="cards">
+    <div class="card" data-fig="bp" data-v="a1"><small>α1 receptors</small><ul class="chain"><li>Blood vessels</li><li>Vasoconstriction</li><li>↑ blood pressure → hypertension</li></ul></div>
+    <div class="card" data-fig="heart" data-v="pha1-tachy" data-cap="β1 stimulation: ↑ rate and force"><small>β1 receptors</small><ul class="chain"><li>Heart</li><li>↑ rate &amp; force (increased afterload)</li><li>↑ blood pressure → hypertension</li></ul></div>
+  </div>
+  <div class="scroll"><table class="rt2">
+    <tr><th colspan="2">Beta-blocker effects</th></tr>
+    <tr><th>β1</th><th>β2</th></tr>
+    <tr data-fig="heart" data-v="pha1-b1"><td>↓ HR</td><td>↑ Airway resistance</td></tr>
+    <tr><td>↓ AV conduction</td><td>Arterial vasoconstriction</td></tr>
+    <tr><td>↓ Cardiac output</td><td>↓ Gluconeogenesis</td></tr>
+    <tr><td>↓ O₂ consumption</td><td>↓ Glycogenolysis</td></tr>
+    <tr><td>↓ Blood pressure</td><td>↓ Tremors</td></tr>
+    <tr><td>↓ Renin</td><td></td></tr>
+    <tr><td>↓ Aqueous humour</td><td></td></tr>
+  </table></div>
+  <div class="cards">
+    <div class="card"><small>Side effects</small><ul><li>Cardiovascular depression</li><li>Fatigue</li><li>Sexual dysfunction</li><li>↑ LDLs and TGs</li></ul></div>
+    <div class="card"><small>Cautions in use</small><ul><li>Asthma</li><li>Vasospastic disorders</li><li>Diabetics (alteration of glycemia and masking of tachycardia due to hypoglycemic events)</li></ul></div>
+  </div>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="pha1-b1"><small>β-blocker (figure)</small><b>β1 ↓:</b> ↓ heart rate · ↓ contractility · ↓ cardiac output · inhibition of renin release.<br><b>β2:</b> peripheral vasoconstriction · bronchoconstriction.</div>
+    <div class="card"><small>Actions of propranolol and other β-blockers (figure)</small>Propranolol: β2 → bronchoconstriction; β2 → reflex peripheral vasoconstriction; increased sodium retention; β1 → decreased cardiac output (↓ rate, force). Acebutolol, atenolol, metoprolol, nebivolol point to β1 only.<br><b>Adverse effects commonly observed:</b> fatigue, bronchoconstriction, sexual dysfunction, arrhythmias (upon abrupt withdrawal).</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="pha1-b1" data-cap="α &amp; β blockers: ↓ contractility and ↓ heart rate">
+  <h2><i>3.3</i>β &amp; α1 blockers (alpha &amp; beta blockers)</h2>
+  <p>Used in: hypertension · arrhythmias · heart failure.</p>
+  <div class="cards">
+    <div class="card"><small>Mechanism</small><ul><li>Block cardiac contractility</li><li>Decrease HR (beta 1)</li><li>Block secretion of renin</li><li>Vasodilation of veins</li></ul></div>
+    <div class="card"><small>Medications</small><ul><li><b>Labetalol</b></li><li><b>Carvedilol</b> (Coreg®)</li></ul></div>
+  </div>
+  <p><b>Sites of action (figure, Katzung)</b></p>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Site</th><th>Drugs</th></tr>
+    <tr data-fig="sites" data-v="cns"><td>Vasomotor center</td><td>Methyldopa, clonidine, guanabenz, guanfacine</td></tr>
+    <tr><td>Sympathetic ganglia</td><td>Trimethaphan</td></tr>
+    <tr><td>Sympathetic nerve terminals</td><td>Guanethidine, guanadrel, reserpine</td></tr>
+    <tr data-fig="sites" data-v="heart"><td>β-receptors of heart</td><td>Propranolol and other β-blockers</td></tr>
+    <tr data-fig="sites" data-v="ves"><td>α-receptors of vessels</td><td>Prazosin and other α1 blockers</td></tr>
+    <tr><td>Angiotensin receptors of vessels</td><td>Losartan and other angiotensin receptor blockers</td></tr>
+    <tr><td>Vascular smooth muscle</td><td>Hydralazine, minoxidil, nitroprusside, diazoxide · verapamil and other calcium channel blockers · fenoldopam</td></tr>
+    <tr data-fig="sites" data-v="kid"><td>Kidney tubules</td><td>Thiazides, etc</td></tr>
+    <tr><td>β-receptors of juxtaglomerular cells that release renin</td><td>Propranolol and other β blockers</td></tr>
+    <tr data-fig="ras" data-v="ace"><td>Angiotensin-converting enzyme (angiotensin I → angiotensin II)</td><td>Captopril and other ACE inhibitors</td></tr>
+    <tr data-fig="ras" data-v="ren"><td>Renin (angiotensinogen → angiotensin I)</td><td>Aliskiren</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="bp" data-v="a1" data-cap="α1 blocker: ↓ peripheral resistance (schematic bars)">
+  <h2><i>3.4</i>α1 blockers</h2>
+  <ul><li>↓ arteriolar and venous resistance</li><li data-fig="heart" data-v="pha1-tachy" data-cap="Reflex tachycardia">Reflex tachycardia</li></ul>
+  <p><b>Drugs:</b> prazosin, doxazosin, terazosin</p>
+  <div class="cards">
+    <div class="card"><small>Uses</small><ul><li>Hypertension: <b>advantage: good effect on lipid profile (↑ HDL, ↓ LDL)</b></li><li>BPH: ↓ urinary frequency by ↓ the tone of urinary sphincters</li></ul></div>
+    <div class="card"><small>Side effects</small><ul><li>"First-dose" syncope</li><li>Orthostatic hypotension</li><li>Urinary incontinence</li></ul></div>
+  </div>
+  <p><b>Slide figures</b></p>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="pha1-tachy"><small>α1-blockers</small>Block α1 (vascular smooth muscle) → vasodilatation → <b>reflex tachycardia</b>; α2 (presynaptic nerve terminals) is not blocked.</div>
+    <div class="card"><small>α-receptors</small><b>α-1:</b> walls of blood vessels · mydriasis (pupil dilation) · urinary retention · ejaculation. <b>α-2:</b> pre-synaptic neuron.</div>
+    <div class="card"><small>Alpha blockers</small><ul><li><b>Non-selective:</b> phenoxybenzamine, phentolamine → pheochromocytoma</li><li><b>Selective α1:</b> prazosin, doxazosin, terazosin → vasodilators</li><li><b>Selective α1A:</b> tamsulosin → BPH</li></ul></div>
+    <div class="card"><small>First dose effect</small><ul class="chain"><li>α1-blockers → vasodilatation</li><li>↓ perfusion pressure</li><li>↓ blood supply to brain</li><li>Light headedness, fainting</li></ul>More with <b>prazosin</b>.</div>
+    <div class="card"><small>α1 blockers · side effects (from vasodilatation)</small><ul><li>First dose effect</li><li>Postural hypotension</li><li>Tachycardia: less than non-selective α blockers</li><li>Headache: due to cranial vasodilatation</li><li>↓ Ejaculation: due to decreased vasoconstriction</li><li>Nasal congestion</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="bp" data-v="a2" data-cap="α2 agonist: ↓ sympathetic outflow → ↓ TPR and ↓ HR (schematic bars)">
+  <h2><i>3.5</i>α2 agonists: clonidine and methyldopa (prodrug)</h2>
+  <p><b>α2 stimulation:</b></p>
+  <ul><li>↓ in sympathetic outflow</li><li>↓ TPR but also ↓ HR</li></ul>
+  <div class="cards">
+    <div class="card"><small>Uses</small><ul><li>Mild-to-moderate hypertension (both)</li><li>Opiate withdrawal (clonidine)</li><li>Hypertensive management in pregnancy (methyldopa)</li></ul></div>
+    <div class="card"><small>Side effects</small><ul><li>Positive Coombs test (methyldopa)</li><li>CNS depression (both)</li><li>Edema (both)</li></ul></div>
+    <div class="card"><small>Drug interactions</small>Tricyclic antidepressants <b>↓</b> antihypertensive effects of α2 agonists.</div>
+  </div>
+  <p><b>Slide figures</b></p>
+  <div class="cards">
+    <div class="card" data-fig="sites" data-v="cns"><small>α2 receptors</small><ul><li>Presynaptic neurons: ↓ NE release, ↓ ACh release</li><li>Pancreas: ↓ insulin release</li><li>Platelets: ↓ platelet aggregation</li><li>CNS: ↓ sympathetic discharge</li></ul></div>
+    <div class="card"><small>Clonidine</small>Acts on the presynaptic α2 receptor (negative feedback on norepinephrine release).</div>
+    <div class="card"><small>Methyldopa</small><ul class="chain"><li>Methyldopa (adrenergic neurons)</li><li>L-aromatic amino acid decarboxylase → α-methyldopamine</li><li>α-methylnorepinephrine</li></ul><ol><li>α-Methyl NE is stored in the secretory vesicles substituting for NE itself. Consequently, when the adrenergic neuron discharges its neurotransmitter, α-methyl NE is released instead of NE.</li><li>α-Methyl NE stimulates central α2 receptors to inhibit adrenergic neuronal outflow from the brainstem.</li></ol></div>
+  </div>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>ACEIs, ARBs &amp; renin inhibitor</b><span>Mechanisms · uses · side effects</span></div></div>
+
+<section class="rs" data-fig="ras" data-v="all">
+  <h2><i>4.1</i>Angiotensin-converting enzyme inhibitors (ACEIs) and angiotensin-receptor blockers (ARBs)</h2>
+  <div class="cards">
+    <div class="card" data-fig="ras" data-v="ace" data-cap="ACE inhibitors block both ACEs: angiotensin II is not formed and bradykinin is not broken down"><small>ACEIs: captopril, lisinopril (and other "−prils")</small><ul><li>Block formation of angiotensin II</li><li>Resulting in prevention of AT1-receptor stimulation</li><li>↓ aldosterone, vasodilation</li><li>ACEIs <b>prevent bradykinin degradation</b></li></ul></div>
+    <div class="card" data-fig="ras" data-v="ren" data-cap="Aliskiren blocks renin: angiotensin I is not formed"><small>Renin inhibitor: Aliskiren</small><ul><li>Blocks formation of angiotensin I</li><li>Same results as ACEIs on BP mechanisms</li><li>Aliskiren does not interfere with bradykinin degradation</li></ul></div>
+    <div class="card" data-fig="ras" data-v="arb" data-cap="ARBs block the AT1 receptor"><small>ARBs: losartan (and other "−sartans")</small><ul><li>Block AT1 receptors</li><li>Same results as ACEIs on BP mechanisms</li><li>ARBs do not interfere with bradykinin degradation</li></ul></div>
+  </div>
+  <div class="card" data-fig="ras" data-v="all"><small>Slide figure</small>Bradykinin (cough, natriuresis, angioedema, vasodilation, extracellular matrix degradation) → ACE → inactive metabolite. Kidney → renin: angiotensinogen → angiotensin I → ACE → angiotensin II (also by non-ACE pathways). Angiotensin II → AT1 (hypertension, vasoconstriction, vascular growth) → aldosterone (decreased water and sodium secretion, increase potassium secretion) and AT2 (vasodilation, natriuresis). Blockers: ACE inhibitor on both ACEs · direct renin inhibitor on renin · ARB on AT1 · spironolactone on aldosterone.</div>
+</section>
+
+<section class="rs" data-fig="bp" data-v="ace" data-cap="ACEI / ARB: vasodilation and ↓ aldosterone (schematic bars)">
+  <h2><i>4.2</i>Uses, side effects and contraindication</h2>
+  <div class="cards">
+    <div class="card"><small>Uses</small><ul><li>Mild-to-moderate hypertension (all)</li><li>Protective of diabetic nephropathy (ACEI/ARBs)</li><li>CHF (ACEI/ARBs)</li></ul></div>
+    <div class="card"><small>Side effects</small><ul><li>Dry cough (ACEIs)???</li><li>Hyperkalemia??</li><li>Acute renal failure in bilateral renal artery stenosis</li><li>Angioedema (SH moiety ?)</li></ul></div>
+  </div>
+  <div class="nb"><b>Contraindication:</b> pregnancy.</div>
+  <div class="card"><small>Glomerulus (figure)</small>Afferent arteriole: vasodilatation by PGI₂ (⊖ NSAIDs). Efferent arteriole: vasoconstriction by AT II (⊖ ACEI, ARB). Intraglomerular pressure (ΔP) ∝ (P<sub>efferent</sub> − P<sub>afferent</sub>).</div>
+  <div class="scroll"><table class="rt2">
+    <tr><th colspan="2">Side effects of ACEI (figure)</th></tr>
+    <tr data-fig="ras" data-v="ace"><td>Dry cough</td><td>Increasing in bradykinin levels produced by ACE inhibitors</td></tr>
+    <tr data-fig="ras" data-v="ald"><td>Hyperkalemia</td><td>Suppression of angiotensin II leads to a decrease in aldosterone levels. Since aldosterone is responsible for increasing the excretion of potassium, ACE inhibitors can cause retention of potassium</td></tr>
+    <tr><td>Skin rash</td><td>Rash and taste disturbances are more prevalent in captopril and are attributed to its sulfhydryl moiety. This has led to decreased use of captopril in clinical setting</td></tr>
+    <tr><td>Hypotension</td><td>–</td></tr>
+    <tr><td>Fever</td><td>ACE inhibitors might increase inflammation-related pain, perhaps mediated by the buildup of bradykinin that accompanies ACE inhibition</td></tr>
+  </table></div>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Vasodilators</b><span>Specificity · CCBs · hydralazine · nitroprusside · K⁺ channel openers</span></div></div>
+
+<section class="rs" data-fig="bp" data-v="hyd" data-cap="Vasodilator: ↓ peripheral resistance (schematic bars)">
+  <h2><i>5.1</i>Vasodilators may have specificity</h2>
+  <ul>
+    <li><b>Arteriolar:</b> Ca²⁺-channel blockers, hydralazine, K⁺-channel openers</li>
+    <li><b>Venular:</b> nitrates</li>
+    <li><b>Both arteriolar and venular:</b> "the rest"</li>
+  </ul>
+  <div class="nb"><b>NB:</b> Orthostatic (postural) hypotension results from <b>venular dilation (not arteriolar)</b> and mainly results from <b>α1 blockade or decreased sympathetic tone</b>.</div>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Mechanism of action</th><th>Examples</th></tr>
+    <tr data-fig="bp" data-v="hyd"><td>Nitric oxide (NO) release</td><td>Nitroprusside, hydralazine</td></tr>
+    <tr data-fig="bp" data-v="mnx"><td>K⁺ channel opener</td><td>Minoxidil, diazoxide</td></tr>
+    <tr data-fig="bp" data-v="dhp"><td>Ca²⁺ channel blockers (CCBs)</td><td>Nifedipine, …</td></tr>
+    <tr><td>D1-agonist</td><td>Fenoldopam</td></tr>
+    <tr data-fig="bp" data-v="a1"><td>α-blockers</td><td>Phenoxybenzamine</td></tr>
+  </table></div>
+  <div class="card"><small>Vascular tone (figure)</small>Agents acting on ↓ vascular tone: L-type calcium-channel blockers (Ca²⁺) · potassium-channel openers (K⁺) · α-adrenoceptor antagonist (α) · endothelin antagonist (ET) · angiotensin receptor blocker (AT1) · nitrodilators (NO) · direct-acting vasodilators · renin inhibitor · ACE inhibitor.</div>
+</section>
+
+<section class="rs" data-fig="bp" data-v="vd" data-cap="Verapamil / diltiazem: ↓ CO and ↓ TPR (schematic bars)">
+  <h2><i>5.2</i>Calcium-channel blockers (CCBs)</h2>
+  <ul>
+    <li>Block <b>L-type Ca²⁺ channels</b> in heart and blood vessels</li>
+    <li>Results in ↓ intracellular Ca²⁺</li>
+    <li>Causes <b data-tf="bp" data-tv="vd">↓ CO (verapamil and diltiazem)</b>, <b data-tf="bp" data-tv="dhp">↓ TPR (all CCBs)</b></li>
+    <li><b>Drugs:</b> verapamil, diltiazem, dihydropyridines ("−dipines", prototype: nifedipine)</li>
+  </ul>
+  <div class="card"><small>Figure · cardiac myocyte</small>Depolarization → Ca²⁺ enters through the L-type voltage-gated Ca channel (blocked by calcium channel blockers) → RyR → Ca²⁺ store in SR → Ca²⁺ → muscle contraction.</div>
+  <p><b>Verapamil / diltiazem &amp; "−dipines"</b></p>
+  <div class="cards">
+    <div class="card"><small>Uses</small><ul><li>Hypertension (all drugs)</li><li>Angina (all drugs)</li><li>Antiarrhythmics (verapamil, diltiazem)</li></ul></div>
+    <div class="card"><small>Side effects</small><ul><li data-fig="heart" data-v="pha1-tachy" data-cap="Reflex tachycardia with the −dipines">Reflex tachycardia ("−dipines")</li><li>Gingival hyperplasia ("−dipines")</li><li>Constipation (verapamil)</li></ul></div>
+  </div>
+  <div class="cards">
+    <div class="card" data-fig="bp" data-v="dhp" data-cap="Nifedipine: ↓ arterial resistance; tap “Show the body’s reflex”"><small>Nifedipine (figure)</small>Decrease in arterial resistance: <b>reflex tachycardia</b>. Decreased afterload on the heart.</div>
+    <div class="card" data-fig="heart" data-v="pha1-ccb" data-cap="Verapamil, diltiazem: slower, weaker beat"><small>Diltiazem, verapamil (figure)</small>Reduced heart rate and/or contractility. Decrease in arterial resistance: <b>no reflex tachycardia</b> due to concomitant effect on heart rate.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="bp" data-v="hyd" data-cap="Hydralazine: ↓ TPR via arteriolar dilation (schematic bars)">
+  <h2><i>5.3</i>Direct-acting vasodilators · drugs acting through nitric oxide: hydralazine</h2>
+  <ul><li>↓ TPR via <b>arteriolar</b> dilation</li><li><b>Use:</b> moderate-to-severe hypertension</li></ul>
+  <div class="card"><small>Side effects</small><ul><li><b>SLE-like syndrome and slow acetylators</b></li><li>Edema</li><li data-fig="heart" data-v="pha1-tachy" data-cap="Reflex tachycardia">Reflex tachycardia</li></ul></div>
+  <div class="card"><small>Drugs affected by acetylator status: DHIPS</small>(<b>D</b>apson, <b>h</b>ydralazine, <b>I</b>NH, <b>P</b>rocainamide, <b>S</b>ulphonamides)
+    <ul><li><b>Slow</b> acetylators → liable to adverse effect of the <b>drug itself</b>, e.g. drug induced lupus, INH induced PN.</li><li><b>Fast</b> acetylator → liable to adverse effect of <b>the drug metabolites</b>, e.g. INH induced hepatitis &amp; drug resistance.</li><li>Fast acetylation is a trait which is <b>AD inherited</b>.</li><li>The difference in speed of acetylation is due to the amount (or activity) of the enzyme <b>N-acetyltransferase</b> available.</li></ul></div>
+</section>
+
+<section class="rs" data-fig="bp" data-v="hyd" data-cap="Nitroprusside: ↓ TPR (arterioles and venules)">
+  <h2><i>5.4</i>Nitroprusside</h2>
+  <ul><li>↓ TPR via dilation of <b>both arterioles and venules</b></li><li><b>Use:</b> hypertensive emergencies (used IV)</li><li><b>Side effect:</b> cyanide toxicity (co-administered with nitrites and thiosulfate)</li></ul>
+  <div class="nb"><b>Clinical correlate (cyanide poisoning):</b>
+    <ul class="chain"><li>Sodium nitrite or amyl nitrite can be used in cyanide poisoning</li><li>It promotes formation of <b>methemoglobin (MetHb)</b>, which binds CN⁻ ions, forming cyanomethemoglobin</li><li>This prevents the inhibitory action of CN⁻ on <b>complex IV</b> of the electron transport chain</li><li>Cyanomethemoglobin is then reconverted to methemoglobin by treatment with <b>sodium thiosulfate</b>, forming the less toxic thiocyanate ion (SCN⁻)</li><li>MetHb is converted to oxyhemoglobin with <b>methylene blue</b></li></ul></div>
+  <div class="card"><small>Nice to know (figure)</small>Nitroprusside → cyanide. (1) Oxyhemoglobin → methemoglobin, which takes up cyanide → cyanomethemoglobin. (2) Liver: cyanide + thiosulfate → thiocyanate (cobalamin also shown) → kidneys: excretion. (3) Tissue cytochrome oxidase → cyanide toxicity.</div>
+</section>
+
+<section class="rs" data-fig="bp" data-v="mnx" data-cap="Minoxidil: arteriolar vasodilation (schematic bars) · tap “Show the body’s reflex”">
+  <h2><i>5.5</i>Drugs acting to open potassium channels</h2>
+  <p><b>Drugs:</b> minoxidil and diazoxide</p>
+  <ul class="chain"><li>Open K⁺ channel, causing hyperpolarization of smooth muscle</li><li>Results in arteriolar vasodilation</li></ul>
+  <div class="cards">
+    <div class="card"><small>Uses</small><ul><li>Insulinoma (diazoxide)</li><li>Severe hypertension (minoxidil)</li><li>Baldness (topical minoxidil)</li></ul></div>
+    <div class="card"><small>Side effects</small><ul><li>Hypertrichosis (minoxidil)</li><li>Hyperglycemia (↓ insulin release [diazoxide])</li><li>Edema</li><li data-fig="heart" data-v="pha1-tachy" data-cap="Reflex tachycardia">Reflex tachycardia</li></ul></div>
+  </div>
+  <div class="cards">
+    <div class="card"><small>Figure · smooth muscle</small>Minoxidil, diazoxide, chromokalim open K⁺ channels → hyperpolarisation → vasodilatation.</div>
+    <div class="card"><small>Figure · insulin release</small>Diazoxide opens the K<sub>ATP</sub> channel (normally closed by ↑ ATP/ADP from glucose) → hyperpolarises → closes Ca²⁺ channels → inhibits insulin release.</div>
+  </div>
+</section>
+
+<div class="part" id="p6"><div class="n">06</div><div><small>PART 06</small><b>Clinical use &amp; pulmonary hypertension</b><span>Comorbid conditions · clinical correlates · pulmonary hypertension</span></div></div>
+
+<section class="rs" data-fig="cls" data-v="all">
+  <h2><i>6.1</i>Indications for use of antihypertensive drugs in comorbid conditions</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Indication</th><th>Suitable drug(s)</th></tr>
+    <tr data-fig="cls" data-v="sym"><td>Angina</td><td>Beta blockers, CCBs</td></tr>
+    <tr data-fig="cls" data-v="ang"><td>Diabetes</td><td>ACEIs, ARBs</td></tr>
+    <tr><td>Heart failure</td><td>ACEIs, ARBs, beta blockers</td></tr>
+    <tr data-fig="cls" data-v="sym"><td>Post-MI</td><td>Beta blockers</td></tr>
+    <tr><td>BPH</td><td>Alpha blockers</td></tr>
+    <tr data-fig="cls" data-v="vd"><td>Dyslipidemias</td><td>Alpha blockers, CCBs</td></tr>
+    <tr data-fig="cls" data-v="ang"><td>Chronic kidney disease</td><td>ACEI, ARBs</td></tr>
+  </table></div>
+  <div class="nb"><b>Clinical correlate:</b> current recommendations are to use <b>thiazide diuretics, ACEIs, or long-acting CCBs as first-line therapy</b>. These drugs are considered equally effective.</div>
+</section>
+
+<section class="rs" data-fig="bp" data-v="hyd">
+  <h2><i>6.2</i>Clinical correlates: emergency and pregnancy</h2>
+  <div class="nb"><b>Hypertensive emergency:</b> occurs when hypertension is severe enough to cause <b>end-organ damage</b>. Most commonly, <b>nitroprusside, labetalol, or the D1 agonist fenoldopam</b> is given intravenously as therapy.</div>
+  <div class="nb" data-fig="bp" data-v="a2"><b>Pregnancy:</b> chronic (preexisting) hypertension in pregnancy is often treated with <b>methyldopa or labetalol</b>, while preeclampsia (new-onset hypertension in pregnancy) is treated with <b>labetalol or hydralazine</b>.</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="pha1-pah" data-cap="Right ventricular remodeling in PAH: thick right ventricle">
+  <h2><i>6.3</i>Treatment of pulmonary hypertension</h2>
+  <div class="cards">
+    <div class="card"><small>Bosentan</small><ul><li>Endothelin (ET)-1 is a powerful vasoconstrictor through ET-A and -B receptors</li><li>Bosentan is an <b>ETA receptor antagonist</b></li><li>Administered orally</li><li>Side effects are associated with vasodilation (headache, flushing, hypotension, etc.)</li><li>Contraindication: <b>pregnancy</b></li></ul></div>
+    <div class="card"><small>Prostacyclin (PGI₂): epoprostenol</small>Administered via infusion pumps.</div>
+    <div class="card"><small>Sildenafil</small><ul class="chain"><li>Inhibits type V PDE</li><li>↑ cGMP</li><li>Pulmonary artery relaxation</li><li>↓ pulmonary hypertension</li></ul></div>
+  </div>
+  <div class="cards">
+    <div class="card"><small>Lung · pulmonary vascular remodeling in PAH (figure)</small>PASMC and PAEC proliferation · apoptosis resistance · sustained vasoconstriction · vascular resistance · plexiform lesion · inflammation. Healthy vs PAH vessel (intima, media, adventitia).</div>
+    <div class="card" data-fig="heart" data-v="pha1-pah"><small>Right ventricle · right ventricular remodeling in PAH (figure)</small>RV pressure overload · RV wall stress · RV hypertrophy (increased cardiomyocyte size) · RV fibrosis · RV failure.</div>
+  </div>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Pathway (figure)</th><th>Steps</th><th>Drug</th></tr>
+    <tr><td>Endothelin pathway</td><td>Pre-pro-endothelin → pro-endothelin → endothelin-1 → endothelin receptors A and B → vasoconstriction, proliferation</td><td>Endothelin receptor antagonists ⊖</td></tr>
+    <tr><td>Nitric oxide pathway</td><td>L-arginine → L-citrulline + nitric oxide → cGMP → vasodilatation, anti-proliferation; phosphodiesterase type 5 breaks down cGMP</td><td>Phosphodiesterase type 5 inhibitor ⊖ · exogenous nitric oxide ⊕</td></tr>
+    <tr><td>Prostacyclin pathway</td><td>Arachidonic acid → prostaglandin I₂ (prostacyclin) → cAMP → vasodilatation, anti-proliferation</td><td>Prostacyclin derivatives ⊕</td></tr>
+  </table></div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>
