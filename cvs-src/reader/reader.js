@@ -17,7 +17,7 @@
     const f = figs[name]; if (!f) return;
     const changed = name !== curFig;
     if (changed){ for (const k in figs) figs[k].hidden = k !== name; curFig = name; curV = null; }
-    if (v && v !== curV){ const b = f.querySelector(`[data-v="${v}"]`); if (b) b.click(); }
+    if (v && v !== curV){ const ix = f.querySelector('[data-ix]'); if (ix && ix.setV) ix.setV(v); else { const b = f.querySelector(`[data-v="${v}"]`); if (b) b.click(); } }
     curV = v || curV;
     capEl.innerHTML = cap || f.dataset.cap || '';
   }

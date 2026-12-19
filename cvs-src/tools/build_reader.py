@@ -5,6 +5,7 @@
 
 Each page is standalone: the shared widget code (res-src/src/widgets*.js), the CVS
 figures (cvs-src/src/widgets_cvs_*.js) and the reader (cvs-src/reader/) are inlined.
+The 3D heart model is written once as cvs/read/heart.bin (taken from cvs/demo/mitral-stenosis.html).
 """
 import json, pathlib, re, sys
 HERE = pathlib.Path(__file__).resolve().parent.parent; REPO = HERE.parent; ENG = REPO / 'res-src' / 'src'
@@ -13,8 +14,13 @@ lec = {l['id']: (s, l) for s in MODULE['subjects'] for l in s['lectures']}
 css = (ENG / 'style.css').read_text() + '\n' + (HERE / 'reader' / 'reader.css').read_text()
 js = '\n'.join((ENG / f).read_text() for f in ['widgets.js', 'widgets2.js', 'widgets3.js', 'widgets4.js', 'widgets5.js', 'widgets6.js', 'widgets7.js', 'widgets8.js', 'widgets9.js'] if (ENG / f).exists())
 js += '\n' + '\n'.join(f.read_text() for f in sorted((HERE / 'src').glob('widgets_cvs_*.js')))
-rjs = (HERE / 'reader' / 'reader.js').read_text()
+rjs = (HERE / 'reader' / 'live.js').read_text() + '\n' + (HERE / 'reader' / 'heart3d.js').read_text() + '\n' + (HERE / 'reader' / 'reader.js').read_text()
 out = REPO / 'cvs' / 'read'; out.mkdir(parents=True, exist_ok=True)
+# the 3D heart model (from the team's sample cvs/demo/mitral-stenosis.html, gzip), shared by every page
+import base64, hashlib
+demo = (REPO / 'cvs' / 'demo' / 'mitral-stenosis.html').read_text()
+gz = base64.b64decode(re.search(r'<script type="text/plain" id="model">(.*?)</script>', demo, re.S).group(1).strip())
+(out / 'heart.bin').write_bytes(gz)
 ids = sys.argv[1:] or sorted(p.stem for p in (HERE / 'src' / 'read').glob('*.html'))
 for i in ids:
     src = re.sub(r"<!--.*?-->", "", (HERE / "src" / "read" / f"{i}.html").read_text(), flags=re.S)

@@ -2,17 +2,13 @@
      Source: "L1 and 2 cvs.pdf", lecture L2 (Medicine 2025 › Semester 3 › CVS › Pathology › Lectures), Assistant Prof. Marwa Mosaad.
      Reading-book format: <div id="figs"> holds the figures, <main> the text. See cvs-src/reader/reader.js. -->
 <div id="figs">
-
-<div class="fig" id="f-valve" data-cap="The left heart beating · schematic">
-  <div class="ix" data-ix="cvs_pata_valve" data-start="n">
-    <div class="cap"><span>Live</span><em></em></div>
-    <canvas class="plot" style="aspect-ratio:1/.62;background:#fbf7ef"></canvas>
-    <div class="chips"><button class="chip sm" data-v="n">Normal</button><button class="chip sm" data-v="ms">Mitral stenosis</button><button class="chip sm" data-v="mi">Mitral incompetence</button><button class="chip sm" data-v="as">Aortic stenosis</button><button class="chip sm" data-v="ai">Aortic incompetence</button></div>
-    <div class="msg" data-k="msg"></div>
-    <script type="application/json">{"n":"","ms":"","mi":"","as":"","ai":""}</script>
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
   </div>
 </div>
-
 <div class="fig" id="f-causes" data-cap="Pathological conditions leading to valve diseases">
   <div class="ix" data-ix="hl" data-start="all">
     <svg class="map" viewBox="0 0 360 200">
@@ -31,26 +27,6 @@
       <text class="lbl s" x="315" y="144" text-anchor="middle">Calcification</text><text class="lbl s" x="315" y="154" text-anchor="middle">(e.g. aortic stenosis)</text>
     </svg>
     <div class="chips"><button class="chip sm" data-v="all">All four</button><button class="chip sm" data-v="con">Congenital</button><button class="chip sm" data-v="fun">Functional</button><button class="chip sm" data-v="inf">Inflammatory</button><button class="chip sm" data-v="deg">Degenerative</button></div>
-  </div>
-</div>
-
-<div class="fig" id="f-ms" data-cap="Effects of mitral stenosis, from the valve backwards">
-  <div class="ix" data-ix="hl" data-start="all">
-    <svg class="map" viewBox="0 0 360 210">
-      <rect x="110" y="6" width="140" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Narrow mitral valve</text>
-      <path d="M180 34V48M90 48H270M90 48V58M270 48V58" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
-      <g class="zn" data-on="la all"><rect x="30" y="58" width="120" height="28" rx="8"/></g><text class="lbl" x="90" y="76" text-anchor="middle">Dilated Lt atrium</text>
-      <path d="M90 86V100" stroke="#9aa5b8" stroke-width="1.4"/>
-      <g class="zn" data-on="th all"><rect x="30" y="100" width="120" height="28" rx="8"/></g><text class="lbl" x="90" y="118" text-anchor="middle">Thrombosis</text>
-      <g class="zn" data-on="lung all"><rect x="210" y="58" width="120" height="28" rx="8"/></g><text class="lbl" x="270" y="76" text-anchor="middle">CVC lung</text>
-      <path d="M270 86V100" stroke="#9aa5b8" stroke-width="1.4"/>
-      <g class="zn" data-on="ph all"><rect x="210" y="100" width="120" height="28" rx="8"/></g><text class="lbl" x="270" y="118" text-anchor="middle">Pulmonary hypertension</text>
-      <path d="M270 128V142" stroke="#9aa5b8" stroke-width="1.4"/>
-      <g class="zn" data-on="rvh all"><rect x="210" y="142" width="120" height="28" rx="8"/></g><text class="lbl" x="270" y="160" text-anchor="middle">Rt ventr. hypertrophy</text>
-      <path d="M270 170V182" stroke="#9aa5b8" stroke-width="1.4"/>
-      <g class="zn" data-on="gvc all"><rect x="190" y="182" width="160" height="24" rx="8"/></g><text class="lbl" x="270" y="198" text-anchor="middle">Generalized venous congestion</text>
-    </svg>
-    <div class="chips"><button class="chip sm" data-v="all">All effects</button><button class="chip sm" data-v="la">Left atrium</button><button class="chip sm" data-v="th">Thrombosis</button><button class="chip sm" data-v="lung">Lung</button><button class="chip sm" data-v="ph">Pulm. HTN</button><button class="chip sm" data-v="rvh">RVH</button><button class="chip sm" data-v="gvc">Venous congestion</button></div>
   </div>
 </div>
 
@@ -86,39 +62,6 @@
   </div>
 </div>
 
-<div class="fig" id="f-shunt" data-cap="Blood flow through the heart · schematic">
-  <div class="ix" data-ix="cvs_pata_shunt" data-start="n">
-    <div class="cap"><span>Live</span><em></em></div>
-    <canvas class="plot" style="aspect-ratio:1/.66;background:#fbf7ef"></canvas>
-    <div class="chips"><button class="chip sm" data-v="n">Normal</button><button class="chip sm" data-v="pda">PDA</button><button class="chip sm" data-v="asd">ASD</button><button class="chip sm" data-v="vsd">VSD</button><button class="chip sm" data-v="tof">Fallot</button><button class="chip sm" data-v="tgv">Transposition</button><button class="chip sm" data-v="coa">Coarctation</button></div>
-    <div class="row"><label class="sld">Time<input type="range" min="0" max="100" value="0" data-k="yr"></label></div>
-    <div class="msg" data-k="stage" style="min-height:0;font-weight:600"></div>
-    <div class="msg" data-k="msg"></div>
-    <script type="application/json">{"n":"","pda":"","asd":"","vsd":"","tof":"","tgv":"","coa":""}</script>
-  </div>
-</div>
-
-<div class="fig" id="f-fallot" data-cap="Fallot's tetralogy · the four components">
-  <div class="ix" data-ix="hl" data-start="all">
-    <svg class="map" viewBox="0 0 360 160">
-      <ellipse cx="130" cy="52" rx="40" ry="22" fill="#dbe6fb" stroke="#8aa6d8"/><ellipse cx="226" cy="52" rx="38" ry="22" fill="#f9dede" stroke="#d98c8c"/>
-      <path d="M180 76L182 146Q248 130 254 76Z" fill="#f9dede" stroke="#d98c8c" stroke-width="1.4"/>
-      <path d="M112 76Q114 128 180 146L180 76Z" fill="#dbe6fb" stroke="#8aa6d8" stroke-width="1.4"/>
-      <path class="zn" data-on="rvh all" d="M104 76Q106 136 180 154L180 146Q114 128 112 76Z"/>
-      <path d="M180 90L182 146" stroke="#b99a86" stroke-width="4"/>
-      <rect class="zn" data-on="vsd all" x="171" y="76" width="18" height="14" rx="3"/>
-      <path class="zn" data-on="ao all" d="M166 76L168 18Q170 6 182 6L194 6Q196 18 196 26L196 76Z"/>
-      <path class="zn" data-on="ps all" d="M126 76L138 76L140 60L152 14L126 14L130 60Z"/>
-      <text class="lbl s" x="128" y="56" text-anchor="middle">RA</text><text class="lbl s" x="232" y="56" text-anchor="middle">LA</text>
-      <text class="lbl" x="146" y="112" text-anchor="middle">RV</text><text class="lbl" x="214" y="112" text-anchor="middle">LV</text>
-      <text class="lbl s" x="212" y="16">aorta</text><text class="lbl s" x="88" y="16">pulmonary a.</text>
-    </svg>
-    <div class="chips"><button class="chip sm" data-v="all">All four</button><button class="chip sm" data-v="vsd">High VSD</button><button class="chip sm" data-v="ao">Dextroposed aorta</button><button class="chip sm" data-v="ps">Pulmonary stenosis</button><button class="chip sm" data-v="rvh">RV hypertrophy</button></div>
-  </div>
-</div>
-
-</div>
-
 <main>
 <div class="cover">
   <small>PATHOLOGY · LECTURE 2</small>
@@ -129,11 +72,11 @@
 
 <div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Valvular lesions</b><span>Stenosis and incompetence · conditions leading to valve diseases</span></div></div>
 
-<section class="rs" data-fig="valve" data-v="n" data-cap="Normal valves: the mitral opens in diastole, the aortic in systole">
+<section class="rs" data-fig="heart" data-v="n" data-cap="Normal valves: the mitral opens in diastole, the aortic in systole">
   <h2><i>1.1</i>Two kinds of valve lesion</h2>
   <div class="cards">
-    <div class="card" data-fig="valve" data-v="ms" data-cap="Stenosis: the mitral valve barely opens"><small>Stenosis</small>Orifice is narrowed; the valve <b>cannot open completely</b>, impeding forward blood flow.</div>
-    <div class="card" data-fig="valve" data-v="mi" data-cap="Incompetence: blood leaks back through the mitral valve (orange)"><small>Incompetence</small><b>Failure of the valve to close completely</b>, allowing reversed blood flow (<b>regurgitation</b>).</div>
+    <div class="card" data-fig="heart" data-v="ms" data-cap="Stenosis: the mitral valve barely opens"><small>Stenosis</small>Orifice is narrowed; the valve <b>cannot open completely</b>, impeding forward blood flow.</div>
+    <div class="card" data-fig="heart" data-v="mi" data-cap="Incompetence: blood leaks back through the mitral valve (orange)"><small>Incompetence</small><b>Failure of the valve to close completely</b>, allowing reversed blood flow (<b>regurgitation</b>).</div>
   </div>
   <div class="nb"><b>NB:</b><ul><li>Abnormal valves are <b>more susceptible to infection</b>.</li><li><b>Mitral &amp; aortic</b> valves are most commonly affected.</li></ul></div>
 </section>
@@ -150,7 +93,7 @@
 
 <div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>The four valve lesions</b><span>Causes, effects and causes of death</span></div></div>
 
-<section class="rs" data-fig="valve" data-v="ms" data-cap="Mitral stenosis: the valve barely opens and the left atrium dilates">
+<section class="rs" data-fig="heart" data-v="ms" data-cap="Mitral stenosis: the valve barely opens and the left atrium dilates">
   <h2><i>2.1</i>Mitral stenosis (MS)</h2>
   <div class="cards">
     <div class="card"><small>Causes</small><ul><li>Chronic rheumatic valvulitis</li><li>Infective endocarditis</li></ul></div>
@@ -158,16 +101,16 @@
   </div>
   <p><b>Effects</b></p>
   <ul class="chain">
-    <li data-fig="ms" data-v="la">Dilated Lt atrium</li>
-    <li data-fig="ms" data-v="th">→ thrombosis</li>
-    <li data-fig="ms" data-v="lung">CVC lung</li>
-    <li data-fig="ms" data-v="ph">→ Pulmonary hypertension</li>
-    <li data-fig="ms" data-v="rvh">Rt ventr. hypertrophy</li>
-    <li data-fig="ms" data-v="gvc">Generalized venous congestion</li>
+    <li data-fig="heart" data-v="ms-la">Dilated Lt atrium</li>
+    <li data-fig="heart" data-v="ms-th">→ thrombosis</li>
+    <li data-fig="heart" data-v="ms-lung">CVC lung</li>
+    <li data-fig="heart" data-v="ms-ph">→ Pulmonary hypertension</li>
+    <li data-fig="heart" data-v="ms-rvh">Rt ventr. hypertrophy</li>
+    <li data-fig="heart" data-v="ms-gvc">Generalized venous congestion</li>
   </ul>
 </section>
 
-<section class="rs" data-fig="valve" data-v="mi" data-cap="Mitral incompetence: blood leaks back into the left atrium in systole (orange)">
+<section class="rs" data-fig="heart" data-v="mi" data-cap="Mitral incompetence: blood leaks back into the left atrium in systole (orange)">
   <h2><i>2.2</i>Mitral incompetence (MI)</h2>
   <div class="cards">
     <div class="card"><small>Causes</small><ul><li>Chronic rheumatic heart disease</li><li>Infective endocarditis</li><li>Mitral valve prolapse</li><li>Papillary muscle dysfunction or rupture</li><li>Congestive cardiomyopathy</li></ul></div>
@@ -176,7 +119,7 @@
   <div class="nb"><b>Causes of death:</b> CHF and embolic manifestations from left atrial thrombosis.</div>
 </section>
 
-<section class="rs" data-fig="valve" data-v="as" data-cap="Aortic stenosis: the aortic valve barely opens and the left ventricle hypertrophies">
+<section class="rs" data-fig="heart" data-v="as" data-cap="Aortic stenosis: the aortic valve barely opens and the left ventricle hypertrophies">
   <h2><i>2.3</i>Aortic stenosis (AS)</h2>
   <div class="cards">
     <div class="card"><small>Causes</small><ul><li>Chronic rheumatic valvulitis</li><li>Infective endocarditis</li><li>Senile calcific aortic stenosis</li><li>Congenital (rare)</li></ul></div>
@@ -184,7 +127,7 @@
   </div>
 </section>
 
-<section class="rs" data-fig="valve" data-v="ai" data-cap="Aortic incompetence: blood falls back into the left ventricle in diastole (orange)">
+<section class="rs" data-fig="heart" data-v="ai" data-cap="Aortic incompetence: blood falls back into the left ventricle in diastole (orange)">
   <h2><i>2.4</i>Aortic incompetence (AI)</h2>
   <div class="cards">
     <div class="card"><small>Causes</small><ul><li>Chronic rheumatic valvulitis</li><li>Infective endocarditis</li><li>Syphilitic aortitis</li><li>Congenital</li></ul></div>
@@ -210,25 +153,25 @@
   </div>
 </section>
 
-<section class="rs" data-fig="shunt" data-v="vsd" data-cap="Move the time slider: the left-to-right shunt over the years">
+<section class="rs" data-fig="heart" data-v="l2r" data-cap="Left-to-right shunt (here through a VSD): in time the pulmonary artery widens and the right ventricle thickens">
   <h2><i>3.3</i>I · CHD with Lt–Rt shunt</h2>
   <ol class="chain">
-    <li>The blood is shunted from Lt to Rt because <b>pressure in Lt side is higher</b> than that in Rt side.</li>
+    <li data-fig="heart" data-v="vsd" data-cap="Blood is pushed from the left ventricle to the right (orange)">The blood is shunted from Lt to Rt because <b>pressure in Lt side is higher</b> than that in Rt side.</li>
     <li>The pulmonary vessels at first <b>dilated</b>, but later on react by <b>VC of the pulmonary arterioles</b>.</li>
-    <li>This leads to <b>pulmonary hypertension</b> with Rt side hypertrophy &amp; failure.</li>
+    <li data-fig="heart" data-v="l2r">This leads to <b>pulmonary hypertension</b> with Rt side hypertrophy &amp; failure.</li>
   </ol>
 </section>
 
-<section class="rs" data-fig="shunt" data-v="pda" data-cap="Patent ductus arteriosus: aorta → pulmonary artery">
+<section class="rs" data-fig="heart" data-v="pda" data-cap="Patent ductus arteriosus: blood passes from the aorta into the pulmonary artery (orange)">
   <h2><i>3.4</i>Patent ductus arteriosus (PDA)</h2>
   <p>The ductus arteriosus serves to shunt blood from <b>pulmonary artery to aorta</b> during intrauterine life. Persistence of ductus, which normally <b>closes soon after birth</b>, results in <b>left-to-right shunt</b>.</p>
 </section>
 
-<section class="rs" data-fig="shunt" data-v="asd" data-cap="Atrial septal defect">
+<section class="rs" data-fig="heart" data-v="asd" data-cap="Atrial septal defect: blood crosses from the left atrium to the right (orange)">
   <h2><i>3.5</i>Atrial septal defect &amp; ventricular septal defect</h2>
   <div class="cards">
-    <div class="card" data-fig="shunt" data-v="asd" data-cap="Atrial septal defect"><small>ASD</small>Atrial septal defect</div>
-    <div class="card" data-fig="shunt" data-v="vsd" data-cap="Ventricular septal defect"><small>VSD</small>Ventricular septal defect</div>
+    <div class="card" data-fig="heart" data-v="asd" data-cap="Atrial septal defect: blood crosses from the left atrium to the right (orange)"><small>ASD</small>Atrial septal defect</div>
+    <div class="card" data-fig="heart" data-v="vsd" data-cap="Ventricular septal defect: blood crosses from the left ventricle to the right (orange)"><small>VSD</small>Ventricular septal defect</div>
   </div>
 </section>
 
@@ -238,23 +181,23 @@
   <ol><li>Fallot's tetralogy</li><li>Transposition of great vessels</li><li>Eisenmenger's complex</li></ol>
 </section>
 
-<section class="rs" data-fig="fallot" data-v="all">
+<section class="rs" data-fig="heart" data-v="tof" data-cap="Fallot&#39;s tetralogy: all four features together">
   <h2><i>3.7</i>Fallot's tetralogy</h2>
   <ul class="chain">
-    <li data-fig="fallot" data-v="vsd">1 · High VSD</li>
-    <li data-fig="fallot" data-v="ao">2 · Dextroposition of aorta</li>
-    <li data-fig="fallot" data-v="ps">3 · Pulmonary stenosis</li>
-    <li data-fig="fallot" data-v="rvh">4 · Right ventricular hypertrophy</li>
+    <li data-fig="heart" data-v="tof-vsd">1 · High VSD</li>
+    <li data-fig="heart" data-v="tof-ao">2 · Dextroposition of aorta</li>
+    <li data-fig="heart" data-v="tof-ps">3 · Pulmonary stenosis</li>
+    <li data-fig="heart" data-v="tof-rvh">4 · Right ventricular hypertrophy</li>
   </ul>
-  <div class="card" data-fig="shunt" data-v="tof" data-cap="Fallot: blue blood enters the aorta"><small>Result</small>Prolonged cyanosis → <b>2ry polycythaemia</b> + <b>clubbing of fingers</b></div>
+  <div class="card" data-fig="heart" data-v="tof" data-cap="Fallot: blue blood enters the aorta"><small>Result</small>Prolonged cyanosis → <b>2ry polycythaemia</b> + <b>clubbing of fingers</b></div>
 </section>
 
-<section class="rs" data-fig="shunt" data-v="tgv" data-cap="Transposition: aorta from the right ventricle, pulmonary artery from the left">
+<section class="rs" data-fig="heart" data-v="tgv" data-cap="Transposition, shown by colour: the aorta carries blue blood (from the right ventricle), the pulmonary artery red blood (from the left)">
   <h2><i>3.8</i>Transposition of great vessels</h2>
   <p>Failure of rotation of proximal aorta &amp; pulmonary artery for establishment of their correct relationship with ventricles. So, <b>aorta arises from right ventricle</b> &amp; <b>pulmonary artery from left ventricle</b>.</p>
 </section>
 
-<section class="rs" data-fig="shunt" data-v="coa" data-cap="Coarctation of the aorta, adult type: narrowing distal to the ductus">
+<section class="rs" data-fig="heart" data-v="coa" data-cap="Coarctation of the aorta, adult type: narrowing distal to the ductus">
   <h2><i>3.9</i>III · CHD with no shunt: coarctation (narrowing) of aorta</h2>
   <p><b>Adult type:</b> distal to DA.</p>
   <div class="cards">
@@ -270,14 +213,14 @@
 
 <div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Master comparison</b><span>Everything above, side by side</span></div></div>
 
-<section class="rs" data-fig="valve" data-v="n">
+<section class="rs" data-fig="heart" data-v="n">
   <h2><i>4.1</i>The four valve lesions</h2>
   <div class="scroll"><table class="rt2">
     <tr><th>Lesion</th><th>Causes</th><th>Effects</th><th>Causes of death</th></tr>
-    <tr data-fig="valve" data-v="ms"><td>Mitral stenosis</td><td>Chronic rheumatic valvulitis · infective endocarditis</td><td>Dilated Lt atrium → thrombosis · CVC lung → pulmonary hypertension · Rt ventr. hypertrophy · generalized venous congestion</td><td>–</td></tr>
-    <tr data-fig="valve" data-v="mi"><td>Mitral incompetence</td><td>Chronic RHD · infective endocarditis · mitral valve prolapse · papillary muscle dysfunction or rupture · congestive cardiomyopathy</td><td>Dilated and hypertrophied Lt V · dilated Lt atrium · CVC lung → pul. hypertension → Rt VH</td><td>CHF · embolic manifestations from left atrial thrombosis</td></tr>
-    <tr data-fig="valve" data-v="as"><td>Aortic stenosis</td><td>Chronic rheumatic valvulitis · infective endocarditis · senile calcific aortic stenosis · congenital (rare)</td><td>Lt VH · coronary artery insufficiency · cerebral vascular accidents with syncopal attacks</td><td>–</td></tr>
-    <tr data-fig="valve" data-v="ai"><td>Aortic incompetence</td><td>Chronic rheumatic valvulitis · infective endocarditis · syphilitic aortitis · congenital</td><td>Lt VD → Lt VH → Lt VF · coronary artery insufficiency · cerebrovascular accidents</td><td>Left heart failure with pulmonary edema</td></tr>
+    <tr data-fig="heart" data-v="ms"><td>Mitral stenosis</td><td>Chronic rheumatic valvulitis · infective endocarditis</td><td>Dilated Lt atrium → thrombosis · CVC lung → pulmonary hypertension · Rt ventr. hypertrophy · generalized venous congestion</td><td>–</td></tr>
+    <tr data-fig="heart" data-v="mi"><td>Mitral incompetence</td><td>Chronic RHD · infective endocarditis · mitral valve prolapse · papillary muscle dysfunction or rupture · congestive cardiomyopathy</td><td>Dilated and hypertrophied Lt V · dilated Lt atrium · CVC lung → pul. hypertension → Rt VH</td><td>CHF · embolic manifestations from left atrial thrombosis</td></tr>
+    <tr data-fig="heart" data-v="as"><td>Aortic stenosis</td><td>Chronic rheumatic valvulitis · infective endocarditis · senile calcific aortic stenosis · congenital (rare)</td><td>Lt VH · coronary artery insufficiency · cerebral vascular accidents with syncopal attacks</td><td>–</td></tr>
+    <tr data-fig="heart" data-v="ai"><td>Aortic incompetence</td><td>Chronic rheumatic valvulitis · infective endocarditis · syphilitic aortitis · congenital</td><td>Lt VD → Lt VH → Lt VF · coronary artery insufficiency · cerebrovascular accidents</td><td>Left heart failure with pulmonary edema</td></tr>
   </table></div>
 </section>
 
@@ -285,13 +228,13 @@
   <h2><i>4.2</i>The congenital lesions</h2>
   <div class="scroll"><table class="rt2">
     <tr><th>Group</th><th>Lesion</th><th>Key point in the lecture</th></tr>
-    <tr data-fig="shunt" data-v="pda"><td>L–R shunt (acyanotic)</td><td>PDA</td><td>Ductus shunts pulmonary artery → aorta in IU life; normally closes soon after birth; persistence → L–R shunt</td></tr>
-    <tr data-fig="shunt" data-v="asd"><td>L–R shunt (acyanotic)</td><td>ASD</td><td>Atrial septal defect</td></tr>
-    <tr data-fig="shunt" data-v="vsd"><td>L–R shunt (acyanotic)</td><td>VSD</td><td>Ventricular septal defect</td></tr>
-    <tr data-fig="shunt" data-v="tof"><td>R–L shunt (cyanotic)</td><td>Fallot's tetralogy</td><td>High VSD · dextroposition of aorta · pulmonary stenosis · RVH; prolonged cyanosis → 2ry polycythaemia + clubbing</td></tr>
-    <tr data-fig="shunt" data-v="tgv"><td>R–L shunt (cyanotic)</td><td>Transposition of great vessels</td><td>Aorta from right ventricle, pulmonary artery from left ventricle</td></tr>
+    <tr data-fig="heart" data-v="pda"><td>L–R shunt (acyanotic)</td><td>PDA</td><td>Ductus shunts pulmonary artery → aorta in IU life; normally closes soon after birth; persistence → L–R shunt</td></tr>
+    <tr data-fig="heart" data-v="asd"><td>L–R shunt (acyanotic)</td><td>ASD</td><td>Atrial septal defect</td></tr>
+    <tr data-fig="heart" data-v="vsd"><td>L–R shunt (acyanotic)</td><td>VSD</td><td>Ventricular septal defect</td></tr>
+    <tr data-fig="heart" data-v="tof"><td>R–L shunt (cyanotic)</td><td>Fallot's tetralogy</td><td>High VSD · dextroposition of aorta · pulmonary stenosis · RVH; prolonged cyanosis → 2ry polycythaemia + clubbing</td></tr>
+    <tr data-fig="heart" data-v="tgv"><td>R–L shunt (cyanotic)</td><td>Transposition of great vessels</td><td>Aorta from right ventricle, pulmonary artery from left ventricle</td></tr>
     <tr data-fig="tree" data-v="r2l"><td>R–L shunt (cyanotic)</td><td>Eisenmenger's complex</td><td>Named in the lecture</td></tr>
-    <tr data-fig="shunt" data-v="coa"><td>No shunt</td><td>Coarctation of aorta</td><td>Adult type distal to DA; HTN in head &amp; UL, hypotension &amp; ischemia in abdomen &amp; LL; UL pulse stronger; LVH; death: cerebral hemorrhage, rupture of aorta, HF</td></tr>
+    <tr data-fig="heart" data-v="coa"><td>No shunt</td><td>Coarctation of aorta</td><td>Adult type distal to DA; HTN in head &amp; UL, hypotension &amp; ischemia in abdomen &amp; LL; UL pulse stronger; LVH; death: cerebral hemorrhage, rupture of aorta, HF</td></tr>
   </table></div>
 </section>
 

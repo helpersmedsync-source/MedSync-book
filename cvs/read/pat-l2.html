@@ -846,22 +846,36 @@ section.rs[data-fig].on{box-shadow:none}
 #stage{position:sticky}
 #stage .hint{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:3;background:var(--nv);color:#fff;font:600 13px var(--f-head);border-radius:10px;padding:8px 14px;box-shadow:0 6px 18px rgba(0,0,0,.25);max-width:92%;text-align:center;cursor:pointer}
 #stage .hint[hidden]{display:none}
+
+/* 3D heart (heart3d.js) */
+#stage .h3d{position:relative;flex:1;min-height:0;width:100%;border-radius:14px;overflow:hidden;background:#fbfcfd}
+#stage .h3d canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab;opacity:0;transition:opacity .6s}
+#stage .h3d.ready canvas{opacity:1}
+#stage .h3d canvas:active{cursor:grabbing}
+.h3d .lay,.h3d .ln{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:hidden;z-index:1}
+.h3d .lay span{position:absolute;left:0;top:0;white-space:nowrap;font:700 13px var(--f-head);line-height:1.2;color:var(--nv);background:rgba(255,255,255,.9);border-radius:6px;padding:3px 7px}
+.h3d .ln path,.h3d .ln circle{vector-effect:non-scaling-stroke}
+.h3d .ln path.h{stroke:#fff;stroke-width:5;fill:none;stroke-linecap:round}
+.h3d .ln path.k{stroke:var(--nv);stroke-width:1.6;fill:none}
+.h3d .ln circle.h{fill:#fff}.h3d .ln circle.k{fill:var(--nv)}
+.h3d .tip{position:absolute;left:0;top:0;z-index:2;background:var(--nv);color:#fff;font:700 13px var(--f-head);border-radius:8px;padding:5px 11px;opacity:0;pointer-events:none;transition:opacity .2s;white-space:nowrap}
+.h3d .h3hint,.h3d .wait,.h3d .err{position:absolute;left:0;right:0;text-align:center;font:600 12px var(--f-head);color:var(--tx2);pointer-events:none;transition:opacity .4s;z-index:1}
+.h3d .h3hint{bottom:8px}.h3d .h3hint.off{opacity:0}
+.h3d .wait{top:45%}.h3d.ready .wait{opacity:0}
+.h3d .err{top:40%;display:none;padding:0 20px}.h3d.no3d .err{display:block}.h3d.no3d .wait,.h3d.no3d .h3hint{display:none}
+@media (min-width:900px){.h3d .lay span{font-size:14.5px}}
 </style>
 <script src="../../gate.js"></script>
 </head><body>
 <div class="rbar"><a href="../">CVS library</a><span class="crumb">Pathology · L2</span><span class="sp"></span><span>Pathology L2</span><i class="pg"></i></div>
 <aside id="stage">
-
-<div class="fig" id="f-valve" data-cap="The left heart beating · schematic">
-  <div class="ix" data-ix="cvs_pata_valve" data-start="n">
-    <div class="cap"><span>Live</span><em></em></div>
-    <canvas class="plot" style="aspect-ratio:1/.62;background:#fbf7ef"></canvas>
-    <div class="chips"><button class="chip sm" data-v="n">Normal</button><button class="chip sm" data-v="ms">Mitral stenosis</button><button class="chip sm" data-v="mi">Mitral incompetence</button><button class="chip sm" data-v="as">Aortic stenosis</button><button class="chip sm" data-v="ai">Aortic incompetence</button></div>
-    <div class="msg" data-k="msg"></div>
-    <script type="application/json">{"n":"","ms":"","mi":"","as":"","ai":""}</script>
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
   </div>
 </div>
-
 <div class="fig" id="f-causes" data-cap="Pathological conditions leading to valve diseases">
   <div class="ix" data-ix="hl" data-start="all">
     <svg class="map" viewBox="0 0 360 200">
@@ -880,26 +894,6 @@ section.rs[data-fig].on{box-shadow:none}
       <text class="lbl s" x="315" y="144" text-anchor="middle">Calcification</text><text class="lbl s" x="315" y="154" text-anchor="middle">(e.g. aortic stenosis)</text>
     </svg>
     <div class="chips"><button class="chip sm" data-v="all">All four</button><button class="chip sm" data-v="con">Congenital</button><button class="chip sm" data-v="fun">Functional</button><button class="chip sm" data-v="inf">Inflammatory</button><button class="chip sm" data-v="deg">Degenerative</button></div>
-  </div>
-</div>
-
-<div class="fig" id="f-ms" data-cap="Effects of mitral stenosis, from the valve backwards">
-  <div class="ix" data-ix="hl" data-start="all">
-    <svg class="map" viewBox="0 0 360 210">
-      <rect x="110" y="6" width="140" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Narrow mitral valve</text>
-      <path d="M180 34V48M90 48H270M90 48V58M270 48V58" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
-      <g class="zn" data-on="la all"><rect x="30" y="58" width="120" height="28" rx="8"/></g><text class="lbl" x="90" y="76" text-anchor="middle">Dilated Lt atrium</text>
-      <path d="M90 86V100" stroke="#9aa5b8" stroke-width="1.4"/>
-      <g class="zn" data-on="th all"><rect x="30" y="100" width="120" height="28" rx="8"/></g><text class="lbl" x="90" y="118" text-anchor="middle">Thrombosis</text>
-      <g class="zn" data-on="lung all"><rect x="210" y="58" width="120" height="28" rx="8"/></g><text class="lbl" x="270" y="76" text-anchor="middle">CVC lung</text>
-      <path d="M270 86V100" stroke="#9aa5b8" stroke-width="1.4"/>
-      <g class="zn" data-on="ph all"><rect x="210" y="100" width="120" height="28" rx="8"/></g><text class="lbl" x="270" y="118" text-anchor="middle">Pulmonary hypertension</text>
-      <path d="M270 128V142" stroke="#9aa5b8" stroke-width="1.4"/>
-      <g class="zn" data-on="rvh all"><rect x="210" y="142" width="120" height="28" rx="8"/></g><text class="lbl" x="270" y="160" text-anchor="middle">Rt ventr. hypertrophy</text>
-      <path d="M270 170V182" stroke="#9aa5b8" stroke-width="1.4"/>
-      <g class="zn" data-on="gvc all"><rect x="190" y="182" width="160" height="24" rx="8"/></g><text class="lbl" x="270" y="198" text-anchor="middle">Generalized venous congestion</text>
-    </svg>
-    <div class="chips"><button class="chip sm" data-v="all">All effects</button><button class="chip sm" data-v="la">Left atrium</button><button class="chip sm" data-v="th">Thrombosis</button><button class="chip sm" data-v="lung">Lung</button><button class="chip sm" data-v="ph">Pulm. HTN</button><button class="chip sm" data-v="rvh">RVH</button><button class="chip sm" data-v="gvc">Venous congestion</button></div>
   </div>
 </div>
 
@@ -933,39 +927,6 @@ section.rs[data-fig].on{box-shadow:none}
     </svg>
     <div class="chips"><button class="chip sm" data-v="all">All three</button><button class="chip sm" data-v="l2r">Left-to-right</button><button class="chip sm" data-v="r2l">Right-to-left</button><button class="chip sm" data-v="no">No shunt</button></div>
   </div>
-</div>
-
-<div class="fig" id="f-shunt" data-cap="Blood flow through the heart · schematic">
-  <div class="ix" data-ix="cvs_pata_shunt" data-start="n">
-    <div class="cap"><span>Live</span><em></em></div>
-    <canvas class="plot" style="aspect-ratio:1/.66;background:#fbf7ef"></canvas>
-    <div class="chips"><button class="chip sm" data-v="n">Normal</button><button class="chip sm" data-v="pda">PDA</button><button class="chip sm" data-v="asd">ASD</button><button class="chip sm" data-v="vsd">VSD</button><button class="chip sm" data-v="tof">Fallot</button><button class="chip sm" data-v="tgv">Transposition</button><button class="chip sm" data-v="coa">Coarctation</button></div>
-    <div class="row"><label class="sld">Time<input type="range" min="0" max="100" value="0" data-k="yr"></label></div>
-    <div class="msg" data-k="stage" style="min-height:0;font-weight:600"></div>
-    <div class="msg" data-k="msg"></div>
-    <script type="application/json">{"n":"","pda":"","asd":"","vsd":"","tof":"","tgv":"","coa":""}</script>
-  </div>
-</div>
-
-<div class="fig" id="f-fallot" data-cap="Fallot's tetralogy · the four components">
-  <div class="ix" data-ix="hl" data-start="all">
-    <svg class="map" viewBox="0 0 360 160">
-      <ellipse cx="130" cy="52" rx="40" ry="22" fill="#dbe6fb" stroke="#8aa6d8"/><ellipse cx="226" cy="52" rx="38" ry="22" fill="#f9dede" stroke="#d98c8c"/>
-      <path d="M180 76L182 146Q248 130 254 76Z" fill="#f9dede" stroke="#d98c8c" stroke-width="1.4"/>
-      <path d="M112 76Q114 128 180 146L180 76Z" fill="#dbe6fb" stroke="#8aa6d8" stroke-width="1.4"/>
-      <path class="zn" data-on="rvh all" d="M104 76Q106 136 180 154L180 146Q114 128 112 76Z"/>
-      <path d="M180 90L182 146" stroke="#b99a86" stroke-width="4"/>
-      <rect class="zn" data-on="vsd all" x="171" y="76" width="18" height="14" rx="3"/>
-      <path class="zn" data-on="ao all" d="M166 76L168 18Q170 6 182 6L194 6Q196 18 196 26L196 76Z"/>
-      <path class="zn" data-on="ps all" d="M126 76L138 76L140 60L152 14L126 14L130 60Z"/>
-      <text class="lbl s" x="128" y="56" text-anchor="middle">RA</text><text class="lbl s" x="232" y="56" text-anchor="middle">LA</text>
-      <text class="lbl" x="146" y="112" text-anchor="middle">RV</text><text class="lbl" x="214" y="112" text-anchor="middle">LV</text>
-      <text class="lbl s" x="212" y="16">aorta</text><text class="lbl s" x="88" y="16">pulmonary a.</text>
-    </svg>
-    <div class="chips"><button class="chip sm" data-v="all">All four</button><button class="chip sm" data-v="vsd">High VSD</button><button class="chip sm" data-v="ao">Dextroposed aorta</button><button class="chip sm" data-v="ps">Pulmonary stenosis</button><button class="chip sm" data-v="rvh">RV hypertrophy</button></div>
-  </div>
-</div>
-
 <div class="figcap"></div><div class="hint" hidden>Scroll the text: the figure follows it. Tap the figure's buttons to explore it yourself.</div></aside>
 <main>
 <div class="cover">
@@ -977,11 +938,11 @@ section.rs[data-fig].on{box-shadow:none}
 
 <div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Valvular lesions</b><span>Stenosis and incompetence · conditions leading to valve diseases</span></div></div>
 
-<section class="rs" data-fig="valve" data-v="n" data-cap="Normal valves: the mitral opens in diastole, the aortic in systole">
+<section class="rs" data-fig="heart" data-v="n" data-cap="Normal valves: the mitral opens in diastole, the aortic in systole">
   <h2><i>1.1</i>Two kinds of valve lesion</h2>
   <div class="cards">
-    <div class="card" data-fig="valve" data-v="ms" data-cap="Stenosis: the mitral valve barely opens"><small>Stenosis</small>Orifice is narrowed; the valve <b>cannot open completely</b>, impeding forward blood flow.</div>
-    <div class="card" data-fig="valve" data-v="mi" data-cap="Incompetence: blood leaks back through the mitral valve (orange)"><small>Incompetence</small><b>Failure of the valve to close completely</b>, allowing reversed blood flow (<b>regurgitation</b>).</div>
+    <div class="card" data-fig="heart" data-v="ms" data-cap="Stenosis: the mitral valve barely opens"><small>Stenosis</small>Orifice is narrowed; the valve <b>cannot open completely</b>, impeding forward blood flow.</div>
+    <div class="card" data-fig="heart" data-v="mi" data-cap="Incompetence: blood leaks back through the mitral valve (orange)"><small>Incompetence</small><b>Failure of the valve to close completely</b>, allowing reversed blood flow (<b>regurgitation</b>).</div>
   </div>
   <div class="nb"><b>NB:</b><ul><li>Abnormal valves are <b>more susceptible to infection</b>.</li><li><b>Mitral &amp; aortic</b> valves are most commonly affected.</li></ul></div>
 </section>
@@ -998,7 +959,7 @@ section.rs[data-fig].on{box-shadow:none}
 
 <div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>The four valve lesions</b><span>Causes, effects and causes of death</span></div></div>
 
-<section class="rs" data-fig="valve" data-v="ms" data-cap="Mitral stenosis: the valve barely opens and the left atrium dilates">
+<section class="rs" data-fig="heart" data-v="ms" data-cap="Mitral stenosis: the valve barely opens and the left atrium dilates">
   <h2><i>2.1</i>Mitral stenosis (MS)</h2>
   <div class="cards">
     <div class="card"><small>Causes</small><ul><li>Chronic rheumatic valvulitis</li><li>Infective endocarditis</li></ul></div>
@@ -1006,16 +967,16 @@ section.rs[data-fig].on{box-shadow:none}
   </div>
   <p><b>Effects</b></p>
   <ul class="chain">
-    <li data-fig="ms" data-v="la">Dilated Lt atrium</li>
-    <li data-fig="ms" data-v="th">→ thrombosis</li>
-    <li data-fig="ms" data-v="lung">CVC lung</li>
-    <li data-fig="ms" data-v="ph">→ Pulmonary hypertension</li>
-    <li data-fig="ms" data-v="rvh">Rt ventr. hypertrophy</li>
-    <li data-fig="ms" data-v="gvc">Generalized venous congestion</li>
+    <li data-fig="heart" data-v="ms-la">Dilated Lt atrium</li>
+    <li data-fig="heart" data-v="ms-th">→ thrombosis</li>
+    <li data-fig="heart" data-v="ms-lung">CVC lung</li>
+    <li data-fig="heart" data-v="ms-ph">→ Pulmonary hypertension</li>
+    <li data-fig="heart" data-v="ms-rvh">Rt ventr. hypertrophy</li>
+    <li data-fig="heart" data-v="ms-gvc">Generalized venous congestion</li>
   </ul>
 </section>
 
-<section class="rs" data-fig="valve" data-v="mi" data-cap="Mitral incompetence: blood leaks back into the left atrium in systole (orange)">
+<section class="rs" data-fig="heart" data-v="mi" data-cap="Mitral incompetence: blood leaks back into the left atrium in systole (orange)">
   <h2><i>2.2</i>Mitral incompetence (MI)</h2>
   <div class="cards">
     <div class="card"><small>Causes</small><ul><li>Chronic rheumatic heart disease</li><li>Infective endocarditis</li><li>Mitral valve prolapse</li><li>Papillary muscle dysfunction or rupture</li><li>Congestive cardiomyopathy</li></ul></div>
@@ -1024,7 +985,7 @@ section.rs[data-fig].on{box-shadow:none}
   <div class="nb"><b>Causes of death:</b> CHF and embolic manifestations from left atrial thrombosis.</div>
 </section>
 
-<section class="rs" data-fig="valve" data-v="as" data-cap="Aortic stenosis: the aortic valve barely opens and the left ventricle hypertrophies">
+<section class="rs" data-fig="heart" data-v="as" data-cap="Aortic stenosis: the aortic valve barely opens and the left ventricle hypertrophies">
   <h2><i>2.3</i>Aortic stenosis (AS)</h2>
   <div class="cards">
     <div class="card"><small>Causes</small><ul><li>Chronic rheumatic valvulitis</li><li>Infective endocarditis</li><li>Senile calcific aortic stenosis</li><li>Congenital (rare)</li></ul></div>
@@ -1032,7 +993,7 @@ section.rs[data-fig].on{box-shadow:none}
   </div>
 </section>
 
-<section class="rs" data-fig="valve" data-v="ai" data-cap="Aortic incompetence: blood falls back into the left ventricle in diastole (orange)">
+<section class="rs" data-fig="heart" data-v="ai" data-cap="Aortic incompetence: blood falls back into the left ventricle in diastole (orange)">
   <h2><i>2.4</i>Aortic incompetence (AI)</h2>
   <div class="cards">
     <div class="card"><small>Causes</small><ul><li>Chronic rheumatic valvulitis</li><li>Infective endocarditis</li><li>Syphilitic aortitis</li><li>Congenital</li></ul></div>
@@ -1058,25 +1019,25 @@ section.rs[data-fig].on{box-shadow:none}
   </div>
 </section>
 
-<section class="rs" data-fig="shunt" data-v="vsd" data-cap="Move the time slider: the left-to-right shunt over the years">
+<section class="rs" data-fig="heart" data-v="l2r" data-cap="Left-to-right shunt (here through a VSD): in time the pulmonary artery widens and the right ventricle thickens">
   <h2><i>3.3</i>I · CHD with Lt–Rt shunt</h2>
   <ol class="chain">
-    <li>The blood is shunted from Lt to Rt because <b>pressure in Lt side is higher</b> than that in Rt side.</li>
+    <li data-fig="heart" data-v="vsd" data-cap="Blood is pushed from the left ventricle to the right (orange)">The blood is shunted from Lt to Rt because <b>pressure in Lt side is higher</b> than that in Rt side.</li>
     <li>The pulmonary vessels at first <b>dilated</b>, but later on react by <b>VC of the pulmonary arterioles</b>.</li>
-    <li>This leads to <b>pulmonary hypertension</b> with Rt side hypertrophy &amp; failure.</li>
+    <li data-fig="heart" data-v="l2r">This leads to <b>pulmonary hypertension</b> with Rt side hypertrophy &amp; failure.</li>
   </ol>
 </section>
 
-<section class="rs" data-fig="shunt" data-v="pda" data-cap="Patent ductus arteriosus: aorta → pulmonary artery">
+<section class="rs" data-fig="heart" data-v="pda" data-cap="Patent ductus arteriosus: blood passes from the aorta into the pulmonary artery (orange)">
   <h2><i>3.4</i>Patent ductus arteriosus (PDA)</h2>
   <p>The ductus arteriosus serves to shunt blood from <b>pulmonary artery to aorta</b> during intrauterine life. Persistence of ductus, which normally <b>closes soon after birth</b>, results in <b>left-to-right shunt</b>.</p>
 </section>
 
-<section class="rs" data-fig="shunt" data-v="asd" data-cap="Atrial septal defect">
+<section class="rs" data-fig="heart" data-v="asd" data-cap="Atrial septal defect: blood crosses from the left atrium to the right (orange)">
   <h2><i>3.5</i>Atrial septal defect &amp; ventricular septal defect</h2>
   <div class="cards">
-    <div class="card" data-fig="shunt" data-v="asd" data-cap="Atrial septal defect"><small>ASD</small>Atrial septal defect</div>
-    <div class="card" data-fig="shunt" data-v="vsd" data-cap="Ventricular septal defect"><small>VSD</small>Ventricular septal defect</div>
+    <div class="card" data-fig="heart" data-v="asd" data-cap="Atrial septal defect: blood crosses from the left atrium to the right (orange)"><small>ASD</small>Atrial septal defect</div>
+    <div class="card" data-fig="heart" data-v="vsd" data-cap="Ventricular septal defect: blood crosses from the left ventricle to the right (orange)"><small>VSD</small>Ventricular septal defect</div>
   </div>
 </section>
 
@@ -1086,23 +1047,23 @@ section.rs[data-fig].on{box-shadow:none}
   <ol><li>Fallot's tetralogy</li><li>Transposition of great vessels</li><li>Eisenmenger's complex</li></ol>
 </section>
 
-<section class="rs" data-fig="fallot" data-v="all">
+<section class="rs" data-fig="heart" data-v="tof" data-cap="Fallot&#39;s tetralogy: all four features together">
   <h2><i>3.7</i>Fallot's tetralogy</h2>
   <ul class="chain">
-    <li data-fig="fallot" data-v="vsd">1 · High VSD</li>
-    <li data-fig="fallot" data-v="ao">2 · Dextroposition of aorta</li>
-    <li data-fig="fallot" data-v="ps">3 · Pulmonary stenosis</li>
-    <li data-fig="fallot" data-v="rvh">4 · Right ventricular hypertrophy</li>
+    <li data-fig="heart" data-v="tof-vsd">1 · High VSD</li>
+    <li data-fig="heart" data-v="tof-ao">2 · Dextroposition of aorta</li>
+    <li data-fig="heart" data-v="tof-ps">3 · Pulmonary stenosis</li>
+    <li data-fig="heart" data-v="tof-rvh">4 · Right ventricular hypertrophy</li>
   </ul>
-  <div class="card" data-fig="shunt" data-v="tof" data-cap="Fallot: blue blood enters the aorta"><small>Result</small>Prolonged cyanosis → <b>2ry polycythaemia</b> + <b>clubbing of fingers</b></div>
+  <div class="card" data-fig="heart" data-v="tof" data-cap="Fallot: blue blood enters the aorta"><small>Result</small>Prolonged cyanosis → <b>2ry polycythaemia</b> + <b>clubbing of fingers</b></div>
 </section>
 
-<section class="rs" data-fig="shunt" data-v="tgv" data-cap="Transposition: aorta from the right ventricle, pulmonary artery from the left">
+<section class="rs" data-fig="heart" data-v="tgv" data-cap="Transposition, shown by colour: the aorta carries blue blood (from the right ventricle), the pulmonary artery red blood (from the left)">
   <h2><i>3.8</i>Transposition of great vessels</h2>
   <p>Failure of rotation of proximal aorta &amp; pulmonary artery for establishment of their correct relationship with ventricles. So, <b>aorta arises from right ventricle</b> &amp; <b>pulmonary artery from left ventricle</b>.</p>
 </section>
 
-<section class="rs" data-fig="shunt" data-v="coa" data-cap="Coarctation of the aorta, adult type: narrowing distal to the ductus">
+<section class="rs" data-fig="heart" data-v="coa" data-cap="Coarctation of the aorta, adult type: narrowing distal to the ductus">
   <h2><i>3.9</i>III · CHD with no shunt: coarctation (narrowing) of aorta</h2>
   <p><b>Adult type:</b> distal to DA.</p>
   <div class="cards">
@@ -1118,14 +1079,14 @@ section.rs[data-fig].on{box-shadow:none}
 
 <div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Master comparison</b><span>Everything above, side by side</span></div></div>
 
-<section class="rs" data-fig="valve" data-v="n">
+<section class="rs" data-fig="heart" data-v="n">
   <h2><i>4.1</i>The four valve lesions</h2>
   <div class="scroll"><table class="rt2">
     <tr><th>Lesion</th><th>Causes</th><th>Effects</th><th>Causes of death</th></tr>
-    <tr data-fig="valve" data-v="ms"><td>Mitral stenosis</td><td>Chronic rheumatic valvulitis · infective endocarditis</td><td>Dilated Lt atrium → thrombosis · CVC lung → pulmonary hypertension · Rt ventr. hypertrophy · generalized venous congestion</td><td>–</td></tr>
-    <tr data-fig="valve" data-v="mi"><td>Mitral incompetence</td><td>Chronic RHD · infective endocarditis · mitral valve prolapse · papillary muscle dysfunction or rupture · congestive cardiomyopathy</td><td>Dilated and hypertrophied Lt V · dilated Lt atrium · CVC lung → pul. hypertension → Rt VH</td><td>CHF · embolic manifestations from left atrial thrombosis</td></tr>
-    <tr data-fig="valve" data-v="as"><td>Aortic stenosis</td><td>Chronic rheumatic valvulitis · infective endocarditis · senile calcific aortic stenosis · congenital (rare)</td><td>Lt VH · coronary artery insufficiency · cerebral vascular accidents with syncopal attacks</td><td>–</td></tr>
-    <tr data-fig="valve" data-v="ai"><td>Aortic incompetence</td><td>Chronic rheumatic valvulitis · infective endocarditis · syphilitic aortitis · congenital</td><td>Lt VD → Lt VH → Lt VF · coronary artery insufficiency · cerebrovascular accidents</td><td>Left heart failure with pulmonary edema</td></tr>
+    <tr data-fig="heart" data-v="ms"><td>Mitral stenosis</td><td>Chronic rheumatic valvulitis · infective endocarditis</td><td>Dilated Lt atrium → thrombosis · CVC lung → pulmonary hypertension · Rt ventr. hypertrophy · generalized venous congestion</td><td>–</td></tr>
+    <tr data-fig="heart" data-v="mi"><td>Mitral incompetence</td><td>Chronic RHD · infective endocarditis · mitral valve prolapse · papillary muscle dysfunction or rupture · congestive cardiomyopathy</td><td>Dilated and hypertrophied Lt V · dilated Lt atrium · CVC lung → pul. hypertension → Rt VH</td><td>CHF · embolic manifestations from left atrial thrombosis</td></tr>
+    <tr data-fig="heart" data-v="as"><td>Aortic stenosis</td><td>Chronic rheumatic valvulitis · infective endocarditis · senile calcific aortic stenosis · congenital (rare)</td><td>Lt VH · coronary artery insufficiency · cerebral vascular accidents with syncopal attacks</td><td>–</td></tr>
+    <tr data-fig="heart" data-v="ai"><td>Aortic incompetence</td><td>Chronic rheumatic valvulitis · infective endocarditis · syphilitic aortitis · congenital</td><td>Lt VD → Lt VH → Lt VF · coronary artery insufficiency · cerebrovascular accidents</td><td>Left heart failure with pulmonary edema</td></tr>
   </table></div>
 </section>
 
@@ -1133,13 +1094,13 @@ section.rs[data-fig].on{box-shadow:none}
   <h2><i>4.2</i>The congenital lesions</h2>
   <div class="scroll"><table class="rt2">
     <tr><th>Group</th><th>Lesion</th><th>Key point in the lecture</th></tr>
-    <tr data-fig="shunt" data-v="pda"><td>L–R shunt (acyanotic)</td><td>PDA</td><td>Ductus shunts pulmonary artery → aorta in IU life; normally closes soon after birth; persistence → L–R shunt</td></tr>
-    <tr data-fig="shunt" data-v="asd"><td>L–R shunt (acyanotic)</td><td>ASD</td><td>Atrial septal defect</td></tr>
-    <tr data-fig="shunt" data-v="vsd"><td>L–R shunt (acyanotic)</td><td>VSD</td><td>Ventricular septal defect</td></tr>
-    <tr data-fig="shunt" data-v="tof"><td>R–L shunt (cyanotic)</td><td>Fallot's tetralogy</td><td>High VSD · dextroposition of aorta · pulmonary stenosis · RVH; prolonged cyanosis → 2ry polycythaemia + clubbing</td></tr>
-    <tr data-fig="shunt" data-v="tgv"><td>R–L shunt (cyanotic)</td><td>Transposition of great vessels</td><td>Aorta from right ventricle, pulmonary artery from left ventricle</td></tr>
+    <tr data-fig="heart" data-v="pda"><td>L–R shunt (acyanotic)</td><td>PDA</td><td>Ductus shunts pulmonary artery → aorta in IU life; normally closes soon after birth; persistence → L–R shunt</td></tr>
+    <tr data-fig="heart" data-v="asd"><td>L–R shunt (acyanotic)</td><td>ASD</td><td>Atrial septal defect</td></tr>
+    <tr data-fig="heart" data-v="vsd"><td>L–R shunt (acyanotic)</td><td>VSD</td><td>Ventricular septal defect</td></tr>
+    <tr data-fig="heart" data-v="tof"><td>R–L shunt (cyanotic)</td><td>Fallot's tetralogy</td><td>High VSD · dextroposition of aorta · pulmonary stenosis · RVH; prolonged cyanosis → 2ry polycythaemia + clubbing</td></tr>
+    <tr data-fig="heart" data-v="tgv"><td>R–L shunt (cyanotic)</td><td>Transposition of great vessels</td><td>Aorta from right ventricle, pulmonary artery from left ventricle</td></tr>
     <tr data-fig="tree" data-v="r2l"><td>R–L shunt (cyanotic)</td><td>Eisenmenger's complex</td><td>Named in the lecture</td></tr>
-    <tr data-fig="shunt" data-v="coa"><td>No shunt</td><td>Coarctation of aorta</td><td>Adult type distal to DA; HTN in head &amp; UL, hypotension &amp; ischemia in abdomen &amp; LL; UL pulse stronger; LVH; death: cerebral hemorrhage, rupture of aorta, HF</td></tr>
+    <tr data-fig="heart" data-v="coa"><td>No shunt</td><td>Coarctation of aorta</td><td>Adult type distal to DA; HTN in head &amp; UL, hypotension &amp; ischemia in abdomen &amp; LL; UL pulse stronger; LVH; death: cerebral hemorrhage, rupture of aorta, HF</td></tr>
   </table></div>
 </section>
 
@@ -3798,6 +3759,334 @@ IX.cvs_phyb_abp = root => {
 };
 })();
 
+/* Live 3D engine from the team's sample lecture (cvs/demo/mitral-stenosis.html), patched by tools/patch_live.py */
+/* Live heart: one WebGL2 stage, shapes change with the text */
+const Live=(()=>{
+const V3={sub:(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],add:(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]],mul:(a,s)=>[a[0]*s,a[1]*s,a[2]*s],dot:(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],cross:(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],norm:a=>{const l=Math.hypot(...a)||1;return[a[0]/l,a[1]/l,a[2]/l]},mix:(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t]};
+const mix=(a,b,t)=>a+(b-a)*t,cl=(x,a=0,b=1)=>x<a?a:x>b?b:x,ease=u=>{u=cl(u);return u*u*u*(u*(u*6-15)+10)},win=(p,a,b,e)=>ease((p-a)/e)*(1-ease((p-b+e)/e));
+const cyc=p=>{const w=(a,b,e)=>Math.max(win(p,a,b,e),win(p-1,a,b,e));return{VS:ease((p-.62)/.14)*(1-ease((p-.84)/.16)),AS:w(.46,.62,.07),MIT:w(-.06,.62,.09),AO:w(.66,.93,.07)}};
+const m4mul=(a,b)=>{const o=new Float32Array(16);for(let c=0;c<4;c++)for(let r=0;r<4;r++){let s=0;for(let k=0;k<4;k++)s+=a[k*4+r]*b[c*4+k];o[c*4+r]=s}return o};
+const cat=(K,n=14)=>{const o=[];for(let i=0;i<K.length-1;i++){const a=K[Math.max(0,i-1)],b=K[i],c=K[i+1],d=K[Math.min(K.length-1,i+2)];for(let s=0;s<n;s++){const u=s/n,u2=u*u,u3=u2*u;o.push([0,1,2].map(k=>.5*(2*b[k]+(c[k]-a[k])*u+(2*a[k]-5*b[k]+4*c[k]-d[k])*u2+(3*b[k]-a[k]-3*c[k]+d[k])*u3)))}}o.push(K[K.length-1]);return o};
+const along=P=>{const L=[0];for(let i=1;i<P.length;i++)L.push(L[i-1]+Math.hypot(...V3.sub(P[i],P[i-1])));const T=L[L.length-1];return{T,at:u=>{const x=cl(u)*T;let lo=0,hi=L.length-1;while(hi-lo>1){const m=(lo+hi)>>1;L[m]<=x?lo=m:hi=m}return V3.mix(P[lo],P[hi],(x-L[lo])/(L[hi]-L[lo]||1))}}};
+
+const VS=`#version 300 es
+precision highp float;precision highp int;precision highp isampler2D;
+layout(location=0)in vec3 aP;layout(location=1)in vec3 aN;layout(location=2)in vec4 aC;layout(location=3)in vec3 aT;layout(location=4)in vec3 aC2;layout(location=5)in vec4 aI;layout(location=6)in vec4 aIC;
+uniform mat4 uV,uP,uL;uniform vec4 uM;uniform isampler2D uT;uniform int uNT,uRows;uniform float uW[9],uS[9];uniform float uMixC;uniform bool uSh;uniform vec4 uBc[3],uBa[3],uBx[3],uRt[2];
+out vec3 vP,vN,vO,vW;out vec4 vC;out vec2 vT;flat out float vR;out vec3 vL;
+vec3 oc(vec2 e){vec3 v=vec3(e,1.-abs(e.x)-abs(e.y));if(v.z<0.)v.xy=(1.-abs(v.yx))*vec2(v.x>=0.?1.:-1.,v.y>=0.?1.:-1.);return normalize(v);}
+void main(){vec3 p=aP,n=aN,dn=vec3(0);
+ for(int i=0;i<uNT;i++){float w=uW[i];if(abs(w)<.002)continue;ivec4 t=texelFetch(uT,ivec2(gl_VertexID&2047,(gl_VertexID>>11)+i*uRows),0);p+=vec3(t.xyz)*(uS[i]*w/2047.);if(!uSh){int q=t.w+32768;dn+=(oc(vec2(float((q>>8)-128),float((q&255)-128))/127.)-n)*min(w,1.);}}
+ int rg=int(aT.z+.5);for(int i=0;i<3;i++){vec4 c=uBc[i],a=uBa[i],x=uBx[i];if(c.w<.001)continue;if(a.z>.5&&abs(float(rg)-a.z)>.5)continue;vec3 d=aP-c.xyz;float ds;vec3 dir;if(x.w>.5){float ax=dot(d,x.xyz);dir=d-x.xyz*ax;ds=abs(ax);}else{dir=d;ds=length(d);}float f=1.-smoothstep(c.w*.35,c.w,ds);if(x.w>.5)f*=1.-smoothstep(x.w-.5,x.w-.4,length(dir));p+=normalize(dir+1e-5)*a.x*f+n*a.y*f;}
+ vO=aP*uM.w*max(aI.w,.0001);p=p*aI.w+aI.xyz;vec3 w=p*uM.w+uM.xyz;vW=w;
+ if(uSh){gl_Position=uL*vec4(w,1);return;}
+ vec4 v=uV*vec4(w,1);vP=v.xyz;vN=mat3(uV)*normalize(n+dn);vec3 cc=mix(aC.rgb,aC2,uMixC);for(int i=0;i<2;i++){if(uRt[i].w>.5&&abs(float(int(aT.z+.5))-uRt[i].w)<.5)cc=mix(cc,uRt[i].rgb,.78);}vC=vec4(mix(cc,aIC.rgb,aIC.a),aC.a);vT=aT.xy;vR=aT.z;vec4 l=uL*vec4(w+normalize(n+dn)*.02,1);vL=l.xyz*.5+.5;gl_Position=uP*v;}`;
+const FS=`#version 300 es
+precision highp float;precision highp sampler3D;precision highp sampler2DShadow;
+in vec3 vP,vN,vO,vW;in vec4 vC;in vec2 vT;flat in float vR;in vec3 vL;uniform sampler3D uN;uniform sampler2DShadow uD;uniform float uDet,uFade,uHi,uHiA,uTime,uGlow;uniform vec3 uPage;uniform bool uSh;uniform vec4 uHo[2],uHs[2];
+layout(location=0)out vec4 o0;layout(location=1)out vec4 o1;
+float no(vec3 p){vec3 f=floor(p),u=p-f;u=u*u*(3.-2.*u);return texture(uN,(f+u+.5)/32.).r;}
+void main(){
+ for(int i=0;i<2;i++){if(uHo[i].w>.001){vec3 d=(vW-uHo[i].xyz)/uHs[i].xyz;if(dot(d,d)<uHo[i].w*uHo[i].w)discard;}}
+ if(uSh){o0=vec4(1);return;}
+ vec3 o=vO+40.;float t=vT.x,ao=vT.y,h=0.,mu=1.,rd=0.,pl=0.,n1=no(o*10.),n2=no(o*26.),n3=no(o*61.),gm=.72+.56*n2;
+ float w1=max(1.-abs(t-1.),0.),w2=max(1.-abs(t-2.),0.),w3=max(1.-abs(t-3.),0.),w4=max(1.-abs(t-4.),0.);
+ if(w1>.02){float wr=(n2-.5)*.9,q=no(o*6.3+vec3(wr,wr,-wr)),cp=smoothstep(.945,.99,1.-abs(2.*q-1.)),q2=no(o*13.+vec3(-wr,wr,wr)),c2=smoothstep(.94,.99,1.-abs(2.*q2-1.))*.6;cp=max(cp,c2)*smoothstep(.5,.72,no(o*3.1));h+=w1*(.0058*n1+.0042*n2+.0022*n3);mu+=w1*((n1-.5)*.26+(n2-.5)*.16+(n3-.5)*.10);rd+=w1*(cp*.16+max(n1-.6,0.)*.6);}
+ if(w2>.02){float wv=.05*(n1-.5),a=o.x*.55+o.y*.83,b=o.y*.55-o.x*.83+wv,f1=no(vec3(a*5.,b*44.,o.z*30.)),f2=no(vec3(a*11.,b*105.,o.z*70.));h+=w2*(.0085*f1+.004*f2+.003*n2);mu+=w2*((f1-.5)*.5+(f2-.5)*.28+(n1-.5)*.25);pl+=w2*smoothstep(.7,.92,f1)*.3;}
+ if(w3>.02){float q=no(o*17.),l=sqrt(abs(2.*q-1.)+.001);h+=w3*(.013*l+.0025*n3);mu+=w3*((l-.6)*.34+(n2-.5)*.14);}
+ if(w4>.02){float q=no(o*37.);h+=w4*(.009*n1+.011*q+.004*n3);mu+=w4*((q-.5)*.55+(n1-.5)*.35);rd+=w4*smoothstep(.58,.8,n1)*.55;}
+ float dk=min(uDet*1.1,1.);mu=sqrt(max(1.+(mu-1.)*dk,.2));rd=clamp(rd*dk,0.,.85);pl*=dk;
+ vec3 c=vC.rgb*mu*(1.-vec3(.22,.62,.58)*rd);c+=(vec3(.88,.60,.54)-c)*pl;float gl=vC.a*mix(1.,gm,dk);
+ vec3 n=normalize(vN);if(!gl_FrontFacing)n=-n;vec3 v=normalize(-vP);
+ vec3 dx=dFdx(vP),dy=dFdy(vP);float hx=dFdx(h)*uDet,hy=dFdy(h)*uDet;vec3 r1=cross(dy,n),r2=cross(n,dx);float det=dot(dx,r1);vec3 g=sign(det)*(hx*r1+hy*r2);float gm2=length(g)/max(abs(det),1e-9);if(gm2>1e-5)n=normalize(n-g/max(abs(det),1e-9)*min(1.,.95/gm2)*.8);
+ vec3 L=normalize(vec3(-.55,.80,.85)),lf=normalize(vec3(.75,-.05,.55)),lr=normalize(vec3(.55,.45,-.62)),l2=normalize(vec3(-.8,-.1,-.55));
+ float sh=0.;for(int i=0;i<4;i++){vec2 q=vec2(i&1,i>>1)*2.-1.;sh+=texture(uD,vec3(vL.xy+q*.0011,vL.z-.0025));}sh*=.25;if(vL.x<0.||vL.y<0.||vL.x>1.||vL.y>1.)sh=1.;
+ c*=c;float nl=dot(n,L);vec3 d=max((nl+vec3(.32,.12,.10))/vec3(1.32,1.12,1.10),0.);float sr=sh*.7+.3,s2=sh*.72+.28,fl=max(dot(n,lf),0.),he=n.y*.5+.5,A=ao*(.35+.65*ao);vec3 am=vec3(.30+.26*he,.30+.26*he,.31+.27*he)*A;
+ vec3 r=c*(d*vec3(sr,s2,s2)*vec3(1.78,1.66,1.5)+fl*vec3(.18,.19,.26)*A+am);
+ float nv=max(dot(n,v),0.),f=1.-nv,f2=f*f,fr=f2*f2*f;vec3 hv=normalize(v+L);float nh=max(dot(n,hv),0.),p16=pow(nh,16.),p32=p16*p16,p128=pow(p32,4.),p512=pow(p128,4.);float sp=(p512*1.9*gl+p128*.75*gl+p32*.2+p16*.05)*gl*sh;
+ vec3 R=reflect(-v,n);float bx=smoothstep(.25,.62,R.y)*smoothstep(-.55,-.15,R.x),b2=smoothstep(.55,.85,R.x)*smoothstep(-.5,.2,R.y);float rf=(bx*.2+b2*.11)*gl*gl*(.35+2.2*fr)*A*(.45+.55*sh);
+ float rm=max(dot(n,lr),0.)*f2*A,rm2=max(dot(n,l2),0.)*f2*A;
+ r+=sp*vec3(1.,.96,.9)+rf+rm*vec3(.75,1.05,1.35)*(.25+c)+rm2*.35*(.2+c);
+ float lu=dot(r,vec3(.3,.56,.14));r=max(mix(vec3(lu),r,1.1),0.);
+ float on=uHi>0.&&abs(vR-uHi)<.5?1.:0.;
+ r=r*(r*.55+1.)/(r*(r*.55+.62)+.4)*.97;r=sqrt(clamp(r,0.,1.));
+ if(uHiA>.001){float g2=dot(r,vec3(.3,.59,.11));vec3 q=mix(mix(vec3(g2),r,.25),uPage,.55);r=mix(r,mix(q,min(r*(1.06+.07*sin(uTime*5.)),1.),on),uHiA);}
+ r=mix(r,vec3(1.,.25,.15),uGlow);
+ o0=vec4(mix(r,uPage,uFade),1.);o1=vec4(n.xy*.5+.5,vR/32.,1.-uFade);}`;
+const QV=`#version 300 es
+out vec2 u;void main(){vec2 p=vec2(gl_VertexID&1,gl_VertexID>>1)*2.;u=p;gl_Position=vec4(p*2.-1.,0,1);}`;
+const QF=`#version 300 es
+precision highp float;in vec2 u;out vec4 o;uniform sampler2D uC,uG,uZ;uniform vec2 uR;uniform vec3 uPage;uniform float uInk,uIw;
+float z(vec2 p){float d=texture(uZ,p).r;return d>.99999?99.:2.*.5*40./(40.5-(d*2.-1.)*39.5);}
+vec3 C(vec2 p){return texture(uC,p).rgb;}
+void main(){vec2 e=1./uR;float z0=z(u);vec3 c=C(u);
+ vec3 a=C(u+e*vec2(-1,-1)),b=C(u+e*vec2(1,-1)),d=C(u+e*vec2(-1,1)),f=C(u+e);vec3 l=vec3(.3,.59,.11);float A=dot(a,l),B=dot(b,l),D=dot(d,l),F=dot(f,l),M=dot(c,l),mn=min(M,min(min(A,B),min(D,F))),mx=max(M,max(max(A,B),max(D,F)));
+ if(mx-mn>max(.04,mx*.1)){vec2 g=vec2(-((A+B)-(D+F)),(A+D)-(B+F));float k=1./(min(abs(g.x),abs(g.y))+max((A+B+D+F)*.03,.008));g=clamp(g*k,-5.,5.)*e;vec3 p=.5*(C(u+g*(1./3.-.5))+C(u+g*(2./3.-.5))),q=p*.5+.25*(C(u-g*.5)+C(u+g*.5));float lb=dot(q,l);c=lb<mn||lb>mx?p:q;}
+ if(z0<90.){float m=0.;vec2 n0=texture(uG,u).xy;float s=uIw;vec2 w=e*s;
+  for(int i=0;i<4;i++){vec2 k=i==0?vec2(1,0):i==1?vec2(0,1):i==2?vec2(1,1):vec2(1,-1);k*=w;float za=min(z(u+k),z0+.6),zb=min(z(u-k),z0+.6);m=max(m,clamp((za+zb-2.*z0-.018)*24.,0.,1.));vec2 na=texture(uG,u+k).xy-texture(uG,u-k).xy;if(za<z0+.5&&zb<z0+.5)m=max(m,clamp((length(na)-.36)*1.1,0.,.4));}
+  m*=uInk*texture(uG,u).a;c*=vec3(1.-m*.62,1.-m*.8,1.-m*.8);}
+ o=vec4(c,1);}`;
+
+function inflate(buf){return new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()}
+async function load(gz){const ab=await inflate(gz),u=new Uint8Array(ab),n=new DataView(ab).getUint32(0,true),meta=JSON.parse(new TextDecoder().decode(u.subarray(4,4+n))),B=u.subarray(4+n);
+ const rd=(o,n,k)=>{const r=new Int32Array(n*k);for(let c=0;c<k;c++){const nb=B[o++];let a=0;for(let i=0;i<n;i++){let z=B[o+i];if(nb>1)z|=B[o+n+i]<<8;if(nb>2)z|=B[o+2*n+i]<<16;a+=(z>>>1)^-(z&1);r[i*k+c]=a}o+=n*nb}return r};
+ const M={};for(const m of meta){const g={n:m.n,m};const p=rd(m.pos,m.n,3);g.P=new Float32Array(m.n*3);for(let i=0;i<m.n;i++)for(let k=0;k<3;k++)g.P[i*3+k]=m.lo[k]+p[i*3+k]*m.s/65535;g.N=new Int8Array(rd(m.nrm,m.n,2));g.C=new Uint8Array(rd(m.col,m.n,4));const tx=rd(m.tx,m.n,2),rg=m.reg!==undefined?rd(m.reg,m.n,1):null;g.T=new Uint8Array(m.n*4);for(let i=0;i<m.n;i++){g.T[i*4]=tx[i*2];g.T[i*4+1]=tx[i*2+1];g.T[i*4+2]=rg?rg[i]:0}
+  if(m.col2!==undefined)g.C2=new Uint8Array(rd(m.col2,m.n,3));g.I=new Uint32Array(rd(m.idx,m.t*3,1));
+  if(m.tg){const rows=Math.ceil(m.n/2048);g.rows=rows;g.X=new Int16Array(2048*rows*m.tg.length*4);g.keys=[];g.S=[];m.tg.forEach((t,j)=>{g.keys.push(t.k);g.S.push(t.s);const d=rd(t.d,m.n,3),q=rd(t.n,m.n,2),o=j*rows*2048*4;for(let i=0;i<m.n;i++){g.X[o+i*4]=d[i*3];g.X[o+i*4+1]=d[i*3+1];g.X[o+i*4+2]=d[i*3+2];g.X[o+i*4+3]=(((q[i*2]+128)<<8)|(q[i*2+1]+128))-32768}})}
+  M[m.name]=g}return M}
+const oct=(x,y)=>{x/=127;y/=127;let z=1-Math.abs(x)-Math.abs(y);if(z<0){const a=(1-Math.abs(y))*(x>=0?1:-1);y=(1-Math.abs(x))*(y>=0?1:-1);x=a}const l=Math.hypot(x,y,z);return[x/l,y/l,z/l]};
+
+class Stage{
+ constructor(cv,models,page){this.cv=cv;const gl=this.gl=cv.getContext('webgl2',{antialias:false,alpha:false,powerPreference:'high-performance'});if(!gl)throw Error('no webgl2');this.page=page;
+  const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));return o},pg=(a,b)=>{const p=gl.createProgram();gl.attachShader(p,sh(gl.VERTEX_SHADER,a));gl.attachShader(p,sh(gl.FRAGMENT_SHADER,b));gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));const u={};for(let i=0,n=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i<n;i++){const k=gl.getActiveUniform(p,i).name.replace('[0]','');u[k]=gl.getUniformLocation(p,k)}return{p,u}};
+  this.A=pg(VS,FS);this.Q=pg(QV,QF);this.empty=gl.createVertexArray();
+  const r=new Uint8Array(32768);let s=7;for(let i=0;i<r.length;i++){s=(s*1103515245+12345)&0x7fffffff;r[i]=s>>16}this.noise=gl.createTexture();gl.bindTexture(gl.TEXTURE_3D,this.noise);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage3D(gl.TEXTURE_3D,0,gl.R8,32,32,32,0,gl.RED,gl.UNSIGNED_BYTE,r);for(const a of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_3D,a,gl.LINEAR);
+  this.sd=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,this.sd);gl.texStorage2D(gl.TEXTURE_2D,1,gl.DEPTH_COMPONENT24,1024,1024);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE);for(const a of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,a,gl.LINEAR);for(const a of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,a,gl.CLAMP_TO_EDGE);
+  this.sf=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,this.sf);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,this.sd,0);gl.drawBuffers([gl.NONE]);
+  this.S={};for(const k in models)this.S[k]=this.stat(models[k]);this.D=this.dyn(16000,60000);this.scale=1;this.w=0;this.list=[]}
+ buf(d,t=this.gl.ARRAY_BUFFER,u=this.gl.STATIC_DRAW){const gl=this.gl,b=gl.createBuffer();gl.bindBuffer(t,b);gl.bufferData(t,d,u);return b}
+ stat(g){const gl=this.gl,va=gl.createVertexArray();gl.bindVertexArray(va);const at=(i,d,n,t,nm)=>{this.buf(d);gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,t,nm,0,0)};
+  const N=new Int8Array(g.n*4);for(let i=0;i<g.n;i++){const q=oct(g.N[i*2],g.N[i*2+1]);N[i*4]=q[0]*127;N[i*4+1]=q[1]*127;N[i*4+2]=q[2]*127}
+  const T=new Float32Array(g.n*3);for(let i=0;i<g.n;i++){T[i*3]=g.T[i*4]/60;T[i*3+1]=g.T[i*4+1]/255;T[i*3+2]=g.T[i*4+2]}
+  at(0,g.P,3,gl.FLOAT,false);this.buf(N);gl.enableVertexAttribArray(1);gl.vertexAttribPointer(1,3,gl.BYTE,true,4,0);at(2,g.C,4,gl.UNSIGNED_BYTE,true);at(3,T,3,gl.FLOAT,false);if(g.C2)at(4,g.C2,3,gl.UNSIGNED_BYTE,true);this.buf(g.I,gl.ELEMENT_ARRAY_BUFFER);gl.bindVertexArray(null);
+  const o={va,n:g.I.length,tex:null,keys:g.keys||[],S:g.S||[],rows:g.rows||0};if(g.X){o.tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,o.tex);gl.texStorage2D(gl.TEXTURE_2D,1,gl.RGBA16I,2048,g.rows*g.keys.length);gl.texSubImage2D(gl.TEXTURE_2D,0,0,0,2048,g.rows*g.keys.length,gl.RGBA_INTEGER,gl.SHORT,g.X);for(const a of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,a,gl.NEAREST)}return o}
+ dyn(nv,ni){const gl=this.gl,va=gl.createVertexArray();gl.bindVertexArray(va);const st=13,f=new Float32Array(nv*st),ix=new Uint32Array(ni),vb=gl.createBuffer(),ib=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,f.byteLength,gl.DYNAMIC_DRAW);[[0,3,0],[1,3,3],[2,4,6],[3,3,10]].forEach(([i,n,o])=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,gl.FLOAT,false,st*4,o*4)});gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ib);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix.byteLength,gl.DYNAMIC_DRAW);gl.bindVertexArray(null);return{va,vb,ib,f,ix,nv:0,ni:0,st}}
+ cells(n){const gl=this.gl;const P=[],I=[],a=10,b=6;for(let j=0;j<=b;j++)for(let i=0;i<a;i++){const t=j/b*Math.PI,f=i/a*6.2832;P.push(Math.sin(t)*Math.cos(f),Math.cos(t)*.5,Math.sin(t)*Math.sin(f))}for(let j=0;j<b;j++)for(let i=0;i<a;i++){const p=j*a+i,q=j*a+(i+1)%a;I.push(p,q,p+a,q,q+a,p+a)}
+  const va=gl.createVertexArray();gl.bindVertexArray(va);this.buf(new Float32Array(P));for(const i of[0,1]){gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,3,gl.FLOAT,false,0,0)}this.buf(new Uint16Array(I),gl.ELEMENT_ARRAY_BUFFER);const d=new Float32Array(n*8),b2=this.buf(d,gl.ARRAY_BUFFER,gl.DYNAMIC_DRAW);for(const[i,o]of[[5,0],[6,16]]){gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,4,gl.FLOAT,false,32,o);gl.vertexAttribDivisor(i,1)}gl.bindVertexArray(null);return this.K={va,n:I.length,d,b:b2,c:0}}
+ size(w,h,dpr){const gl=this.gl;const W=Math.round(w*dpr),Hh=Math.round(h*dpr);if(this.cv.width!==W||this.cv.height!==Hh){this.cv.width=W;this.cv.height=Hh}const q=Math.max(.5,this.scale),a=Math.round(W*q),b=Math.round(Hh*q);if(a===this.w&&b===this.h)return;this.w=a;this.h=b;
+  if(this.tx)this.tx.forEach(t=>gl.deleteTexture(t));this.fb=this.fb||gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,this.fb);this.tx=[gl.RGBA8,gl.RGBA8,gl.DEPTH_COMPONENT24].map((f,i)=>{const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texStorage2D(gl.TEXTURE_2D,1,f,a,b);const l=i===0?gl.LINEAR:gl.NEAREST;gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,l);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,l);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.framebufferTexture2D(gl.FRAMEBUFFER,i<2?gl.COLOR_ATTACHMENT0+i:gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,t,0);return t});gl.drawBuffers([gl.COLOR_ATTACHMENT0,gl.COLOR_ATTACHMENT1])}
+ camera(t,d,yaw,pit,sx,sy,asp,roll=0){const cy=Math.cos(yaw),s=Math.sin(yaw),cp=Math.cos(pit),sp=Math.sin(pit);const f=[-s*cp,-sp,-cy*cp],e=V3.sub(t,V3.mul(f,d)),r0=V3.norm(V3.cross(f,[0,1,0])),u0=V3.cross(r0,f),cr=Math.cos(roll),sr=Math.sin(roll),r=V3.add(V3.mul(r0,cr),V3.mul(u0,sr)),u=V3.add(V3.mul(u0,cr),V3.mul(r0,-sr));
+  this.V=new Float32Array([r[0],u[0],-f[0],0,r[1],u[1],-f[1],0,r[2],u[2],-f[2],0,-V3.dot(r,e),-V3.dot(u,e),V3.dot(f,e),1]);const k=1/Math.tan(.31),n=.5,F=40;this.P=new Float32Array([k/asp,0,0,0,0,k,0,0,-sx,-sy,(F+n)/(n-F),-1,0,0,2*F*n/(n-F),0]);this.VP=m4mul(this.P,this.V);
+  const L=V3.norm(V3.add(V3.add(V3.mul(r,-.55),V3.mul(u,.8)),V3.mul(f,-.85))),lx=V3.norm(V3.cross(L,[.01,1,.02])),ly=V3.cross(L,lx),R=this.sr||2.2,z=.5/R*1.2;this.Lm=new Float32Array([lx[0]/R,ly[0]/R,-L[0]*z,0,lx[1]/R,ly[1]/R,-L[1]*z,0,lx[2]/R,ly[2]/R,-L[2]*z,0,-V3.dot(lx,t)/R,-V3.dot(ly,t)/R,V3.dot(L,t)*z,1])}
+ proj(p,w,h){const m=this.VP,x=m[0]*p[0]+m[4]*p[1]+m[8]*p[2]+m[12],y=m[1]*p[0]+m[5]*p[1]+m[9]*p[2]+m[13],q=m[3]*p[0]+m[7]*p[1]+m[11]*p[2]+m[15];return[(x/q*.5+.5)*w,(.5-y/q*.5)*h]}
+ draw(list,o){const gl=this.gl,{p,u}=this.A;gl.useProgram(p);gl.enable(gl.DEPTH_TEST);
+  const D=this.D;if(D.ni){gl.bindBuffer(gl.ARRAY_BUFFER,D.vb);gl.bufferSubData(gl.ARRAY_BUFFER,0,D.f,0,D.nv*D.st);gl.bindVertexArray(D.va);gl.bufferSubData(gl.ELEMENT_ARRAY_BUFFER,0,D.ix,0,D.ni)}const K=this.K;if(K&&K.c){gl.bindBuffer(gl.ARRAY_BUFFER,K.b);gl.bufferSubData(gl.ARRAY_BUFFER,0,K.d,0,K.c*8)}
+  gl.uniformMatrix4fv(u.uV,false,this.V);gl.uniformMatrix4fv(u.uP,false,this.P);gl.uniformMatrix4fv(u.uL,false,this.Lm);gl.uniform1i(u.uT,0);gl.uniform1i(u.uN,1);gl.uniform1i(u.uD,2);gl.uniform3fv(u.uPage,this.page);gl.uniform1f(u.uTime,o.time);gl.uniform1f(u.uHi,o.hi||0);
+  gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_3D,this.noise);
+  const go=sh=>{for(const it of list){if(it.fade>=.995||sh&&(it.fade>.5||it.cells))continue;const g=it.g;gl.uniform4f(u.uM,...(it.m||[0,0,0,1]));gl.uniform1f(u.uMixC,it.mix||0);gl.uniform1f(u.uDet,it.det??1);gl.uniform1f(u.uFade,it.fade||0);gl.uniform1f(u.uHiA,it.nohi?0:o.hiA||0);gl.uniform1f(u.uGlow,it.glow||0);const Z=Live.Z;gl.uniform4fv(u.uBc,it.bc||Z.b);gl.uniform4fv(u.uBa,it.ba||Z.b);gl.uniform4fv(u.uBx,it.bx||Z.b);gl.uniform4fv(u.uRt,it.rt||Z.r);gl.uniform4fv(u.uHo,it.ho||Z.r);gl.uniform4fv(u.uHs,it.hs||Z.s);gl.uniform1i(u.uNT,g.tex&&it.w?g.keys.length:0);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,g.tex||this.dum());if(g.tex&&it.w){gl.uniform1i(u.uRows,g.rows);gl.uniform1fv(u.uS,new Float32Array(g.S));gl.uniform1fv(u.uW,new Float32Array(g.keys.map(k=>it.w[k]||0)))}
+   gl.bindVertexArray(g.va);gl.vertexAttrib4f(2,.8,.1,.1,.6);gl.vertexAttrib3f(3,0,1,0);gl.vertexAttrib3f(4,.5,.5,.5);if(it.cells){gl.drawElementsInstanced(gl.TRIANGLES,g.n,gl.UNSIGNED_SHORT,0,g.c)}else{gl.vertexAttrib4f(5,0,0,0,1);gl.vertexAttrib4f(6,0,0,0,0);gl.drawElements(gl.TRIANGLES,it.dyn?it.to-it.from:g.n,gl.UNSIGNED_INT,it.dyn?it.from*4:0)}}};
+  gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,null);gl.bindFramebuffer(gl.FRAMEBUFFER,this.sf);gl.viewport(0,0,1024,1024);gl.clear(gl.DEPTH_BUFFER_BIT);gl.uniform1i(u.uSh,1);gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,this.dumS());go(true);
+  gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,this.sd);gl.bindFramebuffer(gl.FRAMEBUFFER,this.fb);gl.viewport(0,0,this.w,this.h);gl.clearBufferfv(gl.COLOR,0,[...this.page,1]);gl.clearBufferfv(gl.COLOR,1,[.5,.5,0,0]);gl.clear(gl.DEPTH_BUFFER_BIT);gl.uniform1i(u.uSh,0);go(false);
+  gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,this.cv.width,this.cv.height);gl.disable(gl.DEPTH_TEST);gl.useProgram(this.Q.p);const q=this.Q.u;this.tx.forEach((t,i)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t)});gl.uniform1i(q.uC,0);gl.uniform1i(q.uG,1);gl.uniform1i(q.uZ,2);gl.uniform2f(q.uR,this.w,this.h);gl.uniform1f(q.uInk,o.ink??.72);gl.uniform1f(q.uIw,Math.max(1,Math.round(this.w/this.cv.clientWidth*.9+.3)));gl.bindVertexArray(this.empty);gl.drawArrays(gl.TRIANGLES,0,3);gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,null);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,null)}
+ dum(){if(this._d)return this._d;const gl=this.gl;this._d=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,this._d);gl.texStorage2D(gl.TEXTURE_2D,1,gl.RGBA16I,1,1);for(const a of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,a,gl.NEAREST);return this._d}
+ dumS(){if(this._s)return this._s;const gl=this.gl;this._s=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,this._s);gl.texStorage2D(gl.TEXTURE_2D,1,gl.DEPTH_COMPONENT24,1,1);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE);for(const a of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,a,gl.NEAREST);return this._s}
+ pick(x,y){const gl=this.gl,o=new Uint8Array(4),k=this.w/this.cv.clientWidth;gl.bindFramebuffer(gl.FRAMEBUFFER,this.fb);gl.readBuffer(gl.COLOR_ATTACHMENT1);gl.readPixels(Math.round(x*k),Math.round(this.h-y*k),1,1,gl.RGBA,gl.UNSIGNED_BYTE,o);return o[3]?Math.round(o[2]/255*32):-1}
+}
+/* ---- parts drawn fresh every frame: valves, chordae, clots, vessels */
+class Build{
+ constructor(D){this.D=D;this.reset()}
+ reset(){this.D.nv=0;this.D.ni=0}
+ grid(nu,nv,fn,c,t,reg=0,wrapU=false,wrapV=false,pole=null){const{f,ix,st}=this.D,b=this.D.nv,P=[];for(let j=0;j<nv;j++)for(let i=0;i<nu;i++)P.push(fn(i/(wrapU?nu:nu-1),j/(wrapV?nv:nv-1)));
+  const at=(i,j)=>P[(wrapV?(j+nv)%nv:cl(j,0,nv-1))*nu+(wrapU?(i+nu)%nu:cl(i,0,nu-1))];
+  for(let j=0;j<nv;j++)for(let i=0;i<nu;i++){const p=P[j*nu+i];let n=V3.cross(V3.sub(at(i+1,j),at(i-1,j)),V3.sub(at(i,j+1),at(i,j-1)));if(Math.hypot(...n)<1e-9&&pole)n=V3.sub(p,pole);n=V3.norm(n);const k=(b+j*nu+i)*st,q=typeof c==='function'?c(i/(nu-1),j/(nv-1)):c;f[k]=p[0];f[k+1]=p[1];f[k+2]=p[2];f[k+3]=n[0];f[k+4]=n[1];f[k+5]=n[2];f[k+6]=q[0];f[k+7]=q[1];f[k+8]=q[2];f[k+9]=q[3];f[k+10]=t;f[k+11]=q[4]??1;f[k+12]=reg}
+  let m=this.D.ni;for(let j=0;j<(wrapV?nv:nv-1);j++)for(let i=0;i<(wrapU?nu:nu-1);i++){const a=b+j*nu+i,d=b+j*nu+(i+1)%nu,e=b+((j+1)%nv)*nu+i,g=b+((j+1)%nv)*nu+(i+1)%nu;ix[m++]=a;ix[m++]=d;ix[m++]=e;ix[m++]=d;ix[m++]=g;ix[m++]=e}this.D.ni=m;this.D.nv+=nu*nv}
+ tube(P,R,c,t,s=7,reg=0){const F=[];let pu=[0,0,1];for(let i=0;i<P.length;i++){const d=V3.norm(V3.sub(P[Math.min(P.length-1,i+1)],P[Math.max(0,i-1)]));let x=V3.cross(d,pu);if(Math.hypot(...x)<.05)x=V3.cross(d,[.3,1,.2]);x=V3.norm(x);const y=V3.cross(x,d);pu=y;F.push([x,y])}
+  this.grid(s,P.length,(u,v)=>{const i=Math.round(v*(P.length-1)),a=-u*6.2832,r=typeof R==='function'?R(v):R;return V3.add(P[i],V3.add(V3.mul(F[i][0],Math.cos(a)*r),V3.mul(F[i][1],Math.sin(a)*r)))},c,t,reg,true)}
+ blob(c,r,seed,col,t,amp=.16){const n=(a,b)=>Math.sin(a*3.1+seed)*Math.cos(b*2.7+seed*1.7)+.6*Math.sin(a*6.3-seed*2+b*5.1)+.4*Math.cos(b*9.7+a*8.3+seed);this.grid(22,13,(u,v)=>{const a=u*6.2832,b=v*Math.PI,s=1+amp*Math.sin(b)*n(Math.cos(a)*1.3,b+Math.sin(a));return[c[0]+Math.sin(b)*Math.cos(a)*r[0]*s,c[1]+Math.cos(b)*r[1]*s,c[2]+Math.sin(b)*Math.sin(a)*r[2]*s]},col,t,t===4&&col[0]<.45?12:0,true,false,c)}
+ /* two-leaflet valve. o open 0..1, s scarring 0..1 */
+ av(c,R,o,s,pm,ax,reg){const rx=mix(mix(.003,.010,s),mix(R*.72,R*.20,s),o),rz=mix(mix(R*.90,R*.55,s),mix(R*.80,R*.58,s),o),th=mix(.0062,.0185,s),A=[.91,.80,.66,.62],B=[.95,.89,.73,.42];const col=[0,1,2,3].map(i=>mix(A[i],B[i],s));
+  const edge=f=>{const cx=Math.cos(f),sz=Math.sin(f),w=mix(.42+.58*Math.pow(Math.abs(cx),.8),.93+.07*Math.abs(cx),s),h=mix(mix(.074,.094,s),mix(.172,.168,s),o)*w;const bow=(1-o)*.014*(1-s)*Math.sign(cx)*-Math.sin(sz*1.5);return[cx*rx+bow*Math.abs(cx)*2,-h,sz*rz]};
+  const mid=f=>{const cx=Math.cos(f),sz=Math.sin(f);const r=mix(mix(.64,.80,o),mix(.80,.84,o),s),h=mix(mix(.020,.088,o),.082,s)*(.5+.5*Math.abs(cx));return[cx*R*r,-h,sz*R*mix(.97,.86,s)]};
+  const pt=(f,u)=>{const a=[Math.cos(f)*R*1.06,.004,Math.sin(f)*R*1.06],m=mid(f),e=edge(f),i=1-u;return[0,1,2].map(k=>i*i*a[k]+2*i*u*(m[k]*2-(a[k]+e[k])*.5)*.5+2*i*u*m[k]*.5+u*u*e[k])};
+  const X=f=>V3.add(c,[f[0]+ax*f[1],f[1]-ax*f[0]*.3,f[2]]);
+  this.grid(46,15,(a,b)=>{const f=-a*6.2832,k=Math.round(b*14);let u,sd;if(k<7){u=k/7;sd=1}else{u=(14-k)/7;sd=-1}if(k===7)sd=0;const p=pt(f,u),q=pt(f,Math.min(1,u+.04)),q0=pt(f,Math.max(0,u-.04)),g=pt(f+.05,u),g0=pt(f-.05,u);let n=V3.norm(V3.cross(V3.sub(q,q0),V3.sub(g,g0)));const nod=s*(.5*Math.sin(f*7+1)+.5*Math.sin(f*11+u*9))*.35;const roll=1+s*.75*ease((u-.72)/.28)+nod;const off=sd>0?th*(.5-.42*u):-th*roll;return X(V3.add(p,V3.mul(n,off*(sd?1:0))))},(a,b)=>{const u=b<.5?b*2:2-b*2,d=.86+.14*u;return[col[0]*d,col[1]*d*(1-.10*(1-u)*(1-s)),col[2]*d*(1-.14*(1-u)*(1-s)),col[3],b<.5?.95:.8]},mix(1,1.4,s),reg,true);
+  const ct=mix(.0034,.0088,s),N=s>.5?10:10;for(let i=0;i<2;i++){const side=i?1:-1;for(let k=0;k<N;k++){const v=(k/(N-1)-.5)*2,f=(side>0?0:Math.PI)+v*1.25*side,e0=pt(f,k%3===1?.62:.90),e=[e0[0]+Math.cos(f)*th*1.25,e0[1]-th*.5,e0[2]+Math.sin(f)*th*1.25],P=pm[i],w=mix(.030,.016,s),b=[P[0]+v*w*.5,P[1]+.004+.012*(1-v*v),P[2]+v*w*-side*.9];const a=X(e),m=V3.mix(a,b,.5);m[0]+=side*.010*(1-s);const L=[];for(let j=0;j<6;j++){const t=j/5;L.push(V3.add(V3.add(V3.mul(a,(1-t)*(1-t)),V3.mul(m,2*t*(1-t))),V3.mul(b,t*t)))}this.tube(L,x=>ct*(1+.5*Math.pow(Math.abs(x-.5)*2,3))*(k%3===1?.8:1),[.93,.86,.74,.55],1,5,reg)}}}
+ /* three-cusp valve on axis a, radius R */
+ semi(c,a,R,o,col=[.91,.81,.68,.62]){const z=V3.norm(a),x=V3.norm(V3.cross(z,[0,0,1])),y=V3.cross(z,x);for(let k=0;k<3;k++){const f0=k*2.0944+.5;const W=(r,f,h)=>V3.add(c,V3.add(V3.add(V3.mul(x,Math.cos(f)*r),V3.mul(y,Math.sin(f)*r)),V3.mul(z,h)));
+   this.grid(13,15,(s,b)=>{const kk=Math.round(b*14);let v=kk<7?kk/7:(14-kk)/7,sd=kk<7?1:-1;if(kk===7)sd=0;const q=s*2-1,f=f0+q*1.04,ah=.085*q*q*q*q-.045*(1-q*q),A=W(R*1.02,f,ah),cr=Math.abs(q),cf=f0+Math.sign(q)*1.04;const C=W(R*cr*.99+.002,cf,.085-.03*(1-cr)),O=W(R*(.80+.19*cr*cr),f,.105-.02*(1-cr)),E=V3.mix(C,O,o);const m=V3.mix(A,E,.5),bl=mix(.034,.012,o)*(1-q*q);const i=1-v,M=V3.add(m,V3.mul(z,-bl*1.3));const p=V3.add(V3.add(V3.mul(A,i*i),V3.mul(M,2*i*v)),V3.mul(E,v*v));const rad=V3.norm(V3.sub(W(1,f,0),c));return V3.add(p,V3.mul(V3.add(z,V3.mul(rad,-.5)),sd*.0042))},col,1,0)}}
+}
+return{V3,mix,cl,ease,cyc,cat,along,load,Stage,Build,Z:{b:new Float32Array(12),r:new Float32Array(8),s:new Float32Array([1,1,1,0,1,1,1,0])}}})();
+
+/* ---------- 3D heart figure for the CVS reading book ----------
+   Built on the Live engine and heart model from the team's sample lecture (cvs/demo/mitral-stenosis.html).
+   The scene follows the text: reader.js calls el.setV(state) when a paragraph with data-fig="heart" data-v="state"
+   reaches the reading line. Drag turns the heart, a tap names a part, double tap resets the view.
+   Pure parts (states, geometry) live on H3D so tools/check_heart.mjs can render them without a browser. */
+const H3D = (() => {
+const {V3, mix, cl, ease, cyc, cat, along} = Live;
+const R = k => along(cat(k));
+/* blood routes inside the model (from the sample) */
+const Lp = R([[1.0,.40,-.10],[.66,.38,-.10],[.46,.38,-.13],[.385,.18,-.06],[.375,-.02,-.05],[.36,-.28,-.09],[.40,-.56,-.10],[.33,-.42,-.06],[.22,-.18,-.04],[.135,.05,.0],[.10,.24,.06],[.0,.50,.10],[-.08,.78,.05],[.0,1.0,-.03],[.18,1.09,-.10],[.40,1.02,-.19],[.54,.78,-.28],[.58,.40,-.40],[.57,-.2,-.47]]);
+const Rp = R([[-.43,1.06,-.10],[-.42,.72,-.09],[-.42,.40,-.12],[-.40,.16,-.07],[-.39,-.04,-.06],[-.36,-.26,-.08],[-.20,-.44,-.08],[-.19,-.16,-.02],[-.11,.08,.04],[-.05,.26,.22],[.07,.46,.31],[.20,.67,.27],[.30,.80,.14],[.56,.86,.0],[.90,.83,-.06]]);
+/* abnormal flows: [path, colour, speed(c)] */
+const OR = [.96,.55,.12], BL = [.30,.36,.80];
+const J = {
+  mi:  [R([[.375,-.10,-.04],[.385,.05,-.05],[.42,.20,-.09],[.52,.34,-.12],[.62,.42,-.12]]), OR, c => .08 + 1.5 * c.AO],
+  ai:  [R([[.13,.20,.05],[.125,.06,.02],[.15,-.08,-.02],[.24,-.26,-.06],[.33,-.44,-.08]]), OR, c => .08 + 1.3 * c.MIT],
+  asd: [R([[.30,.40,-.12],[.12,.40,-.12],[0,.40,-.12],[-.12,.40,-.12],[-.30,.38,-.12]]), OR, c => .30],
+  vsd: [R([[.22,-.22,-.06],[.08,-.24,-.04],[-.01,-.24,-.03],[-.10,-.25,-.04],[-.26,-.30,-.06]]), OR, c => .08 + 1.3 * c.AO],
+  pda: [R([[.42,.98,-.20],[.47,.94,-.15],[.48,.90,-.07],[.49,.87,.0],[.62,.86,-.01],[.88,.83,-.06]]), OR, c => .32],
+  tof: [R([[-.26,-.16,-.06],[-.12,-.11,-.04],[-.01,-.10,-.03],[.08,-.02,-.01],[.125,.10,.02],[.10,.26,.06],[.0,.50,.10]]), BL, c => .08 + 1.3 * c.AO],
+};
+const PDA = cat([[.47,.95,-.19],[.475,.93,-.13],[.48,.90,-.07],[.485,.875,-.02]], 5);
+const LV = [.31,-.33,-.13], COA = [.55,.74,-.30], COAX = V3.norm(V3.sub([.56,.70,-.31],[.48,.88,-.24]));
+const ASD = [0,.40,-.12], VSD = [-.01,-.24,-.04], HVSD = [0,-.10,-.03];
+/* states: p = shape, c = camera [target, r, yaw, pitch, roll], l = labels [text, point, offset] */
+const H0 = {hv:0,s:0,la:0,pv:0,pa:0,rvh:0,rvd:0,ven:0,thr:0,af:0,lung:0,cong:0,mi:0,ast:0,ai:0,lvd:0,lvh:0,asd:0,vsd:0,pda:0,coa:0,ps:0,tga:0,flow:1};
+const lab = {
+  la:['Left atrium',[.50,.46,-.1],[.42,.36]], lv:['Left ventricle',[.47,-.36,-.1],[.42,-.42]],
+  mv:['Mitral valve',[.33,-.04,.04],[.50,.04]], av:['Aortic valve',[.12,.13,.03],[-.40,.30]],
+  ra:['Right atrium',[-.45,.40,-.1],[-.40,.36]], rv:['Right ventricle',[-.40,-.36,-.06],[-.40,-.42]],
+};
+const ST = {
+  n:   {p:{}, c:[[.0,.12,0],1.36,.10,.10], l:[lab.la, lab.mv, lab.lv, lab.av]},
+  ms:  {p:{s:1,la:.55}, c:[[.30,-.02,0],.92,.14,.16], l:[['Narrow mitral valve',[.34,-.06,.05],[.40,.06]],['Thick leaflets',[.30,-.03,.06],[-.40,.20]],['Dilated left atrium',[.55,.42,-.1],[.30,.40]]]},
+  mi:  {p:{mi:1,la:.8,lvd:1,lvh:.5}, jet:'mi', c:[[.32,.02,0],1.05,.14,.14], l:[['Valve fails to close',[.36,-.06,.04],[-.44,.10]],['Blood leaks back',[.50,.30,-.10],[.34,.34]],['Dilated left ventricle',[.50,-.40,-.1],[.36,-.40]]]},
+  as:  {p:{ast:1,lvh:1}, c:[[.18,-.02,0],1.05,.30,.16], l:[['Narrow aortic valve',[.12,.13,.03],[-.40,.34]],['Thick left ventricular wall',[.58,-.30,-.04],[.30,-.40]]]},
+  ai:  {p:{ai:1,lvd:1,lvh:.6}, jet:'ai', c:[[.18,-.04,0],1.05,.30,.16], l:[['Valve fails to close',[.12,.13,.03],[-.40,.34]],['Blood falls back',[.22,-.22,-.05],[-.34,-.30]],['Dilated left ventricle',[.50,-.40,-.1],[.34,-.42]]]},
+  /* effects of mitral stenosis (from the sample) */
+  'ms-la':  {p:{s:1,la:1}, c:[[.06,.12,0],1.38,.02,.08], l:[['Dilated left atrium',[.66,.50,-.1],[.36,.40]],['Left ventricle, normal size',[.46,-.45,-.1],[.30,-.46]]]},
+  'ms-th':  {p:{s:1,la:1,thr:1,af:1}, c:[[.50,.36,0],.82,.16,.12], l:[['Thrombus',[.66,.50,.02],[.30,.34]]]},
+  'ms-lung':{p:{s:1,la:1,pv:1,lung:1,cong:1,thr:.6,af:1}, c:[[.0,.45,-.6],2.75,.04,.06], l:[['Congested lung',[1.35,.75,-.35],[.24,.40]],['Pulmonary veins',[1.10,.43,-.06],[.30,-.36]]]},
+  'ms-ph':  {p:{s:1,la:1,pv:1,pa:1,thr:.6,af:1,lung:.45,cong:1}, c:[[.12,.56,0],1.30,-.16,.16], l:[['Wide pulmonary artery',[.12,.58,.42],[-.40,.28]]]},
+  'ms-rvh': {p:{s:1,la:1,pv:1,pa:1,rvh:1,thr:.6,af:1}, c:[[-.06,-.14,0],1.36,-.10,.06], l:[['Thick right ventricular wall',[-.56,-.36,0],[-.26,-.44]],['Left ventricle',[.46,-.45,-.1],[.38,-.40]]]},
+  'ms-gvc': {p:{s:1,la:1,pv:1,pa:1,rvh:1,rvd:1,ven:1,thr:.6,af:1}, c:[[-.02,.10,0],1.42,-.16,.06], l:[['Superior vena cava',[-.43,.92,.02],[-.36,.24]],['Inferior vena cava',[-.42,-.92,-.25],[-.36,-.12]]]},
+  /* congenital */
+  asd: {p:{asd:1}, jet:'asd', c:[[0,.38,-.12],.66,1.15,.22], l:[['Atrial septal defect',[0,.40,-.12],[-.34,.36]],['Left atrium',[.40,.42,-.1],[.30,.36]],['Right atrium',[-.40,.40,-.1],[-.36,-.30]]]},
+  vsd: {p:{vsd:1}, jet:'vsd', c:[[-.01,-.22,-.05],.66,.40,.12], l:[['Ventricular septal defect',[-.01,-.24,-.03],[-.36,.36]],['Left ventricle',[.40,-.40,-.1],[.30,-.36]],['Right ventricle',[-.40,-.36,-.06],[-.36,-.36]]]},
+  l2r: {p:{vsd:1,pa:.9,rvh:.8}, jet:'vsd', c:[[-.04,.08,0],1.42,.06,.08], l:[['Shunt through the VSD',[-.01,-.24,-.03],[.36,-.30]],['Wide pulmonary artery',[.12,.58,.42],[-.40,.28]],['Thick right ventricular wall',[-.56,-.36,0],[-.26,-.44]]]},
+  pda: {p:{pda:1}, jet:'pda', c:[[.45,.90,-.10],.62,.55,.9], l:[['Patent ductus arteriosus',[.48,.90,-.08],[.30,.36]],['Aorta',[.30,1.05,-.15],[-.36,.30]],['Pulmonary artery',[.62,.86,0],[.30,-.34]]]},
+  coa: {p:{coa:1}, c:[[.46,.78,-.28],.78,2.6,.25], l:[['Narrowing, past the ductus',[.55,.74,-.30],[-.40,.10]],['Aortic arch',[.30,1.12,-.15],[.30,.30]],['Descending aorta',[.57,.30,-.42],[-.34,-.20]]]},
+  'tof-vsd': {p:{vsd:1,hv:1,ps:.2}, jet:'tof', c:[[0,-.06,-.05],.70,.35,.12], l:[['1 · High VSD',[0,-.10,-.03],[-.36,.36]]]},
+  'tof-ao':  {p:{vsd:1,hv:1,ps:.5,rvh:.5}, jet:'tof', c:[[.05,.10,0],1.05,.30,.12], l:[['2 · Aorta overrides the VSD',[.12,.13,.03],[.34,.34]],['VSD',[0,-.10,-.03],[-.36,-.20]]]},
+  'tof-ps':  {p:{vsd:1,hv:1,ps:1,rvh:.5}, jet:'tof', c:[[-.06,.20,.05],1.05,-.20,.14], l:[['3 · Narrow pulmonary outflow',[-.10,.12,.10],[-.38,.30]]]},
+  'tof-rvh': {p:{vsd:1,hv:1,ps:1,rvh:1}, jet:'tof', c:[[-.06,-.14,0],1.30,-.10,.06], l:[['4 · Thick right ventricular wall',[-.56,-.36,0],[-.24,-.44]]]},
+  tof: {p:{vsd:1,hv:1,ps:1,rvh:1}, jet:'tof', c:[[.0,.0,0],1.40,.30,.10], l:[['High VSD',[0,-.10,-.03],[-.34,.10]],['Aorta overrides',[.12,.13,.03],[.34,.34]],['Pulmonary stenosis',[-.10,.12,.10],[-.38,.36]],['RV hypertrophy',[-.56,-.36,0],[-.26,-.44]]]},
+  tgv: {p:{tga:1}, c:[[.0,.40,.05],1.30,.10,.14], l:[['Aorta: from the right ventricle, blue blood',[-.06,.70,.12],[-.30,.40]],['Pulmonary artery: from the left ventricle, red blood',[.20,.66,.30],[.30,-.20]]]},
+};
+const NAME = {1:'Left atrium',2:'Left ventricle',3:'Right atrium',4:'Right ventricle',5:'Aorta',6:'Pulmonary artery',7:'Pulmonary vein',8:'Superior vena cava',9:'Inferior vena cava',10:'Mitral valve',11:'Tricuspid valve',12:'Thrombus',13:'Lung'};
+/* uniforms for the heart mesh from the shape state */
+function deform(S){
+  const bc = new Float32Array(12), ba = new Float32Array(12), bx = new Float32Array(12), rt = new Float32Array(8), ho = new Float32Array(8), hs = new Float32Array([1,1,1,0,1,1,1,0]);
+  const lv = Math.max(S.lvd, S.lvh);
+  if (lv > .01){ bc.set([...LV, .62], 0); ba.set([.06 * S.lvd, .028 * S.lvh, 0, 0], 0); }
+  if (S.coa > .01){ bc.set([...COA, .10], 4); ba.set([-.048 * S.coa, 0, 5, 0], 4); bx.set([...COAX, .78], 4); }
+  if (S.tga > .5){ rt.set([.30,.36,.80,5, .82,.16,.14,6]); }
+  if (S.asd > .01){ ho.set([...ASD, .075 * S.asd], 0); hs.set([1.7,1,1,0], 0); }
+  if (S.vsd > .01){ ho.set([...V3.mix(VSD, HVSD, S.hv), .07 * S.vsd], 4); hs.set([1.8,1,1,0], 4); }
+  return {bc, ba, bx, rt, ho, hs};
+}
+/* parts drawn fresh every frame: valves, chordae, thrombus, ductus */
+function build(B, S, c, T){
+  B.reset();
+  const s = S.s, mo = Math.max(c.MIT, .30 * S.mi), pml = .10 * s;
+  B.av([.375,.035,-.04], .139, mo, Math.max(s, .15 * S.mi), [[.20,-.465+pml,-.06],[.53,-.445+pml,-.06]], -.04, 10);
+  const n0 = B.D.ni;
+  B.av([-.40,.035,-.03], .148, c.MIT, 0, [[-.375,-.38,-.09],[-.24,-.47,-.06]], .08, 11);
+  B.tube([[-.40,-.56,-.14],[-.39,-.48,-.12],[-.378,-.40,-.095],[-.375,-.365,-.09]], v => mix(.045,.016,v), [.66,.24,.21,.5], 2, 10);
+  const n1 = B.D.ni;
+  const sc = [.91,.81,.68,.62], scar = [.95,.89,.70,.42], ac = sc.map((v,i) => mix(v, scar[i], S.ast));
+  B.semi([.121,.10,.018], [-.08,.92,.38], .099 * (1 - .10 * S.ast), Math.max(c.AO * (1 - .78 * S.ast), .34 * S.ai), ac);
+  const pc = sc.map((v,i) => mix(v, scar[i], S.ps));
+  B.semi([-.103,.085,.085], [.16,.65,.74], .092 * (1 + .3 * S.pa) * (1 - .32 * S.ps), c.AO * (1 - .72 * S.ps), pc);
+  if (S.thr > .03){ const t = S.thr, w = .008 * Math.sin(T * 2.1); B.blob([.60 + .03 * S.la + w,.50,-.13], [.20*t,.135*t,.13*t], 1.3, [.44,.055,.075,.62], 4); }
+  if (S.pda > .02) B.tube(PDA, v => .042 * S.pda * (1 - .25 * Math.sin(v * 3.14)), [.80,.22,.19,.70], 1, 12);
+  return {n0, n1};
+}
+return {Lp, Rp, J, H0, ST, NAME, deform, build};
+})();
+
+/* ---------- the live figure ---------- */
+IX.heart3d = el => {
+  const {V3, mix, cl, ease, cyc} = Live, {Lp, Rp, J, H0, ST, NAME} = H3D;
+  const cv = el.querySelector('canvas'), lay = el.querySelector('.lay'), svg = el.querySelector('.ln'), tp = el.querySelector('.tip'), hint = el.querySelector('.h3hint');
+  const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let stage = null, B, K, M, cur = el.dataset.start || 'n', S = {...H0}, cam = null, usr = {y:0, p:0}, drag = null, beat = 0, last = 0, T = 0, hi = 0, hiA = 0, hiT = 0, labs = [], slow = 0, fast = 0, vis = true, maxS = 1;
+  const NC = 150, NJ = 44, cells = [], jets = [];
+  for (let i = 0; i < NC; i++){ const L = i < 90; cells.push({L, u:(i*.61803)%1, a:i*2.39996, r:.25+.75*((i*.7548)%1), w:.7+.6*((i*.5698)%1), q:(i*.3247)%1}); }
+  for (let i = 0; i < NJ; i++) jets.push({u:(i*.61803)%1, a:i*2.39996, r:.2+.8*((i*.7548)%1), w:.75+.5*((i*.5698)%1)});
+  const tip = (t, x, y) => { tp.textContent = t; tp.style.opacity = t ? 1 : 0; if (t){ const w = el.clientWidth; tp.style.transform = `translate(${cl(x,70,w-70)}px,${Math.max(8,y-46)}px) translateX(-50%)`; } };
+  function setLabels(k){ lay.replaceChildren(); svg.replaceChildren(); labs = (ST[k].l || []).map(([t,a,o]) => { const d = document.createElement('span'); d.textContent = t; lay.append(d); const g = document.createElementNS('http://www.w3.org/2000/svg','g'); g.innerHTML = '<path class="h"/><path class="k"/><circle class="h" r="6.5"/><circle class="k" r="4"/>'; svg.append(g); return {d, g, a, o, t0:T + .55}; }); }
+  function setV(k){ if (!ST[k]) return; if (k === cur && labs.length) return; cur = k; usr.hold = false; tip(''); if (stage) setLabels(k); }
+  el.setV = setV; el.getV = () => cur;
+  /* turn, tap */
+  cv.addEventListener('pointerdown', e => { drag = {x:e.clientX, y:e.clientY, m:0}; cv.setPointerCapture(e.pointerId); });
+  cv.addEventListener('pointermove', e => { if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.m += Math.abs(dx) + Math.abs(dy); drag.x = e.clientX; drag.y = e.clientY; if (drag.m > 5){ usr.y -= dx * .0085; usr.p = cl(usr.p + dy * .006, -1.2, 1.2); usr.hold = true; if (hint) hint.classList.add('off'); tip(''); } });
+  const up = e => { if (drag && drag.m <= 6 && e.type === 'pointerup' && stage){ const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, q = stage.pick(x, y); if (NAME[q]){ hi = q; hiT = T + 2.2; tip(NAME[q], x, y); } else tip(''); } drag = null; };
+  cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up); cv.addEventListener('dblclick', () => { usr.hold = false; });
+  const near = (a, b, k, dt) => a + (b - a) * (1 - Math.exp(-k * dt));
+  function frame(now){
+    requestAnimationFrame(frame);
+    let dt = (now - last) / 1000; last = now;
+    if (!vis || document.hidden || el.offsetParent === null) return;
+    if (dt < .2){ slow = near(slow, dt, 1.5, dt); if (T > 2 && slow > .030 && stage.scale > .62){ stage.scale -= .12; slow = .02; } else if (T > 2 && slow < .0175 && stage.scale < maxS && (fast += dt) > 3){ stage.scale = Math.min(maxS, stage.scale + .1); fast = 0; } }
+    dt = Math.min(dt, .05); T += dt;
+    const st = ST[cur], g = {...H0, ...st.p};
+    for (const k in g) S[k] = near(S[k], g[k], k === 'lung' ? 2.6 : 2.1, dt);
+    if (!still) beat = (beat + dt / 1.25) % 1;
+    const c = cyc(beat), as = c.AS * (1 - S.af) + S.af * (.10 + .10 * Math.sin(T * 41) + .06 * Math.sin(T * 27));
+    const W = el.clientWidth, Hh = el.clientHeight, dpr = Math.min(devicePixelRatio || 1, 2); stage.size(W, Hh, dpr); const asp = W / Hh;
+    /* camera */
+    if (!usr.hold && !drag){ usr.y = near(Math.atan2(Math.sin(usr.y), Math.cos(usr.y)), 0, 2.2, dt); usr.p = near(usr.p, 0, 2.2, dt); }
+    const [ct, cr, cy, cp, co = 0] = st.c;
+    if (!cam) cam = {t:[...ct], r:cr, y:cy, p:cp, o:co};
+    cam.t = cam.t.map((v,i) => near(v, ct[i], 2.4, dt)); cam.r = near(cam.r, cr, 2.4, dt); cam.y = near(cam.y, cy, 2.4, dt); cam.p = near(cam.p, cp, 2.4, dt); cam.o = near(cam.o, co, 2.4, dt);
+    const fit = Math.min(1, asp / .84), D = cam.r / Math.tan(.31) / fit + .15, sway = still ? 0 : 1;
+    stage.sr = Math.max(1.5, cam.r * 1.35);
+    stage.camera(cam.t, D, cam.y + usr.y + sway * .07 * Math.sin(T * .5), cl(cam.p + usr.p + sway * .02 * Math.sin(T * .37), -1.45, 1.45), 0, 0, asp, cam.o);
+    const {n0, n1} = H3D.build(B, S, c, T);
+    /* blood cells: the normal route, then the abnormal flow of this state in orange (or blue) */
+    let n = 0; const s = S.s, put = (q, rad, col) => { const o = n * 8; K.d[o] = q[0]; K.d[o+1] = q[1]; K.d[o+2] = q[2]; K.d[o+3] = rad; K.d[o+4] = col[0]; K.d[o+5] = col[1]; K.d[o+6] = col[2]; K.d[o+7] = 1; n++; };
+    for (const b of cells){
+      const P = b.L ? Lp : Rp, A = [.20,.30,.50], u = b.u; let v;
+      if (b.L){ const jam = 1 - .80 * s; v = u < A[0] ? .10 + .50 * c.MIT * jam : u < A[1] ? (.02 + .62 * c.MIT) * mix(1, .9, s) : u < A[2] ? .05 + .42 * c.MIT * jam + .9 * c.VS : .06 + .85 * c.AO + .10; if (s > .3 && u < A[0] && u > A[0] - .05 && b.q < s * .72) v = 0; }
+      else v = u < A[0] ? .10 + .45 * c.MIT : u < A[1] ? .05 + .5 * c.MIT : u < A[2] ? .05 + .35 * c.MIT + .8 * c.VS : .08 + .75 * c.AO;
+      b.u += dt * v * .42 * b.w; if (b.u >= 1){ b.u = 0; b.q = (b.q + .618) % 1; }
+      const p = P.at(b.u); let rad;
+      if (b.L) rad = u < A[0] ? mix(.05, mix(.12, .22, S.la), ease((u - .04) / .10)) : u < A[1] ? mix(.075, .018, s) : u < A[2] ? .085 : .055;
+      else rad = u < A[0] ? mix(.05, .14, ease((u - .08) / .12)) : u < A[1] ? .085 : .085;
+      b.rad = b.rad === undefined ? rad : near(b.rad, rad, 5, dt);
+      const an = b.a + T * (b.L && u < A[0] && s > .3 ? .9 : .15), q = [p[0] + Math.cos(an) * b.rad * b.r, p[1] + Math.sin(an) * b.rad * b.r * .8, Math.min(p[2] + Math.sin(an * 1.7 + b.a) * b.rad * b.r * .5, u > A[2] + .04 ? .4 : 0)];
+      const f = Math.min(1, b.u * 16, (1 - b.u) * 16);
+      /* transposition: the aorta carries blue blood, the pulmonary artery red */
+      const swap = S.tga > .5 && u > A[2] + .02, col = b.L ? (swap ? [.30,.36,.80] : [.86,.13,.12]) : (swap ? [.86,.13,.12] : [.30,.36,.80]);
+      put(q, .0225 * f * cl(cam.r * 1.1, .5, 1), col);
+    }
+    const jt = st.jet && J[st.jet];
+    for (const j of jets){
+      if (!jt){ j.u = (j.u + dt * .3) % 1; continue; }
+      const [P, col, sp] = jt; j.u += dt * sp(c) * .55 * j.w; if (j.u >= 1) j.u -= 1;
+      const p = P.at(j.u), an = j.a + T * .4, rr = .028 * j.r, f = Math.min(1, j.u * 10, (1 - j.u) * 10);
+      put([p[0] + Math.cos(an) * rr, p[1] + Math.sin(an) * rr, p[2] + Math.sin(an * 1.3) * rr], .021 * f, col);
+    }
+    K.c = n;
+    hiA = near(hiA, T < hiT ? 1 : 0, 7, dt); if (T > hiT + .6 && hiA < .02) hi = 0; if (T > hiT) tip('');
+    const w = {VS:c.VS, AS:as, LA:Math.max(S.la, .0), PVN:S.pv, PASZ:S.pa - .7 * S.ps, RVW:S.rvh, RVC:S.rvd, VEN:S.ven, SHORT:S.s};
+    const dfm = H3D.deform(S);
+    const L = [{g:M.heart, w, det:1, mix:S.rvh, ...dfm}, {g:stage.D, dyn:1, det:.55, from:0, to:n0}, {g:stage.D, dyn:1, det:.55, from:n0, to:n1}, {g:stage.D, dyn:1, det:.8, from:n1, to:stage.D.ni}, {g:K, cells:1, det:0}];
+    if (S.lung > .01){ const br = 1 + .012 * Math.sin(T * 1.5); L.push({g:M.lungs, m:[0,.30,-1.25,1.86*br], mix:S.cong, fade:1 - S.lung * .92, det:1, nohi:hi !== 13}); }
+    stage.draw(L, {time:T, hi, hiA});
+    /* labels */
+    const u = Math.min(W, Hh);
+    for (const l of labs){
+      const a = stage.proj(l.a, W, Hh); l.in = near(l.in ?? 1, a[1] > Hh - 30 || a[1] < 0 ? 0 : 1, 9, dt);
+      const k = ease((T - l.t0) / .5) * (Math.abs(usr.y) > 1.05 ? 0 : 1) * l.in;
+      if (!l.w){ l.w = l.d.offsetWidth; l.h = l.d.offsetHeight; }
+      let x = a[0] + l.o[0] * u * .62, y = a[1] - l.o[1] * u * .62;
+      x = cl(x, l.w / 2 + 8, W - l.w / 2 - 8); y = cl(y, l.h / 2 + 8, Hh - l.h / 2 - 34);
+      l.d.style.transform = `translate(${x - l.w/2}px,${y - l.h/2}px)`; l.d.style.opacity = k;
+      const vx = a[0] - x, vy = a[1] - y, f = Math.min((l.w/2 + 5) / (Math.abs(vx) + 1e-6), (l.h/2 + 3) / (Math.abs(vy) + 1e-6), 1), x0 = x + vx * f, y0 = y + vy * f, d = `M${x0.toFixed(1)} ${y0.toFixed(1)}L${mix(x0, a[0], k).toFixed(1)} ${mix(y0, a[1], k).toFixed(1)}`;
+      for (const e of l.g.children){ if (e.tagName === 'path') e.setAttribute('d', d); else { e.setAttribute('cx', a[0]); e.setAttribute('cy', a[1]); } }
+      l.g.style.opacity = k;
+    }
+  }
+  (async () => {
+    try {
+      if (!document.createElement('canvas').getContext('webgl2')) throw Error('no webgl2');
+      /* the model: inline (a page that carries it as base64) or the shared heart.bin next to the page */
+      const inl = document.getElementById('heart-model'); let gz;
+      if (inl && inl.textContent.trim().length > 100){ const t = atob(inl.textContent.trim()); gz = new Uint8Array(t.length); for (let i = 0; i < t.length; i++) gz[i] = t.charCodeAt(i); }
+      else gz = await (await fetch(el.dataset.model || 'heart.bin')).arrayBuffer();
+      M = await Live.load(gz); stage = new Live.Stage(cv, M, [.984,.988,.992]);
+      B = new Live.Build(stage.D); K = stage.cells(NC + NJ);
+      maxS = (devicePixelRatio || 1) >= 2 ? 1 : (devicePixelRatio || 1) > 1.3 ? 1.25 : 1.5; stage.scale = maxS;
+      el.classList.add('ready'); setLabels(cur);
+      new IntersectionObserver(e => { vis = e[0].isIntersecting; }).observe(el);
+      requestAnimationFrame(t => { last = t; frame(t); });
+    } catch (e){ console.warn('3D heart unavailable', e); el.classList.add('no3d'); }
+  })();
+};
+
 /* ---------- CVS reading book engine ----------
    The text scrolls; the figure stays in front of the reader. Any element in <main> with
    data-fig="<name>" (and optionally data-v="<state>", data-cap="caption") shows figure
@@ -3817,7 +4106,7 @@ IX.cvs_phyb_abp = root => {
     const f = figs[name]; if (!f) return;
     const changed = name !== curFig;
     if (changed){ for (const k in figs) figs[k].hidden = k !== name; curFig = name; curV = null; }
-    if (v && v !== curV){ const b = f.querySelector(`[data-v="${v}"]`); if (b) b.click(); }
+    if (v && v !== curV){ const ix = f.querySelector('[data-ix]'); if (ix && ix.setV) ix.setV(v); else { const b = f.querySelector(`[data-v="${v}"]`); if (b) b.click(); } }
     curV = v || curV;
     capEl.innerHTML = cap || f.dataset.cap || '';
   }
