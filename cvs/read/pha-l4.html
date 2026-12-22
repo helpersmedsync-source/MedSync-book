@@ -864,6 +864,15 @@ section.rs[data-fig].on{box-shadow:none}
 .h3d .wait{top:45%}.h3d.ready .wait{opacity:0}
 .h3d .err{top:40%;display:none;padding:0 20px}.h3d.no3d .err{display:block}.h3d.no3d .wait,.h3d.no3d .h3hint{display:none}
 @media (min-width:900px){.h3d .lay span{font-size:14.5px}}
+/* not-required marks (from the batch changes site) */
+.rs.drop-s{border-right:4px dashed #c0392b;padding-right:12px;opacity:.72}
+.rs.drop-s:hover,.rs.drop-s.on{opacity:1}
+.drop,.dropt{display:inline-block;background:#fde2e0;color:#a5281b;font:700 13px/1.5 var(--f-head);border-radius:8px;padding:3px 10px;margin:2px 0 6px}
+.dropt{display:table;margin:0 0 6px}
+.dropx{outline:2px dashed #c0392b;outline-offset:2px;opacity:.8}
+.dropban{background:#fde2e0;border:1px solid #f2b8b2;color:#5a1a12;border-radius:12px;padding:10px 16px;margin:18px 0 6px;font-size:15px;line-height:1.6}
+.dropban b{color:#a5281b}.dropban ul{margin:4px 0 0;padding-right:18px;padding-left:0}
+main.drop-all>section,main.drop-all>.part{opacity:.72}
 </style>
 <script src="../../gate.js"></script>
 </head><body>
@@ -970,6 +979,8 @@ section.rs[data-fig].on{box-shadow:none}
   <ul class="toc"><li><a href="#p1">1 Ischemic heart disease &amp; rationale for use</a></li><li><a href="#p2">2 Nitrates</a></li><li><a href="#p3">3 Beta blockers, carvedilol &amp; CCBs</a></li><li><a href="#p4">4 Ranolazine</a></li><li><a href="#p5">5 Clinical correlate &amp; drug pairs</a></li></ul>
 </div>
 
+<div class="dropban" dir="rtl"><b>تغييرات المحاضرة دي</b><ul><li>جروب A: صفحات 6 و7 مش مطلوبة، ومعلّم عليها تحت بخط أحمر (طب، 15 ديسمبر).</li></ul></div>
+
 <div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Ischemic heart disease &amp; rationale for use</b><span>Coronary artery disease · angina · drug strategies</span></div></div>
 
 <section class="rs" data-fig="heart" data-v="pha4-mi" data-cap="Heart attack: dying muscle beside healthy muscle">
@@ -1015,13 +1026,14 @@ section.rs[data-fig].on{box-shadow:none}
   <h2><i>2.2</i>Drugs, side effects, cautions and contraindications</h2>
   <div class="cards">
     <div class="card" data-fig="nit" data-v="prep"><small>Drugs</small><ul><li><b>Nitroglycerin:</b> sublingual, transdermal and IV formulations</li><li><b>Isosorbide:</b> oral, extended release for chronic use</li></ul></div>
-    <div class="card" data-fig="nit" data-v="se"><small>Side effects</small><ul><li>Flushing, headache, orthostatic hypotension</li><li data-fig="heart" data-v="pha4-tachy" data-cap="Reflex tachycardia">Reflex tachycardia and fluid retention</li></ul></div>
-    <div class="card" data-fig="nit" data-v="se"><small>Cautions and contraindications</small><ul><li><b>Tachyphylaxis</b> with repeated use</li><li data-fig="nit" data-v="sil">Cardiovascular toxicity with <b>sildenafil</b></li></ul></div>
+    <div class="card dropx" data-fig="nit" data-v="se"><span class="dropt" dir="rtl">مش مطلوب لجروب A · حسب موقع طب (15 ديسمبر)</span><small>Side effects</small><ul><li>Flushing, headache, orthostatic hypotension</li><li data-fig="heart" data-v="pha4-tachy" data-cap="Reflex tachycardia">Reflex tachycardia and fluid retention</li></ul></div>
+    <div class="card dropx" data-fig="nit" data-v="se"><span class="dropt" dir="rtl">مش مطلوب لجروب A · حسب موقع طب (15 ديسمبر)</span><small>Cautions and contraindications</small><ul><li><b>Tachyphylaxis</b> with repeated use</li><li data-fig="nit" data-v="sil">Cardiovascular toxicity with <b>sildenafil</b></li></ul></div>
   </div>
 </section>
 
-<section class="rs" data-fig="nit" data-v="sil">
+<section class="rs drop-s" data-fig="nit" data-v="sil">
   <h2><i>2.3</i>Clinical correlate: sildenafil (Viagra)</h2>
+  <p class="drop" dir="rtl">مش مطلوب لجروب A · حسب موقع طب (15 ديسمبر)</p>
   <ul>
     <li>Phosphodiesterase 5 (<b>PDE5</b>) is found in blood vessels supplying the corpora cavernosa.</li>
   </ul>

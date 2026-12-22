@@ -864,6 +864,15 @@ section.rs[data-fig].on{box-shadow:none}
 .h3d .wait{top:45%}.h3d.ready .wait{opacity:0}
 .h3d .err{top:40%;display:none;padding:0 20px}.h3d.no3d .err{display:block}.h3d.no3d .wait,.h3d.no3d .h3hint{display:none}
 @media (min-width:900px){.h3d .lay span{font-size:14.5px}}
+/* not-required marks (from the batch changes site) */
+.rs.drop-s{border-right:4px dashed #c0392b;padding-right:12px;opacity:.72}
+.rs.drop-s:hover,.rs.drop-s.on{opacity:1}
+.drop,.dropt{display:inline-block;background:#fde2e0;color:#a5281b;font:700 13px/1.5 var(--f-head);border-radius:8px;padding:3px 10px;margin:2px 0 6px}
+.dropt{display:table;margin:0 0 6px}
+.dropx{outline:2px dashed #c0392b;outline-offset:2px;opacity:.8}
+.dropban{background:#fde2e0;border:1px solid #f2b8b2;color:#5a1a12;border-radius:12px;padding:10px 16px;margin:18px 0 6px;font-size:15px;line-height:1.6}
+.dropban b{color:#a5281b}.dropban ul{margin:4px 0 0;padding-right:18px;padding-left:0}
+main.drop-all>section,main.drop-all>.part{opacity:.72}
 </style>
 <script src="../../gate.js"></script>
 </head><body>
@@ -1048,6 +1057,8 @@ section.rs[data-fig].on{box-shadow:none}
   <p>Anatomy of the Pericardium and Heart</p>
   <ul class="toc"><li><a href="#p1">1 The pericardium</a></li><li><a href="#p2">2 The heart: external features</a></li><li><a href="#p3">3 Internal features of the heart</a></li><li><a href="#p4">4 Orifices and auscultation</a></li><li><a href="#p5">5 Blood supply of the heart</a></li><li><a href="#p6">6 Conducting system and innervation</a></li></ul>
 </div>
+
+<div class="dropban" dir="rtl"><b>تغييرات المحاضرة دي</b><ul><li>جروب A: سلايد 26 (الجهاز الموصّل) مش مطلوب (طب، 15 ديسمبر).</li><li>جروب B: جزء الجهاز الموصّل ماتشرحش لأنه تبع الفسيولوجي، والمحاضرة اللي اتشرحت مختلفة عن ملف The Helpers (طب، 17 ديسمبر).</li></ul></div>
 
 <div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>The pericardium</b><span>Fibrous · serous · pericardial cavity · tamponade · the two sinuses</span></div></div>
 
@@ -1305,8 +1316,9 @@ section.rs[data-fig].on{box-shadow:none}
 
 <div class="part" id="p6"><div class="n">06</div><div><small>PART 06</small><b>Conducting system and innervation</b><span>SA node · AV node · bundle of His · Purkinje fibres · autonomic supply · cardiac pain</span></div></div>
 
-<section class="rs" data-fig="heart" data-v="cond" data-cap="The conducting system: an impulse travels from the SA node to the Purkinje fibres">
+<section class="rs drop-s" data-fig="heart" data-v="cond" data-cap="The conducting system: an impulse travels from the SA node to the Purkinje fibres">
   <h2><i>6.1</i>The conducting system of the heart</h2>
+  <p class="drop" dir="rtl">مش مطلوب لجروب A و B · حسب موقع طب (15 و17 ديسمبر)</p>
   <p>The cardiac conduction system is a <b>specialized group of myocardial cells</b> that <b>initiates and propagates the cardiac impulse</b> (action potential).</p>
   <ul class="chain">
     <li data-fig="heart" data-v="a1-sa" data-cap="Activity spreads through the atria from the SA node">Electrical activity spreads through the walls of the atria from the <b>SA node</b> and is quickly passed by way of <b>internodal fibers</b> to the <b>atrioventricular node</b>.</li>

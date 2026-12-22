@@ -59,7 +59,7 @@ def engine(name):
         # each lecture opens its reading book (pamphlet text + pinned figure); the flip-book stays one tap away as practice
         a = "      h += `<button class=\"bk\" data-open=\"${b.id}\">"; assert a in t
         i = t.index(a); j = t.index("</button>`;", i) + len("</button>`;")
-        t = t[:i] + """      h += `<div class="bkw"><a class="bk" href="${MODULE.reader}${b.id}.html"><div class="sp" style="background:${s.color}"></div><div class="bd"><small>${b.lec}</small><b>${b.title}</b><div class="tg"><i class="rd">reading book · 3D</i></div><em>Read the lecture with the figure beside it</em></div></a><button class="bkp" data-open="${b.id}">Practice: cards and quiz${d && d.q ? ' · ' + d.q[0] + '/' + d.q[1] : ''}</button></div>`;""" + t[j:]
+        t = t[:i] + """      h += `<div class="bkw"><a class="bk" href="${MODULE.reader}${b.id}.html"><div class="sp" style="background:${s.color}"></div><div class="bd"><small>${b.lec}</small><b>${b.title}</b><div class="tg"><i class="rd">reading book · 3D</i>${b.note ? `<i class="nr">${b.note}</i>` : ''}</div><em>Read the lecture with the figure beside it</em></div></a><button class="bkp" data-open="${b.id}">Practice: cards and quiz${d && d.q ? ' · ' + d.q[0] + '/' + d.q[1] : ''}</button></div>`;""" + t[j:]
     if name == 'vault.js':
         a = 'written into the 22 books, in one place. Tap'; assert a in t
         t = t.replace(a, 'written into the ${BOOKS.length} books, in one place. Tap')

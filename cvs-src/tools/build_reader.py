@@ -25,8 +25,8 @@ gz = base64.b64decode(re.search(r'<script type="text/plain" id="model">(.*?)</sc
 ids = sys.argv[1:] or sorted(p.stem for p in (HERE / 'src' / 'read').glob('*.html'))
 for i in ids:
     src = re.sub(r"<!--.*?-->", "", (HERE / "src" / "read" / f"{i}.html").read_text(), flags=re.S)
-    figs = re.search(r'<div id="figs">(.*)</div>\s*<main>', src, re.S).group(1)
-    main = re.search(r'<main>.*</main>', src, re.S).group(0)
+    figs = re.search(r'<div id="figs">(.*)</div>\s*<main[^>]*>', src, re.S).group(1)
+    main = re.search(r'<main[^>]*>.*</main>', src, re.S).group(0)
     s, l = lec[i]
     html = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">

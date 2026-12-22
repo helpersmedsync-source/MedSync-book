@@ -45,7 +45,8 @@
     {
      "id": "ana-l1",
      "lec": "L1",
-     "title": "Anatomy of the heart and pericardium"
+     "title": "Anatomy of the heart and pericardium",
+     "note": "فيها جزء اتشال"
     },
     {
      "id": "ana-l2",
@@ -89,12 +90,14 @@
     {
      "id": "pat-l1",
      "lec": "L1",
-     "title": "Degenerative valve disease, rheumatic fever and endocarditis"
+     "title": "Degenerative valve disease, rheumatic fever and endocarditis",
+     "note": "فيها أجزاء اتشالت"
     },
     {
      "id": "pat-l2",
      "lec": "L2",
-     "title": "Valvular lesions and congenital heart disease"
+     "title": "Valvular lesions and congenital heart disease",
+     "note": "مش مطلوبة"
     },
     {
      "id": "pat-l3",
@@ -104,12 +107,14 @@
     {
      "id": "pat-l4",
      "lec": "L4",
-     "title": "Heart failure and ischaemic heart disease"
+     "title": "Heart failure and ischaemic heart disease",
+     "note": "مش مطلوبة"
     },
     {
      "id": "pat-l5",
      "lec": "L5",
-     "title": "Cardiomyopathy, vasculitis, aneurysms, veins and vascular tumours"
+     "title": "Cardiomyopathy, vasculitis, aneurysms, veins and vascular tumours",
+     "note": "مش مطلوبة"
     }
    ]
   },
@@ -148,7 +153,8 @@
     {
      "id": "pha-l1",
      "lec": "L1",
-     "title": "Antihypertensives"
+     "title": "Antihypertensives",
+     "note": "فيها أجزاء اتشالت"
     },
     {
      "id": "pha-l2",
@@ -163,7 +169,8 @@
     {
      "id": "pha-l4",
      "lec": "L4",
-     "title": "Drug treatment of ischemic heart disease"
+     "title": "Drug treatment of ischemic heart disease",
+     "note": "فيها أجزاء اتشالت"
     }
    ]
   },
