@@ -4145,7 +4145,9 @@ IX.heart3d = el => {
       /* the model: inline (a page that carries it as base64) or the shared heart.bin next to the page */
       const inl = document.getElementById('heart-model'); let gz;
       if (inl && inl.textContent.trim().length > 100){ const t = atob(inl.textContent.trim()); gz = new Uint8Array(t.length); for (let i = 0; i < t.length; i++) gz[i] = t.charCodeAt(i); }
-      else gz = await (await fetch(el.dataset.model || 'heart.bin')).arrayBuffer();
+      else { const url = el.dataset.model || 'heart.bin', r = await fetch(url);
+        if (/\.txt$/.test(url)){ const t = atob((await r.text()).trim()); gz = new Uint8Array(t.length); for (let i = 0; i < t.length; i++) gz[i] = t.charCodeAt(i); }   /* base64 copy, for hosts that won't serve .bin */
+        else gz = await r.arrayBuffer(); }
       M = await Live.load(gz); stage = new Live.Stage(cv, M, [.984,.988,.992]);
       B = new Live.Build(stage.D); K = stage.cells(NC + NJ);
       maxS = (devicePixelRatio || 1) >= 2 ? 1 : (devicePixelRatio || 1) > 1.3 ? 1.25 : 1.5; stage.scale = maxS;
