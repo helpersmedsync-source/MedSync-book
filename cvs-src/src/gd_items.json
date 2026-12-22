@@ -1,0 +1,883 @@
+{
+ "written": [
+  {
+   "b": "pat-l3",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD (GD_CVS_2), with the GD answer key",
+   "q": "GD case: A 50-year-old man has episodes of severe substernal chest pain every time he does a task that needs moderate exercise; the episodes became more frequent and severe over the past year. Pulse 78/min and regular, no murmurs or gallops. Glucose 180 mg/dL, total serum cholesterol 223 mg/dL. Coronary angiogram: severe stenosis in the left anterior descending and proximal circumflex coronary arteries. (1) What is the possible diagnosis? (2) What are the patient's risk factors? (3) Describe the pathogenesis of the disease. (4) Describe the gross and microscopic appearance of the blood vessel in this case.",
+   "m": "1. Atherosclerosis complicated with thrombus: when coronary narrowing exceeds 75% it causes ischemic heart disease.\n2. Hyperglycemia (possible diabetes mellitus) and hypercholesterolemia. Other risk factors: hypertension, smoking, lack of physical activity.\n3. The GD key gives no written pathogenesis. From the lecture: endothelial injury → monocytes adhere, enter the intima and become active macrophages → free radicals oxidize LDL (cytotoxic to endothelium) → macrophages engulf lipid (foam cells); platelets adhere → mitogenic factors → SMC proliferation and ECM deposition.\n4. Gross: yellow elevation on the intima causing lumen narrowing. Microscopic: closely packed foam cells and lipid-containing SMCs."
+  },
+  {
+   "b": "pat-l3",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD (GD_CVS_2), with the GD answer key",
+   "q": "GD case: A 65-year-old diabetic man has blackened, dry, mummified toes on the right foot. He had calf pain that worsened with walking (intermittent claudication), progressing to rest pain over the last three months. No palpable pulses below the knee in that limb. (1) What is the primary pathological mechanism? (2) Why does the tissue become black and mummified? (3) How would you confirm the diagnosis?",
+   "m": "1. Atherosclerosis causes progressive narrowing of the peripheral arteries, reducing blood flow (ischemia) to the distal tissues. Chronic ischemia causes tissue necrosis and, without bacterial infection, dry gangrene.\n2. Necrosis, dehydration and deposition of iron-containing pigments such as hemosiderin.\n3. Clinical examination: absent pulses, color change, dry necrosis. Imaging: Doppler ultrasound or angiography to show the arterial occlusion."
+  },
+  {
+   "b": "pat-l4",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD (GD_CVS_2), with the GD answer key",
+   "q": "GD case: A 58-year-old obese man with hypertension and hyperlipidemia has retrosternal chest pain radiating to the left arm, triggered by exertion and resolving within minutes of rest. No history of myocardial infarction. (1) What is the mechanism causing angina in this patient? (2) How is the angina classified from his symptoms? (3) What diagnostic tests would you perform?",
+   "m": "1. Coronary atherosclerosis: plaque in the coronary arteries reduces blood flow, causing myocardial ischemia when oxygen demand rises (e.g. exercise).\n2. Stable angina: the symptoms are predictable, come with exertion and resolve with rest.\n3. ECG (may show ischemic ST depression during exertion), stress test (exercise-induced ischemia), coronary angiography (confirms coronary stenosis)."
+  },
+  {
+   "b": "pat-l3",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD (GD_CVS_2), with the GD answer key",
+   "q": "GD case: A 30-year-old man has blood pressure 165/95 mm Hg in the upper limbs with weak pulses and relative hypotension in the lower limbs, claudication and coldness. A systolic murmur is heard; echocardiogram shows a hypertrophic left ventricle. (1) Determine the type of hypertension and its underlying cause. (2) Is it benign or malignant, why, and what does its prognosis depend on? (3) Describe the pathological changes in small vessels with this type.",
+   "m": "1. Secondary hypertension; the underlying cause is coarctation of the aorta.\n2. Benign, as it is not exceeding (the malignant range); its prognosis depends on the underlying cause.\n3. Blood vessels → hyalinosis → narrowing → renal ischemia → renin-angiotensin system → hypertension."
+  },
+  {
+   "b": "pat-l3",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD (GD_CVS_2), with the GD answer key",
+   "q": "GD case: A 59-year-old man has had chronic fatigue for 18 months and comes with a headache lasting 12 hours, after frequent headaches over the last year. BP 180/100 mm Hg, normal heart sounds, clear chest, no abdominal masses or organomegaly. Chest radiograph: prominent left heart border. Glucose 170 mg/dL, total cholesterol 240 mg/dL. (1) What is the most likely provisional diagnosis and how do you confirm it? (2) What are the risk factors? (3) What is the expected gross appearance of the heart? (4) Enumerate the complications and causes of death.",
+   "m": "1. Essential (benign) hypertension; confirm by measuring the blood pressure on 3 consecutive days.\n2. Diabetes and hyperlipidemia.\n3. Concentric left ventricular hypertrophy.\n4. Congestive heart failure, coronary insufficiency and infarction, cerebral hemorrhage, renal failure."
+  },
+  {
+   "b": "pat-l3",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD (GD_CVS_2), with the GD answer key",
+   "q": "GD case: A 33-year-old woman comes to the emergency department with sudden facial numbness, confusion, aphasia and severe headache. Unremarkable medical and family history. BP 240/140 mmHg. Renal failure (creatinine 2.11 mg/dL), hypokalemia (potassium 2.45 mEq/L), grade III hypertensive retinopathy. (1) What are her complaints and what causes them? (2) Is it primary or secondary hypertension, and why? (3) What is the most common cause of hypertension in her, and what investigation finds it? (4) Describe the pathological effect of this type of hypertension on the heart and blood vessels.",
+   "m": "1. Sudden facial numbness, confusion, aphasia and severe headache, indicating cerebral stroke.\n2. Secondary: it is early (under 30 years), hypokalemia indicates previous renal disease, and there is target end-organ damage.\n3. Renal artery stenosis (renovascular hypertension); renal angiography.\n4. Malignant hypertension: the heart is usually of normal size; blood vessels show hyperplastic arteriolosclerosis (\"onion-skin\")."
+  },
+  {
+   "b": "pat-l3",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD (GD_CVS_2), with the GD answer key",
+   "q": "GD case: For more than a decade a 45-year-old man has had poorly controlled hypertension (150/90 to 160/95 mm Hg). Over the past 3 months it rose to 250/125 mm Hg. Temperature 36.9°C, clear lungs, regular heart rate, no abdominal tenderness. Chest radiograph: prominent left heart border. Serum creatinine rose from 1.7 to 3.8 mg/dL. (1) What is the diagnosis and why? (2) What are the most common symptoms? (3) What are the causes of death?",
+   "m": "1. Accelerated malignant hypertension: it results in target organ damage.\n2. Severe headache, eye changes and renal impairment.\n3. Renal failure, coronary insufficiency and infarction, cerebral hemorrhage, heart failure."
+  },
+  {
+   "b": "pat-l4",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD (GD CVS print): no answer key in the file; answer built from the lecture",
+   "q": "GD case: A 54-year-old woman has had shortness of breath for 4 months, now unable to do daily activities; she sleeps on 3 pillows and often wakes up unable to catch her breath. History: hypertension, dyslipidemia, diabetes, triple bypass surgery 4 years ago. BP 170/100 mm Hg, bilateral diffuse lung crackles, raised jugular venous pressure, pitting lower limb edema. ECG: sinus rhythm with left ventricular hypertrophy. Chest x-ray: vascular congestion. Echo: systolic dysfunction, dilated left atrium, EF 30%. (1) What are her main complaints? (2) Describe the disease sequelae in this case. (3) What is the clinical diagnosis? (4) Describe the pathological effect of benign hypertension on the heart and blood vessels. (5) What other complications may affect her?",
+   "m": "1. Dyspnea on exertion progressing to breathlessness at rest, orthopnea (3 pillows) and paroxysmal nocturnal dyspnea.\n2. Benign hypertension → concentric left ventricular hypertrophy → left ventricular failure (lungs: chronic venous congestion then pulmonary edema) → right ventricular failure (congested neck veins, bilateral lower limb edema).\n3. Congestive (biventricular) heart failure.\n4. Heart: concentric hypertrophy of the left ventricle (walls and septum); left atrial walls also hypertrophic. Arterioles, particularly of the kidney: hyalinosis, a homogeneous pink hyaline thickening with luminal narrowing.\n5. From the causes of death in benign hypertension: coronary insufficiency or infarction, cerebral haemorrhage, renal failure."
+  },
+  {
+   "b": "pat-l5",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD (GD CVS print): no answer key in the file; answer built from the lecture",
+   "q": "GD case: A 67-year-old woman has a new headache for three weeks, worse on the right side, with no nausea and no sensitivity to light or sound. Aching in her jaw and tongue during meals; over the last week, episodes of visual loss in the right eye. Tender temples on palpation; raised ESR and CRP. A brain CT was requested; after further procedure and proper medication the headache resolved, and the medication was later tapered and stopped. (1) Why did the doctor request a brain CT? (2) If the CT is normal, what is the next procedure? (3) What is the cause of the headache, and why? (4) What are the risk factors? (5) Describe the microscopic picture. (6) What is the most serious complication? (7) What treatment plan relieves her symptoms?",
+   "m": "1. Not covered in the lecture.\n2. Not covered in the lecture.\n3. Giant cell (temporal) arteritis: patient older than 50, headache most intense along the superficial temporal artery, which is painful to palpation, with ocular symptoms.\n4. From the lecture: age over 50.\n5. Granulomatous inflammation (lymphocytes, macrophages, giant cells) within the inner media, with a fragmented internal elastic lamina.\n6. Blindness.\n7. Not covered in the lecture."
+  },
+  {
+   "b": "pat-l5",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD (GD CVS print): no answer key in the file; answer built from the lecture",
+   "q": "GD case: A 30-year-old Asian woman has had coldness and numbness in her arms and decreased vision in the right eye for 5 months. Radial pulses not palpable, BP 140/100 mmHg, decreased sensation and cyanosis in the arms. Chest radiograph: prominent pulmonary arteries. Negative ANA. (1) What is the most likely diagnosis, and why? (2) Which blood vessels are most affected? (3) Describe the pathogenesis. (4) Describe the microscopic picture.",
+   "m": "1. Takayasu arteritis: younger than 50, absent pulses, raised blood pressure, and pulmonary artery involvement.\n2. The aortic arch and arch vessels; pulmonary arteries in 50% of patients; renal and coronary arteries can be affected.\n3. Autoimmune.\n4. Granulomatous inflammation of the media and fibrosis, narrowing the lumen."
+  },
+  {
+   "b": "pat-l5",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD (GD CVS print): no answer key in the file; answer built from the lecture",
+   "q": "GD case: A 3-year-old child developed fever, rash and swelling of the hands and feet over 2 days. Temperature 37.8°C, desquamative skin rash, oral erythema, erythema of the palms and soles, edema of the hands and feet, cervical lymphadenopathy. She improves after intravenous immunoglobulin. (1) What is the most likely diagnosis, and why? (2) Which blood vessels are most affected? (3) Describe the pathogenesis. (4) What complication is most likely if untreated?",
+   "m": "1. Kawasaki disease: a child with arteritis and the muco-cutaneous lymph node syndrome.\n2. The coronaries.\n3. Anti-endothelial cell antibodies.\n4. Coronary aneurysm and/or thrombus formation."
+  },
+  {
+   "b": "pat-l5",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD (GD CVS print): no answer key in the file; answer built from the lecture",
+   "q": "GD case: A 50-year-old man has a chronic cough, nasopharyngeal ulcers and diffuse bilateral lung crackles. Creatinine 6.7 mg/dL; urine shows 50 RBCs per high-power field and RBC casts. C-ANCA titer raised. Chest radiograph: multiple small bilateral lung nodules. A transbronchial lung biopsy was done. (1) What is the most likely diagnosis, and why? (2) Which blood vessels are most affected? (3) Describe the pathogenesis. (4) What are the findings in the lung biopsy?",
+   "m": "1. Granulomatosis with polyangiitis (Wegener granulomatosis): the triad of upper respiratory tract involvement, lung lesions and glomerulonephritis, with ANCAs.\n2. Small to medium-sized vessels, most prominently in the lungs and upper respiratory tract.\n3. PR3-ANCAs.\n4. Granulomas and necrotizing vasculitis of small to medium-sized vessels; grossly a nodular cavitary lesion."
+  },
+  {
+   "b": "pat-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD, Dr. Fatma Samy: no answer key in the file; answer built from the lecture",
+   "q": "GD case: A 14-year-old girl has fever and chest pain 2 weeks after a mild upper respiratory tract infection. A friction rub is heard over the chest. Echo: small vegetations at the closure line of the mitral and aortic valves. Arthritis of the left knee; she had arthritis of the left hip 4 days earlier that completely disappeared. Raised ASOT and CRP. (1) What is the most likely diagnosis, and why? (2) What are the predisposing factors from her history? (3) What is the gross appearance of the vegetations, and is she liable to embolic manifestations? (4) What medical advice or treatment plan would avoid this scenario?",
+   "m": "1. Acute rheumatic fever with pancarditis: 2–3 weeks after a throat infection, friction rub (pericarditis), vegetations at the lines of closure (endocarditis), fleeting arthritis of large joints, raised antistreptolysin O and CRP.\n2. Age 5–15 years, 2–3 weeks after tonsillitis or pharyngitis by group A β-haemolytic streptococci; overcrowding.\n3. Small, beaded, firmly adherent vegetations at the lines of closure; they don't send emboli.\n4. Not covered in the lecture."
+  },
+  {
+   "b": "pat-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD, Dr. Fatma Samy: no answer key in the file; answer built from the lecture",
+   "q": "GD case: A 19-year-old woman with past rheumatic fever has had fever for 5 days after minor tooth surgery. Temperature 38.5°C, a cardiac murmur, WBC 19,200/mm3, blood cultures positive for gram-positive bacteria. Echo: a 1.5-cm vegetation on the mitral valve. (1) What is the most likely diagnosis, and why? (2) What are the predisposing factors from her history? (3) What is the gross appearance of the vegetations, and are they liable to embolize? (4) What are the differences between ABE and SABE? (5) What medical advice or treatment plan would avoid this scenario?",
+   "m": "1. Subacute bacterial endocarditis: a young patient with an underlying rheumatic valve and bacteraemia after tooth extraction.\n2. Chronic rheumatic valvulitis and the bacteraemia after tooth surgery (organisms normally living in the mouth settle on the diseased valve).\n3. Less bulky than the acute type, friable and easily detached, on the mitral and aortic valves and extending to adjacent endocardium; yes, detached parts cause emboli.\n4. ABE: highly virulent organisms (commonest Staphylococcus aureus) on a previously normal valve, age 50–60, large bulky friable vegetations with valve erosion and perforation, septic emboli (pyaemic abscesses). SABE: low virulent organisms (e.g. Streptococcus viridans) on a diseased valve, young age and children, less bulky vegetations, most patients survive with therapy.\n5. Not covered in the lecture."
+  },
+  {
+   "b": "pat-l2",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD, Dr. Fatma Samy: no answer key in the file; answer built from the lecture",
+   "q": "GD case: A 5-year-old child is less active than other children and has had repeated episodes of difficulty breathing after exertion over 8 months. A loud holosystolic murmur, diffuse bilateral lung crackles with basal dullness. Chest radiograph: prominent left heart border. Echo: a large ventricular septal defect. (1) What is the most likely diagnosis, and why? (2) What is the main complaint? (3) Which additional condition would most likely develop? (4) What medical advice or treatment plan would avoid this scenario?",
+   "m": "1. Ventricular septal defect, an acyanotic congenital heart disease with a left-to-right shunt.\n2. Respiratory difficulty after exertion.\n3. Pulmonary hypertension with right side hypertrophy and failure (the pulmonary arterioles react by vasoconstriction to the shunted blood).\n4. Not covered in the lecture."
+  },
+  {
+   "b": "pat-l2",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "GD"
+   ],
+   "r": "Pathology GD, Dr. Fatma Samy: no answer key in the file; answer built from the lecture",
+   "q": "GD case: A term infant is cyanotic at birth. At 2 months the infant is at the 37th percentile for height and weight; a low-pitched short diastolic murmur is heard. X-ray: a \"boot-shaped heart\". (1) What is the most likely diagnosis, and why? (2) What are the pathologic findings? (3) What medical advice or treatment plan would avoid this scenario?",
+   "m": "1. Fallot's tetralogy: cyanosis from birth (a right-to-left shunt) and the boot-shaped heart.\n2. High VSD, dextroposition of the aorta, pulmonary stenosis, right ventricular hypertrophy. Prolonged cyanosis → secondary polycythaemia and clubbing. The GD slide adds tet spells: hypercyanotic episodes relieved by squatting.\n3. Not covered in the lecture."
+  },
+  {
+   "b": "pat-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "Practical"
+   ],
+   "r": "Pathology practical (CVS practical)",
+   "q": "Practical: Specimen, closed heart. What are the gross features in the pericardium, and what is the type of inflammation?",
+   "m": "The parietal pericardium is opened: fibrin is deposited on the visceral pericardium, giving a bread and butter appearance. The pericardium is thick, rough and opaque instead of thin, smooth and translucent. Acute fibrinous (serofibrinous) pericarditis."
+  },
+  {
+   "b": "pat-l4",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "Practical"
+   ],
+   "r": "Pathology practical (CVS practical)",
+   "q": "Practical case: A 60-year-old man known to have atherosclerosis was admitted with an acute attack of severe chest pain radiating to the left shoulder and died on admission. The autopsy heart shows a whitish irregular area in the left ventricle with a mural thrombus over it. (1) What is your diagnosis? (2) What is the type of healing, and why? (3) What underlying disease led to the thrombus?",
+   "m": "1. Healed myocardial infarction.\n2. Healing by fibrosis: a whitish irregular area of fibrosis replaces the cardiac muscle in the left ventricle (microscopically, the infarcted area is replaced by fibrous tissue).\n3. The mural thrombus of the left ventricle is on top of the healed myocardial infarction."
+  },
+  {
+   "b": "pat-l5",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "Practical"
+   ],
+   "r": "Pathology practical (CVS practical)",
+   "q": "Practical: The arrow shows an aneurysm in the aorta. What does aneurysm mean, and how can an aneurysm lead to thrombus formation?",
+   "m": "Aneurysm means a localized dilatation of the aorta. It predisposes to thrombus formation through stagnation of blood flow (the specimen: aortic aneurysm with a laminated thrombus, the rest of the aorta showing atherosclerotic changes)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "SGD case: A 49-year-old man from Argentina, a former farmer and gold miner, has swelling of the left upper eyelid after a bug bit his face. American trypanosomiasis was confirmed. (1) What stage can you find in his blood film? (2) What is the infective stage? (3) What vector transmits the disease? (4) What is the mode of infection?",
+   "m": "1. Trypomastigote form.\n2. Metacyclic trypomastigote form.\n3. Triatoma megista.\n4. Bite of Triatoma megista: contaminative transmission."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "SGD case: A 10-year-old boy from rural Bolivia has fever and swelling near a bug bite on his face; his mother has seen blood-sucking bugs at home. Chagas disease was confirmed. (1) List 4 modes of infection. (2) What blood investigation detects the disease? (3) What vector transmits it?",
+   "m": "1. Contamination of the bite wound by bug feces containing metacyclic trypomastigotes; blood transfusion; congenital; organ transplantation.\n2. Direct: blood film. Indirect: serological test to detect antibodies.\n3. Triatoma megista (the winged bug)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "SGD case: A 38-year-old woman has 2 months of abdominal pain, weight loss and constipation. CT shows megacolon; the colon biopsy shows a protozoal stage of a disease transmitted by an insect bite. What stage can you find in the biopsy?",
+   "m": "Amastigote form of Trypanosoma cruzi."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "SGD case: A 26-year-old woman from Mexico has fever, headache and arthromyalgia, with a typical Romaña sign (unilateral periorbital swelling), fatigue, rash and body aches after an insect bite. How could you confirm the diagnosis?",
+   "m": "Direct: microscopic examination of a blood film to detect monomorphic C-shaped trypanosomes. Serology to detect antibodies."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "SGD case: A 48-year-old construction worker born and raised in southern Mexico comes to the ER with palpitations and shortness of breath; Chagas disease was diagnosed. (1) What are the most serious complications? (2) How could you control the disease?",
+   "m": "1. Dilated cardiomyopathy with arrhythmia, conduction defects and congestive heart failure; damage of the GIT with disturbed peristalsis and dilatation (megaoesophagus, megacolon), dysphagia and weight loss.\n2. Vector control, screening of blood donors, treatment of patients, improvement of housing in endemic areas."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "SGD case: A 13-year-old girl from rural Brazil has mild fever and a localized swelling near her eye after an insect bite. (1) What is this sign in her eyelid? (2) What is its cause?",
+   "m": "1. Romaña's sign.\n2. The parasites enter through the conjunctiva and cause unilateral edema of the eyelid and conjunctiva."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "SGD case: A South American patient has fever, headache, malaise, lymphadenopathy, mild hepatosplenomegaly and an acute inflammatory skin swelling. He lives in an unprotected cottage where a large dark insect often bit him. (1) What is the insect? (2) What is the mode of transmission?",
+   "m": "1. Triatoma megista.\n2. Contaminative posterior station transmission."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "SGD case: A patient is suspected to have chronic Chagas disease, but blood smears are repeatedly negative. (1) Why are the smears negative at this stage? (2) Name one suitable diagnostic method.",
+   "m": "1. The parasites are hidden intracellularly, with very low parasitemia.\n2. Serological tests (ELISA, IFA, IHAT)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "SGD case: A 45-year-old man from Latin America has arrhythmia, dilated cardiomyopathy and signs of heart failure; he was symptom-free for many years after a childhood illness. Chagas disease is suspected. (1) Which stage is this? (2) What is the pathogenesis of the cardiac manifestations? (3) Name one other organ system commonly affected.",
+   "m": "1. Chronic stage.\n2. Destruction of muscle fibers and nerve cells, with fibrosis, due to intracellular amastigotes.\n3. The gastrointestinal tract (megaoesophagus, megacolon)."
+  }
+ ],
+ "mcq": [
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "SGD case: A 7-year-old child from rural South America has fever, malaise, lymphadenopathy and a painless swelling at the site of an insect bite. What is this lesion?",
+   "o": [
+    "Chancre",
+    "Chagoma",
+    "Romaña's sign",
+    "Eschar",
+    "Nodular rash"
+   ],
+   "a": 1,
+   "x": "Chagoma, the swelling at the bite site (SGD answer)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding Chagas disease: True or false: It is caused by the Trypanosoma brucei complex.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding Chagas disease: True or false: Humans acquire it through the bites of infected sandflies.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding Chagas disease: True or false: It causes megasyndrome in patients with prolonged illness.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "x": "True (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding Chagas disease: True or false: Its most common clinical manifestation is Winterbottom's sign.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding Chagas disease: True or false: It can be diagnosed by detecting the promastigote in the spleen.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "A clinical feature of American trypanosomiasis: True or false: Winterbottom's sign.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "A clinical feature of American trypanosomiasis: True or false: Chagoma.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "x": "True (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "A clinical feature of American trypanosomiasis: True or false: Chancre.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "A clinical feature of American trypanosomiasis: True or false: Onchocercoma.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "A clinical feature of American trypanosomiasis: True or false: Romaña's sign.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "x": "True (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding American trypanosomiasis: True or false: Trypomastigotes are seen inside red blood cells.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding American trypanosomiasis: True or false: The cyst is the infective stage.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding American trypanosomiasis: True or false: Amastigotes are found in the blood film.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding American trypanosomiasis: True or false: Its trypomastigotes can invade cardiac muscle cells.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "x": "True (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding American trypanosomiasis: True or false: In chronic infection it can cause constipation.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "x": "True (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding American trypanosomiasis: True or false: Its life cycle is indirect.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "x": "True (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding American trypanosomiasis: True or false: Its trypomastigote form is polymorphic.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding American trypanosomiasis: True or false: The natural infective stage to humans is the amastigote.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding American trypanosomiasis: True or false: Its mode of transmission is inoculative anterior station.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "Regarding American trypanosomiasis: True or false: Lymphadenopathy is a presentation.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "x": "True (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "A 28-year-old woman at 20 weeks of pregnancy returned from Latin America with fever, left eyelid swelling and severe regional lymphadenopathy; the blood smear shows Trypanosoma cruzi. The parasite: True or false: is transmitted via water.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "A 28-year-old woman at 20 weeks of pregnancy returned from Latin America with fever, left eyelid swelling and severe regional lymphadenopathy; the blood smear shows Trypanosoma cruzi. The parasite: True or false: is an intracellular parasite.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "x": "True (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "A 28-year-old woman at 20 weeks of pregnancy returned from Latin America with fever, left eyelid swelling and severe regional lymphadenopathy; the blood smear shows Trypanosoma cruzi. The parasite: True or false: can cause chronic constipation.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "x": "True (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "A 28-year-old woman at 20 weeks of pregnancy returned from Latin America with fever, left eyelid swelling and severe regional lymphadenopathy; the blood smear shows Trypanosoma cruzi. The parasite: True or false: is only found in humans.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated), with the SGD answer key",
+   "q": "A 28-year-old woman at 20 weeks of pregnancy returned from Latin America with fever, left eyelid swelling and severe regional lymphadenopathy; the blood smear shows Trypanosoma cruzi. The parasite: True or false: can be killed by boiling the water.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "x": "False (SGD answer key)."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated): no answer key in the file; answer from the lecture",
+   "q": "SGD case: A 35-year-old woman from Mexico felt a sting on the right side of her neck while asleep and found a winged bug in her bed, which she crushed. Which is true about the transmission of this parasite?",
+   "o": [
+    "Cyclopropagative",
+    "Cyclodevelopmental",
+    "Propagative",
+    "Autoinfection",
+    "Transovarian"
+   ],
+   "a": 0,
+   "x": "Parasitology L1 names the cycle in the bug cyclopropagative transmission: the parasite multiplies and changes form in the bug."
+  },
+  {
+   "b": "par-l1",
+   "sc": [
+    "end",
+    "final"
+   ],
+   "p": [
+    "SGD"
+   ],
+   "r": "Parasitology SGD (SGD CVS, updated): no answer key in the file; answer from the lecture",
+   "q": "SGD case: A 38-year-old man from Ecuador was admitted after 3 weeks of high fever, chills, enlarged liver, spleen and lymph nodes, and facial edema; Trypanosoma cruzi was seen in blood smears. The infective stage can enter through:",
+   "o": [
+    "Inhalation",
+    "Direct contact",
+    "Conjunctiva",
+    "Autoinfection",
+    "Ingestion"
+   ],
+   "a": 2,
+   "x": "Parasitology L1: metacyclic trypomastigotes enter through the bite wound or intact mucous membranes such as the conjunctiva."
+  }
+ ]
+}
