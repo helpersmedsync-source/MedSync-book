@@ -1,0 +1,491 @@
+<!-- Microbiology L1 · Rheumatic fever and infective endocarditis
+     Source: "Rheumatic fever and Infective Endocarditis.pdf" (Medicine 2025 › Semester 3 › CVS › Microbiology › Lectures), Dr. Amany M. Tawfeik.
+     Reading-book format: the figs block holds the figures, the main block the text. See cvs-src/reader/reader.js. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"rf-card": {"p":{"veg":1}, "c":[[.12,.0,0],1.20,.16,.14], "l":[["Heart: pancarditis",[.55,-.35,-.05],[.30,-.38]],["Mitral valve",[.38,-.04,.02],[.34,.24]],["Aortic valve",[.12,.16,.05],[-.40,.30]]]},
+"rf-sarc": {"p":{"veg":.6}, "c":[[.20,-.10,0],1.10,.22,.10], "l":[["Heart tissue (sarcolemma)",[.55,-.35,-.05],[.22,-.40]]]},
+"ie-1": {"p":{}, "c":[[.30,.02,0],.62,.20,.30], "l":[["1 · Endothelial damage on the valve",[.40,-.05,.02],[.30,.30]]]},
+"ie-2": {"p":{"ive":.25}, "c":[[.30,.02,0],.62,.20,.30], "l":[["2 · Microorganisms adhere",[.41,-.06,.02],[.32,.30]]]},
+"ie-3": {"p":{"ive":.6}, "c":[[.30,.02,0],.62,.20,.30], "l":[["3 · Platelet–fibrin thrombi (vegetation)",[.41,-.06,.02],[.30,.30]]]},
+"ie-grow": {"p":{"ive":1}, "c":[[.26,.02,0],.62,.20,.30], "l":[["Additional layers of vegetations",[.41,-.06,.02],[.32,.30]],["Vegetation on the aortic valve",[.15,.17,.05],[-.40,.30]]]},
+"ie-ac": {"p":{"ive":1}, "c":[[.26,.02,0],.70,.20,.26], "l":[["Vegetations on a normal valve",[.41,-.06,.02],[.30,.32]]]},
+"ie-sub": {"p":{"s":.7,"ive":.6}, "c":[[.28,.0,0],.72,.18,.24], "l":[["Vegetations on an abnormal valve",[.41,-.06,.02],[.26,.32]],["Thick, abnormal leaflets",[.30,-.03,.06],[-.40,.20]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-blood" data-cap="Bacteria and toxins in the blood · toxic shock syndrome">
+  <div class="ix" data-ix="hl" data-start="def">
+    <svg class="map" viewBox="0 0 360 262">
+      <rect x="95" y="6" width="170" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Infection in the blood</text>
+      <g class="zn" data-on="bac def"><rect x="6" y="42" width="110" height="52" rx="8"/></g>
+      <g class="zn" data-on="sep def"><rect x="125" y="42" width="110" height="52" rx="8"/></g>
+      <g class="zn" data-on="tox def"><rect x="244" y="42" width="110" height="52" rx="8"/></g>
+      <text class="lbl" x="61" y="60" text-anchor="middle">Bacteremia</text><text class="lbl s" x="61" y="74" text-anchor="middle">viable bacteria</text><text class="lbl s" x="61" y="85" text-anchor="middle">in blood</text>
+      <text class="lbl" x="180" y="60" text-anchor="middle">Septicemia</text><text class="lbl s" x="180" y="74" text-anchor="middle">microbial infection of</text><text class="lbl s" x="180" y="85" text-anchor="middle">the blood → illness</text>
+      <text class="lbl" x="299" y="60" text-anchor="middle">Toxemia</text><text class="lbl s" x="299" y="74" text-anchor="middle">bacteria fixed at a site,</text><text class="lbl s" x="299" y="85" text-anchor="middle">toxins released into blood</text>
+      <rect x="95" y="108" width="170" height="26" rx="8" fill="#0b1f45"/><text x="180" y="125" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Toxic shock syndrome</text>
+      <path d="M180 134V140M90 140H270M90 140V146M270 140V146M90 176V190H270V176M180 190V196" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="staph tss"><rect x="10" y="146" width="160" height="30" rx="8"/></g>
+      <g class="zn" data-on="strep tss"><rect x="190" y="146" width="160" height="30" rx="8"/></g>
+      <text class="lbl" x="90" y="159" text-anchor="middle">Staph. aureus</text><text class="lbl s" x="90" y="170" text-anchor="middle">TSST-1 (enterotoxin)</text>
+      <text class="lbl" x="270" y="159" text-anchor="middle">Strept. pyogenes</text><text class="lbl s" x="270" y="170" text-anchor="middle">toxins after skin / wound infection</text>
+      <g class="zn" data-on="sag tss"><rect x="40" y="196" width="280" height="26" rx="8"/></g>
+      <text class="lbl s" x="180" y="212" text-anchor="middle">Toxins act as superantigen → T cells &amp; macrophages release large amounts of cytokines</text>
+      <path d="M180 222V230" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="eff tss"><rect x="20" y="230" width="320" height="28" rx="8"/></g>
+      <text class="lbl s" x="180" y="247" text-anchor="middle">Massive lymphocyte death · tissue destruction → multiorgan failure, toxic shock, death</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="def">Definitions</button><button class="chip sm" data-v="bac">Bacteremia</button><button class="chip sm" data-v="sep">Septicemia</button><button class="chip sm" data-v="tox">Toxemia</button><button class="chip sm" data-v="tss">TSS</button><button class="chip sm" data-v="staph">Staph. aureus</button><button class="chip sm" data-v="strep">Strept. pyogenes</button><button class="chip sm" data-v="sag">Superantigen</button><button class="chip sm" data-v="eff">Effects</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-rf" data-cap="Rheumatic fever: organism, sequelae, cross-reaction and the tissues affected">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 262">
+      <g class="zn" data-on="org all"><rect x="100" y="6" width="160" height="30" rx="8"/></g>
+      <text class="lbl" x="180" y="19" text-anchor="middle">Strept. pyogenes</text><text class="lbl s" x="180" y="30" text-anchor="middle">group A streptococcus</text>
+      <path d="M180 36V46M90 46H270M90 46V54M270 46V54" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="rf all"><rect x="10" y="54" width="160" height="42" rx="8"/></g>
+      <g class="zn" data-on="agn all"><rect x="190" y="54" width="160" height="42" rx="8"/></g>
+      <text class="lbl" x="90" y="70" text-anchor="middle">Rheumatic fever</text><text class="lbl s" x="90" y="83" text-anchor="middle">after pharyngitis · type II</text>
+      <text class="lbl" x="270" y="70" text-anchor="middle">Acute glomerulonephritis</text><text class="lbl s" x="270" y="83" text-anchor="middle">pharyngitis or skin · type III</text>
+      <path d="M90 96V106" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="ab all"><rect x="10" y="106" width="340" height="30" rx="8"/></g>
+      <text class="lbl s" x="180" y="125" text-anchor="middle">Antibodies against M protein cross-react with glycoprotein antigens of heart, joints &amp; other tissues</text>
+      <path d="M180 136V144M47 144H313M47 144V150M136 144V150M224 144V150M313 144V150" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="jo tg all"><rect x="6" y="150" width="82" height="46" rx="8"/></g>
+      <g class="zn" data-on="he tg all"><rect x="95" y="150" width="82" height="46" rx="8"/></g>
+      <g class="zn" data-on="br tg all"><rect x="183" y="150" width="82" height="46" rx="8"/></g>
+      <g class="zn" data-on="sk tg all"><rect x="272" y="150" width="82" height="46" rx="8"/></g>
+      <text class="lbl" x="47" y="168" text-anchor="middle">Joints</text><text class="lbl s" x="47" y="182" text-anchor="middle">large joints</text>
+      <text class="lbl" x="136" y="168" text-anchor="middle">Heart</text><text class="lbl s" x="136" y="182" text-anchor="middle">pancarditis</text>
+      <text class="lbl" x="224" y="168" text-anchor="middle">Brain</text><text class="lbl s" x="224" y="182" text-anchor="middle">chorea</text>
+      <text class="lbl" x="313" y="168" text-anchor="middle">Skin</text><text class="lbl s" x="313" y="180" text-anchor="middle">erythema marginatum,</text><text class="lbl s" x="313" y="190" text-anchor="middle">subcut. nodules</text>
+      <g class="zn" data-on="risk"><rect x="10" y="210" width="340" height="46" rx="8"/></g>
+      <text class="lbl" x="180" y="226" text-anchor="middle">Factors that increase a child's chances</text>
+      <text class="lbl s" x="180" y="241" text-anchor="middle">family history · rheumatogenic strains · overcrowding &amp; bad social habits</text><text class="lbl s" x="180" y="251" text-anchor="middle">· poor immunity due to malnutrition</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="org">Organism</button><button class="chip sm" data-v="rf">Rheumatic fever</button><button class="chip sm" data-v="agn">AGN</button><button class="chip sm" data-v="ab">Cross-reaction</button><button class="chip sm" data-v="tg">Tissues</button><button class="chip sm" data-v="jo">Joints</button><button class="chip sm" data-v="he">Heart</button><button class="chip sm" data-v="br">Brain</button><button class="chip sm" data-v="sk">Skin</button><button class="chip sm" data-v="risk">Risk factors</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-jones" data-cap="Jones criteria · tick a patient's findings">
+  <div class="ix" data-ix="cvs_mic_jones">
+    <div class="cap"><span>Live · tick the patient's findings</span><em>Jones criteria</em></div>
+    <small style="font:700 .62em var(--f-head);letter-spacing:.1em;color:#8c92a2">MAJOR</small>
+    <div class="chips"><button class="chip sm" data-m="1">Polyarthritis</button><button class="chip sm" data-m="1">Carditis</button><button class="chip sm" data-m="1">Chorea</button><button class="chip sm" data-m="1">Erythema marginatum</button><button class="chip sm" data-m="1">Subcutaneous nodules</button></div>
+    <small style="font:700 .62em var(--f-head);letter-spacing:.1em;color:#8c92a2">MINOR</small>
+    <div class="chips"><button class="chip sm" data-m="0">Fever</button><button class="chip sm" data-m="0">Arthralgia</button><button class="chip sm" data-m="0">Prolonged PR interval</button><button class="chip sm" data-m="0">Elevated ESR</button><button class="chip sm" data-m="0">Elevated CRP</button></div>
+    <div class="chips"><button class="chip sm" data-e>Evidence of prior S. pyogenes infection</button></div>
+    <div class="big2" style="grid-template-columns:1fr 1fr 1fr"><div><small>MAJOR</small><b data-k="nM">0</b></div><div><small>MINOR</small><b data-k="nm">0</b></div><div><small>CRITERIA</small><b data-k="v" style="font-size:1.1em">Not met</b></div></div>
+    <div class="msg" data-k="msg"></div>
+    <div class="row" style="justify-content:flex-end"><button class="btn gh" data-a="reset">Clear</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-lab" data-cap="Rheumatic fever: laboratory diagnosis and treatment">
+  <div class="ix" data-ix="hl" data-start="lab">
+    <svg class="map" viewBox="0 0 360 236">
+      <rect x="95" y="6" width="170" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Laboratory diagnosis</text>
+      <g class="zn" data-on="spec lab"><rect x="8" y="42" width="190" height="78" rx="8"/></g>
+      <g class="zn" data-on="non lab"><rect x="208" y="42" width="144" height="78" rx="8"/></g>
+      <text class="lbl" x="103" y="58" text-anchor="middle">Specific tests</text>
+      <text class="lbl s" x="103" y="73" text-anchor="middle">ASO (antistreptolysin O)</text><text class="lbl s" x="103" y="85" text-anchor="middle">Anti-DNase</text><text class="lbl s" x="103" y="97" text-anchor="middle">Antihyaluronidase</text><text class="lbl s" x="103" y="109" text-anchor="middle">Antistreptokinase</text>
+      <text class="lbl" x="280" y="58" text-anchor="middle">Non-specific tests</text>
+      <text class="lbl s" x="280" y="80" text-anchor="middle">C-reactive protein</text><text class="lbl s" x="280" y="94" text-anchor="middle">Elevated ESR</text>
+      <rect x="95" y="132" width="170" height="26" rx="8" fill="#0b1f45"/><text x="180" y="149" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Treatment</text>
+      <g class="zn" data-on="tx"><rect x="8" y="168" width="110" height="60" rx="8"/></g>
+      <g class="zn" data-on="alg"><rect x="125" y="168" width="110" height="60" rx="8"/></g>
+      <g class="zn" data-on="px"><rect x="242" y="168" width="110" height="60" rx="8"/></g>
+      <text class="lbl" x="63" y="186" text-anchor="middle">Penicillin</text><text class="lbl s" x="63" y="200" text-anchor="middle">very sensitive;</text><text class="lbl s" x="63" y="211" text-anchor="middle">no resistance yet</text>
+      <text class="lbl" x="180" y="186" text-anchor="middle">Penicillin allergy</text><text class="lbl s" x="180" y="200" text-anchor="middle">erythromycin or an</text><text class="lbl s" x="180" y="211" text-anchor="middle">oral cephalosporin</text>
+      <text class="lbl" x="297" y="186" text-anchor="middle">Prophylaxis</text><text class="lbl s" x="297" y="200" text-anchor="middle">long-acting penicillin</text><text class="lbl s" x="297" y="211" text-anchor="middle">for many years</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="lab">Lab tests</button><button class="chip sm" data-v="spec">Specific</button><button class="chip sm" data-v="non">Non-specific</button><button class="chip sm" data-v="tx">Penicillin</button><button class="chip sm" data-v="alg">Allergy</button><button class="chip sm" data-v="px">Prophylaxis</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-ie" data-cap="Infective endocarditis: pathogenesis and course">
+  <div class="ix" data-ix="hl" data-start="path">
+    <svg class="map" viewBox="0 0 360 250">
+      <rect x="95" y="6" width="170" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Infective endocarditis</text>
+      <g class="zn" data-on="s1 path"><rect x="6" y="42" width="104" height="36" rx="8"/></g>
+      <g class="zn" data-on="s2 path"><rect x="128" y="42" width="104" height="36" rx="8"/></g>
+      <g class="zn" data-on="s3 path"><rect x="250" y="42" width="104" height="36" rx="8"/></g>
+      <path d="M110 60H128M232 60H250M302 78V90" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <text class="lbl" x="58" y="57" text-anchor="middle">1 · Endothelial</text><text class="lbl" x="58" y="70" text-anchor="middle">damage</text>
+      <text class="lbl" x="180" y="57" text-anchor="middle">2 · Microorganism</text><text class="lbl" x="180" y="70" text-anchor="middle">adherence</text>
+      <text class="lbl" x="302" y="57" text-anchor="middle">3 · Platelet–fibrin</text><text class="lbl" x="302" y="70" text-anchor="middle">thrombi</text>
+      <g class="zn" data-on="veg"><rect x="40" y="90" width="314" height="32" rx="8"/></g>
+      <text class="lbl s" x="197" y="104" text-anchor="middle">Vegetations: bulky masses of platelets &amp; clotting proteins that bury the bacteria,</text><text class="lbl s" x="197" y="115" text-anchor="middle">hiding them from defensive cells, antibodies and antimicrobial drugs</text>
+      <path d="M197 122V132" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="lay"><rect x="40" y="132" width="314" height="26" rx="8"/></g>
+      <text class="lbl s" x="197" y="149" text-anchor="middle">Roughened spots → bacteria lodge &amp; grow → additional layers of vegetations</text>
+      <path d="M197 158V168" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="emb"><rect x="40" y="168" width="314" height="26" rx="8"/></g>
+      <text class="lbl s" x="197" y="185" text-anchor="middle">Fragments of vegetations &amp; clots break off (emboli) → lodge in small vessels</text>
+      <path d="M197 194V202M47 202H313M47 202V208M136 202V208M224 202V208M313 202V208" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="brain emb"><rect x="6" y="208" width="82" height="36" rx="8"/></g>
+      <g class="zn" data-on="emb"><rect x="95" y="208" width="82" height="36" rx="8"/></g>
+      <g class="zn" data-on="emb"><rect x="183" y="208" width="82" height="36" rx="8"/></g>
+      <g class="zn" data-on="emb"><rect x="272" y="208" width="82" height="36" rx="8"/></g>
+      <text class="lbl" x="47" y="223" text-anchor="middle">Brain</text><text class="lbl s" x="47" y="236" text-anchor="middle">stroke</text>
+      <text class="lbl" x="136" y="230" text-anchor="middle">Kidneys</text><text class="lbl" x="224" y="230" text-anchor="middle">Lungs</text>
+      <text class="lbl" x="313" y="223" text-anchor="middle">Abdominal</text><text class="lbl" x="313" y="236" text-anchor="middle">organs</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="path">Pathogenesis</button><button class="chip sm" data-v="s1">1</button><button class="chip sm" data-v="s2">2</button><button class="chip sm" data-v="s3">3</button><button class="chip sm" data-v="veg">Vegetations</button><button class="chip sm" data-v="lay">Layers</button><button class="chip sm" data-v="emb">Emboli</button><button class="chip sm" data-v="brain">Stroke</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-types" data-cap="Causative organisms of acute and subacute endocarditis">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 250">
+      <rect x="95" y="6" width="170" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Causative organisms</text>
+      <g class="zn" data-on="ac all"><rect x="6" y="42" width="150" height="34" rx="8"/></g>
+      <g class="zn" data-on="sub all"><rect x="166" y="42" width="188" height="34" rx="8"/></g>
+      <text class="lbl" x="81" y="56" text-anchor="middle">Acute endocarditis</text><text class="lbl s" x="81" y="68" text-anchor="middle">normal valve</text>
+      <text class="lbl" x="260" y="56" text-anchor="middle">Subacute endocarditis</text><text class="lbl s" x="260" y="68" text-anchor="middle">abnormal valve</text>
+      <g class="zn" data-on="pyo ac all"><rect x="16" y="86" width="130" height="34" rx="8"/></g>
+      <g class="zn" data-on="aur ac all"><rect x="16" y="128" width="130" height="34" rx="8"/></g>
+      <text class="lbl" x="81" y="100" text-anchor="middle">Strept. pyogenes</text><text class="lbl s" x="81" y="112" text-anchor="middle">group A streptococci</text>
+      <text class="lbl" x="81" y="149" text-anchor="middle">Staph. aureus</text>
+      <g class="zn" data-on="vir sub all"><rect x="176" y="86" width="168" height="34" rx="8"/></g>
+      <g class="zn" data-on="ent sub all"><rect x="176" y="128" width="168" height="26" rx="8"/></g>
+      <g class="zn" data-on="hacek sub all"><rect x="176" y="162" width="168" height="34" rx="8"/></g>
+      <g class="zn" data-on="epi sub all"><rect x="176" y="204" width="168" height="34" rx="8"/></g>
+      <text class="lbl" x="260" y="100" text-anchor="middle">Strept. viridans</text><text class="lbl s" x="260" y="112" text-anchor="middle">α-hemolytic, low virulence</text>
+      <text class="lbl" x="260" y="145" text-anchor="middle">Enterococcus</text>
+      <text class="lbl" x="260" y="176" text-anchor="middle">HACEK organisms</text><text class="lbl s" x="260" y="188" text-anchor="middle">H · A · C · E · K</text>
+      <text class="lbl" x="260" y="218" text-anchor="middle">Staph. epidermidis</text><text class="lbl s" x="260" y="230" text-anchor="middle">prosthetic valve · IV drug user</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="ac">Acute</button><button class="chip sm" data-v="sub">Subacute</button><button class="chip sm" data-v="pyo">S. pyogenes</button><button class="chip sm" data-v="aur">S. aureus</button><button class="chip sm" data-v="vir">Viridans</button><button class="chip sm" data-v="ent">Enterococcus</button><button class="chip sm" data-v="hacek">HACEK</button><button class="chip sm" data-v="epi">S. epidermidis</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-dx" data-cap="Diagnosing infective endocarditis">
+  <div class="ix" data-ix="hl" data-start="dx">
+    <svg class="map" viewBox="0 0 360 250">
+      <g class="zn" data-on="sus dx"><rect x="40" y="6" width="280" height="28" rx="8"/></g>
+      <text class="lbl" x="180" y="24" text-anchor="middle">Any murmur + fever = suspect IE until proved otherwise</text>
+      <path d="M180 34V42M47 42H313M47 42V48M136 42V48M224 42V48M313 42V48" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="hx dx"><rect x="6" y="48" width="82" height="54" rx="8"/></g>
+      <g class="zn" data-on="sym dx"><rect x="95" y="48" width="82" height="54" rx="8"/></g>
+      <g class="zn" data-on="bc dx"><rect x="183" y="48" width="82" height="54" rx="8"/></g>
+      <g class="zn" data-on="echo dx"><rect x="272" y="48" width="82" height="54" rx="8"/></g>
+      <text class="lbl" x="47" y="64" text-anchor="middle">History</text><text class="lbl s" x="47" y="77" text-anchor="middle">IV drug abuse,</text><text class="lbl s" x="47" y="87" text-anchor="middle">heart disease,</text><text class="lbl s" x="47" y="97" text-anchor="middle">recent dental work</text>
+      <text class="lbl" x="136" y="78" text-anchor="middle">Symptoms</text>
+      <text class="lbl" x="224" y="64" text-anchor="middle">Blood culture</text><text class="lbl s" x="224" y="80" text-anchor="middle">culturing the</text><text class="lbl s" x="224" y="90" text-anchor="middle">bacterium</text>
+      <text class="lbl" x="313" y="64" text-anchor="middle">Echocardiogram</text><text class="lbl s" x="313" y="80" text-anchor="middle">confirms: shows</text><text class="lbl s" x="313" y="90" text-anchor="middle">vegetations</text>
+      <path d="M224 102V114" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="bc"><rect x="20" y="114" width="320" height="44" rx="8"/></g>
+      <text class="lbl" x="180" y="130" text-anchor="middle">Blood culture</text>
+      <text class="lbl s" x="180" y="146" text-anchor="middle">before antimicrobials · as the temperature begins to rise · at least 2 specimens, different times</text>
+      <g class="zn" data-on="neg"><rect x="20" y="170" width="320" height="74" rx="8"/></g>
+      <text class="lbl" x="180" y="186" text-anchor="middle">Culture-negative endocarditis: causes</text>
+      <text class="lbl s" x="180" y="201" text-anchor="middle">1 Slow-growing fastidious gram-negative bacilli · 2 Fungal infection</text>
+      <text class="lbl s" x="180" y="214" text-anchor="middle">3 Viral infections · 4 Unusual organisms: chlamydia, brucella, L-form bacteria</text>
+      <text class="lbl s" x="180" y="227" text-anchor="middle">5 Blood culture done after antibiotic therapy</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="dx">Diagnosis</button><button class="chip sm" data-v="sus">Murmur + fever</button><button class="chip sm" data-v="hx">History</button><button class="chip sm" data-v="sym">Symptoms</button><button class="chip sm" data-v="bc">Blood culture</button><button class="chip sm" data-v="echo">Echo</button><button class="chip sm" data-v="neg">Culture negative</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-ent" data-cap="Enterococcus faecalis / faecium">
+  <div class="ix" data-ix="hl" data-start="feat">
+    <svg class="map" viewBox="0 0 360 250">
+      <rect x="85" y="6" width="190" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Enterococcus faecalis / faecium</text>
+      <g class="zn" data-on="feat"><rect x="10" y="40" width="340" height="44" rx="8"/></g>
+      <text class="lbl s" x="180" y="56" text-anchor="middle">Group D gram-positive cocci in chains · PYR + · catalase − · varied hemolysis</text>
+      <text class="lbl s" x="180" y="70" text-anchor="middle">hydrolyse esculin in 40% bile &amp; 6.5% NaCl (bile esculin agar turns black)</text>
+      <g class="zn" data-on="res path"><rect x="6" y="96" width="110" height="44" rx="8"/></g>
+      <g class="zn" data-on="path"><rect x="125" y="96" width="110" height="44" rx="8"/></g>
+      <g class="zn" data-on="dis path"><rect x="244" y="96" width="110" height="44" rx="8"/></g>
+      <path d="M116 118H125M235 118H244" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <text class="lbl" x="61" y="112" text-anchor="middle">Reservoir</text><text class="lbl s" x="61" y="124" text-anchor="middle">colon, urethra ±</text><text class="lbl s" x="61" y="134" text-anchor="middle">female genital tract</text>
+      <text class="lbl" x="180" y="112" text-anchor="middle">GI / GU procedure</text><text class="lbl s" x="180" y="124" text-anchor="middle">→ bloodstream →</text><text class="lbl s" x="180" y="134" text-anchor="middle">damaged heart valves</text>
+      <text class="lbl" x="299" y="112" text-anchor="middle">Endocarditis</text><text class="lbl s" x="299" y="124" text-anchor="middle">subacute, often in</text><text class="lbl s" x="299" y="134" text-anchor="middle">elderly</text>
+      <g class="zn" data-on="dx"><rect x="6" y="152" width="110" height="56" rx="8"/></g>
+      <g class="zn" data-on="tx"><rect x="125" y="152" width="110" height="56" rx="8"/></g>
+      <g class="zn" data-on="px"><rect x="244" y="152" width="110" height="56" rx="8"/></g>
+      <text class="lbl" x="61" y="168" text-anchor="middle">Diagnosis</text><text class="lbl s" x="61" y="182" text-anchor="middle">culture on blood agar</text><text class="lbl s" x="61" y="193" text-anchor="middle">antibiotic sensitivities</text>
+      <text class="lbl" x="180" y="168" text-anchor="middle">Treatment</text><text class="lbl s" x="180" y="182" text-anchor="middle">all strains: some resistance</text><text class="lbl s" x="180" y="193" text-anchor="middle">ampicillin, gentamicin,</text><text class="lbl s" x="180" y="203" text-anchor="middle">or streptomycin</text>
+      <text class="lbl" x="299" y="168" text-anchor="middle">Prevention</text><text class="lbl s" x="299" y="182" text-anchor="middle">penicillin + gentamicin</text><text class="lbl s" x="299" y="193" text-anchor="middle">before intestinal or</text><text class="lbl s" x="299" y="203" text-anchor="middle">urinary manipulation</text>
+      <text class="lbl s" x="180" y="230" text-anchor="middle">Transmission: endogenous · bile/salt tolerance → survival in bowel &amp; gall bladder</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="feat">Features</button><button class="chip sm" data-v="res">Reservoir</button><button class="chip sm" data-v="path">Pathogenesis</button><button class="chip sm" data-v="dis">Disease</button><button class="chip sm" data-v="dx">Diagnosis</button><button class="chip sm" data-v="tx">Treatment</button><button class="chip sm" data-v="px">Prevention</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>MICROBIOLOGY · LECTURE 1</small>
+  <h1>Rheumatic fever and infective endocarditis</h1>
+  <p>Dr. Amany M. Tawfeik · Medical Microbiology &amp; Immunology department</p>
+  <ul class="toc"><li><a href="#p1">1 Bacteria in the blood</a></li><li><a href="#p2">2 Rheumatic fever</a></li><li><a href="#p3">3 Diagnosis and treatment of rheumatic fever</a></li><li><a href="#p4">4 Infective endocarditis</a></li><li><a href="#p5">5 Enterococcus faecalis / faecium</a></li><li><a href="#p6">6 Toxic shock syndrome</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Bacteria in the blood</b><span>Bacteremia · septicemia · toxemia</span></div></div>
+
+<section class="rs" data-fig="blood" data-v="def">
+  <h2><i>1.1</i>Definitions</h2>
+  <div class="cards">
+    <div class="card" data-fig="blood" data-v="bac"><small>Bacteremia</small>Presence of <b>viable bacteria in blood</b>. Bacteremia refers specifically to bacterial septicemia.</div>
+    <div class="card" data-fig="blood" data-v="sep"><small>Septicemia</small>Refers to the presence of <b>microbial infection of the blood that causes illness</b>.</div>
+    <div class="card" data-fig="blood" data-v="tox"><small>Toxemia</small>Refers to when bacteria <b>remain fixed at a site of infection</b> but <b>release toxins into the blood</b>.</div>
+  </div>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Rheumatic fever</b><span>Definition · etiology · sequelae of group A strep · pathogenesis · risk factors</span></div></div>
+
+<section class="rs" data-fig="rf" data-v="tg" data-cap="Rheumatic fever: the tissues it affects">
+  <h2><i>2.1</i>Definition</h2>
+  <p>Rheumatic fever is an <b>autoimmune disease</b> that affects:</p>
+  <div class="cards">
+    <div class="card" data-fig="rf" data-v="jo"><small>Joints</small>Large joint approximately (as written in the lecture)</div>
+    <div class="card" data-fig="heart" data-v="rf-card" data-cap="The heart in rheumatic fever: pancarditis"><small>Heart</small><b>Pancarditis</b></div>
+    <div class="card" data-fig="rf" data-v="br"><small>Brain</small><b>Chorea</b></div>
+    <div class="card" data-fig="rf" data-v="sk"><small>Skin</small><b>Erythema marginatum</b> and <b>subcutaneous nodules</b></div>
+  </div>
+  <ul>
+    <li data-fig="rf" data-v="rf">It occurs <b>two to three weeks after the initiation of pharyngitis</b>.</li>
+    <li>It typically occurs in <b>children ages 5 to 15 years</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="rf" data-v="org" data-cap="Rheumatic fever is caused by Strept. pyogenes (group A streptococcus)">
+  <h2><i>2.2</i>Etiology</h2>
+  <ul>
+    <li>It is a <b>hypersensitivity reaction</b> caused by <b><i>Strept. pyogenes</i> (group A streptococcus)</b>.</li>
+    <li data-fig="rf" data-v="ab">Antibodies against <b>M protein</b> of certain strains of streptococci <b>cross-react with glycoprotein antigens</b> in the heart, joint and other tissues.</li>
+    <li data-fig="rf" data-v="ab">Streptococcal infection evokes an <b>autoimmune response against self-antigens</b>.</li>
+    <li data-fig="rf" data-v="risk">Genetic susceptibility also plays a <b>major role</b> in pathogenesis of this disease.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="rf" data-v="rf" data-cap="Two nonsuppurative sequelae of group A streptococcal infection">
+  <h2><i>2.3</i>Nonsuppurative sequelae to group A streptococcal infections</h2>
+  <p>Table II-2-11 in the lecture:</p>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Disease</th><th>Sequelae of</th><th>Mechanisms / symptoms</th></tr>
+    <tr data-fig="rf" data-v="rf"><td>Rheumatic fever</td><td>Pharyngitis with group A strep</td><td>Antibodies to heart tissue / 2 weeks post pharyngitis, fever, joint inflammation, carditis, erythema marginatum (chorea later) · <b>type II hypersensitivity</b></td></tr>
+    <tr data-fig="rf" data-v="agn"><td>Acute glomerulonephritis (AGN)</td><td>Pharyngitis or skin infection</td><td>Immune complexes bound to glomeruli / pulmonary edema and hypertension, "smoky" urine · <b>type III hypersensitivity</b></td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="rf" data-v="ab" data-cap="Cross-reaction of human tissues with S. pyogenes components">
+  <h2><i>2.4</i>Pathogenesis</h2>
+  <ul class="chain">
+    <li>Cross-reaction of human tissues with <i>S. pyogenes</i> components</li>
+    <li>→ <b>Type II (antibody-mediated) hypersensitivity</b> (autoimmune responses)</li>
+  </ul>
+  <p><b>Immune mechanisms</b></p>
+  <ul class="chain">
+    <li data-fig="heart" data-v="rf-sarc" data-cap="Antibodies against M protein cross-react with the sarcolemma of heart tissue">Antibodies against M protein cross-react with <b>sarcolemma</b> (heart tissue)</li>
+    <li data-fig="heart" data-v="rf-sarc">→ fix complement</li>
+    <li data-fig="heart" data-v="rf-sarc">→ damage</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="rf" data-v="risk">
+  <h2><i>2.5</i>Factors that increase a child's chances of developing rheumatic fever</h2>
+  <ol>
+    <li><b>Family history:</b> certain genes make you more likely to develop rheumatic fever.</li>
+    <li><b>Type of bacteria present:</b> certain strains are more likely than others to lead to rheumatic fever (<b>rheumatogenic strains</b>).</li>
+    <li><b>Environmental factors</b> present in developing countries, such as <b>overcrowding</b> and <b>bad social habits</b>.</li>
+    <li><b>Poor immunity</b> due to <b>malnutrition</b>.</li>
+  </ol>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Diagnosis and treatment of rheumatic fever</b><span>Jones criteria · laboratory diagnosis · treatment · prophylaxis</span></div></div>
+
+<section class="rs" data-fig="jones" data-cap="Jones criteria · tick a patient's findings to test the rule">
+  <h2><i>3.1</i>Criteria of rheumatic fever (Jones criteria)</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Major criteria</th><th>Minor criteria</th></tr>
+    <tr><td>Polyarthritis (hot / swollen joints)</td><td>Fever</td></tr>
+    <tr><td>Carditis</td><td>Arthralgia (joint aches)</td></tr>
+    <tr><td>Chorea</td><td>Prolonged PR interval</td></tr>
+    <tr><td>Erythema marginatum (painless rash)</td><td>Elevated ESR (erythrocytic sedimentation rate)</td></tr>
+    <tr><td>Subcutaneous nodules</td><td>Elevated C-reactive protein</td></tr>
+  </table></div>
+  <div class="nb"><b>Rheumatic fever</b> = <b>2 major</b> criteria, or <b>one major + 2 minor</b> criteria.</div>
+</section>
+
+<section class="rs" data-fig="jones">
+  <h2><i>3.2</i>Diagnosis</h2>
+  <ul>
+    <li>Two major criteria,</li>
+    <li>or one major criterion plus two minor criteria suggest the diagnosis.</li>
+    <li>In addition, <b>laboratory evidence of prior infection by <i>Strept. pyogenes</i></b>. This consists of a <b>positive throat culture</b> or <b>positive rapid streptococcal antigen test</b>.</li>
+    <li data-fig="lab" data-v="spec" data-cap="ASO is one of the specific tests">Rising <b>ASO antibody titer</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="lab" data-v="lab">
+  <h2><i>3.3</i>Laboratory diagnosis</h2>
+  <div class="cards">
+    <div class="card" data-fig="lab" data-v="spec"><small>Specific tests</small><ul><li>ASO (antistreptolysin O test)</li><li>Anti-DNase</li><li>Antihyaluronidase</li><li>Antistreptokinase</li></ul></div>
+    <div class="card" data-fig="lab" data-v="non"><small>Non-specific tests</small><ul><li>C-reactive protein</li><li>Elevated level of ESR (erythrocytic sedimentation rate)</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="lab" data-v="tx">
+  <h2><i>3.4</i>Treatment and prophylaxis</h2>
+  <ul>
+    <li data-fig="lab" data-v="tx"><i>S. pyogenes</i> is <b>very sensitive to penicillin</b>, and penicillin resistance has <b>not yet been observed</b> in <i>S. pyogenes</i>.</li>
+    <li data-fig="lab" data-v="alg"><b>Erythromycin</b> or an <b>oral cephalosporin</b> can be used in patients with a history of penicillin allergy.</li>
+    <li data-fig="lab" data-v="tx">Adequate treatment during acute infection <b>prevents the complications</b> of acute rheumatic fever.</li>
+  </ul>
+  <div class="nb" data-fig="lab" data-v="px"><b>Prophylaxis:</b> <b>long-acting penicillin for many years</b> to prevent recurrence.</div>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Infective endocarditis</b><span>Definition · pathogenesis · course · types · organisms · diagnosis · culture-negative endocarditis</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="ive" data-cap="Vegetations on the valves">
+  <h2><i>4.1</i>Endocarditis</h2>
+  <ul>
+    <li>It is an infection of the <b>inner surface of the heart</b>, usually the <b>valves</b>.</li>
+    <li data-fig="ie" data-v="veg">A bacterial colonization of the endocardium triggers inflammation (endocarditis) and formation of <b>vegetations</b>, which are <b>bulky masses of platelets and clotting proteins</b> that surround and bury the bacteria, <b>hiding them</b> from defensive cells, antibodies and antimicrobial drugs.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="ie" data-v="path">
+  <h2><i>4.2</i>Pathogenesis of infective endocarditis</h2>
+  <ol class="chain">
+    <li data-fig="heart" data-v="ie-1" data-cap="Step 1: endothelial damage">Endothelial damage</li>
+    <li data-fig="heart" data-v="ie-2" data-cap="Step 2: microorganisms adhere">Microorganism adherence</li>
+    <li data-fig="heart" data-v="ie-3" data-cap="Step 3: platelet–fibrin thrombi build the vegetation">Platelet–fibrin thrombi</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="heart" data-v="ie-grow" data-cap="More layers: the vegetations grow">
+  <h2><i>4.3</i>Course of disease</h2>
+  <ul>
+    <li data-fig="ie" data-v="lay">Vegetations also form <b>roughened spots</b> on the endocardium that provide places for bacteria to lodge and grow, producing <b>additional layers of vegetations</b>.</li>
+    <li data-fig="ie" data-v="emb">Fragments of vegetations and blood clots, each called an <b>embolus</b>, can break off and travel via the blood to lodge in small blood vessels of the <b>brain, kidneys, lungs or abdominal organs</b>, interrupting the flow of blood and causing severe damage.</li>
+    <li data-fig="ie" data-v="brain">A <b>stroke</b> is such an interruption of blood flow through the brain.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="ie-ac" data-cap="Acute endocarditis: vegetations on a normal valve">
+  <h2><i>4.4</i>Types of endocarditis</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th></th><th>Acute endocarditis</th><th>Subacute endocarditis</th></tr>
+    <tr data-fig="heart" data-v="ie-sub" data-cap="Subacute endocarditis: vegetations on an abnormal valve"><td>Site</td><td>Normal valve</td><td>Abnormal valve</td></tr>
+    <tr data-fig="heart" data-v="ie-ac"><td>Course</td><td>Aggressive · developing in days to weeks</td><td>Not aggressive · developing over weeks to months</td></tr>
+    <tr data-fig="heart" data-v="ms" data-cap="An abnormal valve (shown here as a thick, narrow mitral valve)"><td>Persons</td><td>Persons are healthy</td><td>Persons with congenital or rheumatic heart disease</td></tr>
+    <tr data-fig="heart" data-v="ie-ac"><td>Presentation</td><td>Toxic presentation · progressive valve destruction &amp; metastatic infection</td><td>Mild toxicity · rarely leads to metastatic infection</td></tr>
+    <tr data-fig="types" data-v="all"><td>Causative organisms</td><td>Group A streptococci (<i>Strept. pyogenes</i>) · <i>Staph. aureus</i></td><td>Streptococci of low virulence: alpha-hemolytic streptococci (<i>Strept. viridans</i>) · <i>Enterococcus</i> · HACEK organisms</td></tr>
+  </table></div>
+  <div class="nb" data-fig="types" data-v="hacek"><b>HACEK organisms:</b> <i>Haemophilus aphrophilus</i>, <i>Actinobacillus actinomycetemcomitans</i>, <i>Cardiobacterium hominis</i>, <i>Eikenella corrodens</i>, <i>Kingella kingae</i>.</div>
+</section>
+
+<section class="rs" data-fig="types" data-v="all">
+  <h2><i>4.5</i>Common type of infection, case vignettes and causal agents</h2>
+  <div class="cards">
+    <div class="card" data-fig="types" data-v="ac"><small>Acute endocarditis</small><p><b>Case vignette / key clues:</b> developing a heart murmur ± IV drug user; chills, fever, arthralgia, myalgia, back pain, acutely ill, Janeway lesions; ± emboli.</p><p><b>Causal agents:</b> <i>Staphylococcus aureus</i> · <i>Strept. pyogenes</i></p></div>
+    <div class="card" data-fig="types" data-v="sub"><small>Subacute endocarditis</small><p><b>Case vignette / key clues:</b> fever with vague symptoms with insidious onset, fatigue, weakness, weight loss, night sweats, anorexia, myalgia; murmur may have been long present; emboli, splinter hemorrhages.</p></div>
+  </div>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Subacute: common type of infection</th><th>Causal agent</th></tr>
+    <tr data-fig="types" data-v="vir"><td>After dental procedures and in people with poor dental hygiene</td><td><i>Strept. viridans</i></td></tr>
+    <tr data-fig="types" data-v="ent"><td>Biliary or urinary tract infection · genitourinary (GU) manipulation in elderly men</td><td><i>Enterococcus faecalis</i></td></tr>
+    <tr data-fig="types" data-v="epi"><td>After prosthetic valve surgery, or IV drug user</td><td><i>Staph. epidermidis</i></td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="dx" data-v="dx">
+  <h2><i>4.6</i>Diagnosis</h2>
+  <div class="nb" data-fig="dx" data-v="sus"><b>Any murmur + fever = suspect IE until proved otherwise!</b></div>
+  <p>Diagnosis is based on:</p>
+  <ul>
+    <li data-fig="dx" data-v="hx">A history of <b>intravenous drug abuse</b>, <b>heart disease</b> or <b>recent dental work</b>.</li>
+    <li data-fig="dx" data-v="sym">Symptoms.</li>
+    <li data-fig="dx" data-v="bc">Culturing the bacterium from the patient's blood (<b>blood culture</b>).</li>
+    <li data-fig="heart" data-v="ive" data-cap="Vegetations: what the echocardiogram visualises">Confirmed by <b>visualization of vegetations</b> via an <b>echocardiogram</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="dx" data-v="bc">
+  <h2><i>4.7</i>Blood culture</h2>
+  <ul>
+    <li>Blood sample should be collected <b>before antimicrobial treatment</b> has started.</li>
+    <li>As the <b>temperature begins to rise</b>.</li>
+    <li>It is usually recommended that <b>at least two specimens</b> (collected at <b>different times</b>).</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="dx" data-v="neg">
+  <h2><i>4.8</i>Causes of culture-negative endocarditis</h2>
+  <p>Culture-negative endocarditis is a condition in which the causative agent either has not been cultured or remains unknown.</p>
+  <ol>
+    <li>Slow-growing fastidious gram-negative bacilli</li>
+    <li>Fungal infection</li>
+    <li>Viral infections</li>
+    <li>Unusual organisms, including chlamydia, brucella and L-form bacteria</li>
+    <li>Blood culture was done after antibiotic therapy</li>
+  </ol>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Enterococcus faecalis / faecium</b><span>Features · reservoir · pathogenesis · disease · diagnosis · treatment · prevention</span></div></div>
+
+<section class="rs" data-fig="ent" data-v="feat">
+  <h2><i>5.1</i>Distinguishing features</h2>
+  <ul>
+    <li>Group D gram-positive cocci in chains</li>
+    <li>PYR test positive</li>
+    <li>Catalase-negative, varied hemolysis</li>
+    <li>Hydrolyze esculin in <b>40% bile</b> and <b>6.5% NaCl</b> (bile esculin agar turns black)</li>
+  </ul>
+  <div class="cards">
+    <div class="card" data-fig="ent" data-v="res"><small>Reservoir</small>Human colon, urethra ± and female genital tract</div>
+    <div class="card" data-fig="ent" data-v="res"><small>Transmission</small>Endogenous</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="ent" data-v="path">
+  <h2><i>5.2</i>Pathogenesis and disease</h2>
+  <ul>
+    <li><b>Bile/salt tolerance</b> allows survival in bowel and gall bladder.</li>
+  </ul>
+  <ul class="chain">
+    <li>During medical procedures on GI or GU tract: <i>E. faecalis</i></li>
+    <li>→ bloodstream</li>
+    <li data-fig="heart" data-v="mi" data-cap="A previously damaged heart valve (shown here as a mitral valve that fails to close)">→ previously damaged heart valves</li>
+    <li data-fig="heart" data-v="ie-sub" data-cap="Endocarditis on the damaged valve">→ endocarditis</li>
+  </ul>
+  <div class="nb" data-fig="ent" data-v="dis"><b>Diseases:</b> infective (<b>subacute</b>) endocarditis in persons (often <b>elderly</b>) with damaged heart valves.</div>
+</section>
+
+<section class="rs" data-fig="ent" data-v="dx">
+  <h2><i>5.3</i>Diagnosis, treatment and prevention</h2>
+  <div class="cards">
+    <div class="card" data-fig="ent" data-v="dx"><small>Diagnosis</small><ul><li>Culture on blood agar</li><li>Antibiotic sensitivities</li></ul></div>
+    <div class="card" data-fig="ent" data-v="tx"><small>Treatment</small>All strains carry some drug resistance. For some low-level vancomycin-resistant strains of <i>Enterococcus faecium</i> or <i>E. faecalis</i> use <b>ampicillin, gentamicin or streptomycin</b>.</div>
+    <div class="card" data-fig="ent" data-v="px"><small>Prevention</small>Prophylactic use of <b>penicillin and gentamicin</b> for patients with damaged heart valves <b>prior to intestinal or urinary tract manipulation</b>.</div>
+  </div>
+</section>
+
+<div class="part" id="p6"><div class="n">06</div><div><small>PART 06</small><b>Toxic shock syndrome</b><span>Superantigen · causative organisms · effects</span></div></div>
+
+<section class="rs" data-fig="blood" data-v="tss">
+  <h2><i>6.1</i>Toxic shock syndrome (TSS)</h2>
+  <p data-fig="blood" data-v="sag">It is a <b>multisystem disease</b>; toxins act as <b>superantigen</b> that stimulate the release of <b>large amounts of cytokines</b> from <b>T cells and macrophages</b>.</p>
+  <p><b>Causative organisms</b></p>
+  <div class="cards">
+    <div class="card" data-fig="blood" data-v="staph"><small>Staph. aureus</small><b>TSST-1</b>, enterotoxin of <i>Staph. aureus</i>, which occurs in <b>menstruating young women who use tampons</b> and also in <b>children or men with wound infections</b>.</div>
+    <div class="card" data-fig="blood" data-v="strep"><small>Strept. pyogenes</small>Toxins released from <i>Strept. pyogenes</i> after infections of the <b>skin or wounds</b>, rather than "strep throat" infections, are associated with TSS.</div>
+  </div>
+  <div class="nb" data-fig="blood" data-v="eff"><b>Effects:</b> induce the abundant secretion of inflammatory signaling molecules, cause <b>massive cell death of lymphocytes</b> and a great deal of <b>tissue destruction</b>, eventually leading to <b>multiorgan system failure, toxic shock and death</b>.</div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

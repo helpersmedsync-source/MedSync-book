@@ -1,0 +1,308 @@
+<!-- Anatomy L4 · Development of the aortic arches and foetal circulation
+     Source: "L4 Development ofAortic arches and foetal circulation.pdf" (Medicine 2025 › Semester 3 › CVS › Anatomy › Lectures).
+     Reading-book format: the figs block holds the figures, the main block the text. See cvs-src/reader/reader.js. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"l4-ivc": {"p":{}, "h":3, "c":[[-.30,.10,0],1.55,-.45,.08], "l":[["Right atrium",[-.40,.40,-.1],[-.34,.12]],["Inferior vena cava",[-.42,-.92,-.25],[-.30,-.30]]]},
+"l4-fo": {"p":{"asd":1}, "c":[[0,.38,-.12],.66,1.15,.22], "l":[["Foramen ovale: right atrium → left atrium",[0,.40,-.12],[-.34,.36]],["Left atrium",[.40,.42,-.1],[.30,.36]],["Right atrium",[-.40,.40,-.1],[-.36,-.30]]]},
+"l4-lv": {"p":{}, "h":2, "c":[[.18,.10,0],1.40,.30,.10], "l":[["Left ventricle",[.31,-.33,-.13],[.32,-.36]],["Aorta",[0,.50,.10],[-.34,.32]]]},
+"l4-rv": {"p":{}, "h":4, "c":[[-.12,.10,0],1.45,-.22,.10], "l":[["Superior vena cava",[-.43,.92,.02],[-.30,.30]],["Right ventricle",[-.30,-.35,-.1],[-.34,-.36]],["Pulmonary trunk",[.07,.46,.31],[.32,.30]]]},
+"l4-da": {"p":{"pda":1}, "c":[[.45,.90,-.10],.62,.55,.9], "l":[["Ductus arteriosus: pulmonary trunk → aorta",[.48,.90,-.08],[.24,.38]],["Aorta",[.30,1.05,-.15],[-.36,.30]],["Left pulmonary artery",[.62,.86,0],[.30,-.34]]]},
+"l4-lig": {"p":{"pda":.3}, "c":[[.45,.90,-.10],.62,.55,.9], "l":[["Ligamentum arteriosum",[.48,.90,-.08],[.30,.36]],["Aorta",[.30,1.05,-.15],[-.36,.30]],["Left pulmonary artery",[.62,.86,0],[.30,-.34]]]},
+"l4-fov": {"p":{}, "c":[[0,.38,-.12],.66,1.15,.22], "l":[["Fossa ovalis (septum primum)",[0,.36,-.12],[-.34,.36]],["Annulus ovalis (edge of septum secundum)",[0,.50,-.12],[.20,.40]],["Right atrium",[-.40,.40,-.1],[-.36,-.30]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-dev" data-cap="How the blood vessels and the arteries develop">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 236">
+      <rect x="70" y="6" width="220" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Blood vessels: mesenchyme from mesoderm</text>
+      <path d="M180 34V44M95 44H265M95 44V52M265 44V52" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="vg all"><rect x="15" y="52" width="160" height="62" rx="8"/></g>
+      <g class="zn" data-on="ag all"><rect x="185" y="52" width="160" height="62" rx="8"/></g>
+      <text class="lbl" x="95" y="70" text-anchor="middle">1 Vasculogenesis</text>
+      <text class="lbl s" x="95" y="86" text-anchor="middle">Coalescence (assembly)</text><text class="lbl s" x="95" y="98" text-anchor="middle">of angioblasts</text>
+      <text class="lbl" x="265" y="70" text-anchor="middle">2 Angiogenesis</text>
+      <text class="lbl s" x="265" y="86" text-anchor="middle">Budding and branching</text><text class="lbl s" x="265" y="98" text-anchor="middle">from preexisting vessels</text>
+      <rect x="70" y="130" width="220" height="26" rx="8" fill="#0b1f45"/><text x="180" y="147" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Arteries of the body: two sources</text>
+      <path d="M180 156V166M95 166H265M95 166V174M265 166V174" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="arch all"><rect x="15" y="174" width="160" height="54" rx="8"/></g>
+      <g class="zn" data-on="dor all"><rect x="185" y="174" width="160" height="54" rx="8"/></g>
+      <text class="lbl" x="95" y="194" text-anchor="middle">Pharyngeal (aortic) arch arteries</text><text class="lbl s" x="95" y="212" text-anchor="middle">→ arteries of head and neck</text>
+      <text class="lbl" x="265" y="194" text-anchor="middle">Dorsal aorta</text><text class="lbl s" x="265" y="212" text-anchor="middle">→ arteries of rest of the body</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="vg">Vasculogenesis</button><button class="chip sm" data-v="ag">Angiogenesis</button><button class="chip sm" data-v="arch">Arch arteries</button><button class="chip sm" data-v="dor">Dorsal aorta</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-prim" data-cap="The primitive aortae and the aortic sac">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 230">
+      <rect x="50" y="6" width="260" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Right and left primitive aortae</text>
+      <text class="lbl s" x="180" y="48" text-anchor="middle">continuous with the two primitive heart tubes · each has three parts</text>
+      <g class="zn" data-on="va all"><rect x="6" y="58" width="108" height="56" rx="8"/></g>
+      <g class="zn" data-on="aa all"><rect x="126" y="58" width="108" height="56" rx="8"/></g>
+      <g class="zn" data-on="da all"><rect x="246" y="58" width="108" height="56" rx="8"/></g>
+      <text class="lbl" x="60" y="78" text-anchor="middle">(a) Ventral aorta</text><text class="lbl s" x="60" y="96" text-anchor="middle">ventral to foregut</text>
+      <text class="lbl" x="180" y="78" text-anchor="middle">(c) First aortic arch a.</text><text class="lbl s" x="180" y="94" text-anchor="middle">arched portion in the</text><text class="lbl s" x="180" y="105" text-anchor="middle">first pharyngeal arch</text>
+      <text class="lbl" x="300" y="78" text-anchor="middle">(b) Dorsal aorta</text><text class="lbl s" x="300" y="96" text-anchor="middle">dorsal to gut</text>
+      <path d="M116 86H124M236 86H244" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <path d="M60 114V140" stroke="#9aa5b8" stroke-width="1.4" fill="none"/><path d="M55 134L60 141L65 134" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <text class="lbl s" x="70" y="130">after fusion of the two primitive heart tubes</text>
+      <g class="zn" data-on="sac all"><rect x="6" y="146" width="168" height="66" rx="8"/></g>
+      <g class="zn" data-on="horn all"><rect x="186" y="146" width="168" height="66" rx="8"/></g>
+      <text class="lbl" x="90" y="166" text-anchor="middle">Aortic sac</text><text class="lbl s" x="90" y="184" text-anchor="middle">the two ventral aortae</text><text class="lbl s" x="90" y="196" text-anchor="middle">partially fuse</text>
+      <text class="lbl" x="270" y="166" text-anchor="middle">Rt and Lt horns of aortic sac</text><text class="lbl s" x="270" y="184" text-anchor="middle">the unfused parts of</text><text class="lbl s" x="270" y="196" text-anchor="middle">the ventral aortae</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="va">Ventral</button><button class="chip sm" data-v="aa">First arch</button><button class="chip sm" data-v="da">Dorsal</button><button class="chip sm" data-v="sac">Aortic sac</button><button class="chip sm" data-v="horn">Horns</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-arches" data-cap="The aortic arch arteries · drag from embryo to adult, or tap an arch">
+  <div class="ix" data-ix="cvs_ana_arches">
+    <div class="cap"><span>Live · drag from embryo to adult</span><em>ventral view, schematic</em></div>
+    <canvas class="plot" data-k="cv" style="aspect-ratio:1/.72"></canvas>
+    <div class="sl"><span>Stage</span><span data-k="pv"></span></div>
+    <input type="range" min="0" max="100" value="0" data-k="t" aria-label="Embryo to adult">
+    <div class="chips"><button class="chip sm" data-v="1">I</button><button class="chip sm" data-v="2">II</button><button class="chip sm" data-v="3">III</button><button class="chip sm" data-v="4">IV</button><button class="chip sm" data-v="5">V</button><button class="chip sm" data-v="6">VI</button><button class="chip sm" data-v="rln">Recurrent laryngeal</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{"when": ["Weeks 4–5 embryo", "Remodelling", "Adult"], "intro": "<b>Six pairs</b> of arch arteries arise from the aortic sac as the pharyngeal arches develop in weeks <b>4 and 5</b>. The <b>fifth disappears</b>, so they are numbered I, II, III, IV and VI.", "adult": "<b>The adult pattern.</b>", "arch": {"1": "<b>Arch I</b> → maxillary artery (portion of).", "2": "<b>Arch II</b> → stapedial artery (portion of).", "3": "<b>Arch III</b> → right and left common carotid arteries (portion of); right and left internal carotid arteries.", "4": "<b>Arch IV</b> → right subclavian artery (portion of); arch of the aorta (portion of).", "5": "<b>Arch V</b> regresses in humans.", "6": "<b>Arch VI</b> → right and left pulmonary arteries (portion of); ductus arteriosus.", "rln": "<b>Recurrent laryngeal nerves</b> hook around aortic arch 6."}}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-fetal" data-cap="Fetal circulation · switch before and after birth, tap a shunt">
+  <div class="ix" data-ix="cvs_ana_fetal">
+    <div class="cap"><span>Live · switch before and after birth</span><em>schematic</em></div>
+    <canvas class="plot" data-k="cv" style="aspect-ratio:1/.78"></canvas>
+    <div class="row" style="justify-content:center"><div class="seg" data-k="st"><button class="on" data-v="fetal">Fetus</button><button data-v="adult">After birth</button></div></div>
+    <div class="chips"><button class="chip sm" data-v="uv">Umbilical vein</button><button class="chip sm" data-v="dv">Ductus venosus</button><button class="chip sm" data-v="fo">Foramen ovale</button><button class="chip sm" data-v="da">Ductus arteriosus</button><button class="chip sm" data-v="ua">Umbilical arteries</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{"fetal": {"intro": "Before birth.", "uv": "Left umbilical vein.", "dv": "Ductus venosus.", "fo": "Foramen ovale.", "da": "Ductus arteriosus.", "ua": "Two umbilical arteries."}, "adult": {"intro": "After birth.", "uv": "Ligamentum teres of the liver.", "dv": "Ligamentum venosum.", "fo": "Fossa ovalis.", "da": "Ligamentum arteriosum.", "ua": "Umbilical ligaments."}}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-vest" data-cap="Adult vestiges derived from the fetal circulatory system">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 226">
+      <rect x="6" y="6" width="170" height="26" rx="8" fill="#0b1f45"/><text x="91" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Changes after birth</text>
+      <rect x="184" y="6" width="170" height="26" rx="8" fill="#0b1f45"/><text x="269" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Remnant in adult</text>
+      <g class="zn" data-on="ua all"><rect x="6" y="42" width="348" height="30" rx="8"/></g>
+      <g class="zn" data-on="uv all"><rect x="6" y="78" width="348" height="30" rx="8"/></g>
+      <g class="zn" data-on="dv all"><rect x="6" y="114" width="348" height="30" rx="8"/></g>
+      <g class="zn" data-on="fo all"><rect x="6" y="150" width="348" height="30" rx="8"/></g>
+      <g class="zn" data-on="da all"><rect x="6" y="186" width="348" height="30" rx="8"/></g>
+      <text class="lbl s" x="16" y="61">Closure of Rt and Lt umbilical arteries</text><text class="lbl" x="200" y="61">Medial umbilical ligaments</text>
+      <text class="lbl s" x="16" y="97">Closure of the umbilical vein</text><text class="lbl" x="200" y="97">Ligamentum teres of liver</text>
+      <text class="lbl s" x="16" y="133">Closure of ductus venosus</text><text class="lbl" x="200" y="133">Ligamentum venosum</text>
+      <text class="lbl s" x="16" y="169">Closure of foramen ovale</text><text class="lbl" x="200" y="169">Fossa ovalis</text>
+      <text class="lbl s" x="16" y="205">Closure of ductus arteriosus</text><text class="lbl" x="200" y="205">Ligamentum arteriosum</text>
+      <path d="M176 57H192M176 93H192M176 129H192M176 165H192M176 201H192" stroke="#9aa5b8" stroke-width="1.2" fill="none"/>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All five</button><button class="chip sm" data-v="ua">Umb. arteries</button><button class="chip sm" data-v="uv">Umb. vein</button><button class="chip sm" data-v="dv">Ductus venosus</button><button class="chip sm" data-v="fo">Foramen ovale</button><button class="chip sm" data-v="da">Ductus arteriosus</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-coa" data-cap="Coarctation of the aorta: two types, by the position of the constriction">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 214">
+      <rect x="40" y="6" width="280" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Narrowing distal to the left subclavian a.</text>
+      <path d="M180 34V44M90 44H270M90 44V52M270 44V52" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="pre all"><rect x="6" y="52" width="168" height="150" rx="8"/></g>
+      <g class="zn" data-on="post all"><rect x="186" y="52" width="168" height="150" rx="8"/></g>
+      <text class="lbl" x="90" y="72" text-anchor="middle">1 Preductal</text><text class="lbl s" x="90" y="86" text-anchor="middle">(infantile type)</text>
+      <text class="lbl s" x="90" y="108" text-anchor="middle">Less common</text>
+      <text class="lbl s" x="90" y="126" text-anchor="middle">Proximal to the DA</text>
+      <text class="lbl s" x="90" y="144" text-anchor="middle">DA usually remains patent</text>
+      <text class="lbl s" x="90" y="162" text-anchor="middle">Flow via the DA to the</text><text class="lbl s" x="90" y="174" text-anchor="middle">descending aorta and</text><text class="lbl s" x="90" y="186" text-anchor="middle">lower parts of the body</text>
+      <text class="lbl" x="270" y="72" text-anchor="middle">2 Postductal</text><text class="lbl s" x="270" y="86" text-anchor="middle">(adult type)</text>
+      <text class="lbl s" x="270" y="108" text-anchor="middle">More common</text>
+      <text class="lbl s" x="270" y="126" text-anchor="middle">Distal to the DA</text>
+      <text class="lbl s" x="270" y="144" text-anchor="middle">DA usually closes</text><text class="lbl s" x="270" y="156" text-anchor="middle">and obliterates</text>
+      <text class="lbl s" x="270" y="174" text-anchor="middle">Intercostal arteries:</text><text class="lbl s" x="270" y="186" text-anchor="middle">collateral circulation</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Both</button><button class="chip sm" data-v="pre">Preductal</button><button class="chip sm" data-v="post">Postductal</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>ANATOMY · LECTURE 4</small>
+  <h1>Development of the aortic arches and foetal circulation</h1>
+  <p>Development of Cardiovascular System · Faculty of Medicine, CVS Module</p>
+  <ul class="toc"><li><a href="#p1">1 Development of the arterial system</a></li><li><a href="#p2">2 Pharyngeal (aortic) arch arteries</a></li><li><a href="#p3">3 Fetal circulation</a></li><li><a href="#p4">4 Changes of the fetal circulation at birth</a></li><li><a href="#p5">5 Patent ductus arteriosus and coarctation of the aorta</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Development of the arterial system</b><span>Vasculogenesis and angiogenesis · two sources of arteries · primitive aortae</span></div></div>
+
+<section class="rs" data-fig="dev" data-v="all">
+  <h2><i>1.1</i>How blood vessels form</h2>
+  <p>The blood vessels develop from <b>mesenchymal cells</b> derived from <b>mesoderm</b>. They are formed by two processes: vasculogenesis and angiogenesis.</p>
+  <div class="cards">
+    <div class="card" data-fig="dev" data-v="vg"><small>1 · Vasculogenesis</small>The process of formation of new vessels by <b>coalescence (assembly) of angioblasts</b> (specialized mesenchymal cells).</div>
+    <div class="card" data-fig="dev" data-v="ag"><small>2 · Angiogenesis</small>The process of formation of new vessels by <b>budding and branching from preexisting vessels</b>.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="dev" data-v="all">
+  <h2><i>1.2</i>Development of arterial system</h2>
+  <p>The arteries of body develop from two main sources: <b>pharyngeal (aortic) arch arteries</b> and <b>dorsal aorta</b>.</p>
+  <div class="cards">
+    <div class="card" data-fig="dev" data-v="arch"><small>Aortic arches</small>Give rise to the arteries of <b>head and neck</b> region.</div>
+    <div class="card" data-fig="dev" data-v="dor"><small>Dorsal aorta</small>Gives rise to the arteries of <b>rest of the body</b>.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="prim" data-v="all">
+  <h2><i>1.3</i>The primitive aortae</h2>
+  <p>The first arteries to appear in a developing embryo are <b>right and left primitive aortae</b>. They become continuous with the two primitive heart tubes.</p>
+  <p>Each primitive aorta is divided into three parts: ventral aorta, first aortic arch artery, and dorsal aorta as follows:</p>
+  <ol type="a">
+    <li data-fig="prim" data-v="va">The part lying <b>ventral to foregut</b> is called <b>ventral aorta</b>.</li>
+    <li data-fig="prim" data-v="da">The part lying <b>dorsal to gut</b> is called <b>dorsal aorta</b>.</li>
+    <li data-fig="prim" data-v="aa">The arched portion connecting the ventral and dorsal aortae lies in the <b>first pharyngeal arch</b>. It forms <b>first aortic arch artery</b>.</li>
+  </ol>
+  <div class="nb" data-fig="prim" data-v="sac">After fusion of two primitive heart tubes the two ventral aortae <b>partially fuse to form aortic sac</b>. <span data-fig="prim" data-v="horn">The unfused parts of the ventral aortae form the <b>right and left horns of the aortic sac</b>.</span></div>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Pharyngeal (aortic) arch arteries</b><span>Six pairs · their derivatives · the sixth arch · the recurrent laryngeal nerves</span></div></div>
+
+<section class="rs" data-fig="arches">
+  <h2><i>2.1</i>Pharyngeal (aortic) arch arteries</h2>
+  <p>As the pharyngeal arches develop during <b>fourth and fifth weeks</b>, each arch is supplied by an artery: the pharyngeal arch artery derived from the <b>aortic sac</b>.</p>
+  <p>Thus, aortic sac gives rise to <b>six pairs</b> of aortic arch arteries. <b>The fifth disappears.</b> Therefore, the five aortic arch arteries are numbered as <b>I, II, III, IV, and VI</b>.</p>
+</section>
+
+<section class="rs" data-fig="arches" data-v="1">
+  <h2><i>2.2</i>Important derivatives of the aortic arches</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Aortic arch artery (embryonic)</th><th>Adult</th></tr>
+    <tr data-fig="arches" data-v="1"><td>1</td><td>Maxillary artery (portion of)</td></tr>
+    <tr data-fig="arches" data-v="2"><td>2</td><td>Stapedial artery (portion of)</td></tr>
+    <tr data-fig="arches" data-v="3"><td>3</td><td>Right and left common carotid arteries (portion of)<br>Right and left internal carotid arteries</td></tr>
+    <tr data-fig="arches" data-v="4"><td>4</td><td>Right subclavian artery (portion of)<br>Arch of the aorta (portion of)</td></tr>
+    <tr data-fig="arches" data-v="5"><td>5</td><td>Regresses in humans</td></tr>
+    <tr data-fig="arches" data-v="6"><td>6</td><td>Right and left pulmonary arteries (portion of)<br>Ductus arteriosus</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="arches" data-v="6">
+  <h2><i>2.3</i>6th arch arteries</h2>
+  <ul>
+    <li>The sixth arch artery on each side gives off an artery to the <b>developing lung bud</b>, so that the <b>pulmonary artery</b> on both sides is formed <b>proximally by the sixth arch artery</b> and <b>distally by the newly formed artery</b>.</li>
+    <li data-fig="heart" data-v="l4-da" data-cap="The ductus arteriosus joins the pulmonary artery to the aorta">The part of the sixth arch artery distal to this <b>disappears on the right side</b> but <b>persists on the left side</b> to form the <b>ductus arteriosus</b> that connects the left pulmonary artery with the dorsal aorta until birth.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="arches" data-v="rln">
+  <h2><i>2.4</i>The recurrent laryngeal nerves</h2>
+  <p><b>Why does the left recurrent laryngeal nerve hook around the aortic arch, while the right recurrent laryngeal nerve hooks around the right subclavian artery?</b></p>
+  <p>The recurrent laryngeal nerves hook around <b>aortic arch 6</b>.</p>
+  <div class="cards">
+    <div class="card"><small>Right side</small>The distal part of aortic arch 6 <b>regresses</b>, and the right recurrent laryngeal nerve moves up to hook around the <b>right subclavian artery</b>.</div>
+    <div class="card" data-fig="heart" data-v="l4-lig" data-cap="The ductus arteriosus becomes the ligamentum arteriosum in the adult"><small>Left side</small>Aortic arch 6 <b>persists as the ductus arteriosus</b> (or ligamentum arteriosum in the adult); the left recurrent laryngeal nerve <b>remains hooked around the ductus arteriosus</b>.</div>
+  </div>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Fetal circulation</b><span>Placenta to the liver · the two streams through the heart · back to the placenta</span></div></div>
+
+<section class="rs" data-fig="fetal" data-v="fetal" data-cap="Fetal circulation: oxygenated blood comes from the placenta">
+  <h2><i>3.1</i>From the placenta to the inferior vena cava</h2>
+  <ul class="chain">
+    <li data-fig="fetal" data-v="uv" data-cap="Left umbilical vein: from the placenta to the left branch of the portal vein">During fetal life, <b>oxygenated blood from the placenta</b> is carried via the <b>left umbilical vein</b> to the <b>left branch of the portal vein</b>.</li>
+    <li data-fig="fetal" data-v="dv" data-cap="Ductus venosus: part of the blood goes straight to the inferior vena cava">Part of this blood is carried via the <b>ductus venosus</b> to the <b>inferior vena cava</b>.</li>
+    <li>The other part enters the <b>liver</b> by means of the <b>portal vein</b> and leaves it by means of the <b>hepatic veins</b> to enter the inferior vena cava.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l4-ivc" data-cap="Blood passes from the inferior vena cava to the right atrium">
+  <h2><i>3.2</i>Blood passes from the inferior vena cava to right atrium: (a) the greater part</h2>
+  <ul class="chain">
+    <li data-fig="heart" data-v="l4-fo" data-cap="Foramen ovale: the greater part of the blood crosses from the right atrium to the left atrium">The <b>greater part</b> of this blood passes through the <b>foramen ovale</b> to the <b>left atrium</b>, where it is mixed with the small amount of venous blood coming from the lungs through the pulmonary veins.</li>
+    <li data-fig="heart" data-v="l4-lv" data-cap="Left ventricle and aorta">This mixture, <b>still of high oxygen content</b>, passes to the <b>left ventricle</b> and then to the <b>aorta</b>.</li>
+    <li>Most of it supplies the <b>heart itself, the head and neck, the brain and the upper limbs</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l4-rv" data-cap="Superior vena cava, right ventricle and pulmonary trunk">
+  <h2><i>3.3</i>(b) The smaller part</h2>
+  <ul class="chain">
+    <li>The <b>smaller part</b> of the blood reaching the right atrium via the inferior vena cava, together with the <b>deoxygenated blood</b> returning from the upper part of the body via the <b>superior vena cava</b>, enter into the <b>right ventricle</b> and then into the <b>pulmonary trunk</b>.</li>
+    <li>Since the lungs of the fetus are <b>not functioning</b>, a small amount of this blood enters the pulmonary vascular bed,</li>
+    <li data-fig="heart" data-v="l4-da" data-cap="Ductus arteriosus: most of the pulmonary trunk blood passes into the aorta">while most of the blood passes through the <b>ductus arteriosus</b> [which connects the pulmonary trunk with the aorta <b>just distal to the origin of the left subclavian artery</b>] into the <b>descending aorta</b> to join the blood coming to this part of aorta from the left ventricle.</li>
+    <li>It supplies the <b>lower limbs, the trunk and the viscera</b>.</li>
+    <li data-fig="fetal" data-v="ua" data-cap="The two umbilical arteries return the blood to the placenta">Most of the blood returns back to the placenta by means of the <b>two umbilical arteries</b>.</li>
+  </ul>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Changes of the fetal circulation at birth</b><span>Placental circulation stops · pulmonary circulation starts · adult vestiges</span></div></div>
+
+<section class="rs" data-fig="fetal" data-v="adult" data-cap="After birth: the shunts close and become ligaments">
+  <h2><i>4.1</i>A) The placental circulation stops</h2>
+  <p>And as a result of this:</p>
+  <ol>
+    <li data-fig="fetal" data-v="uv" data-cap="Left umbilical vein → ligamentum teres of the liver; ductus venosus → ligamentum venosum">The <b>left umbilical vein</b> and the <b>ductus venosus</b> become obliterated and form the <b>ligamentum teres of the liver</b> and the <b>ligamentum venosum</b> respectively.</li>
+    <li data-fig="fetal" data-v="ua" data-cap="The umbilical arteries become obliterated">The <b>umbilical arteries</b> become also obliterated and form the <b>lateral umbilical ligaments</b>.</li>
+  </ol>
+  <div class="nb"><b>NB:</b> This slide says <b>lateral</b> umbilical ligaments; the lecture's figure and its table of adult vestiges say <b>medial umbilical ligament(s)</b>.</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l4-lig" data-cap="The closed ductus arteriosus: the ligamentum arteriosum">
+  <h2><i>4.2</i>B) The pulmonary circulation starts</h2>
+  <p>Due to the <b>immediate functional closure</b> of the <b>ductus arteriosus</b> and the <b>foramen ovale</b>. Their <b>anatomical closure</b> is usually not complete until <b>three months after birth</b>. As a result of this:</p>
+  <ol>
+    <li data-fig="heart" data-v="l4-lig">The ductus arteriosus becomes obliterated and forms the <b>ligamentum arteriosum</b>.</li>
+    <li data-fig="heart" data-v="l4-fov" data-cap="The closed foramen ovale: fossa ovalis and annulus ovalis in the interatrial septum">The foramen ovale becomes obliterated, the <b>septum primum</b> forms the <b>fossa ovalis</b> and the <b>edge of the septum secundum</b> forms the <b>annulus ovalis</b>.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="vest" data-v="all">
+  <h2><i>4.3</i>Adult vestiges derived from the fetal circulatory system</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Changes after birth</th><th>Remnant in adult</th></tr>
+    <tr data-fig="vest" data-v="ua"><td>Closure of right and left umbilical arteries</td><td>Medial umbilical ligaments</td></tr>
+    <tr data-fig="vest" data-v="uv"><td>Closure of the umbilical vein</td><td>Ligamentum teres of liver</td></tr>
+    <tr data-fig="vest" data-v="dv"><td>Closure of ductus venosus</td><td>Ligamentum venosum</td></tr>
+    <tr data-fig="vest" data-v="fo"><td>Closure of foramen ovale</td><td>Fossa ovalis</td></tr>
+    <tr data-fig="vest" data-v="da"><td>Closure of ductus arteriosus</td><td>Ligamentum arteriosum</td></tr>
+  </table></div>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Patent ductus arteriosus and coarctation of the aorta</b><span>Failure of the ductus to close · preductal and postductal coarctation</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="pda" data-cap="Patent ductus arteriosus: blood passes from the aorta into the pulmonary artery (orange)">
+  <h2><i>5.1</i>Patent ductus arteriosus (PDA)</h2>
+  <ul>
+    <li>A patent ductus arteriosus (PDA) occurs when the ductus arteriosus <b>fails to close after birth</b>. PDA is common in <b>premature infants</b> and in cases of <b>maternal rubella infection</b>.</li>
+    <li data-fig="heart" data-v="l4-lig" data-cap="Normal closure: the ductus becomes the ligamentum arteriosum">Normally, the ductus arteriosus closes <b>within a few hours after birth</b> via <b>smooth muscle contraction</b> to form the ligamentum arteriosum.</li>
+    <li data-fig="heart" data-v="l4-da" data-cap="In the fetal period the ductus stays open">Prostaglandin E (<b>PGE</b>) and <b>low oxygen tension</b> sustain patency of the ductus arteriosus in the fetal period.</li>
+    <li data-fig="heart" data-v="l4-lig" data-cap="At birth the ductus closes">The release of <b>bradykinin</b> and the immediate <b>drop of prostaglandin E</b> at birth facilitate the closure of the ductus arteriosus.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="coa" data-v="all">
+  <h2><i>5.2</i>Coarctation of the aorta</h2>
+  <p>Coarctation of the aorta is a <b>narrowing of the aorta distal to the origin of the left subclavian artery</b>. Two types are usually identified based on if the constriction is found <b>proximal or distal to the opening of the ductus arteriosus (DA)</b>.</p>
+  <div class="cards">
+    <div class="card" data-fig="coa" data-v="pre"><small>1 · Preductal coarctation (infantile type)</small>Is <b>less common</b> and occurs <b>proximal to the DA</b>. The DA usually <b>remains patent</b> and provides blood flow via the DA to the descending aorta and the lower parts of the body.</div>
+    <div class="card" data-fig="coa" data-v="post"><small>2 · Postductal coarctation (adult type)</small>Is <b>more common</b> and occurs <b>distal to the DA</b>. The DA usually <b>closes and obliterates</b>.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="coa" data-cap="Postductal coarctation: narrowing distal to the ductus">
+  <h2><i>5.3</i>Postductal coarctation: results</h2>
+  <ul>
+    <li data-fig="coa" data-v="post">This results in the <b>intercostal arteries</b> providing <b>collateral circulation</b> between the <b>internal thoracic artery</b> and the <b>thoracic aorta</b> to provide blood supply to the lower parts of the body.</li>
+    <li data-fig="heart" data-v="coa">Patients will be <b>hypertensive in the upper body</b> (head, neck, and upper limbs) and <b>hypotensive with weak pulses in the lower limbs</b>.</li>
+    <li>Enlargement of the intercostal arteries results in <b>costal notching on the lower border of the ribs</b>, evident in imaging.</li>
+  </ul>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

@@ -1,0 +1,368 @@
+<!-- Pathology L3 · Atherosclerosis and hypertension
+     Source: "L3 CVS.pdf" (Medicine 2025 › Semester 3 › CVS › Pathology › Lectures), cover title "Pathology of cardiovascular system part 1", Associate Prof. Marwa Shakweer.
+     Reading-book format: the figs block holds the figures, the main block the text. See cvs-src/reader/reader.js. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"l3-lvh": {"p":{"lvh":1}, "h":2, "c":[[.12,-.10,0],1.20,.24,.12], "l":[["Thick left ventricular wall",[.55,-.35,-.05],[.30,-.40]],["Thick septum",[-.01,-.24,-.04],[-.36,-.30]],["Smaller ventricular space",[.31,-.33,-.13],[.30,.30]]]},
+"l3-la": {"p":{"lvh":1}, "h":1, "c":[[.40,.20,-.1],1.20,.62,.16], "l":[["Left atrium: walls also hypertrophic",[.66,.50,-.1],[.24,.40]],["Thick left ventricular wall",[.55,-.35,-.05],[.30,-.40]]]},
+"l3-chf": {"p":{"lvh":1}, "c":[[.12,-.02,0],1.30,.20,.10], "l":[["Increased work load on the left ventricle",[.55,-.35,-.05],[.26,-.42]]]},
+"l3-mal": {"p":{}, "c":[[0,.12,0],1.36,.10,.10], "l":[["Heart usually within normal size",[.55,-.35,-.05],[.28,-.40]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-athero" data-cap="Atherosclerosis in a piece of arterial wall · tap a step">
+  <div class="ix" data-ix="cvs_patb_athero" data-start="0">
+    <div class="cap"><span>Live · tap a step, or play</span><em>schematic</em></div>
+    <canvas class="plot" style="aspect-ratio:1/.56;background:#fbf7ef"></canvas>
+    <div class="chips"><button class="chip sm" data-v="0">Normal</button><button class="chip sm" data-v="1">1</button><button class="chip sm" data-v="2">2</button><button class="chip sm" data-v="3">3</button><button class="chip sm" data-v="4">4</button><button class="chip sm" data-v="5">5</button><button class="btn" data-a="play">Play all</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{"0":"Normal wall.","1":"Step 1.","2":"Step 2.","3":"Step 3.","4":"Step 4.","5":"Step 5."}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-risk" data-cap="Risk factors for atherosclerotic arterial disease">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 214">
+      <rect x="80" y="6" width="200" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Risk factors</text>
+      <path d="M180 34V44M90 44H270M90 44V52M270 44V52" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="con all age sex fam"><rect x="6" y="52" width="168" height="40" rx="8"/></g>
+      <g class="zn" data-on="ctl all lip htn dm smk ex"><rect x="186" y="52" width="168" height="40" rx="8"/></g>
+      <text class="lbl" x="90" y="69" text-anchor="middle">Constitutional</text><text class="lbl s" x="90" y="83" text-anchor="middle">non-modifiable, major</text>
+      <text class="lbl" x="270" y="69" text-anchor="middle">Potentially controllable</text><text class="lbl s" x="270" y="83" text-anchor="middle">life style and/or pharmacotherapy</text>
+      <g class="zn" data-on="age"><rect x="16" y="102" width="148" height="24" rx="7"/></g>
+      <g class="zn" data-on="sex"><rect x="16" y="132" width="148" height="24" rx="7"/></g>
+      <g class="zn" data-on="fam"><rect x="16" y="162" width="148" height="34" rx="7"/></g>
+      <text class="lbl s" x="90" y="118" text-anchor="middle">Increasing age</text>
+      <text class="lbl s" x="90" y="148" text-anchor="middle">Sex: males &gt; females</text>
+      <text class="lbl s" x="90" y="177" text-anchor="middle">Family history: IHD in patient</text><text class="lbl s" x="90" y="189" text-anchor="middle">or sibling under 55 years</text>
+      <g class="zn" data-on="lip"><rect x="196" y="102" width="148" height="20" rx="7"/></g>
+      <g class="zn" data-on="htn"><rect x="196" y="125" width="148" height="20" rx="7"/></g>
+      <g class="zn" data-on="dm"><rect x="196" y="148" width="148" height="20" rx="7"/></g>
+      <g class="zn" data-on="smk"><rect x="196" y="171" width="70" height="20" rx="7"/></g>
+      <g class="zn" data-on="ex"><rect x="270" y="171" width="74" height="20" rx="7"/></g>
+      <text class="lbl s" x="270" y="116" text-anchor="middle">Dyslipidemias</text>
+      <text class="lbl s" x="270" y="139" text-anchor="middle">Hypertension</text>
+      <text class="lbl s" x="270" y="162" text-anchor="middle">Diabetes mellitus</text>
+      <text class="lbl s" x="231" y="185" text-anchor="middle">Smoking</text>
+      <text class="lbl s" x="307" y="185" text-anchor="middle">Exercise, stress</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="con">Constitutional</button><button class="chip sm" data-v="ctl">Controllable</button><button class="chip sm" data-v="age">Age</button><button class="chip sm" data-v="sex">Sex</button><button class="chip sm" data-v="fam">Family history</button><button class="chip sm" data-v="lip">Hyperlipidaemia</button><button class="chip sm" data-v="htn">Hypertension</button><button class="chip sm" data-v="dm">Diabetes</button><button class="chip sm" data-v="smk">Smoking</button><button class="chip sm" data-v="ex">Exercise</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-flow" data-cap="Pathogenesis of atherosclerosis: the lecture's flow chart">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 250">
+      <rect x="110" y="6" width="140" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Endothelial injury</text>
+      <path d="M180 32V40M90 40H270M90 40V48M270 40V48" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="mono all"><rect x="6" y="48" width="168" height="24" rx="7"/></g>
+      <g class="zn" data-on="mac all"><rect x="6" y="84" width="168" height="34" rx="7"/></g>
+      <g class="zn" data-on="fr all"><rect x="6" y="130" width="80" height="24" rx="7"/></g>
+      <g class="zn" data-on="ox all"><rect x="6" y="166" width="80" height="24" rx="7"/></g>
+      <g class="zn" data-on="cyto all"><rect x="6" y="202" width="80" height="34" rx="7"/></g>
+      <g class="zn" data-on="foam all"><rect x="94" y="166" width="80" height="70" rx="7"/></g>
+      <g class="zn" data-on="plat all"><rect x="186" y="48" width="168" height="24" rx="7"/></g>
+      <g class="zn" data-on="mit all"><rect x="186" y="84" width="168" height="34" rx="7"/></g>
+      <g class="zn" data-on="smc all"><rect x="186" y="130" width="168" height="34" rx="7"/></g>
+      <text class="lbl" x="90" y="64" text-anchor="middle">Adherence of monocytes</text>
+      <text class="lbl s" x="90" y="98" text-anchor="middle">Activated and enter the intima</text><text class="lbl s" x="90" y="110" text-anchor="middle">and change to active macrophages</text>
+      <text class="lbl s" x="46" y="146" text-anchor="middle">Free radicals</text>
+      <text class="lbl s" x="46" y="182" text-anchor="middle">Oxidize LDL</text>
+      <text class="lbl s" x="46" y="216" text-anchor="middle">Cytotoxic to</text><text class="lbl s" x="46" y="228" text-anchor="middle">endothelial cells</text>
+      <text class="lbl s" x="134" y="194" text-anchor="middle">Engulf lipids</text><text class="lbl s" x="134" y="208" text-anchor="middle">→</text><text class="lbl" x="134" y="222" text-anchor="middle">Foamy cells</text>
+      <text class="lbl" x="270" y="64" text-anchor="middle">Adherence of platelets</text>
+      <text class="lbl s" x="270" y="104" text-anchor="middle">Mitogenic factors</text>
+      <text class="lbl s" x="270" y="144" text-anchor="middle">SMCs proliferation</text><text class="lbl s" x="270" y="156" text-anchor="middle">&amp; ECM deposition</text>
+      <path d="M90 72V84M46 118V130M46 154V166M46 190V202M134 118V166M270 72V84M270 118V130" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Whole chart</button><button class="chip sm" data-v="mono">Monocytes</button><button class="chip sm" data-v="ox">Oxidized LDL</button><button class="chip sm" data-v="plat">Platelets</button><button class="chip sm" data-v="smc">SMCs</button><button class="chip sm" data-v="foam">Foam cells</button><button class="chip sm" data-v="mac">Macrophages</button><button class="chip sm" data-v="fr">Free radicals</button><button class="chip sm" data-v="cyto">Cytokines</button><button class="chip sm" data-v="mit">Mitogens</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-htn" data-cap="Classification of systemic hypertension">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 200">
+      <rect x="90" y="6" width="180" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Systemic hypertension</text>
+      <text class="lbl s" x="180" y="48" text-anchor="middle">permanent BP above 140 (systolic) and 90 mmHg (diastolic)</text>
+      <path d="M180 54V62M90 62H270M90 62V70M270 62V70" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <text class="lbl" x="90" y="84" text-anchor="middle">1 · According to the cause</text>
+      <text class="lbl" x="270" y="84" text-anchor="middle">2 · Severity and course</text>
+      <g class="zn" data-on="pri all"><rect x="6" y="94" width="80" height="92" rx="8"/></g>
+      <g class="zn" data-on="sec all"><rect x="94" y="94" width="80" height="92" rx="8"/></g>
+      <g class="zn" data-on="ben all"><rect x="186" y="94" width="80" height="92" rx="8"/></g>
+      <g class="zn" data-on="mal all"><rect x="274" y="94" width="80" height="92" rx="8"/></g>
+      <text class="lbl" x="46" y="112" text-anchor="middle">[A] Primary</text><text class="lbl s" x="46" y="128" text-anchor="middle">essential or</text><text class="lbl s" x="46" y="140" text-anchor="middle">idiopathic</text><text class="lbl s" x="46" y="158" text-anchor="middle">95%</text><text class="lbl s" x="46" y="172" text-anchor="middle">after 40 years</text>
+      <text class="lbl" x="134" y="112" text-anchor="middle">[B] Secondary</text><text class="lbl s" x="134" y="128" text-anchor="middle">or renal</text><text class="lbl s" x="134" y="158" text-anchor="middle">5%</text>
+      <text class="lbl" x="226" y="112" text-anchor="middle">Benign</text><text class="lbl s" x="226" y="128" text-anchor="middle">very common</text><text class="lbl s" x="226" y="140" text-anchor="middle">above 50 years</text><text class="lbl s" x="226" y="158" text-anchor="middle">slow (years)</text><text class="lbl s" x="226" y="172" text-anchor="middle">below 200/100</text>
+      <text class="lbl" x="314" y="112" text-anchor="middle">Malignant</text><text class="lbl s" x="314" y="128" text-anchor="middle">rare</text><text class="lbl s" x="314" y="140" text-anchor="middle">young adults</text><text class="lbl s" x="314" y="158" text-anchor="middle">rapid</text><text class="lbl s" x="314" y="172" text-anchor="middle">e.g. 280/180</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="pri">Primary</button><button class="chip sm" data-v="sec">Secondary</button><button class="chip sm" data-v="ben">Benign</button><button class="chip sm" data-v="mal">Malignant</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-sec" data-cap="Causes of secondary hypertension">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 236">
+      <rect x="90" y="6" width="180" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Secondary hypertension (5%)</text>
+      <g class="zn" data-on="ren all"><rect x="6" y="44" width="168" height="82" rx="8"/></g>
+      <g class="zn" data-on="adr all"><rect x="186" y="44" width="168" height="82" rx="8"/></g>
+      <g class="zn" data-on="cvs all"><rect x="6" y="134" width="110" height="94" rx="8"/></g>
+      <g class="zn" data-on="cer all"><rect x="125" y="134" width="110" height="94" rx="8"/></g>
+      <g class="zn" data-on="bld all"><rect x="244" y="134" width="110" height="94" rx="8"/></g>
+      <text class="lbl" x="90" y="62" text-anchor="middle">1 Renal diseases</text><text class="lbl s" x="90" y="78" text-anchor="middle">Chronic pyelonephritis</text><text class="lbl s" x="90" y="90" text-anchor="middle">Chronic glomerulonephritis</text><text class="lbl s" x="90" y="102" text-anchor="middle">Diabetes mellitus</text><text class="lbl s" x="90" y="114" text-anchor="middle">Some renal tumours</text>
+      <text class="lbl" x="270" y="62" text-anchor="middle">2 Adrenal-mediated</text><text class="lbl s" x="270" y="78" text-anchor="middle">Conn's syndrome</text><text class="lbl s" x="270" y="90" text-anchor="middle">Cushing's syndrome (ACTH)</text><text class="lbl s" x="270" y="102" text-anchor="middle">Pheochromocytoma</text>
+      <text class="lbl" x="61" y="152" text-anchor="middle">3 Cardiovascular</text><text class="lbl s" x="61" y="170" text-anchor="middle">Coarctation</text><text class="lbl s" x="61" y="182" text-anchor="middle">of the aorta</text><text class="lbl s" x="61" y="198" text-anchor="middle">Arteriovenous</text><text class="lbl s" x="61" y="210" text-anchor="middle">shunts</text>
+      <text class="lbl" x="180" y="152" text-anchor="middle">4 Cerebral</text><text class="lbl s" x="180" y="170" text-anchor="middle">↑ intracranial tension:</text><text class="lbl s" x="180" y="182" text-anchor="middle">trauma, tumours,</text><text class="lbl s" x="180" y="194" text-anchor="middle">haemorrhage</text>
+      <text class="lbl" x="299" y="152" text-anchor="middle">5 Blood</text><text class="lbl s" x="299" y="170" text-anchor="middle">especially</text><text class="lbl s" x="299" y="182" text-anchor="middle">polycythaemia</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All five</button><button class="chip sm" data-v="ren">Renal</button><button class="chip sm" data-v="adr">Adrenal</button><button class="chip sm" data-v="cvs">CVS</button><button class="chip sm" data-v="cer">Cerebral</button><button class="chip sm" data-v="bld">Blood</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-bm" data-cap="Benign and malignant hypertension: vessels and causes of death">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 240">
+      <rect x="6" y="6" width="168" height="26" rx="8" fill="#0b1f45"/><text x="90" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Benign hypertension</text>
+      <rect x="186" y="6" width="168" height="26" rx="8" fill="#0b1f45"/><text x="270" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Malignant hypertension</text>
+      <g class="zn" data-on="hy all"><rect x="6" y="40" width="168" height="74" rx="8"/></g>
+      <g class="zn" data-on="hp all"><rect x="186" y="40" width="168" height="44" rx="8"/></g>
+      <g class="zn" data-on="fn all"><rect x="186" y="88" width="168" height="26" rx="8"/></g>
+      <text class="lbl" x="90" y="58" text-anchor="middle">Hyalinosis</text><text class="lbl s" x="90" y="74" text-anchor="middle">homogeneous, pink hyaline</text><text class="lbl s" x="90" y="86" text-anchor="middle">thickening of arteriolar walls,</text><text class="lbl s" x="90" y="98" text-anchor="middle">luminal narrowing</text>
+      <text class="lbl" x="270" y="58" text-anchor="middle">Hyperplastic arteriolosclerosis</text><text class="lbl s" x="270" y="74" text-anchor="middle">"onion-skin" laminated thickening</text>
+      <text class="lbl" x="270" y="105" text-anchor="middle">Fibrinoid necrosis</text>
+      <text class="lbl s" x="180" y="132" text-anchor="middle">Causes of death</text>
+      <g class="zn" data-on="dben all"><rect x="6" y="140" width="168" height="90" rx="8"/></g>
+      <g class="zn" data-on="dmal all"><rect x="186" y="140" width="168" height="90" rx="8"/></g>
+      <text class="lbl s" x="16" y="160">1 Congestive heart failure</text><text class="lbl" x="164" y="160" text-anchor="end">45%</text>
+      <text class="lbl s" x="16" y="180">2 Coronary insuff. / infarction</text><text class="lbl" x="164" y="180" text-anchor="end">45%</text>
+      <text class="lbl s" x="16" y="200">3 Cerebral haemorrhage</text><text class="lbl" x="164" y="200" text-anchor="end">5%</text>
+      <text class="lbl s" x="16" y="220">4 Renal failure</text><text class="lbl" x="164" y="220" text-anchor="end">5%</text>
+      <text class="lbl s" x="196" y="160">1 Renal failure</text><text class="lbl" x="344" y="160" text-anchor="end">95%</text>
+      <text class="lbl s" x="196" y="180">2 Cerebral haemorrhage</text>
+      <text class="lbl s" x="196" y="200">3 Coronary insufficiency</text>
+      <text class="lbl s" x="196" y="220">4 Heart failure</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="hy">Hyalinosis</button><button class="chip sm" data-v="hp">Onion-skin</button><button class="chip sm" data-v="fn">Fibrinoid</button><button class="chip sm" data-v="dben">Deaths, benign</button><button class="chip sm" data-v="dmal">Deaths, malignant</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PATHOLOGY · LECTURE 3</small>
+  <h1>Atherosclerosis and hypertension</h1>
+  <p>Pathology of cardiovascular system part 1 · Associate Prof. Marwa Shakweer · Pathology, ASU/BUC</p>
+  <ul class="toc"><li><a href="#p1">1 Atherosclerosis</a></li><li><a href="#p2">2 Pathogenesis and pathology of atherosclerosis</a></li><li><a href="#p3">3 Hypertension: definition and types</a></li><li><a href="#p4">4 Benign hypertension</a></li><li><a href="#p5">5 Malignant hypertension</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Atherosclerosis</b><span>Definition · importance · risk factors</span></div></div>
+
+<section class="rs" data-fig="athero" data-v="5" data-cap="An atheroma: an intimal plaque protruding into the lumen">
+  <h2><i>1.1</i>Definition</h2>
+  <p><b>Atherosclerosis</b>: it is from Greek root words for <b>"hardening"</b>.</p>
+  <ul>
+    <li>It affects mainly <b>large and medium sized arteries</b>.</li>
+    <li>It is characterized by <b>intimal lesions called atheroma</b> (atheromatous or atherosclerotic plaques), that <b>protrude into vascular lumina</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="athero" data-v="5">
+  <h2><i>1.2</i>Importance</h2>
+  <ul>
+    <li>It is the <b>most frequent and clinically important</b> arterial disease.</li>
+    <li>It causes more morbidity and mortality (<b>roughly half of all deaths</b>) than any other disorder. It is manifested as:
+      <ol type="a"><li>Coronary artery disease.</li><li>Carotid atherosclerotic disease and stroke.</li></ol></li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="risk" data-v="all">
+  <h2><i>1.3</i>Risk factors for atherosclerotic arterial disease</h2>
+  <div class="card" data-fig="risk" data-v="con"><small>Constitutional risk factors: non-modifiable major risk factors</small>
+    <ul>
+      <li data-fig="risk" data-v="age"><b>Increasing age</b></li>
+      <li data-fig="risk" data-v="sex"><b>Sex:</b> males are affected more than females. Female incidence increases after the menopause.</li>
+      <li data-fig="risk" data-v="fam"><b>Family history:</b> history of ischemic heart disease in a patient or a sibling under the age of <b>55 years</b>.</li>
+    </ul>
+  </div>
+  <div class="card" data-fig="risk" data-v="ctl"><small>A) Potentially controllable risk factors: can be controlled by modifying life style and/or by pharmacotherapy</small>
+    <ul>
+      <li data-fig="risk" data-v="lip"><b>Dyslipidemias:</b> is the <b>major risk factor in patients under 45 years</b> of age. It may be due to genetic defects or secondary to other diseases as nephrotic syndrome, diabetes, hypothyroidism or high fat intake.</li>
+      <li data-fig="risk" data-v="htn">Hypertension</li>
+      <li data-fig="risk" data-v="dm">Diabetes mellitus</li>
+      <li data-fig="risk" data-v="smk">Smoking</li>
+      <li data-fig="risk" data-v="ex">Lack of physical exercise and stressful life patterns.</li>
+    </ul>
+  </div>
+  <div class="nb" data-fig="risk" data-v="lip"><b>NB:</b> Any increase in <b>LDL</b> increases the risk for atherosclerosis, but increase in <b>HDL is protective</b> against atherosclerosis (as in premenopausal females).</div>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Pathogenesis and pathology of atherosclerosis</b><span>Reaction to endothelial injury · the flow chart · gross and microscopic · complications</span></div></div>
+
+<section class="rs" data-fig="athero" data-v="0" data-cap="The normal arterial wall">
+  <h2><i>2.1</i>Endothelial injury and the vessel wall</h2>
+  <p>Endothelial injury or dysfunction contributes to pathologic processes including <b>thrombosis</b>, <b>atherosclerosis</b>, and <b>hypertensive vascular lesions</b>.</p>
+  <p data-fig="athero" data-v="3">Smooth muscle cell proliferation and matrix synthesis can help to <b>repair a damaged vessel wall</b> but also can lead to <b>luminal occlusion</b>.</p>
+</section>
+
+<section class="rs" data-fig="athero" data-v="1" data-cap="Step 1: monocytes adhere and enter the intima">
+  <h2><i>2.2</i>Pathogenesis: reaction to endothelial injury</h2>
+  <ol>
+    <li data-fig="athero" data-v="1" data-cap="Step 1: monocytes adhere, imbibe LDL and become macrophages">Non-denuding endothelial injury leads to <b>adherence of blood monocytes</b>, which are activated, imbibe LDL and actively enter the intima and become <b>macrophages</b>.</li>
+    <li data-fig="athero" data-v="2" data-cap="Step 2: oxidised LDL, endothelial loss and platelet microthrombi">Active macrophages release <b>free radicals</b> that <b>oxidise LDL</b>, which is toxic to endothelium, causing <b>endothelial loss</b> and exposure of subendothelial connective tissue to blood components. This leads to <b>platelet adhesion forming microthrombi</b>.</li>
+    <li data-fig="athero" data-v="3" data-cap="Step 3: smooth muscle cells migrate into the intima and proliferate">Platelets release various factors, one of which has been identified as being <b>mitogenic</b>, causing <b>migration of SMCs into the intima</b> and proliferation there.</li>
+    <li data-fig="athero" data-v="4" data-cap="Step 4: macrophages and smooth muscle cells secrete cytokines">Activated macrophages and SMCs secrete numerous <b>cytokines</b>, e.g. <b>PDGF, TNF, FGF and interleukin 1</b>, some of which may also have mitogenic capability.</li>
+    <li data-fig="athero" data-v="5" data-cap="Step 5: LDL accumulates; foam cells form">SMCs, macrophages and matrix <b>accumulate LDL from the plasma</b>, a process that is enhanced by the presence of increased LDL in the blood. SMCs and endothelial cells have <b>LDL receptors</b> on their surfaces.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="flow" data-v="all">
+  <h2><i>2.3</i>The flow chart</h2>
+  <p><b>Endothelial injury</b> leads to two arms:</p>
+  <div class="cards">
+    <div class="card" data-fig="flow" data-v="mono"><small>Adherence of monocytes</small>
+      <ul class="chain"><li data-fig="flow" data-v="mac">Activated and enter the intima and change to active macrophages</li><li data-fig="flow" data-v="fr">Free radicals</li><li data-fig="flow" data-v="ox">Oxidize LDL</li><li data-fig="flow" data-v="cyto">Cytotoxic to endothelial cells</li></ul>
+      <p data-fig="flow" data-v="foam">Macrophages <b>engulf lipids</b> → <b>foamy cells</b>.</p></div>
+    <div class="card" data-fig="flow" data-v="plat"><small>Adherence of platelets</small>
+      <ul class="chain"><li data-fig="flow" data-v="mit">Mitogenic factors</li><li data-fig="flow" data-v="smc">SMCs proliferation &amp; ECM deposition</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="athero" data-v="0" data-cap="The lecture's response-to-injury figure, step by step">
+  <h2><i>2.4</i>Response to injury (the lecture's figure)</h2>
+  <p>The arterial wall: endothelium, intima, media, adventitia.</p>
+  <ol>
+    <li data-fig="athero" data-v="0"><b>Chronic endothelial "injury":</b> hyperlipidemia · hypertension · smoking · homocysteine · hemodynamic factors · toxins · viruses · immune reactions.</li>
+    <li data-fig="athero" data-v="1"><b>Endothelial dysfunction</b> (e.g., increased permeability, leukocyte adhesion), monocyte adhesion and emigration (monocyte, platelet).</li>
+    <li data-fig="athero" data-v="3"><b>Macrophage activation, smooth muscle recruitment.</b></li>
+    <li data-fig="athero" data-v="4"><b>Macrophages and smooth muscle cells engulf lipid</b> (lymphocyte): <b>fatty streak</b>.</li>
+    <li data-fig="athero" data-v="5"><b>Smooth muscle proliferation, collagen and other ECM deposition, extracellular lipid</b> (lymphocyte, collagen, lipid debris): <b>fibrofatty atheroma</b>.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="athero" data-v="5" data-cap="The plaque: a yellow centre of lipid and foam cells">
+  <h2><i>2.5</i>Gross and microscopic picture</h2>
+  <div class="cards">
+    <div class="card"><small>Gross</small>It appears as <b>yellow-white elevation on the intima</b>. The center of the plaque consists of <b>semisolid yellow material</b>.</div>
+    <div class="card"><small>Microscopically</small>They are composed of <b>closely-packed foam cells</b> and <b>lipid containing SMCs</b>.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="athero" data-v="5">
+  <h2><i>2.6</i>Complications of atherosclerosis</h2>
+  <ul>
+    <li><b>Narrowing of the lumen</b> leading to <b>ischemia</b>.</li>
+    <li data-fig="heart" data-v="inf" data-cap="Cut of blood supply: an infarct (pale area in the left ventricular wall)"><b>Complete occlusion</b> leading to cut of blood supply (<b>infarction</b>).</li>
+  </ul>
+  <p>These may be due to <b>thrombosis</b>, <b>hemorrhage of the plaque</b>.</p>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Hypertension: definition and types</b><span>Classification · essential hypertension · secondary hypertension</span></div></div>
+
+<section class="rs" data-fig="htn" data-v="all">
+  <h2><i>3.1</i>Definition and classification</h2>
+  <p><b>Definition:</b> it is a <b>permanent elevation</b> of the blood pressure above <b>140 mm Hg (systolic)</b> and <b>90 mm Hg (diastolic)</b>.</p>
+  <p><b>Classification of systemic hypertension:</b></p>
+  <div class="cards">
+    <div class="card"><small>1 · According to the cause</small>
+      <ul><li data-fig="htn" data-v="pri">[A] Primary, essential or idiopathic (without a known cause)</li><li data-fig="htn" data-v="sec">[B] Secondary or renal</li></ul></div>
+    <div class="card"><small>2 · According to the severity and course</small>Hypertension (primary, secondary) is classified into <b data-fig="htn" data-v="ben">"benign"</b> and <b data-fig="htn" data-v="mal">"malignant"</b>.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="htn" data-v="pri">
+  <h2><i>3.2</i>[A] Primary or essential or idiopathic hypertension</h2>
+  <p>It is the <b>commonest type (95%)</b>, occurring <b>after the age of 40 years</b>.</p>
+  <p><b>Pathogenesis of essential hypertension:</b></p>
+  <ol>
+    <li>The pathogenesis is <b>uncertain</b>. It is proposed to be due to <b>high dietary intake of sodium in a genetically predisposed individual</b>.</li>
+    <li><b>Genetic factors:</b> gene defect in enzymes involved in <b>aldosterone metabolism</b>, leading to
+      <ul class="chain"><li>increased aldosterone secretion</li><li>increased salt and water resorption</li><li>plasma volume expansion</li></ul></li>
+    <li><b>Environmental factors</b>, such as stress, obesity, smoking, physical inactivity, and high levels of salt consumption, <b>modify the impact of genetic determinants</b>.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="sec" data-v="all">
+  <h2><i>3.3</i>[B] Secondary hypertension (5%)</h2>
+  <p>It is secondary to a <b>pre-existing disease</b>, commonly renal (<b>renal hypertension</b>).</p>
+  <p><b>Causes:</b></p>
+  <div class="cards">
+    <div class="card" data-fig="sec" data-v="ren"><small>(1) Renal diseases such as</small><ul><li>Chronic pyelonephritis</li><li>Chronic glomerulonephritis</li><li>Diabetes mellitus</li><li>Some renal tumours</li></ul></div>
+    <div class="card" data-fig="sec" data-v="adr"><small>(2) Adrenal-mediated hypertension</small><ul><li>Conn's syndrome (primary hyperaldosteronism)</li><li>Cushing's syndrome (ACTH)</li><li>Pheochromocytoma (catecholamine secreting neoplasm)</li></ul></div>
+    <div class="card" data-fig="sec" data-v="cvs"><small>(3) Diseases of cardiovascular system</small><ul><li>Coarctation of the aorta</li><li>Arteriovenous shunts</li></ul></div>
+    <div class="card" data-fig="sec" data-v="cer"><small>(4) Cerebral diseases</small>Increased intracranial tension due to trauma, tumours, haemorrhage.</div>
+    <div class="card" data-fig="sec" data-v="bld"><small>(5) Blood diseases</small>Especially polycythaemia.</div>
+  </div>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Benign hypertension</b><span>The hypertensive heart · hyalinosis · causes of death</span></div></div>
+
+<section class="rs" data-fig="htn" data-v="ben">
+  <h2><i>4.1</i>Benign hypertension</h2>
+  <ul>
+    <li>It is a <b>very common</b> disease which occurs <b>above 50 years</b>.</li>
+    <li>It is characterized by a <b>slowly progressive rise (in years)</b> in blood pressure (<b>below 200/100</b>).</li>
+  </ul>
+  <p>The essential organs affected are:</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l3-lvh" data-cap="Concentric left ventricular hypertrophy: thick walls and septum">
+  <h2><i>4.2</i>Heart (hypertensive heart)</h2>
+  <ul>
+    <li data-fig="heart" data-v="l3-lvh">The left ventricle undergoes <b>concentric hypertrophy (walls and septum)</b> in response to the resistance of elevated blood pressure.</li>
+    <li data-fig="heart" data-v="l3-la" data-cap="The walls of the left atrium also become hypertrophic">Walls of <b>left atrium</b> become also <b>hypertrophic</b>.</li>
+  </ul>
+  <div class="nb" data-fig="heart" data-v="l3-lvh"><b>Concentric left ventricular hypertrophy</b> (the lecture's diagram, normal heart vs hypertrophic): decreased distance between valves, decreased ventricular space, increased cardiac muscle.</div>
+</section>
+
+<section class="rs" data-fig="bm" data-v="hy">
+  <h2><i>4.3</i>Arterioles: hyalinosis</h2>
+  <p>The <b>affected small arteries and arterioles</b> in the body, particularly those of the <b>kidney</b>, show <b>hyalinosis</b>.</p>
+  <p>It is marked by <b>homogeneous, pink hyaline thickening</b> of the arteriolar walls, with <b>loss of underlying structural details</b>, and <b>luminal narrowing</b>.</p>
+</section>
+
+<section class="rs" data-fig="bm" data-v="dben">
+  <h2><i>4.4</i>Causes of death in benign hypertension</h2>
+  <ol>
+    <li data-fig="heart" data-v="l3-chf" data-cap="Congestive heart failure: increased work load on the left ventricle"><b>Congestive heart failure (45%)</b> due to increased work load thrown on the left ventricle.</li>
+    <li data-fig="heart" data-v="inf" data-cap="Infarction: pale area in the left ventricular wall"><b>Coronary insufficiency or infarction (45%)</b>.</li>
+    <li data-fig="bm" data-v="dben">Cerebral haemorrhage (5%).</li>
+    <li>Renal failure (5%).</li>
+  </ol>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Malignant hypertension</b><span>Clinical picture · microscopic vascular changes · causes of death</span></div></div>
+
+<section class="rs" data-fig="htn" data-v="mal">
+  <h2><i>5.1</i>Malignant hypertension</h2>
+  <ul>
+    <li>It is a <b>rare</b> disease affecting mainly <b>young adults</b>.</li>
+    <li>It is characterized by a <b>rapidly progressive</b> form of hypertension reaching high levels, e.g. <b>280/180 mmHg</b>.</li>
+    <li>It is accompanied by:
+      <ul><li><b>Severe headache.</b></li><li><b>Eye changes:</b> retinal haemorrhages, exudates and papilloedema.</li><li><b>Severe impairment of the renal function</b> with albuminuria.</li></ul></li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l3-mal" data-cap="In malignant hypertension the heart is usually within normal size">
+  <h2><i>5.2</i>Microscopic vascular changes in malignant hypertension</h2>
+  <p>The <b>heart is usually within normal size</b>.</p>
+  <p data-fig="bm" data-v="hp">The affected small arteries and arterioles in the body, particularly those of the <b>kidney</b>, show the following changes:</p>
+  <ol>
+    <li data-fig="bm" data-v="hp"><b>Hyperplastic arteriolosclerosis.</b> Vessels exhibit <b>"onion-skin," concentric, laminated thickening</b> of arteriolar walls and luminal narrowing. The laminations consist of <b>smooth muscle cells</b> and <b>thickened, reduplicated basement membrane</b>.</li>
+    <li data-fig="bm" data-v="fn"><b>Fibrinoid necrosis</b> of the walls of arterioles and smallest arteries. The vessel walls show a <b>homogenous granular eosinophilic appearance</b>, due to permeation of the necrotic tissue by plasma constituents.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="bm" data-v="dmal">
+  <h2><i>5.3</i>Causes of death in malignant hypertension</h2>
+  <p>The disease is <b>serious and of poor prognosis</b>.</p>
+  <ol><li><b>Renal failure 95%.</b></li><li>Cerebral haemorrhage.</li><li>Coronary insufficiency.</li><li>Heart failure.</li></ol>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

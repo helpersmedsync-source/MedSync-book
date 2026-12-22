@@ -1,0 +1,452 @@
+<!-- Physiology L4 · Cardiac output and venous return. Source: "CVS Med-4 COP VR.pdf" (Medicine 2025 › Semester 3 › CVS › Physiology › Lectures), Dr. Sahar Greish. Reading-book format (see cvs-src/AUTHORING_READER.md). -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"l4-vent":{"p":{},"c":[[0,.0,0],1.40,.06,.10],"l":[["Right ventricle → pulmonary artery",[-.56,-.36,0],[-.28,-.40]],["Left ventricle → aorta",[.55,-.35,-.05],[.30,-.40]]]},
+"l4-lv":{"p":{},"h":2,"c":[[.18,-.10,0],1.25,.25,.10],"l":[["Left ventricle: fills (EDV), then ejects the SV",[.55,-.35,-.05],[.22,-.40]]]},
+"l4-ra":{"p":{},"h":3,"c":[[-.25,.15,0],1.40,-.35,.08],"l":[["Right atrium",[-.40,.40,-.1],[-.34,.26]],["Superior vena cava",[-.43,.92,.02],[.28,.40]],["Inferior vena cava",[-.42,-.92,-.25],[.30,-.30]]]},
+"l4-rv":{"p":{},"h":4,"c":[[-.20,-.10,0],1.30,-.25,.08],"l":[["Right ventricle expands",[-.56,-.36,0],[-.26,-.40]],["Tricuspid valve",[-.40,.035,-.03],[-.30,.34]]]},
+"l4-lung":{"p":{"lung":1},"h":13,"c":[[0,.45,-.6],2.75,.04,.06],"l":[["Lungs",[1.35,.75,-.35],[.24,.40]],["Pulmonary artery",[.07,.46,.31],[-.34,-.30]]]},
+"l4-left":{"p":{},"h":2,"c":[[.25,.05,0],1.30,.30,.10],"l":[["Left atrium",[.66,.50,-.1],[.30,.38]],["Left ventricle: walls expand more",[.55,-.35,-.05],[.26,-.40]]]},
+"l4-ao":{"p":{},"h":5,"c":[[.10,.40,0],1.45,.15,.10],"l":[["Aorta: more blood ejected (↑ SV)",[0,.50,.10],[-.34,.34]]]},
+"l4-aft":{"p":{},"c":[[0,.14,.02],.95,.05,.16],"l":[["Aortic valve",[.121,.10,.018],[.34,.30]],["Pulmonary valve",[-.103,.085,.085],[-.36,.30]]]},
+"l4-sym":{"p":{},"rate":.7,"c":[[0,.12,0],1.36,.10,.10],"l":[["Sympathetic: whole the heart",[.55,-.35,-.05],[.28,-.38]],["↑↑ heart rate",[-.56,-.36,0],[-.30,-.38]]]},
+"l4-para":{"p":{},"rate":1.9,"c":[[0,.38,0],1.20,.08,.20],"l":[["Right atrium",[-.40,.40,-.1],[-.34,.30]],["Left atrium",[.66,.50,-.1],[.30,.34]]]},
+"l4-vr":{"p":{},"h":4,"c":[[-.20,.05,0],1.45,-.30,.08],"l":[["Superior vena cava",[-.43,.92,.02],[.28,.38]],["Right atrium",[-.40,.40,-.1],[-.36,.24]],["Right ventricle",[-.56,-.36,0],[-.28,-.38]],["Inferior vena cava",[-.42,-.92,-.25],[.30,-.30]]]},
+"l4-ej":{"p":{},"c":[[0,.10,0],1.25,.05,.14],"l":[["Atrioventricular ring (mitral)",[.375,.035,-.04],[.32,.30]],["Atrioventricular ring (tricuspid)",[-.40,.035,-.03],[-.32,.30]]]},
+"l4-fill":{"p":{},"h":11,"c":[[-.15,.05,0],1.10,-.15,.12],"l":[["Right atrium",[-.40,.40,-.1],[-.34,.30]],["Blood flows into the ventricle",[-.30,-.35,-.1],[-.26,-.38]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-parts" data-cap="Functional parts of the circulation">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 170">
+      <rect x="80" y="8" width="200" height="28" rx="8" fill="#0b1f45"/><text x="180" y="26" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Functional parts of the circulation</text>
+      <path d="M68 78H76M140 78H148M212 78H220M284 78H292" stroke="#9aa5b8" stroke-width="1.6" fill="none"/>
+      <path d="M73 74L77 78L73 82M145 74L149 78L145 82M217 74L221 78L217 82M289 74L293 78L289 82" stroke="#9aa5b8" stroke-width="1.6" fill="none"/>
+      <g class="zn" data-on="art all"><rect x="4" y="58" width="64" height="40" rx="8"/></g>
+      <g class="zn" data-on="aro all"><rect x="76" y="58" width="64" height="40" rx="8"/></g>
+      <g class="zn" data-on="cap all"><rect x="148" y="58" width="64" height="40" rx="8"/></g>
+      <g class="zn" data-on="vnl all"><rect x="220" y="58" width="64" height="40" rx="8"/></g>
+      <g class="zn" data-on="vn all"><rect x="292" y="58" width="64" height="40" rx="8"/></g>
+      <text class="lbl" x="36" y="82" text-anchor="middle">Arteries</text><text class="lbl" x="108" y="82" text-anchor="middle">Arterioles</text>
+      <text class="lbl" x="180" y="82" text-anchor="middle">Capillaries</text><text class="lbl" x="252" y="82" text-anchor="middle">Venules</text><text class="lbl" x="324" y="82" text-anchor="middle">Veins</text>
+      <text class="lbl s" x="36" y="116" text-anchor="middle">transport</text><text class="lbl s" x="36" y="127" text-anchor="middle">under high</text><text class="lbl s" x="36" y="138" text-anchor="middle">pressure</text>
+      <text class="lbl s" x="108" y="116" text-anchor="middle">control</text><text class="lbl s" x="108" y="127" text-anchor="middle">conduits</text>
+      <text class="lbl s" x="180" y="116" text-anchor="middle">exchange</text>
+      <text class="lbl s" x="252" y="116" text-anchor="middle">collect</text>
+      <text class="lbl s" x="324" y="116" text-anchor="middle">conduits to</text><text class="lbl s" x="324" y="127" text-anchor="middle">the heart ·</text><text class="lbl s" x="324" y="138" text-anchor="middle">major reservoir</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All five</button><button class="chip sm" data-v="art">Arteries</button><button class="chip sm" data-v="aro">Arterioles</button><button class="chip sm" data-v="cap">Capillaries</button><button class="chip sm" data-v="vnl">Venules</button><button class="chip sm" data-v="vn">Veins</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-cop" data-cap="COP = SV × HR · slide the heart rate and the volumes; tap Lecture values">
+  <div class="ix" data-ix="cvs_phyb_cop">
+    <div class="cap"><span>Live · slide the determinants</span><em>volumes drawn to scale; beat shape schematic</em></div>
+    <canvas class="plot" data-k="cv"></canvas>
+    <div class="sl"><span>Heart rate</span><span data-k="hrv">70 beats/min</span></div>
+    <input type="range" min="40" max="180" value="70" data-k="hr" aria-label="Heart rate">
+    <div class="sl"><span>End-diastolic volume</span><span data-k="edvv">120 mL</span></div>
+    <input type="range" min="80" max="170" value="120" data-k="edv" aria-label="End-diastolic volume">
+    <div class="sl"><span>End-systolic volume</span><span data-k="esvv">50 mL</span></div>
+    <input type="range" min="20" max="110" value="50" data-k="esv" aria-label="End-systolic volume">
+    <div class="read"><div><small>Stroke volume</small><b data-k="sv">–</b></div><div><small>Cardiac output</small><b data-k="co">–</b></div><div><small>Ejection fraction</small><b data-k="ef">–</b></div></div>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="lec">Lecture values</button></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</div>
+
+<div class="fig" id="f-dist" data-cap="Where the cardiac output goes (the lecture's figure)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 210">
+      <g class="zn" data-on="pul all"><rect x="4" y="6" width="352" height="54" rx="10"/></g>
+      <text class="lbl" x="40" y="30" text-anchor="middle">Right heart</text><text class="lbl s" x="112" y="22" text-anchor="middle">Pulmonary artery</text><text class="lbl s" x="112" y="34" text-anchor="middle">100%</text>
+      <rect x="152" y="16" width="56" height="24" rx="6" fill="#dbeafa" stroke="#9ab8dc"/><text class="lbl" x="180" y="32" text-anchor="middle">Lungs</text>
+      <text class="lbl s" x="250" y="22" text-anchor="middle">Pulmonary vein</text><text class="lbl" x="320" y="30" text-anchor="middle">Left heart</text>
+      <path d="M74 28H146M212 28H286" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <text class="lbl s" x="320" y="50" text-anchor="middle">Aorta 100% ↓</text><text class="lbl s" x="40" y="50" text-anchor="middle">↑ Vena cava 100%</text>
+      <g class="zn" data-on="sys all"><rect x="4" y="68" width="352" height="136" rx="10"/></g>
+      <text class="lbl s" x="70" y="84" text-anchor="middle">VEINS</text><text class="lbl s" x="290" y="84" text-anchor="middle">ARTERIES</text>
+      <text class="lbl" x="140" y="104" text-anchor="middle">Cerebral</text><text class="lbl" x="220" y="104" text-anchor="middle">15%</text>
+      <text class="lbl" x="140" y="122" text-anchor="middle">Coronary</text><text class="lbl" x="220" y="122" text-anchor="middle">5%</text>
+      <text class="lbl" x="140" y="140" text-anchor="middle">Renal</text><text class="lbl" x="220" y="140" text-anchor="middle">25%</text>
+      <text class="lbl" x="140" y="158" text-anchor="middle">Gastrointestinal</text><text class="lbl" x="220" y="158" text-anchor="middle">25%</text>
+      <text class="lbl" x="140" y="176" text-anchor="middle">Skeletal muscle</text><text class="lbl" x="220" y="176" text-anchor="middle">25%</text>
+      <text class="lbl" x="140" y="194" text-anchor="middle">Skin</text><text class="lbl" x="220" y="194" text-anchor="middle">5%</text>
+      <path d="M290 92V196M70 92V196" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Both circuits</button><button class="chip sm" data-v="pul">To the lungs</button><button class="chip sm" data-v="sys">Systemic beds</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-var" data-cap="Variations of the cardiac output">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 200">
+      <rect x="110" y="6" width="140" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Variations of the C.O.P</text>
+      <path d="M180 34V44M90 44H270M90 44V54M270 44V54" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="phys all"><rect x="6" y="54" width="168" height="140" rx="10"/></g>
+      <g class="zn" data-on="up all"><rect x="186" y="54" width="168" height="64" rx="10"/></g>
+      <g class="zn" data-on="down all"><rect x="186" y="124" width="168" height="70" rx="10"/></g>
+      <text class="lbl" x="90" y="72" text-anchor="middle">A · Physiological</text>
+      <text class="lbl s" x="90" y="90" text-anchor="middle">Muscular exercise ↑ about 6 folds</text><text class="lbl s" x="90" y="104" text-anchor="middle">Pregnancy ↑ about 2 folds</text>
+      <text class="lbl s" x="90" y="118" text-anchor="middle">Hot environment ↑ about 30%</text><text class="lbl s" x="90" y="132" text-anchor="middle">After meals ↑ about 30%</text>
+      <text class="lbl s" x="90" y="146" text-anchor="middle">Recumbent ↑ about 20% than standing</text><text class="lbl s" x="90" y="160" text-anchor="middle">Anxiety, excitement ↑</text>
+      <text class="lbl s" x="90" y="174" text-anchor="middle">Adult &gt; children · female &lt; male</text>
+      <text class="lbl" x="270" y="72" text-anchor="middle">B · Pathological increase</text>
+      <text class="lbl s" x="270" y="90" text-anchor="middle">Hyperthyroidism · anemia · fever</text><text class="lbl s" x="270" y="104" text-anchor="middle">(hyperdynamic circulation)</text>
+      <text class="lbl" x="270" y="142" text-anchor="middle">B · Pathological decrease</text>
+      <text class="lbl s" x="270" y="158" text-anchor="middle">Hypothyroidism · heart failure</text><text class="lbl s" x="270" y="170" text-anchor="middle">rapid arrhythmias · coronary thrombosis, MI</text><text class="lbl s" x="270" y="182" text-anchor="middle">↓ blood volume (shock, hemorrhage)</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="phys">Physiological</button><button class="chip sm" data-v="up">Pathological ↑</button><button class="chip sm" data-v="down">Pathological ↓</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-reg" data-cap="Regulation of the COP, and the determinants of cardiac output (Figure 1-22)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 210">
+      <rect x="110" y="6" width="140" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Regulation of the COP</text>
+      <path d="M180 34V44M90 44H270M90 44V54M270 44V54" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <text class="lbl" x="90" y="66" text-anchor="middle">Intrinsic regulation</text><text class="lbl" x="270" y="66" text-anchor="middle">Extrinsic regulation</text>
+      <g class="zn" data-on="pre all"><rect x="10" y="74" width="76" height="30" rx="8"/></g>
+      <g class="zn" data-on="aft all"><rect x="94" y="74" width="76" height="30" rx="8"/></g>
+      <g class="zn" data-on="nerv all"><rect x="190" y="74" width="76" height="30" rx="8"/></g>
+      <g class="zn" data-on="horm all"><rect x="274" y="74" width="76" height="30" rx="8"/></g>
+      <text class="lbl s" x="48" y="93" text-anchor="middle">A · Preload</text><text class="lbl s" x="132" y="93" text-anchor="middle">B · Afterload</text>
+      <text class="lbl s" x="228" y="93" text-anchor="middle">A · Nervous</text><text class="lbl s" x="312" y="93" text-anchor="middle">B · Hormonal</text>
+      <path d="M10 122H350" stroke="#e3e7ef" stroke-width="1"/>
+      <g class="zn" data-on="det all"><rect x="6" y="130" width="348" height="74" rx="10"/></g>
+      <text class="lbl s" x="44" y="148" text-anchor="middle">Afterload (−)</text><text class="lbl s" x="44" y="168" text-anchor="middle">Preload (+)</text><text class="lbl s" x="44" y="188" text-anchor="middle">Contractility (+)</text>
+      <path d="M84 146L120 162M84 166H120M84 186L120 170" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <rect x="124" y="152" width="64" height="24" rx="6" fill="#fde2dc" stroke="#e3b0a4"/><text class="lbl s" x="156" y="168" text-anchor="middle">Stroke volume</text>
+      <text class="lbl" x="196" y="168" text-anchor="middle">×</text>
+      <rect x="204" y="152" width="56" height="24" rx="6" fill="#fde2dc" stroke="#e3b0a4"/><text class="lbl s" x="232" y="168" text-anchor="middle">Heart rate</text>
+      <text class="lbl" x="268" y="168" text-anchor="middle">=</text>
+      <rect x="276" y="152" width="70" height="24" rx="6" fill="#dbeafa" stroke="#9ab8dc"/><text class="lbl s" x="311" y="168" text-anchor="middle">Cardiac output</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="pre">Preload</button><button class="chip sm" data-v="aft">Afterload</button><button class="chip sm" data-v="nerv">Nervous</button><button class="chip sm" data-v="horm">Hormonal</button><button class="chip sm" data-v="det">Determinants</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-starling" data-cap="Frank–Starling: fill the left ventricle (curve shape schematic)">
+  <div class="ix" data-ix="cvs_phyb_curves" data-mode="starling">
+    <div class="cap"><span>Live · fill the left ventricle</span><em>curve shape schematic; the lecture's numbers shaded</em></div>
+    <canvas class="plot" data-k="cv"></canvas>
+    <div class="sl"><span>LV end-diastolic volume</span><span data-k="edvv">120 mL</span></div>
+    <input type="range" min="60" max="230" value="120" data-k="edv" aria-label="Left ventricular end-diastolic volume">
+    <div class="read"><div><small>LV-EDV</small><b data-k="lv">–</b></div><div><small>LV systolic pressure</small><b data-k="ps">–</b></div><div><small>Contractility</small><b data-k="ct">–</b></div></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</div>
+
+<div class="fig" id="f-pv" data-cap="Changes in the ventricular pressure–volume loop (schematic, after Figure 1-26)">
+  <div class="ix" data-ix="cvs_phyb_curves" data-mode="pv">
+    <div class="cap"><span>Live · change one thing</span><em>loops schematic, after the lecture's figure</em></div>
+    <canvas class="plot" data-k="cv"></canvas>
+    <div class="row" style="justify-content:center"><div class="seg" data-k="st"><button class="on" data-v="n">Normal</button><button data-v="pre">↑ Preload</button><button data-v="aft">↑ Afterload</button><button data-v="con">↑ Contractility</button></div></div>
+    <div class="read"><div><small>Stroke volume</small><b data-k="sv">–</b></div><div><small>ESV</small><b data-k="esv">–</b></div><div><small>Ejection fraction</small><b data-k="ef">–</b></div></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</div>
+
+<div class="fig" id="f-vr" data-cap="Factors affecting venous return">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 200">
+      <rect x="120" y="6" width="120" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">↑ Venous return</text>
+      <path d="M180 34V44M90 44H270M90 44V54M270 44V54" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <text class="lbl" x="90" y="66" text-anchor="middle">↓ CVP</text><text class="lbl" x="270" y="66" text-anchor="middle">↑ PVP</text>
+      <g class="zn" data-on="th all cvp"><rect x="14" y="76" width="152" height="40" rx="8"/></g>
+      <g class="zn" data-on="ca all cvp"><rect x="14" y="124" width="152" height="40" rx="8"/></g>
+      <g class="zn" data-on="mu all pvp"><rect x="194" y="76" width="152" height="24" rx="7"/></g>
+      <g class="zn" data-on="ar all pvp"><rect x="194" y="106" width="152" height="24" rx="7"/></g>
+      <g class="zn" data-on="vm all pvp"><rect x="194" y="136" width="152" height="24" rx="7"/></g>
+      <g class="zn" data-on="bv all pvp"><rect x="194" y="166" width="152" height="24" rx="7"/></g>
+      <text class="lbl s" x="90" y="93" text-anchor="middle">1 · Thoracic pump</text><text class="lbl s" x="90" y="106" text-anchor="middle">(inspiration)</text>
+      <text class="lbl s" x="90" y="141" text-anchor="middle">2 · Cardiac suction</text><text class="lbl s" x="90" y="154" text-anchor="middle">(rapid ejection &amp; rapid filling)</text>
+      <text class="lbl s" x="270" y="92" text-anchor="middle">3 · Muscle pump</text><text class="lbl s" x="270" y="122" text-anchor="middle">4 · Arterial pulsations</text>
+      <text class="lbl s" x="270" y="152" text-anchor="middle">5 · Venomotor tone</text><text class="lbl s" x="270" y="182" text-anchor="middle">6 · Blood volume</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All six</button><button class="chip sm" data-v="cvp">↓ CVP</button><button class="chip sm" data-v="pvp">↑ PVP</button><button class="chip sm" data-v="th">1</button><button class="chip sm" data-v="ca">2</button><button class="chip sm" data-v="mu">3</button><button class="chip sm" data-v="ar">4</button><button class="chip sm" data-v="vm">5</button><button class="chip sm" data-v="bv">6</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-func" data-cap="Cardiac function curves: the ventricular and the vascular curve cross at the operating point (shapes schematic)">
+  <div class="ix" data-ix="cvs_phyb_curves" data-mode="func">
+    <div class="cap"><span>Live · change the heart, then the veins</span><em>curve shapes schematic</em></div>
+    <canvas class="plot" data-k="cv"></canvas>
+    <div class="row" style="justify-content:center;gap:.3em;flex-wrap:wrap"><div class="seg" data-k="hz"><button data-v="hypo">Hypo-effective</button><button class="on" data-v="n">Normal heart</button><button data-v="hyper">Hyper-effective</button></div><div class="seg" data-k="vs"><button data-v="lo">↓ Volume</button><button class="on" data-v="n">Normal veins</button><button data-v="hi">↑ Volume</button></div></div>
+    <div class="read"><div><small>CO = VR at A</small><b data-k="op">–</b></div><div><small>Right atrial pressure</small><b data-k="rap">–</b></div><div><small>Filling pressure</small><b data-k="ms">–</b></div></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PHYSIOLOGY · LECTURE 4</small>
+  <h1>Cardiac output and venous return</h1>
+  <p>Dr. Sahar Greish · Professor of Physiology</p>
+  <ul class="toc"><li><a href="#p1">1 Functional parts of the circulation</a></li><li><a href="#p2">2 Cardiac output</a></li><li><a href="#p3">3 Variations of the C.O.P</a></li><li><a href="#p4">4 Regulation of the COP</a></li><li><a href="#p5">5 Venous return</a></li><li><a href="#p6">6 Cardiac function curves</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Functional parts of the circulation</b><span>Arteries → arterioles → capillaries → venules → veins</span></div></div>
+
+<section class="rs" data-fig="parts" data-v="all">
+  <h2><i>1.1</i>Arteries → arterioles → capillaries → venules → veins</h2>
+  <div class="cards">
+    <div class="card" data-fig="parts" data-v="art"><small>Arteries</small>Transport blood <b>under high pressure</b> to the tissues. (For this reason, the arteries have <b>strong vascular walls</b>, and blood flows at a <b>high velocity</b> in the arteries.)</div>
+    <div class="card" data-fig="parts" data-v="aro"><small>Arterioles</small>The last small branches of the arterial system; they act as <b>control conduits</b> through which blood is released into the capillaries. The arteriole has a <b>strong muscular wall</b> that can close the arteriole completely or can, by relaxing, dilate it severalfold, thus having the capability of vastly altering blood flow in tissue bed in response to the need of the tissue.</div>
+    <div class="card" data-fig="parts" data-v="cap"><small>Capillaries</small>Function is to <b>exchange</b> fluid, nutrients, electrolytes, hormones, and other substances between the blood and the interstitial fluid. Therefore, the capillary walls are <b>very thin</b> and have <b>capillary pores</b> permeable to water and other small molecular substances.</div>
+    <div class="card" data-fig="parts" data-v="vnl"><small>Venules</small><b>Collect</b> blood from the capillaries, and they gradually coalesce into progressively larger veins.</div>
+    <div class="card" data-fig="parts" data-v="vn"><small>Veins</small><ol><li>Function as <b>conduits for transport</b> of blood from the venules back to the heart.</li><li>They serve as a <b>major reservoir</b> of extra blood.</li></ol></div>
+  </div>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Cardiac output</b><span>Definitions · where it goes · measurement · the two determinants</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="l4-vent" data-cap="Each ventricle pumps the cardiac output: the right into the pulmonary artery, the left into the aorta">
+  <h2><i>2.1</i>Cardiac output (COP)</h2>
+  <ul>
+    <li>It is the volume of blood pumped by <b>right or left ventricle/minute</b>. Normally it equals <b>5 L/minute</b> under basal or resting conditions.</li>
+    <li>As long as the COP is satisfactory to body needs, the heart is considered <b>functionally normal</b>.</li>
+    <li><b>Cardiac index (CI)</b> is cardiac output/body surface area. It equals <b>3.2 L/min/m²</b>.</li>
+    <li>Body surface area is an important determinant of <b>metabolic rate</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="cop" data-cap="COP = SV × HR · tap Lecture values: 70 mL × 70 beats/min">
+  <h2><i>2.2</i>Definitions</h2>
+  <div class="cards">
+    <div class="card"><small>Cardiac output</small>The volume of blood pumped by <b>each ventricle per minute</b> = (SV × heart rate).</div>
+    <div class="card" data-fig="heart" data-v="l4-lv" data-cap="The left ventricle fills to the end-diastolic volume, then ejects the stroke volume"><small>Stroke volume (SV)</small>The amount of blood ejected by the ventricle in one beat, <b>∼70 mL</b>.<br>S.V = end diastolic volume (E.D.V) − end systolic volume (E.S.V)<br><b>S.V = 120 − 50 = 70 mL</b></div>
+    <div class="card" data-fig="cop" data-cap="COP = 70 mL × 70 beats/min, about 5 L/min"><small>So</small>C.O.P = 70 × 70 = about <b>5 liters/min</b>.</div>
+    <div class="card" data-fig="cop" data-cap="Ejection fraction = SV ÷ EDV"><small>Ejection fraction</small>The proportion of EDV that is ejected (SV / EDV) = 70/120 = <b>60%</b>. It is a <b>sensitive indicator of myocardial contractility</b>.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="dist" data-v="all">
+  <h2><i>2.3</i>Where the cardiac output goes (the lecture's figure)</h2>
+  <div class="cards">
+    <div class="card" data-fig="dist" data-v="pul"><small>Right heart</small>Right atrium → tricuspid valve → right ventricle → pulmonic valve → pulmonary artery (<b>100%</b>) → lungs → pulmonary vein → left heart.</div>
+    <div class="card" data-fig="dist" data-v="sys"><small>Left heart</small>Left atrium → mitral valve → left ventricle → aortic valve → aorta (<b>100%</b>) → arteries → the systemic beds → veins → vena cava (<b>100%</b>) → right heart.</div>
+  </div>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Systemic bed</th><th>Share</th></tr>
+    <tr data-fig="dist" data-v="sys"><td>Cerebral</td><td>15%</td></tr>
+    <tr><td>Coronary</td><td>5%</td></tr>
+    <tr><td>Renal</td><td>25%</td></tr>
+    <tr><td>Gastrointestinal</td><td>25%</td></tr>
+    <tr><td>Skeletal muscle</td><td>25%</td></tr>
+    <tr><td>Skin</td><td>5%</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="cop" data-cap="Change the heart rate or the stroke volume: the cardiac output changes">
+  <h2><i>2.4</i>Measurement of the C.O.P · the two determinants</h2>
+  <p>C.O.P is measured by <b>echocardiography</b> (noninvasive).</p>
+  <div class="nb"><b>Cardiac output = SV × HR</b></div>
+  <ul>
+    <li data-fig="reg" data-v="det">The two determinants of COP are <b>stroke volume &amp; HR</b>.</li>
+    <li data-fig="cop">Alterations in cardiac output can be brought about by alterations in <b>either or both</b> determinants.</li>
+  </ul>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Variations of the C.O.P</b><span>A · Physiological · B · Pathological</span></div></div>
+
+<section class="rs" data-fig="var" data-v="phys">
+  <h2><i>3.1</i>A · Physiological variations of the C.O.P</h2>
+  <ul>
+    <li><b>Age:</b> in adult more than children due to more blood volume.</li>
+    <li><b>Sex:</b> in female less than male due to less blood volume.</li>
+    <li><b>Muscular exercise:</b> ↑ HR and S.V → ↑ C.O.P by about <b>6 folds</b>.</li>
+    <li><b>In pregnancy:</b> C.O.P increases by about <b>2 folds</b>.</li>
+    <li><b>Exposure to hot environment:</b> the C.O.P increases by about <b>30%</b>.</li>
+    <li><b>After meals:</b> the C.O.P increases by about <b>30%</b>.</li>
+    <li><b>In the recumbent position:</b> the C.O.P increases by about <b>20%</b> than in the standing position due to increased V.R.</li>
+    <li><b>Anxiety and excitement</b> leads to increased C.O.P due to increased secretion of catecholamine.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="var" data-v="up">
+  <h2><i>3.2</i>B · Pathological variations of the C.O.P</h2>
+  <div class="cards">
+    <div class="card" data-fig="var" data-v="up"><small>Pathological increase in C.O.P</small>C.O.P increases in the following pathological conditions (<b>hyperdynamic circulation</b> is abnormally increased circulatory volume):<ul><li>Hyperthyroidism, due to increased metabolic rate</li><li>Anemia</li><li>Fever</li></ul></div>
+    <div class="card" data-fig="var" data-v="down"><small>Pathological decrease in C.O.P</small>C.O.P decreased in the following pathological conditions:<ul><li>Hypothyroidism</li><li>Heart failure</li><li>Rapid arrhythmias</li><li>Coronary thrombosis and myocardial infarction</li><li>Decreased blood volume as in shock &amp; hemorrhage</li></ul></div>
+  </div>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Regulation of the COP</b><span>Preload · Frank–Starling · afterload · pressure–volume loops · nerves · hormones and drugs</span></div></div>
+
+<section class="rs" data-fig="reg" data-v="all">
+  <h2><i>4.1</i>Intrinsic and extrinsic regulation</h2>
+  <div class="cards">
+    <div class="card" data-fig="reg" data-v="pre"><small>Intrinsic regulation</small>A. Preload<br>B. Afterload</div>
+    <div class="card" data-fig="reg" data-v="nerv"><small>Extrinsic regulation</small>A. Nervous control<br>B. Hormonal control</div>
+  </div>
+  <div class="nb" data-fig="reg" data-v="det"><b>Figure 1-22:</b> The determinants of cardiac output are stroke volume (SV) and heart rate. SV is <b>directly</b> proportional to contractility and preload and <b>indirectly</b> proportional to afterload.</div>
+</section>
+
+<section class="rs" data-fig="reg" data-v="pre">
+  <h2><i>4.2</i>a. Preload</h2>
+  <ul>
+    <li>It is the volume of blood that leads to <b>ventricular stretch at the end of diastole</b> (before contraction).</li>
+    <li>The force of contraction is <b>directly proportional</b> to preload.</li>
+    <li>It is related to <b>EDV</b>.</li>
+  </ul>
+  <div class="nb" data-fig="starling"><b>Frank Starling law of the heart (length–tension relationship)</b> · relationship between preload &amp; muscle contraction: “<b>Within limits</b>, the force of muscle contraction (degree of active muscle tension) is directly proportional to the initial muscle length.”</div>
+  <p><b>Preload depends on:</b></p>
+  <ul><li>Venous return</li><li>Left ventricular end-diastolic volume (EDV)</li><li>Left ventricular end-diastolic pressure (EDP)</li></ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l4-ra" data-cap="Increased venous return raises the right atrial pressure">
+  <h2><i>4.3</i>From more venous return to more stroke volume</h2>
+  <ul class="chain">
+    <li data-fig="heart" data-v="l4-ra" data-cap="Increased venous return raises the right atrial pressure">Increased V.R → increased right atrial pressure</li>
+    <li data-fig="heart" data-v="l4-rv" data-cap="More force moves blood into the right ventricle, which expands">↑ Force moving blood into the ventricle → expansion of the right ventricle</li>
+    <li data-fig="heart" data-v="l4-lung" data-cap="The right ventricle pumps more blood to the lungs">Pumping more blood to the lungs</li>
+    <li data-fig="heart" data-v="l4-left" data-cap="More blood flows to the left atrium and left ventricle">More blood flow to the left atrium and left ventricle with more expansion of its walls and more force of contraction</li>
+    <li data-fig="heart" data-v="l4-ao" data-cap="More blood is ejected into the aorta: the stroke volume rises">Ejection of more blood into the aorta &amp; ↑ S.V</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="starling" data-cap="Slide LV-EDV up to 150–170 mL, then beyond 170 mL">
+  <h2><i>4.4</i>The limits: left ventricular end-diastolic volume</h2>
+  <ul class="chain">
+    <li>Increase LV-EDV up to <b>150–170 ml</b> → increase left ventricle contractility → increase left ventricular systolic pressure to <b>250–300 mmHg</b>.</li>
+    <li>Increase LV-EDV <b>more than 170 ml</b> → decrease LV contractility → decrease LV systolic pressure.</li>
+  </ul>
+  <div class="nb"><b>Fig. 4.21 · Systolic and diastolic left ventricular pressure–volume curves.</b> The systolic curve shows active pressure as a function of end-diastolic volume (fiber length). The diastolic curve shows passive pressure as a function of end-diastolic volume. (In the figure the systolic curve peaks near 250 mmHg at about 150 ml.)</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l4-aft" data-cap="Afterload: the resistance the ventricles must overcome to open the aortic and pulmonary valves">
+  <h2><i>4.5</i>b. Afterload</h2>
+  <ul>
+    <li>It is the amount of <b>resistance</b> against which the ventricles must contract to <b>open aortic or pulmonary valves</b> to eject blood.</li>
+    <li>The force of contraction is <b>inversely proportional</b> to afterload.</li>
+    <li>It is related to <b>aortic &amp; pulmonary pressures</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="pv" data-v="n">
+  <h2><i>4.6</i>Changes in ventricular pressure–volume loops</h2>
+  <p>Figure 1-26: effect of increased contractility, afterload, and preload on the pressure–volume loop (EDV, end-diastolic volume; EF, ejection fraction; ESV, end-systolic volume; SV, stroke volume).</p>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Change</th><th>Effect on the loop</th></tr>
+    <tr data-fig="pv" data-v="pre"><td>↑ Preload</td><td>↑ SV</td></tr>
+    <tr data-fig="pv" data-v="aft"><td>↑ Afterload (↑ aortic pressure)</td><td>↓ SV · ↑ ESV</td></tr>
+    <tr data-fig="pv" data-v="con"><td>↑ Contractility</td><td>↑ SV · ↑ EF · ↓ ESV</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l4-sym" data-cap="Sympathetic: supplies the whole heart; ↑↑ heart rate">
+  <h2><i>4.7</i>Autonomic nervous system regulatory mechanism</h2>
+  <p>The heart is supplied by both sympathetic and parasympathetic nerves.</p>
+  <div class="scroll"><table class="rt2">
+    <tr><th></th><th>Sympathetic innervation</th><th>Parasympathetic innervation</th></tr>
+    <tr><td>Origin</td><td>T1–T4</td><td>Dorsal vagal nucleus</td></tr>
+    <tr><td>Relay</td><td>3 cervical ganglia &amp; upper 4 thoracic ganglia</td><td>Terminal ganglia</td></tr>
+    <tr data-fig="heart" data-v="l4-para" data-cap="Parasympathetic: supplies the atria only; ↓↓ heart rate"><td>Supply</td><td>Whole the heart</td><td>Atria only</td></tr>
+    <tr data-fig="heart" data-v="l4-sym" data-cap="Sympathetic: ↑↑ heart rate, force, conduction and O₂ utilization"><td>Effect</td><td>1 ↑↑ heart rate<br>2 ↑↑ force of contraction<br>3 ↑↑ rate of conduction<br>4 ↑↑ O₂ utilization by the heart</td><td>1 ↓↓ heart rate<br>2 ↓↓ contractility<br>3 ↓↓ conductivity<br>4 ↓↓ O₂ consumption by the cardiac muscle</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="reg" data-v="horm">
+  <h2><i>4.8</i>Hormonal &amp; drugs regulatory mechanism</h2>
+  <ul>
+    <li><b>Glucagon</b> increases the force of cardiac contraction by increasing the level of <b>cyclic AMP</b> in the cardiac muscle.</li>
+    <li><b>Thyroxine</b> increases the force of cardiac contraction &amp; heart rate.</li>
+    <li><b>Catecholamine</b> increases the force of cardiac contraction &amp; heart rate.</li>
+    <li><b>Xanthines</b> such as caffeine increase the force of cardiac contraction by <b>inhibiting the breakdown of cyclic AMP</b>.</li>
+    <li><b>Digitalis</b> increases the force of cardiac contraction by increasing the entry of <b>Ca²⁺</b> into the cardiac muscle fibers.</li>
+    <li><b>Procainamide, and barbiturates</b>, decrease myocardial contraction.</li>
+  </ul>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Venous return</b><span>Functions of veins · venous pressures · six factors · the venous return curve</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="l4-vr" data-cap="Blood from the venae cavae returns through the right atrium to the right ventricle">
+  <h2><i>5.1</i>Functions of veins</h2>
+  <ul>
+    <li>Veins are passageways for blood flow to the heart.</li>
+    <li>They are necessary for proper operation of the circulation.</li>
+  </ul>
+  <p><b>Function of veins:</b></p>
+  <ol><li>Drain capillary blood to the heart.</li><li>Blood returned to the heart by veins determine CO.</li></ol>
+  <div class="nb"><b>Venous return</b> is the volume of blood that enters the <b>right ventricle / minute</b>. It is <b>equal to cardiac output</b>.</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l4-ra" data-cap="Blood from all systemic veins flows into the right atrium: central venous pressure">
+  <h2><i>5.2</i>Venous pressures</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="l4-ra" data-cap="Pressure in the right atrium = central venous pressure, 0 mmHg"><small>Central venous pressure (CVP)</small>Blood from all systemic veins flows into the right atrium, so pressure in the right atrium is called central venous pressure. Its value is <b>0 mmHg</b>.</div>
+    <div class="card" data-fig="vr" data-v="pvp"><small>Peripheral venous pressure (PVP)</small>Pressure in veins nearest to the tissues. Its value is <b>variable</b> from one part of the body to another. It is <b>higher than zero</b>.</div>
+  </div>
+  <p>The lecture's figure (venous pressures): venous return → atrium (<b>CVP</b>) → ventricle → cardiac output → arterial system (<b>low compliance</b>) → <b>high arteriolar resistance</b> → <b>PVP</b> → venous system (<b>high compliance</b>).</p>
+</section>
+
+<section class="rs" data-fig="vr" data-v="all">
+  <h2><i>5.3</i>Factors affecting venous return (VR)</h2>
+  <div class="cards">
+    <div class="card" data-fig="vr" data-v="th"><small>1 · Thoracic pump (decrease CVP)</small><ul><li>In inspiration, intrathoracic pressure becomes more −ve; this will decrease pressure in the big veins in the thorax &amp; right atrium → ↓ CVP.</li><li>Deep inspiration increases venous return.</li><li>In expiration, venous return decreases.</li></ul></div>
+    <div class="card" data-fig="heart" data-v="l4-ej" data-cap="Rapid ejection: the atrioventricular ring is pulled downward, so atrial pressure falls"><small>2 · Cardiac suction (during rapid ejection &amp; rapid filling phase)</small><ul><li>In rapid ejection phase, atrioventricular ring is pulled downward, so atrial pressure decreases → ↓ CVP.</li><li data-fig="heart" data-v="l4-fill" data-cap="Rapid filling: blood flows from the atria to the ventricles, so atrial pressure falls">In rapid filling phase, blood flows from atria to ventricles, so atrial pressure decreases → ↓ CVP → ↑ VR.</li></ul></div>
+    <div class="card" data-fig="vr" data-v="mu"><small>3 · Muscle pump (important in muscular exercise)</small>When skeletal muscles contract, they become tense and pressure in the nearby veins increases → ↑ PVP → ↑ VR.</div>
+    <div class="card" data-fig="vr" data-v="ar"><small>4 · Arterial pulsations</small>Arterial pulsations exert pressure on the nearby veins → ↑ PVP → ↑ VR.</div>
+    <div class="card" data-fig="vr" data-v="vm"><small>5 · Venomotor tone</small>Sympathetic stimulation → venoconstriction of peripheral veins → ↑ PVP → ↑ VR.</div>
+    <div class="card" data-fig="vr" data-v="bv"><small>6 · Blood volume</small>Increased blood volume increases peripheral venous pressure → ↑ VR.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="func" data-v="n" data-cap="The venous return (vascular function) curve: zero at the mean systemic filling pressure">
+  <h2><i>5.4</i>The normal venous return curve · mean systemic filling pressure</h2>
+  <p><b>Figure 20-10 · Normal venous return curve</b> (venous return 0–5 L/min against right atrial pressure −8 to +8 mmHg; plateau, transitional zone, down slope). The <b>plateau</b> is caused by collapse of the large veins entering the chest when the right atrial pressure falls below atmospheric pressure. Note also that venous return becomes <b>zero</b> when the right atrial pressure rises to equal the mean systemic filling pressure.</p>
+  <div class="nb"><b>Mean systemic filling pressure (+7 mmHg):</b> is the pressure in the systemic circuit of the circulatory system which is measured in the <b>absence of flow</b> (with the heart stopped).</div>
+</section>
+
+<div class="part" id="p6"><div class="n">06</div><div><small>PART 06</small><b>Cardiac function curves</b><span>Ventricular function curve · vascular function curve · the operating point</span></div></div>
+
+<section class="rs" data-fig="func" data-v="n">
+  <h2><i>6.1</i>Ventricular function curve</h2>
+  <p>It shows the relation between <b>E.D.P &amp; S.V</b>.</p>
+  <ul class="chain"><li>The greater right atrial pressure (increased V.R)</li><li>↑ Ventricular filling</li><li>↑ E.D.V</li><li>↑ Ventricular stretch</li><li>↑ Contractility</li><li>↑ S.V</li><li>↑ C.O.P</li></ul>
+  <div class="cards">
+    <div class="card" data-fig="func" data-v="hyper"><small>Hyper-effective heart</small>Can pump <b>more</b> blood than the normal heart.<ol><li>Increased sympathetic activity</li><li>Increased circulating catecholamines</li><li>Drugs as digitalis</li></ol></div>
+    <div class="card" data-fig="func" data-v="hypo"><small>Hypo-effective heart</small>Can pump <b>less</b> amount of blood than normal heart.<ol><li>Decreased sympathetic activity</li><li>Vagal stimulation of the heart</li><li>Myocardial infarction</li><li>Heart failure</li><li>Increased afterload</li></ol></div>
+  </div>
+  <p data-fig="func" data-v="hyper">The lecture's figure (ventricular function curves, stroke volume against EDP 0–10 mmHg): <b>sympathetic stimulation, ↑ contractility</b> moves the curve up; <b>heart failure, ↓ contractility</b> moves it down; along one curve is the <b>effect of ↑ EDP</b>.</p>
+</section>
+
+<section class="rs" data-fig="func" data-v="n">
+  <h2><i>6.2</i>Vascular function curve</h2>
+  <p>It shows the relation between <b>C.V.P &amp; V.R</b>.</p>
+  <ul>
+    <li>There is <b>inverse relationship</b> between venous return and right atrial pressure.</li>
+    <li>Venous return back to the heart, like all blood flow, is driven by a <b>pressure gradient</b>.</li>
+    <li>The lower the pressure in the right atrium, the higher the pressure gradient and the greater the venous return.</li>
+    <li>Thus as right atrial pressure increases, this pressure gradient decreases and venous return also decreases.</li>
+    <li>The <b>knee (flat portion)</b> of the vascular function curve occurs at <b>negative</b> values of right atrial pressure: the <b>veins collapse</b>, impeding blood flow back to the heart. Although the pressure gradient has increased (i.e., as right atrial pressure becomes negative), venous return levels off because the veins have collapsed, creating a resistance to blood flow.</li>
+  </ul>
+  <div class="cards">
+    <div class="card" data-fig="func" data-v="hi"><small>Curve moves right</small>↑ Blood volume or venoconstriction (the lecture's figure, venous return against CVP 0–10 mmHg).</div>
+    <div class="card" data-fig="func" data-v="lo"><small>Curve moves left</small>↓ Blood volume or dilation of veins. Each curve meets the axis at its mean systemic filling pressure (P<sub>MC</sub>).</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="func" data-v="n" data-cap="Point A: the only point where cardiac output equals venous return">
+  <h2><i>6.3</i>The equilibrium (operating) point</h2>
+  <div class="nb">The only point at which <b>CO and venous return are equal</b> is the <b>equilibrium (or operating) point</b>, where the two function curves cross (A). Intersection of curves = operating point of heart (i.e., venous return and CO are equal).</div>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Graph</th><th>Examples (the lecture's figure)</th></tr>
+    <tr data-fig="func" data-v="hyper"><td>A · Inotropy</td><td>1 ↑ inotropy: catecholamines, digoxin ⊕</td></tr>
+    <tr data-fig="func" data-v="hypo"><td>A · Inotropy</td><td>2 ↓ inotropy: uncompensated HF, narcotic overdose, sympathetic inhibition</td></tr>
+    <tr data-fig="func" data-v="hi"><td>B · Venous return</td><td>3 ↑ volume, venous tone: fluid infusion, sympathetic activity ⊕</td></tr>
+    <tr data-fig="func" data-v="lo"><td>B · Venous return</td><td>4 ↓ volume, venous tone: acute hemorrhage, spinal anesthesia ⊖</td></tr>
+  </table></div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

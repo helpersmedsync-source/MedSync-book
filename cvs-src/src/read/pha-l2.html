@@ -1,0 +1,330 @@
+<!-- Pharmacology L2 · Drug treatment of hyperlipidemia. Source: "Lec 2 (hyperlipidemia).pdf" (Medicine 2025 › Semester 3 › CVS › Pharma › Lectures), Dr. Reem Adel Elkholy. Reading-book format (see cvs-src/AUTHORING_READER.md). -->
+<div id="figs">
+<div class="fig" id="f-athero" data-cap="Normal artery and atherosclerotic artery (schematic)">
+  <div class="ix" data-ix="cvs_patb_athero" data-start="0">
+    <div class="cap"><span>Live · normal wall or plaque</span><em>schematic</em></div>
+    <canvas class="plot" style="aspect-ratio:1/.56;background:#fbf7ef"></canvas>
+    <div class="chips"><button class="chip sm" data-v="0">Normal artery</button><button class="chip sm" data-v="5">Atherosclerosis artery</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{
+"0":"<b>Normal artery.</b> LDL (yellow) circulates in the plasma.",
+"1":"",
+"2":"",
+"3":"",
+"4":"",
+"5":"<b>Atherosclerosis artery.</b> An atheroma plaque narrows the lumen."
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-types" data-cap="Hyperlipoproteinemia: primary and secondary">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 200">
+      <rect x="105" y="8" width="150" height="28" rx="8" fill="#0b1f45"/><text x="180" y="26" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Hyperlipoproteinemia</text>
+      <path d="M180 36V48M90 48H250M90 48V58M250 48V58M250 98V112M66 112H314M66 112V124M180 112V124M314 112V124" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="pri all"><rect x="20" y="58" width="140" height="40" rx="8"/></g>
+      <g class="zn" data-on="sec all"><rect x="200" y="58" width="100" height="40" rx="8"/></g>
+      <g class="zn" data-on="sec all"><rect x="8" y="124" width="116" height="60" rx="8"/></g>
+      <g class="zn" data-on="sec all"><rect x="128" y="124" width="104" height="60" rx="8"/></g>
+      <g class="zn" data-on="sec all"><rect x="236" y="124" width="116" height="60" rx="8"/></g>
+      <text class="lbl" x="90" y="74" text-anchor="middle">Primary</text><text class="lbl s" x="90" y="86" text-anchor="middle">single inherited gene defect</text><text class="lbl s" x="90" y="94" text-anchor="middle">in lipoprotein metabolism</text>
+      <text class="lbl" x="250" y="82" text-anchor="middle">Secondary</text>
+      <text class="lbl" x="66" y="146" text-anchor="middle">Behavioral</text><text class="lbl s" x="66" y="160" text-anchor="middle">(e.g. diet or exercise)</text>
+      <text class="lbl" x="180" y="142" text-anchor="middle">Metabolic</text><text class="lbl s" x="180" y="155" text-anchor="middle">(associated with diabetes,</text><text class="lbl s" x="180" y="164" text-anchor="middle">myxoedema, nephrotic</text><text class="lbl s" x="180" y="173" text-anchor="middle">syndrome, alcoholism)</text>
+      <text class="lbl" x="294" y="146" text-anchor="middle">Drug-induced</text><text class="lbl s" x="294" y="160" text-anchor="middle">(e.g. corticosteroids,</text><text class="lbl s" x="294" y="169" text-anchor="middle">oral contraceptives)</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Both</button><button class="chip sm" data-v="pri">Primary</button><button class="chip sm" data-v="sec">Secondary</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-cls" data-cap="Hypolipidemic drugs: five groups">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 200">
+      <rect x="115" y="8" width="130" height="28" rx="8" fill="#0b1f45"/><text x="180" y="26" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Hypolipidemic drugs</text>
+      <path d="M180 36V48M38 48H322M38 48V58M109 48V58M180 48V58M251 48V58M322 48V58" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="res all chol"><rect x="4" y="58" width="68" height="74" rx="8"/></g>
+      <g class="zn" data-on="sta all both"><rect x="75" y="58" width="68" height="74" rx="8"/></g>
+      <g class="zn" data-on="fib all tg"><rect x="146" y="58" width="68" height="74" rx="8"/></g>
+      <g class="zn" data-on="nia all both"><rect x="217" y="58" width="68" height="74" rx="8"/></g>
+      <g class="zn" data-on="eze all chol"><rect x="288" y="58" width="68" height="74" rx="8"/></g>
+      <text class="lbl" x="38" y="76" text-anchor="middle">Bile acid</text><text class="lbl" x="38" y="87" text-anchor="middle">binding resin</text><text class="lbl s" x="38" y="104" text-anchor="middle">cholestyramine</text><text class="lbl s" x="38" y="113" text-anchor="middle">colestipol</text>
+      <text class="lbl" x="109" y="76" text-anchor="middle">HMG-CoA</text><text class="lbl" x="109" y="87" text-anchor="middle">reductase inhib.</text><text class="lbl s" x="109" y="104" text-anchor="middle">statins</text>
+      <text class="lbl" x="180" y="76" text-anchor="middle">Lipoprotein</text><text class="lbl" x="180" y="87" text-anchor="middle">lipase activators</text><text class="lbl s" x="180" y="104" text-anchor="middle">fibrates</text><text class="lbl s" x="180" y="113" text-anchor="middle">(PPARα activators)</text>
+      <text class="lbl" x="251" y="76" text-anchor="middle">Lipolysis &amp; TG</text><text class="lbl" x="251" y="87" text-anchor="middle">synthesis inhib.</text><text class="lbl s" x="251" y="104" text-anchor="middle">niacin</text>
+      <text class="lbl" x="322" y="76" text-anchor="middle">Inhibitors of</text><text class="lbl" x="322" y="87" text-anchor="middle">intestinal chol.</text><text class="lbl" x="322" y="98" text-anchor="middle">absorption</text><text class="lbl s" x="322" y="113" text-anchor="middle">ezetimibe</text>
+      <rect x="20" y="148" width="320" height="44" rx="8" fill="#eef1f7" stroke="#c9d1df"/>
+      <text class="lbl" x="180" y="162" text-anchor="middle">Remember</text>
+      <text class="lbl s" x="74" y="178" text-anchor="middle">↑ Cholesterol: resins, ezetimibe</text><text class="lbl s" x="180" y="186" text-anchor="middle">↑ Triglycerides: fibrates</text><text class="lbl s" x="286" y="178" text-anchor="middle">↑ Both: statins, niacin</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All five</button><button class="chip sm" data-v="res">Resins</button><button class="chip sm" data-v="sta">Statins</button><button class="chip sm" data-v="fib">Fibrates</button><button class="chip sm" data-v="nia">Niacin</button><button class="chip sm" data-v="eze">Ezetimibe</button></div>
+    <div class="chips"><button class="chip sm" data-v="chol">↑ Cholesterol</button><button class="chip sm" data-v="tg">↑ Triglycerides</button><button class="chip sm" data-v="both">↑ Both</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-path" data-cap="Lipoprotein transport pathways and where the drugs act">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 270">
+      <rect x="95" y="4" width="170" height="22" rx="7" fill="#0b1f45"/><text x="180" y="19" text-anchor="middle" style="font:700 9px Poppins,sans-serif;fill:#fff">Lipoprotein transport pathways</text>
+      <text class="lbl" x="56" y="40" text-anchor="middle">Exogenous</text><text class="lbl" x="236" y="40" text-anchor="middle">Endogenous</text>
+      <path d="M112 32V264" stroke="#9aa5b8" stroke-width="1.2" stroke-dasharray="4 3" fill="none"/>
+      <!-- liver -->
+      <path d="M120 78H250L120 236Z" fill="#f4e2d2" stroke="#c99a74" stroke-width="1.2"/>
+      <text class="lbl s" x="124" y="230">liver</text>
+      <!-- zones (drug boxes) -->
+      <g class="zn" data-on="eze all"><rect x="58" y="48" width="50" height="15" rx="5"/></g>
+      <g class="zn" data-on="sta all"><rect x="60" y="84" width="48" height="15" rx="5"/></g>
+      <g class="zn" data-on="res all"><rect x="54" y="174" width="56" height="15" rx="5"/></g>
+      <g class="zn" data-on="fib all"><rect x="236" y="66" width="46" height="15" rx="5"/></g>
+      <g class="zn" data-on="pro all"><rect x="222" y="192" width="48" height="15" rx="5"/></g>
+      <g class="zn" data-on="sta res"><rect x="198" y="130" width="34" height="13" rx="5"/></g>
+      <!-- exogenous: intestine -->
+      <text class="lbl s" x="32" y="52" text-anchor="middle">Dietary fats</text>
+      <rect x="12" y="60" width="40" height="118" rx="16" fill="#fbe9d7" stroke="#e0bf9b"/>
+      <text class="lbl s" x="36" y="84" text-anchor="middle">intestine</text>
+      <path d="M22 56V190" stroke="#5b6375" stroke-width="1.1" fill="none" marker-end="url(#pa2)"/>
+      <text class="lbl s" x="38" y="120" text-anchor="middle">bile</text><text class="lbl s" x="38" y="129" text-anchor="middle">acids</text>
+      <text class="lbl s" x="34" y="200" text-anchor="middle">Chylomicrons</text>
+      <path d="M22 204V226" stroke="#5b6375" stroke-width="1.1" fill="none" marker-end="url(#pa2)"/>
+      <text class="lbl s" x="30" y="216">LL · tissues</text>
+      <text class="lbl s" x="40" y="238" text-anchor="middle">Chylomicron</text><text class="lbl s" x="40" y="247" text-anchor="middle">remnants</text>
+      <path d="M68 238L124 214" stroke="#5b6375" stroke-width="1.1" fill="none" marker-end="url(#pa2)"/>
+      <!-- bile acid loop -->
+      <path d="M126 156C100 136 74 112 54 116" stroke="#8c92a2" stroke-width="1.1" stroke-dasharray="3 2" fill="none" marker-end="url(#pa2)"/>
+      <path d="M54 134C76 150 100 166 124 162" stroke="#8c92a2" stroke-width="1.1" stroke-dasharray="3 2" fill="none" marker-end="url(#pa2)"/>
+      <text class="lbl s" x="56" y="156">90%</text>
+      <path d="M78 147L88 158" stroke="#d93a3a" stroke-width="2.2"/><path d="M80 174L84 156" stroke="#d93a3a" stroke-width="1"/>
+      <text class="lbl" x="82" y="185" text-anchor="middle">Cholestyramine</text>
+      <!-- ezetimibe block -->
+      <path d="M16 66L28 60" stroke="#d93a3a" stroke-width="2.2"/><path d="M58 56H28V62" stroke="#d93a3a" stroke-width="1" fill="none"/>
+      <text class="lbl" x="83" y="59" text-anchor="middle">Ezetimibe</text>
+      <!-- liver contents -->
+      <text class="lbl s" x="126" y="92">HMG-CoA</text>
+      <path d="M138 95V108" stroke="#5b6375" stroke-width="1" fill="none" marker-end="url(#pa2)"/>
+      <text class="lbl s" x="146" y="104">HMG-CoA reductase</text>
+      <path d="M131 104L145 98" stroke="#d93a3a" stroke-width="2.2"/><path d="M108 92H128L136 101" stroke="#d93a3a" stroke-width="1" fill="none"/>
+      <text class="lbl" x="84" y="95" text-anchor="middle">Statins</text>
+      <text class="lbl s" x="126" y="120">Mevalonate</text>
+      <path d="M138 123V132" stroke="#5b6375" stroke-width="1" fill="none" marker-end="url(#pa2)"/>
+      <text class="lbl s" x="126" y="142">Cholesterol</text>
+      <text class="lbl s" x="128" y="158">• bile acids</text><text class="lbl s" x="128" y="167">• stored · free</text>
+      <rect x="176" y="82" width="24" height="12" rx="3" fill="#fff59a" stroke="#d6c23a"/><text class="lbl s" x="188" y="91" text-anchor="middle">TGs</text>
+      <!-- blood: VLDL -> IDL -> LDL -->
+      <path d="M188 82V66" stroke="#5b6375" stroke-width="1" fill="none" marker-end="url(#pa2)"/>
+      <text class="lbl" x="188" y="61" text-anchor="middle">VLDL</text>
+      <path d="M204 58H218" stroke="#5b6375" stroke-width="1" fill="none" marker-end="url(#pa2)"/><text class="lbl s" x="211" y="53" text-anchor="middle">LL</text>
+      <text class="lbl" x="240" y="61" text-anchor="middle">IDL+TGs</text>
+      <path d="M262 58H276" stroke="#5b6375" stroke-width="1" fill="none" marker-end="url(#pa2)"/><text class="lbl s" x="269" y="53" text-anchor="middle">LL</text>
+      <text class="lbl s" x="213" y="73" text-anchor="middle">blood</text>
+      <text class="lbl" x="259" y="77" text-anchor="middle">Fibrates +</text>
+      <text class="lbl" x="292" y="61" text-anchor="middle">LDL</text>
+      <path d="M290 64V214" stroke="#5b6375" stroke-width="1" fill="none" marker-end="url(#pa2)"/>
+      <path d="M290 146H196" stroke="#5b6375" stroke-width="1" fill="none" marker-end="url(#pa2)"/>
+      <text class="lbl s" x="215" y="139" text-anchor="middle">LDL-R</text>
+      <path d="M290 170H298" stroke="#5b6375" stroke-width="1" fill="none" marker-end="url(#pa2)"/>
+      <text class="lbl s" x="280" y="226" text-anchor="middle">Ox-LDL</text><text class="lbl s" x="280" y="235" text-anchor="middle">(macrophages)</text>
+      <path d="M284 200L296 206" stroke="#d93a3a" stroke-width="2.2"/>
+      <text class="lbl" x="246" y="203" text-anchor="middle">Probucol</text>
+      <!-- peripheral tissues -->
+      <rect x="298" y="88" width="58" height="122" rx="6" fill="#fffbd6" stroke="#d6c23a"/>
+      <text class="lbl s" x="327" y="100" text-anchor="middle">Peripheral</text><text class="lbl s" x="327" y="109" text-anchor="middle">tissues:</text>
+      <text class="lbl s" x="327" y="121" text-anchor="middle">adipose tissue</text><text class="lbl s" x="327" y="130" text-anchor="middle">blood vessel</text><text class="lbl s" x="327" y="139" text-anchor="middle">skeletal ms</text>
+      <text class="lbl" x="327" y="156" text-anchor="middle">TGs</text>
+      <text class="lbl s" x="316" y="174" text-anchor="middle">LDL-R</text>
+      <path d="M338 160V226" stroke="#5b6375" stroke-width="1" fill="none" marker-end="url(#pa2)"/>
+      <g class="zn" data-on="nia all"><rect x="300" y="188" width="32" height="14" rx="5"/></g><text class="lbl" x="316" y="198" text-anchor="middle">Niacin</text><text class="lbl s" x="345" y="186" text-anchor="middle" style="fill:#d93a3a">HS-L</text><path d="M332 199L344 192" stroke="#d93a3a" stroke-width="2.2"/>
+      <text class="lbl s" x="338" y="236" text-anchor="middle">FFAs</text>
+      <path d="M314 150C300 110 250 96 202 89" stroke="#5b6375" stroke-width="1" fill="none" marker-end="url(#pa2)"/>
+      <!-- HDL -->
+      <text class="lbl" x="186" y="252" text-anchor="middle">HDL</text>
+      <path d="M176 246L142 216" stroke="#5b6375" stroke-width="1" fill="none" marker-end="url(#pa2)"/>
+      <defs><marker id="pa2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#5b6375"/></marker></defs>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All drugs</button><button class="chip sm" data-v="eze">Ezetimibe</button><button class="chip sm" data-v="sta">Statins</button><button class="chip sm" data-v="res">Cholestyramine</button><button class="chip sm" data-v="fib">Fibrates</button><button class="chip sm" data-v="nia">Niacin</button><button class="chip sm" data-v="pro">Probucol</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PHARMACOLOGY · LECTURE 2</small>
+  <h1>Drug treatment of hyperlipidemia</h1>
+  <p>Dr. Reem Adel Elkholy · Pharmacology, BUC</p>
+  <ul class="toc"><li><a href="#p1">1 Hyperlipidemia &amp; rationale for therapy</a></li><li><a href="#p2">2 HMG-CoA reductase inhibitors (statins)</a></li><li><a href="#p3">3 Sequestrants, niacin, ezetimibe &amp; fibrates</a></li><li><a href="#p4">4 Clinical correlate &amp; orlistat</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Hyperlipidemia &amp; rationale for therapy</b><span>Why treat · types · Fredrickson classification · drug groups · lipoprotein pathways</span></div></div>
+
+<section class="rs" data-fig="athero" data-v="5" data-cap="Atherosclerosis artery: an atheroma plaque in the wall (schematic)">
+  <h2><i>1.1</i>Rational for therapy</h2>
+  <ul class="chain">
+    <li data-fig="athero" data-v="0" data-cap="Normal artery (schematic)">↑ risk of <b>atherosclerosis</b> is associated with <b>hypercholesterolemia</b></li>
+    <li data-fig="athero" data-v="5" data-cap="Atherosclerosis artery (schematic)">↑ risk of <b>cardiovascular and cerebrovascular diseases</b></li>
+  </ul>
+  <div class="card"><small>Slide figure</small>Normal artery vs atherosclerosis artery.</div>
+  <div class="card"><small>Title slide figure · Metabolic syndrome</small>Myocardial infarction, angina · high blood pressure · cancer · sclerosis of the arteries · coagulation disorder · stroke · diabetes. HDL is shown as the "good" and LDL as the "bad" cholesterol.</div>
+</section>
+
+<section class="rs" data-fig="types" data-v="all">
+  <h2><i>1.2</i>Hyperlipoproteinemia (slide figure)</h2>
+  <div class="cards">
+    <div class="card" data-fig="types" data-v="pri"><small>Primary</small>Single inherited gene defect in lipoprotein metabolism.</div>
+    <div class="card" data-fig="types" data-v="sec"><small>Secondary</small><ul><li><b>Behavioral</b> (e.g. diet or exercise)</li><li><b>Metabolic</b> (associated with diabetes, myxoedema, nephrotic syndrome, alcoholism)</li><li><b>Drug-induced</b> (e.g. corticosteroids, oral contraceptives)</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="types" data-v="pri" data-cap="The Fredrickson types are grouped by the lipoprotein elevated">
+  <h2><i>1.3</i>Fredrickson classification of hyperlipidemia (slide figure)</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Type</th><th>Lipoprotein elevated</th><th>Cholesterol</th><th>Triglyceride</th><th>Risk of atherosclerosis</th></tr>
+    <tr><td>I</td><td>Chylomicrons</td><td>+</td><td>+++</td><td>Not elevated</td></tr>
+    <tr><td>IIa</td><td>LDL</td><td>++</td><td>Normal</td><td>High</td></tr>
+    <tr><td>IIb</td><td>LDL + VLDL</td><td>++</td><td>++</td><td>High</td></tr>
+    <tr><td>III</td><td>IDL</td><td>++</td><td>++</td><td>Moderate</td></tr>
+    <tr><td>IV</td><td>VLDL</td><td>+</td><td>++</td><td>Moderate</td></tr>
+    <tr><td>V</td><td>Chylomicrons + VLDL</td><td>+</td><td>++</td><td>Not elevated</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="cls" data-v="all">
+  <h2><i>1.4</i>Treatment goal &amp; hypolipidemic drugs</h2>
+  <div class="nb" data-fig="athero" data-v="5" data-cap="The goal: less LDL cholesterol and less atheroma plaque (schematic)"><b>Treatment goal</b> is to <b>↓ LDL cholesterol</b> and <b>atheroma plaque formation</b>.</div>
+  <p>Slide figure: <b>drug therapy</b> together with <b>dietary management</b> (overlapping circles); healthy food ✓, fast food ✗.</p>
+  <p><b>Hypolipidemic drugs</b> (slide figure):</p>
+  <div class="cards">
+    <div class="card" data-fig="cls" data-v="res"><small>Bile acid binding resin</small>Cholestyramine</div>
+    <div class="card" data-fig="cls" data-v="sta"><small>HMG-CoA reductase inhibitors</small>Statins</div>
+    <div class="card" data-fig="cls" data-v="fib"><small>Lipoprotein lipase activators</small>Fibrates, PPARα activators</div>
+    <div class="card" data-fig="cls" data-v="nia"><small>Lipolysis &amp; triglyceride synthesis inhibitors</small>Niacin</div>
+    <div class="card" data-fig="cls" data-v="eze"><small>Inhibitors of intestinal cholesterol absorption</small>Ezetimibe</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="path" data-v="all">
+  <h2><i>1.5</i>Lipoprotein transport pathways (slide figure)</h2>
+  <div class="cards">
+    <div class="card"><small>Exogenous</small>
+      <ul class="chain"><li data-fig="path" data-v="eze" data-cap="Ezetimibe blocks absorption of dietary fats in the intestine">Dietary fats → intestine (<b>ezetimibe</b> blocks)</li><li>Chylomicrons</li><li>LL, tissues → chylomicron remnants → liver</li></ul>
+      <p data-fig="path" data-v="res" data-cap="Cholestyramine blocks the return of bile acids (90%) to the liver">Bile acids pass from the liver to the intestine and <b>90%</b> return; <b>cholestyramine</b> blocks the return.</p></div>
+    <div class="card"><small>Endogenous</small>
+      <ul class="chain"><li data-fig="path" data-v="sta" data-cap="Statins block HMG-CoA reductase in the liver">Liver: HMG-CoA → (HMG-CoA reductase; <b>statins</b> block) → mevalonate → cholesterol → bile acids, stored, free</li><li>Liver TGs → VLDL (blood) → LL → IDL + TGs</li><li data-fig="path" data-v="fib" data-cap="Fibrates stimulate lipoprotein lipase (LL)">IDL + TGs → LL (<b>fibrates</b> ⊕) → LDL</li><li data-fig="path" data-v="sta" data-cap="LDL is taken up by LDL receptors (LDL-R) on the liver">LDL → LDL-R on the liver and on peripheral tissues</li><li data-fig="path" data-v="pro" data-cap="Probucol blocks the step from LDL to Ox-LDL">LDL → Ox-LDL (macrophages): <b>probucol</b> blocks</li></ul></div>
+    <div class="card" data-fig="path" data-v="nia" data-cap="Niacin blocks HS-L in peripheral tissues: TGs → FFAs"><small>Peripheral tissues</small>Adipose tissue · blood vessel · skeletal ms: TGs → (HS-L; <b>niacin</b> blocks) → FFAs; TGs also return to the liver.</div>
+    <div class="card"><small>HDL vs LDL (slide figure)</small><b>HDL:</b> "I am the 'Good' 'Happy' cholesterol, and my job is to help keep your arteries clear and free of plaques!" <b>LDL:</b> "I am the 'Bad' 'Lethal' cholesterol, and I form plaques in your arteries causing them to harden and narrow!"</div>
+  </div>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>HMG-CoA reductase inhibitors (statins)</b><span>Drugs &amp; intensity · mechanism · side effects · interactions</span></div></div>
+
+<section class="rs" data-fig="cls" data-v="sta" data-cap="Statins: HMG-CoA reductase inhibitors">
+  <h2><i>2.1</i>Drugs: atorvastatin, rosuvastatin, and other "–statins"</h2>
+  <ul>
+    <li>At their highest therapeutic doses, atorvastatin and rosuvastatin are considered <b>"high-intensity" statins</b> and can lower LDL-C by <b>≥ 50%</b>.</li>
+    <li>Lower doses of statins are classified as <b>"low" or "moderate" intensity</b>.</li>
+  </ul>
+  <div class="scroll"><table class="rt2">
+    <tr><th colspan="4">High-, moderate-, and low-intensity statin therapy (slide figure)</th></tr>
+    <tr><th></th><th>High-intensity</th><th>Moderate-intensity</th><th>Low-intensity</th></tr>
+    <tr><td>LDL-C lowering</td><td>≥50%</td><td>30% to 49%</td><td>&lt;30%</td></tr>
+    <tr><td>Statins</td><td>Atorvastatin (40 mg) 80 mg · Rosuvastatin 20 (40 mg)</td><td>Atorvastatin 10 mg (20 mg) · Rosuvastatin (5 mg) 10 mg · Simvastatin 20–40 mg</td><td>Simvastatin 10 mg</td></tr>
+    <tr><td></td><td>–</td><td>Pravastatin 40 mg (80 mg) · Lovastatin 40 mg (80 mg) · Fluvastatin XL 80 mg · Fluvastatin 40 mg BID · Pitavastatin 1–4 mg</td><td>Pravastatin 10–20 mg · Lovastatin 20 mg · Fluvastatin 20–40 mg</td></tr>
+  </table></div>
+  <div class="card"><small>Statins (slide figure)</small>↓ angiogenesis · ↓ oxidative stress · ↑ apoptosis · ↓ fibrosis · ↓ proliferation · ↓ endothelial dysfunction · inflammation · platelet activation, ↓ coagulation. Statins for primary prevention: high risk → myocardial infarction.</div>
+</section>
+
+<section class="rs" data-fig="path" data-v="sta" data-cap="Statins block HMG-CoA reductase; the liver's LDL receptors take up more LDL">
+  <h2><i>2.2</i>Mechanisms</h2>
+  <p>HMG-CoA reductase inhibition, results in:</p>
+  <ul class="chain"><li>↓ liver cholesterol</li><li>↑ LDL-receptor expression</li><li>↓ plasma LDL</li></ul>
+  <p>↓ VLDL synthesis results in: <b>↓ triglyceridemia</b>.</p>
+  <div class="card"><small>Slide figure · the liver cell</small><ol><li>Statins inhibit HMG CoA reductase (HMG CoA → mevalonic acid → cholesterol), leading to a decreased concentration of cholesterol within the cell.</li><li>Low intracellular cholesterol stimulates the synthesis of LDL receptors (DNA → mRNA → ribosome → receptor in the endoplasmic reticulum → plasma membrane).</li><li>Increased number of LDL receptors promotes uptake of LDL from blood.</li><li>Low intracellular cholesterol decreases the secretion of VLDL.</li></ol></div>
+</section>
+
+<section class="rs" data-fig="cls" data-v="sta" data-cap="Statins: side effects and interactions">
+  <h2><i>2.3</i>Side effects &amp; drug interaction</h2>
+  <div class="cards">
+    <div class="card"><small>Side effects</small><ul><li>Myalgia, myopathy (<b>check creatine kinase</b>)</li><li>Rhabdomyolysis</li><li>Hepatotoxicity (<b>check liver function tests</b>)</li></ul></div>
+    <div class="card" data-fig="cls" data-v="fib" data-cap="Gemfibrozil is a fibrate"><small>Drug interaction</small><ul><li><b>Gemfibrozil</b> (↑ rhabdomyolysis)</li><li><b>Cytochrome P450 inhibitors</b> enhance toxicity of statins</li></ul></div>
+  </div>
+  <div class="cards">
+    <div class="card"><small>Fatal side effects (slide figure)</small>Atorvastatin → rhabdomyolysis ← gemfibrozil; → muscle pain.</div>
+    <div class="card"><small>Side effects of statins (slide figure)</small><b>Muscle:</b> muscle pain, rhabdomyolysis. <b>Liver:</b> liver failure.</div>
+  </div>
+  <div class="scroll"><table class="rt2">
+    <tr><th colspan="2">Metabolism of statins by the cytochrome P450 system (slide figure)</th></tr>
+    <tr><td>CYP3A4</td><td>Atorvastatin · lovastatin · simvastatin</td></tr>
+    <tr><td>CYP2C9</td><td>Fluvastatin · pitavastatin (minimal) · pravastatin · rosuvastatin (minimal)</td></tr>
+  </table></div>
+  <div class="card"><small>Slide figures · statin myopathy</small>Statins (acid → lactone) act on complex III of the mitochondria in muscle. In the muscle cell: statin enters via OATP and inhibits HMG-CoA reductase (ER) → mevalonate ↓ → GGPP ↓ → GG-Rab ↓ → traffic ↓ and atrogin-1 ↑ → proteolysis ↑ → weakness; traffic ↓ → MMP ↓ → ATP ↓ → weakness, necrosis.</div>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Sequestrants, niacin, ezetimibe &amp; fibrates</b><span>Mechanism · side effects · interactions · uses</span></div></div>
+
+<section class="rs" data-fig="path" data-v="res" data-cap="Bile acid sequestrants block the return of bile acids to the liver">
+  <h2><i>3.1</i>Bile acid sequestrants: cholestyramine and colestipol</h2>
+  <p><b>Mechanism:</b> complexation of bile salts in the gut, results in:</p>
+  <ul class="chain"><li>↓ enterohepatic recirculation of bile salts</li><li>↑ synthesis of new bile salts by the liver</li><li>↓ liver cholesterol</li><li data-fig="path" data-v="res" data-cap="↑ LDL receptors on the liver">↑ LDL-receptor expression</li><li>↓ blood LDL</li></ul>
+  <div class="cards">
+    <div class="card"><small>Side effects</small><ul><li>↑ VLDL and triglycerides??</li><li>Gastrointestinal disturbances</li><li>Malabsorption of lipid-soluble vitamins</li></ul></div>
+    <div class="card"><small>Drug interactions</small>With orally administered drugs (<b>warfarin, thiazides, digoxin</b>, etc.)</div>
+  </div>
+  <div class="nb"><b>Contraindication:</b> hypertriglyceridemia.</div>
+  <div class="cards">
+    <div class="card"><small>Slide figure · untreated vs treated</small><b>A · Untreated hyperlipidemic patient:</b> liver cholesterol → bile salts → bile acids and salts in the small intestine; most of the bile acids and salts that are secreted into the intestine are reabsorbed.<br><b>B · Treated with bile acid–binding resins:</b> cholestyramine, colestipol, or colesevelam form an insoluble complex with the bile acids and salts, preventing their reabsorption from the intestine → feces.</div>
+    <div class="card" data-fig="path" data-v="sta" data-cap="Statins block the rise in HMG-CoA reductase"><small>Slide figure · sequestrant + statin</small>Bile acid sequestrant → ↓ BA pool → ↑ synthesis of BA from cholesterol → ↓ intrahepatic cholesterol pool → ↑ HMG-CoA reductase expression (✗ blocked by <b>statins</b>) and ↑ LDL-receptor expression (↑ by statins) → ↑ VLDL/LDL clearance; ↓ VLDL synthesis/secretion → ↓ LDL-C production, ↓↓ plasma LDL-C. (BA = bile acid)</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="path" data-v="nia" data-cap="Niacin: blocks HS-L in peripheral tissues">
+  <h2><i>3.2</i>Nicotinic acid (niacin, vitamin B3)</h2>
+  <p><b>Mechanism:</b> inhibition of VLDL synthesis, results in:</p>
+  <ul><li>↓ plasma VLDL</li><li>↓ plasma LDL</li><li>↑ plasma HDL</li></ul>
+  <div class="card"><small>Side effects</small><ul><li>Flushing, pruritus, burning pain (<b>use aspirin</b>)</li><li>Hepatotoxicity</li><li>Hyperglycemia</li></ul></div>
+  <div class="card"><small>Slide figure</small>Adipose tissue: niacin → decreased FFA release. Liver: decreased TG synthesis → decreased VLDL → decreased LDL; increased HDL.</div>
+</section>
+
+<section class="rs" data-fig="path" data-v="eze" data-cap="Ezetimibe blocks intestinal absorption of cholesterol">
+  <h2><i>3.3</i>Ezetimibe</h2>
+  <ul><li><b>Mechanism:</b> prevents intestinal absorption of cholesterol, results in ↓ LDL</li><li><b>Side effect:</b> gastrointestinal distress</li></ul>
+  <div class="nb" data-fig="path" data-v="sta" data-cap="Statins block the liver's compensatory cholesterol synthesis">There is <b>compensatory ↑ in hepatic cholesterol synthesis</b>, which can be blocked by <b>statins</b>, and the two drugs have <b>synergistic LDL lowering effect</b>.</div>
+  <div class="cards">
+    <div class="card"><small>How ezetimibe inhibits absorption of cholesterol (slide figure)</small>Cholesterol (C) from diet and biliary secretion in the intestine → NPC1L1 → LCAT → CE. Ezetimibe ⊖ NPC1L1.</div>
+    <div class="card"><small>Ezetimibe/simvastatin dual action (slide figure)</small>Liver production and small intestine absorption (2/3 bile, 1/3 food) → inhibition of cholesterol absorption and production → lower LDL-C in the blood vessel.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="path" data-v="fib" data-cap="Fibrates stimulate lipoprotein lipase (LL)">
+  <h2><i>3.4</i>Gemfibrozil, fenofibrate (fibrates)</h2>
+  <p><b>Mechanism:</b> bind to the <b>PPARα</b> and increase expression of <b>lipoprotein lipases</b>, results in:</p>
+  <ul><li>↓ VLDL and IDL</li><li>Modest ↓ LDL</li><li>↑ HDL in most patients</li></ul>
+  <div class="nb"><b>Used in</b> hypertriglyceridemia.</div>
+  <div class="card"><small>Side effects</small><ul><li>Gallstones</li><li>Myositis</li></ul></div>
+  <div class="card"><small>Slide figure</small>Fibrate → PPARα → activated PPARα, RXR → PPRE/target genes → ↑ LDL particle size · ↑ HDL synthesis · ↑ reverse cholesterol transport · ↓ triglycerides · ↓ inflammation.</div>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Clinical correlate &amp; orlistat</b><span>Non-statin drugs · remember · PCSK9 inhibitor · orlistat</span></div></div>
+
+<section class="rs" data-fig="cls" data-v="all">
+  <h2><i>4.1</i>Clinical correlate &amp; remember</h2>
+  <div class="nb"><b>Clinical correlate:</b> non statin drugs have not been shown to improve cardiovascular outcomes when added to statin therapy. These drugs are most often used in patients who cannot tolerate a statin.</div>
+  <div class="cards">
+    <div class="card" data-fig="cls" data-v="chol"><small>Remember · ↑ cholesterol</small>Cholestyramine, colestipol, ezetimibe</div>
+    <div class="card" data-fig="cls" data-v="tg"><small>Remember · ↑ triglycerides</small>Gemfibrozil, fenofibrate</div>
+    <div class="card" data-fig="cls" data-v="both"><small>Remember · ↑ cholesterol and triglycerides</small>Statins, niacin</div>
+  </div>
+  <div class="card" data-fig="path" data-v="sta" data-cap="More LDL receptors clear more LDL from the blood"><small>MOA of PCSK9 inhibitor (slide figure)</small><ul><li>mAb binds circulating PCSK9 and prevents degradation of LDLR</li><li>Increases LDLR, so they can clear blood LDL-C</li><li><b>50–70%</b> LDL reduction as monotherapy*</li></ul>Figure: LDLR bound to PCSK9 is digested in the lysosome; LDL-C bound to LDLR enters the endosome, LDL-C is incorporated into the cell and the LDLR recycles.</div>
+</section>
+
+<section class="rs" data-fig="cls" data-v="all" data-cap="Hypolipidemic drugs (orlistat: weight loss)">
+  <h2><i>4.2</i>Orlistat</h2>
+  <ul>
+    <li><b>Therapeutic use:</b> weight loss</li>
+    <li><b>Mechanism:</b> inhibits pancreatic lipase → ↓ triglyceride breakdown in the intestine</li>
+    <li><b>Side effects:</b> oily stools (steatorrhea), diarrhea; ↓ absorption of lipid soluble vitamins</li>
+  </ul>
+  <div class="cards">
+    <div class="card"><small>Orlistat (slide figure)</small><ul><li>Approved by FDA in 1999</li><li>Mechanism: inhibits lipase (gastric and pancreatic), therefore decrease in fat breakdown and absorption</li><li>Side effects: GI disturbance (cramps, fecal incontinence, diarrhea (specifically steatorrhea)), fat soluble vitamin deficiency (vitamins DEAK) → give multivitamins</li><li>Good for CAD patients or those at risk for CVD</li><li>Available over-the-counter</li></ul></div>
+    <div class="card"><small>Mechanism of action of orlistat (slide figure)</small>Intestinal lumen: GI lipase + orlistat → (less) monoglycerides; micelle with bile acids → fatty acids into the mucosal cell → lymphatics. <b>30% of dietary fat is not absorbed.</b></div>
+  </div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

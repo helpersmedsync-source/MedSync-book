@@ -1,0 +1,405 @@
+<!-- Physiology L1 · Cardiac properties I
+     Source: "CVS Med-1.pdf" (Medicine 2025 › Semester 3 › CVS › Physiology › Lectures), Cardiovascular Physiology Lecture (1), Dr. Sahar Greish.
+     Reading-book format: the figs block holds the figures, the main block the text. See cvs-src/reader/reader.js. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"p1-atria": {"p":{}, "c":[[0,.28,0],1.25,.02,.12], "l":[["Right atrium",[-.40,.40,-.1],[-.34,.32]],["Left atrium",[.37,.39,-.16],[.34,.34]]]},
+"p1-ra": {"p":{}, "h":3, "c":[[-.25,.30,0],1.10,-.25,.10], "l":[["Right atrium",[-.40,.40,-.1],[-.34,.34]]]},
+"p1-nodes": {"p":{"cond":1}, "rate":2.2, "c":[[-.20,.34,0],1.00,-.18,.08], "l":[["SA node",[-.36,.62,.03],[-.32,.30]],["AV node",[-.11,.10,.03],[-.36,-.10]]]},
+"p1-vent": {"p":{}, "c":[[0,.08,0],1.40,.05,.10], "l":[["Left ventricle",[.55,-.35,-.05],[.30,-.36]],["Aorta",[0,.50,.10],[.34,.30]],["Right ventricle",[-.56,-.36,0],[-.30,-.36]],["Pulmonary artery",[.07,.46,.31],[-.36,.36]]]},
+"p1-ring": {"p":{}, "c":[[0,.06,0],1.00,.05,.30], "l":[["Tricuspid valve",[-.40,.035,-.03],[-.34,-.30]],["Mitral valve",[.375,.035,-.04],[.34,-.30]],["Aortic valve",[.121,.10,.018],[.30,.34]],["Pulmonary valve",[-.103,.085,.085],[-.34,.34]]]},
+"p1-tri": {"p":{}, "h":11, "c":[[-.32,.12,0],.85,-.28,.12], "l":[["Right atrium",[-.40,.40,-.1],[-.30,.30]],["Tricuspid valve",[-.40,.035,-.03],[.30,.10]],["Right ventricle",[-.30,-.35,-.1],[-.30,-.32]]]},
+"p1-mit": {"p":{}, "h":10, "c":[[.32,.12,0],.85,.28,.12], "l":[["Left atrium",[.37,.39,-.16],[.30,.30]],["Mitral valve",[.375,.035,-.04],[-.32,.10]],["Left ventricle",[.31,-.33,-.13],[.30,-.32]]]},
+"p1-semi": {"p":{}, "c":[[0,.16,.05],.80,0,.18], "l":[["Aortic valve: LV → aorta",[.121,.10,.018],[.32,.30]],["Pulmonary valve: RV → pulmonary artery",[-.103,.085,.085],[-.30,-.34]]]},
+"p1-san": {"p":{"cond":1}, "rate":2.2, "c":[[-.32,.52,0],.75,-.25,.10], "l":[["SA node: the pacemaker",[-.36,.62,.03],[.30,.30]],["Superior vena cava",[-.43,.92,.02],[-.30,.30]]]},
+"p1-avn": {"p":{"cond":1}, "rate":2.2, "c":[[-.12,.14,0],.75,-.12,.08], "l":[["AV node",[-.11,.10,.03],[-.34,.24]],["Interatrial septum",[0,.40,-.12],[.32,.30]],["To the bundle of His",[-.05,.02,.03],[.30,-.24]]]},
+"p1-his": {"p":{"cond":1}, "rate":2.2, "c":[[-.02,-.12,0],.95,-.05,.06], "l":[["AV bundle of His",[-.05,.02,.03],[-.34,.30]],["Right branch",[-.05,-.28,.03],[-.34,-.20]],["Left branch",[.03,-.25,.03],[.34,-.10]]]},
+"p1-purk": {"p":{"cond":1}, "rate":2.2, "c":[[0,-.30,0],1.10,0,.06], "l":[["Purkinje fibres",[.32,-.66,-.02],[.30,-.32]],["Purkinje fibres",[-.26,-.66,-.01],[-.30,-.32]]]},
+"p1-nerve": {"p":{"cond":1}, "rate":2.2, "c":[[0,.08,0],1.36,0,.10], "l":[["Atria (SAN, AVN)",[-.40,.40,-.1],[-.34,.32]],["Ventricles: not supplied by the vagus",[.55,-.35,-.05],[.26,-.38]]]},
+"p1-sys": {"p":{}, "h":2, "c":[[0,.15,0],1.45,.15,.10], "l":[["Starts: left ventricle",[.55,-.35,-.05],[.28,-.36]],["Aorta: to all organs",[.20,1.10,-.10],[.32,.10]],["Ends: right atrium",[-.40,.40,-.1],[-.34,.20]]]},
+"p1-pul": {"p":{}, "h":4, "c":[[0,.15,0],1.45,-.05,.10], "l":[["Starts: right ventricle",[-.56,-.36,0],[-.28,-.36]],["Pulmonary artery: to the lungs",[.56,.86,0],[.30,.24]],["Ends: left atrium",[.66,.50,-.1],[.30,-.10]]]},
+"p1-pm": {"p":{"cond":1}, "rate":2.2, "c":[[-.02,-.05,0],1.30,-.15,.06], "l":[["SA node: normal pacemaker",[-.36,.62,.03],[-.30,.30]],["AV node: potential pacemaker",[-.11,.10,.03],[.32,.30]],["Purkinje fibres: tertiary pacemaker",[.32,-.66,-.02],[.26,-.34]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-disc" data-cap="Functional histology of cardiac muscle">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 200">
+      <rect x="80" y="8" width="200" height="30" rx="8" fill="#0b1f45"/><text x="180" y="27" text-anchor="middle" style="font:700 10px Poppins,sans-serif;fill:#fff">The heart: a functional syncytium</text>
+      <path d="M180 38V52M90 52H270M90 52V62M270 52V62" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="gap all"><rect x="10" y="62" width="160" height="54" rx="8"/></g>
+      <g class="zn" data-on="disc all"><rect x="190" y="62" width="160" height="54" rx="8"/></g>
+      <text class="lbl" x="90" y="82" text-anchor="middle">Gap junctions</text><text class="lbl s" x="90" y="98" text-anchor="middle">low resistance passages</text><text class="lbl s" x="90" y="109" text-anchor="middle">between cells</text>
+      <text class="lbl" x="270" y="82" text-anchor="middle">Intercalated discs</text><text class="lbl s" x="270" y="98" text-anchor="middle">mechanical cohesion</text><text class="lbl s" x="270" y="109" text-anchor="middle">between cells</text>
+      <rect x="10" y="134" width="340" height="56" rx="8" fill="#eef1f7" stroke="#c9d1df"/>
+      <text class="lbl s" x="180" y="152" text-anchor="middle">Labels on the lecture's figure of an intercalated disc:</text>
+      <text class="lbl s" x="180" y="168" text-anchor="middle">plasma membranes of adjacent cardiac muscle fibers · desmosome</text>
+      <text class="lbl s" x="180" y="181" text-anchor="middle">gap junction · action potential</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Both</button><button class="chip sm" data-v="gap">Gap junctions</button><button class="chip sm" data-v="disc">Intercalated discs</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-props" data-cap="Cardiac properties and the two kinds of cardiac myocytes">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 236">
+      <rect x="110" y="6" width="140" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 10px Poppins,sans-serif;fill:#fff">Cardiac properties</text>
+      <g class="zn" data-on="p all"><rect x="8" y="40" width="344" height="30" rx="8"/></g>
+      <text class="lbl s" x="50" y="59" text-anchor="middle">1 Autorhythmic</text><text class="lbl s" x="135" y="59" text-anchor="middle">2 Excitable</text><text class="lbl s" x="220" y="59" text-anchor="middle">3 Conductive</text><text class="lbl s" x="305" y="59" text-anchor="middle">4 Contractile</text>
+      <rect x="110" y="84" width="140" height="26" rx="8" fill="#0b1f45"/><text x="180" y="101" text-anchor="middle" style="font:700 10px Poppins,sans-serif;fill:#fff">Cardiac myocytes</text>
+      <path d="M180 110V120M90 120H270M90 120V128M270 120V128" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="ord all"><rect x="8" y="128" width="164" height="100" rx="8"/></g>
+      <g class="zn" data-on="spe all"><rect x="188" y="128" width="164" height="100" rx="8"/></g>
+      <text class="lbl" x="90" y="146" text-anchor="middle">A · Ordinary (contractile)</text>
+      <text class="lbl s" x="90" y="164" text-anchor="middle">1 Atria · 2 Ventricles</text>
+      <text class="lbl s" x="90" y="200" text-anchor="middle">Property:</text><text class="lbl" x="90" y="214" text-anchor="middle">Contractility</text>
+      <text class="lbl" x="270" y="146" text-anchor="middle">B · Specialized (conductive)</text>
+      <text class="lbl s" x="270" y="162" text-anchor="middle">1 SAN · 2 AVN · 3 Atrial conductive</text><text class="lbl s" x="270" y="174" text-anchor="middle">system · 4 AV bundle · 5 Purkinje system</text>
+      <text class="lbl s" x="270" y="200" text-anchor="middle">Properties:</text><text class="lbl" x="270" y="214" text-anchor="middle">Automaticity · Rhythmicity · Conductivity</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="p">Properties</button><button class="chip sm" data-v="ord">Ordinary</button><button class="chip sm" data-v="spe">Specialized</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-gen" data-cap="The action potential curve, as drawn in the lecture">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 220">
+      <g class="zn" data-on="dep all"><rect x="76" y="40" width="20" height="130" rx="4"/></g>
+      <g class="zn" data-on="rep all"><rect x="98" y="40" width="46" height="130" rx="4"/></g>
+      <g class="zn" data-on="ah all"><rect x="146" y="40" width="100" height="130" rx="4"/></g>
+      <path d="M40 30V176H348" stroke="#9aa5b8" stroke-width="1.2" fill="none"/>
+      <path d="M40 82H348" stroke="#c9d1df" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
+      <path d="M40 159H348" stroke="#c9d1df" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
+      <path d="M40 159H74C84 159 88 49 94 49C100 49 130 150 142 159C150 168 160 172 170 168C200 162 225 160 244 159H346" stroke="#0b1f45" stroke-width="2.6" fill="none"/>
+      <text class="lbl s" x="36" y="52" text-anchor="end">+30</text><text class="lbl s" x="36" y="85" text-anchor="end">0</text><text class="lbl s" x="36" y="162" text-anchor="end">−70</text>
+      <text class="lbl" x="104" y="42">Overshoot</text>
+      <text class="lbl s" x="70" y="118" text-anchor="end">Depolar-</text><text class="lbl s" x="70" y="129" text-anchor="end">ization</text>
+      <text class="lbl s" x="128" y="110">Repolarization</text>
+      <text class="lbl s" x="172" y="186">Afterhyperpolarization</text>
+      <text class="lbl s" x="260" y="152">RMP</text>
+      <text class="lbl s" x="196" y="64">Spike potential</text><path d="M194 62L104 66" stroke="#9aa5b8" stroke-width="1" fill="none"/>
+      <text class="lbl s" x="194" y="210" text-anchor="middle">Time (msec), 0 – 9</text>
+      <text class="lbl s" x="14" y="110" transform="rotate(-90 14 110)" text-anchor="middle">Membrane potential (mV)</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Whole curve</button><button class="chip sm" data-v="dep">Depolarization</button><button class="chip sm" data-v="rep">Repolarization</button><button class="chip sm" data-v="ah">Afterhyperpolarization</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-ap" data-cap="Live action potential · fast response (ventricular fibre) or slow response (SA node)">
+  <div class="ix" data-ix="cvs_phya_ap" data-start="fast">
+    <div class="cap"><span>Live · tap a phase or switch the fibre</span><em>schematic trace</em></div>
+    <canvas class="plot" data-k="cv"></canvas>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-ph="0" data-m="fast san">Phase 0</button><button class="chip sm" data-ph="1" data-m="fast">Phase 1</button><button class="chip sm" data-ph="2" data-m="fast">Phase 2</button><button class="chip sm" data-ph="3" data-m="fast san">Phase 3</button><button class="chip sm" data-ph="4" data-m="fast san">Phase 4</button></div>
+    <div class="chips" style="justify-content:center"><button class="chip" data-v="fast">Ventricular fibre · fast</button><button class="chip" data-v="san">SA node · slow</button></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</div>
+
+<div class="fig" id="f-san" data-cap="Live SA node action potential · normal, sympathetic or vagal">
+  <div class="ix" data-ix="cvs_phya_ap" data-start="san">
+    <div class="cap"><span>Live · try the autonomic nerves</span><em>schematic trace</em></div>
+    <canvas class="plot" data-k="cv"></canvas>
+    <div class="row" style="justify-content:center"><div class="seg" data-k="ns"><button class="on" data-v="n">Normal</button><button data-v="sy">Sympathetic</button><button data-v="va">Vagal</button></div></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-ph="4" data-m="san">Phase 4</button><button class="chip sm" data-ph="0" data-m="san">Phase 0</button><button class="chip sm" data-ph="3" data-m="san">Phase 3</button></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</div>
+
+<div class="fig" id="f-pace" data-cap="Ionic mechanism of the pacemaker potential, step by step">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 290">
+      <rect x="90" y="4" width="180" height="24" rx="8" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Slow response fibers (SAN)</text>
+      <path d="M180 28V282" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="leak all"><rect x="20" y="34" width="320" height="22" rx="7"/><rect x="20" y="62" width="320" height="22" rx="7"/></g>
+      <g class="zn" data-on="ca all"><rect x="20" y="90" width="320" height="22" rx="7"/><rect x="20" y="118" width="320" height="22" rx="7"/><rect x="20" y="146" width="320" height="22" rx="7"/></g>
+      <g class="zn" data-on="k all"><rect x="20" y="174" width="320" height="22" rx="7"/><rect x="20" y="202" width="320" height="22" rx="7"/><rect x="20" y="230" width="320" height="22" rx="7"/><rect x="20" y="258" width="320" height="22" rx="7"/></g>
+      <text class="lbl s" x="180" y="48" text-anchor="middle">Sodium leak channels allow influx of Na⁺ and Ca²⁺</text>
+      <text class="lbl s" x="180" y="76" text-anchor="middle">Decrease resting potential till reaching firing threshold (−40 mV)</text>
+      <text class="lbl s" x="180" y="104" text-anchor="middle">L-type Ca²⁺ channels open at −40 mV</text>
+      <text class="lbl s" x="180" y="132" text-anchor="middle">Inflow of Ca²⁺ in large amounts</text>
+      <text class="lbl s" x="180" y="160" text-anchor="middle">Start action potential</text>
+      <text class="lbl s" x="180" y="188" text-anchor="middle">L-type Ca²⁺ channels close + opening of K⁺ channels</text>
+      <text class="lbl s" x="180" y="216" text-anchor="middle">Stoppage of Ca²⁺ influx, simultaneous with increase K⁺ outflux</text>
+      <text class="lbl s" x="180" y="244" text-anchor="middle">Restore membrane negativity, and hyperpolarization (−55 to −60 mV)</text>
+      <text class="lbl s" x="180" y="272" text-anchor="middle">Close K⁺ channels → no K⁺ outflux</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All steps</button><button class="chip sm" data-v="leak">Leak</button><button class="chip sm" data-v="ca">L-type Ca²⁺</button><button class="chip sm" data-v="k">K⁺</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-chrono" data-cap="Factors affecting autorhythmicity">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 200">
+      <rect x="90" y="6" width="180" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Factors affecting autorhythmicity</text>
+      <path d="M180 34V46M90 46H270M90 46V56M270 46V56" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="pos all"><rect x="8" y="56" width="164" height="36" rx="8"/></g>
+      <g class="zn" data-on="neg all"><rect x="188" y="56" width="164" height="36" rx="8"/></g>
+      <text class="lbl" x="90" y="78" text-anchor="middle">Positive chronotropic</text><text class="lbl" x="270" y="78" text-anchor="middle">Negative chronotropic</text>
+      <text class="lbl s" x="90" y="116" text-anchor="middle">Sympathetic stimulation</text><text class="lbl s" x="90" y="134" text-anchor="middle">Mild alkalosis</text><text class="lbl s" x="90" y="152" text-anchor="middle">Mild hypoxia</text><text class="lbl s" x="90" y="170" text-anchor="middle">Fever</text>
+      <text class="lbl s" x="270" y="116" text-anchor="middle">Parasympathetic stimulation</text><text class="lbl s" x="270" y="134" text-anchor="middle">Severe hypoxia</text><text class="lbl s" x="270" y="152" text-anchor="middle">Hypothermia</text><text class="lbl s" x="270" y="170" text-anchor="middle">Mild acidosis</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Both</button><button class="chip sm" data-v="pos">Positive</button><button class="chip sm" data-v="neg">Negative</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PHYSIOLOGY · LECTURE 1</small>
+  <h1>Cardiac properties I</h1>
+  <p>Dr. Sahar Greish · Professor of Physiology</p>
+  <ul class="toc"><li><a href="#p1">1 Components and structure of the heart</a></li><li><a href="#p2">2 Overview of the circulation</a></li><li><a href="#p3">3 Cardiac properties</a></li><li><a href="#p4">4 Cardiac action potentials</a></li><li><a href="#p5">5 Factors affecting autorhythmicity</a></li><li><a href="#p6">6 Master comparison</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Components and structure of the heart</b><span>Chambers · fibrous skeleton · valves · nodal and conducting fibers · blood and nerve supply</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="n" data-cap="The heart beating">
+  <h2><i>1.1</i>Components of the cardiovascular system</h2>
+  <ol><li>Heart</li><li>Blood vessels</li></ol>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p1-atria" data-cap="The two atria">
+  <h2><i>1.2</i>2 Atria (Rt and Lt)</h2>
+  <ol>
+    <li data-fig="heart" data-v="p1-atria" data-cap="The atria: blood reservoirs during ventricular systole">Blood reservoirs during ventricular systole.</li>
+    <li data-fig="heart" data-v="p1-atria" data-cap="The atria pump 30% of venous return into the ventricles">Pumping <b>30%</b> of venous return into the ventricles during their diastole.</li>
+    <li data-fig="heart" data-v="p1-nodes" data-cap="The SA node and AV node lie in the atria (yellow)">Atria contain <b>SAN</b> and <b>AVN</b>, which are important for initiation and propagation of heart beat.</li>
+    <li data-fig="heart" data-v="p1-ra" data-cap="The right atrium">Right atrium contains <b>receptors of many cardiac reflexes</b>.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p1-vent" data-cap="The ventricles pump blood into the aorta and the pulmonary artery">
+  <h2><i>1.3</i>2 Ventricles (Rt and Lt)</h2>
+  <p>Pump blood into <b>aorta</b> and <b>pulmonary artery</b>.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p1-ring" data-cap="The level of the fibrous ring, with its 4 valves">
+  <h2><i>1.4</i>Fibrous skeleton</h2>
+  <p>Is a <b>fibrous ring</b> which separates the atria from ventricles and contains <b>4 valves</b>.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p1-ring" data-cap="The four cardiac valves">
+  <h2><i>1.5</i>Cardiac valves</h2>
+  <div class="cards">
+    <div class="card"><small>AV valves</small><ul>
+      <li data-fig="heart" data-v="p1-tri" data-cap="Tricuspid valve (lit): right atrium to right ventricle"><b>Tricuspid valve</b>: communicates the RA with the RV.</li>
+      <li data-fig="heart" data-v="p1-mit" data-cap="Mitral valve (lit): left atrium to left ventricle"><b>Mitral valve</b>: communicates the LA with the LV.</li></ul></div>
+    <div class="card" data-fig="heart" data-v="p1-semi" data-cap="The semilunar valves: aortic and pulmonary"><small>Semilunar valves</small><ul>
+      <li><b>Aortic valve</b>: communicates the LV with the aorta.</li>
+      <li><b>Pulmonary valve</b>: communicates the RV with the pulmonary artery.</li></ul></div>
+  </div>
+  <div class="nb" data-fig="heart" data-v="n" data-cap="Blood moves one way through the valves"><b>Function:</b> the cardiac valves allow passage of blood <b>only in one direction</b> inside the heart.</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p1-nodes" data-cap="The nodal muscle fibers: SA node and AV node (yellow)">
+  <h2><i>1.6</i>Nodal muscle fibers</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="p1-san" data-cap="SA node: posterior wall of the right atrium, medial to the opening of the SVC"><small>1 · SAN</small><ul><li>In <b>posterior wall of the right atrium</b> medial to the opening of the S.V.C.</li><li>It is the <b>pacemaker</b> of the heart.</li></ul></div>
+    <div class="card" data-fig="heart" data-v="p1-avn" data-cap="AV node: right side of the interatrial septum at the AV junction"><small>2 · AVN</small><ul><li>In the <b>right side of the interatrial septum</b> at the AV junction.</li><li>It conducts the impulse to the AV bundle (bundle of His).</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p1-his" data-cap="The conducting muscle fibers">
+  <h2><i>1.7</i>Conducting muscle fibers</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="p1-his" data-cap="AV bundle of His and its right and left branches"><small>1 · AV bundle of His</small><ul><li>Continuous with the AV node and passes through the AV fibrous ring.</li><li><b>Only muscular connection</b> between the atria and ventricles.</li><li>It breaks into <b>right and left branches</b>.</li></ul></div>
+    <div class="card" data-fig="heart" data-v="p1-purk" data-cap="Purkinje fibers spread into the ventricular muscle"><small>2 · Purkinje fibers</small>Blend with the ordinary ventricular muscle fibers.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="n" data-cap="The heart beating">
+  <h2><i>1.8</i>Blood supply of the heart</h2>
+  <p>Right and left <b>coronary arteries</b>.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p1-nerve" data-cap="Nerve supply: the vagus does not supply the ventricles">
+  <h2><i>1.9</i>Nerve supply of the heart</h2>
+  <div class="cards">
+    <div class="card"><small>A · Sympathetic supply</small><ol><li><b>Increases all</b> cardiac properties.</li><li>Increases the coronary blood flow.</li></ol></div>
+    <div class="card"><small>B · Parasympathetic supply</small><ol><li><b>Decrease all</b> cardiac properties <b>except the ventricles</b> (not supplied by vagus nerve).</li><li>Decrease the coronary blood flow.</li></ol></div>
+  </div>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Overview of the circulation</b><span>Systemic and pulmonary circuits · functional histology of cardiac muscle</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="p1-sys" data-cap="The 2 circuits of the CV system">
+  <h2><i>2.1</i>The 2 circuits of the CV system: systemic &amp; pulmonary</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="p1-sys" data-cap="Systemic circulation: from the left ventricle to the right atrium"><small>Systemic circulation</small><ul><li>Starts from <b>left ventricle</b>.</li><li>Ends in <b>right atrium</b>.</li><li>Transports oxygenated blood to all organs &amp; transports non-oxygenated blood back to the heart.</li><li>Is a <b>high-pressure</b> circulation.</li></ul></div>
+    <div class="card" data-fig="heart" data-v="p1-pul" data-cap="Pulmonary circulation: from the right ventricle to the left atrium"><small>Pulmonary circulation</small><ul><li>Starts from <b>right ventricle</b>.</li><li>Ends in <b>left atrium</b>.</li><li>Transports non-oxygenated blood to the lungs &amp; transports oxygenated blood back to the heart.</li><li>Is a <b>low-pressure</b> circulation.</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="disc" data-v="all">
+  <h2><i>2.2</i>Functional histology of cardiac muscle</h2>
+  <ul>
+    <li>The heart is a <b>functional syncytium</b>.</li>
+    <li data-fig="disc" data-v="gap"><b>Gap junctions</b> provide low resistance passages between cells.</li>
+    <li data-fig="disc" data-v="disc"><b>Intercalated discs</b> provide mechanical cohesion between cells.</li>
+  </ul>
+  <p>The lecture's figure of the intercalated disc labels: plasma membranes of adjacent cardiac muscle fibers, desmosome, gap junction and action potential.</p>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Cardiac properties</b><span>The four properties · ordinary and specialized myocytes · autorhythmicity</span></div></div>
+
+<section class="rs" data-fig="props" data-v="p">
+  <h2><i>3.1</i>Cardiac properties</h2>
+  <p>The heart (cardiac muscle) is characterized by being:</p>
+  <ol><li>Automatic and Rhythmic (i.e. <b>autorhythmic</b>)</li><li><b>Excitable</b></li><li><b>Conductive</b></li><li><b>Contractile</b></li></ol>
+</section>
+
+<section class="rs" data-fig="props" data-v="all">
+  <h2><i>3.2</i>Cardiac myocytes</h2>
+  <div class="cards">
+    <div class="card" data-fig="props" data-v="ord"><small>A · Ordinary (contractile) cardiac muscle</small><ol><li>Atria</li><li>Ventricles</li></ol><p><b>Properties:</b> contractility</p></div>
+    <div class="card" data-fig="props" data-v="spe"><small>B · Specialized (conductive) cardiac muscle</small><ol><li>SAN</li><li>AVN</li><li>Atrial conductive system</li><li>AV bundle</li><li>Purkinje system</li></ol><p><b>Properties:</b> 1. Automaticity 2. Rhythmicity 3. Conductivity</p></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p1-pm" data-cap="The pacemakers of the heart">
+  <h2><i>3.3</i>Autorhythmicity</h2>
+  <ul>
+    <li>It is the ability of the heart to <b>generate its own electric impulses</b> and to <b>beat regularly</b>.</li>
+    <li data-fig="heart" data-v="p1-san" data-cap="The SA node: the cardiac electric generator">The cardiac electric generator is the <b>SA node</b>.</li>
+    <li data-fig="heart" data-v="p1-san" data-cap="The SA node fires 60–90 impulses/min">It fires impulses regularly at rate of <b>60–90 impulse/min</b>.</li>
+    <li data-fig="heart" data-v="p1-pm" data-cap="AV node: potential pacemaker · Purkinje fibers: tertiary pacemaker">The <b>AV node</b> is a potential pacemaker. If the AV node failed, <b>Purkinje fibers</b> become a tertiary pacemaker.</li>
+  </ul>
+  <div class="nb"><b>NB:</b> SA node is the <b>normal pacemaker</b> of the heart.</div>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Cardiac action potentials</b><span>The AP curve · fast and slow responses · ion channels · the pacemaker potential</span></div></div>
+
+<section class="rs" data-fig="gen" data-v="all">
+  <h2><i>4.1</i>Action potential curve</h2>
+  <p>The lecture's curve shows membrane potential (mV) against time (msec), labelled:</p>
+  <ul>
+    <li data-fig="gen" data-v="all"><b>RMP</b> at <b>−70</b> mV</li>
+    <li data-fig="gen" data-v="dep"><b>Depolarization</b> up to the <b>overshoot</b>, <b>+30</b> mV</li>
+    <li data-fig="gen" data-v="rep"><b>Repolarization</b></li>
+    <li data-fig="gen" data-v="all"><b>Spike potential</b></li>
+    <li data-fig="gen" data-v="ah"><b>Afterhyperpolarization</b></li>
+  </ul>
+  <p>Time axis 0–9 msec. Redrawn from Blankenship J., Neurophysiology (Philadelphia, Mosby, 2002).</p>
+</section>
+
+<section class="rs" data-fig="ap" data-v="fast" data-cap="Fast response: ordinary atrial and ventricular myocytes and Purkinje fibers">
+  <h2><i>4.2</i>The principal types of cardiac action potentials</h2>
+  <p>Two main types of cardiac action potentials:</p>
+  <div class="cards">
+    <div class="card" data-fig="ap" data-v="fast" data-cap="Fast response action potential"><small>A · Fast response AP</small>Occurs in the <b>ordinary atrial and ventricular myocytes</b> and in the specialized conducting fibers (<b>Purkinje fibers</b>).</div>
+    <div class="card" data-fig="ap" data-v="san" data-cap="Slow response action potential (SA node)"><small>B · Slow response AP</small>Is found in the <b>sinoatrial (SA) node</b>, and in the <b>atrioventricular (AV) node</b>, the specialized tissue that conducts the cardiac impulse from atria to ventricles.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="ap" data-v="fast" data-cap="Fast response: watch the channel lamps light in each phase">
+  <h2><i>4.3</i>Action potential of ordinary ventricular muscle (fast response AP)</h2>
+  <p><b>Ordinary cardiac muscle ion channels:</b></p>
+  <ol><li><b>Fast sodium channels</b> (Na⁺ channels)</li><li><b>L-type calcium channels</b> (slow calcium channels)</li><li><b>Voltage gated potassium channels</b> (K⁺ channels)</li></ol>
+  <p><b>Fast response fibers, phase by phase:</b></p>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Phase</th><th>Name and current</th><th>Channels</th></tr>
+    <tr data-fig="ap" data-v="fast" data-cap="Phase 0: rapid depolarization (inward Na⁺ current)"><td>0</td><td>Rapid depolarization (inward Na⁺ current)</td><td>Fast Na-channel open</td></tr>
+    <tr data-fig="ap" data-v="fast" data-cap="Phase 1: closure of Na⁺ channels and opening of K⁺ channels"><td>1</td><td>Closure of Na⁺ channels and opening of K⁺ channels</td><td>Fast Na-channel close · voltage gated K-channel open</td></tr>
+    <tr data-fig="ap" data-v="fast" data-cap="Phase 2: plateau (inward Ca²⁺ current)"><td>2</td><td>Plateau (inward Ca²⁺ current)</td><td>Slow Ca-channel open · K-channel opened</td></tr>
+    <tr data-fig="ap" data-v="fast" data-cap="Phase 3: repolarization (outward K⁺ current)"><td>3</td><td>Repolarization (outward K⁺ current)</td><td>Slow Ca-channel close · additional voltage gated K-channel open</td></tr>
+    <tr data-fig="ap" data-v="fast" data-cap="Phase 4: resting potential"><td>4</td><td>Resting potential</td><td>–</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="san" data-v="n" data-cap="The SA node: automatic, rhythmical discharge">
+  <h2><i>4.4</i>Specialized conductive system: self-excitement</h2>
+  <p><b>Self-excitement</b> (automaticity + rhythmicity) = ability to start <b>automatic rhythmical discharge</b> of AP and contraction.</p>
+</section>
+
+<section class="rs" data-fig="san" data-v="n" data-cap="Slow response (SA node): pacemaker potential">
+  <h2><i>4.5</i>Ionic mechanism of pacemaker potential (slow response AP)</h2>
+  <p><b>Ion channels in SAN:</b></p>
+  <div class="cards">
+    <div class="card" data-fig="pace" data-v="leak"><small>a · Leaky sodium and calcium channels</small>Lead to <b>less negative resting membrane potential</b> (<b>−55 to −60 mV</b>), in comparison to resting membrane potential of ventricular cardiac muscle (<b>−85 to −90 mV</b>).</div>
+    <div class="card" data-fig="pace" data-v="ca"><small>b · L-type calcium channels (slow calcium channels)</small>Activated when the Na⁺ leak in between beats decreases membrane potential to <b>−40 mV</b> → inflow of large amount of Ca²⁺ ions → AP of nodal cells lasts for <b>100–150 ms</b>, then become inactivated.</div>
+    <div class="card" data-fig="pace" data-v="k"><small>c · Potassium channels</small>Simultaneously with closure of L-type calcium channels, the K⁺ channels open, in increasing number → allowing K⁺ outflux in large quantities, continuing for tenths of seconds → bringing the intracellular potential to the resting negative level, and continuing to <b>hyperpolarization</b> up to <b>−55 to −60 mV</b>.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="pace" data-v="all">
+  <h2><i>4.6</i>The pacemaker potential, step by step</h2>
+  <ol class="chain">
+    <li data-fig="pace" data-v="leak">Sodium leak channels allow influx of Na⁺ and Ca²⁺</li>
+    <li data-fig="pace" data-v="leak">Decrease resting potential till reaching firing threshold (<b>−40 mV</b>)</li>
+    <li data-fig="pace" data-v="ca">L-type Ca²⁺ channels open at −40 mV</li>
+    <li data-fig="pace" data-v="ca">Inflow of Ca²⁺ in large amounts</li>
+    <li data-fig="pace" data-v="ca">Start action potential</li>
+    <li data-fig="pace" data-v="k">L-type Ca²⁺ channels close + opening of K⁺ channels</li>
+    <li data-fig="pace" data-v="k">Stoppage of Ca²⁺ influx, simultaneous with increase K⁺ outflux</li>
+    <li data-fig="pace" data-v="k">Restore the membrane negativity, and hyperpolarization (<b>−55 to −60 mV</b>)</li>
+    <li data-fig="pace" data-v="k">Close K⁺ channels → no K⁺ outflux</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="ap" data-v="san" data-cap="Compare: SA node (slow) against ventricular cell (fast)">
+  <h2><i>4.7</i>Compare fast and slow response fibers</h2>
+  <p>The lecture's figure plots membrane potential (0, −50, −100 mV) for the SAN (phases 4, 0, 3) and the ventricular cell (phases 4, 0, 1, 2, 3).</p>
+  <div class="scroll"><table class="rt2">
+    <tr><th></th><th>Fast response fibers<br>(atria, ventricles and Purkinje fibers)</th><th>Slow response fibers<br>(SAN, AVN)</th></tr>
+    <tr data-fig="ap" data-v="fast" data-cap="Fast response: more negative resting potential"><td>The resting membrane potential (phase 4)</td><td>More negative</td><td>Less negative</td></tr>
+    <tr data-fig="ap" data-v="san" data-cap="Slow response: less steep upstroke"><td>The slope of the upstroke (phase 0)</td><td>More steep</td><td>Less steep</td></tr>
+    <tr data-fig="ap" data-v="fast" data-cap="Fast response: greater overshoot and amplitude"><td>The overshoot</td><td>Greater</td><td>Smaller</td></tr>
+    <tr data-fig="ap" data-v="san" data-cap="Slow response: smaller amplitude"><td>The amplitude of the action potential</td><td>Greater</td><td>Smaller</td></tr>
+    <tr data-fig="ap" data-v="fast" data-cap="Fast response: phases 1 and 2 present"><td>Phase 1, 2</td><td>Present</td><td>Absent</td></tr>
+    <tr data-fig="ap" data-v="san" data-cap="Slow response: 100–150 ms"><td>Duration</td><td>250–300 ms</td><td>100–150 ms</td></tr>
+  </table></div>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Factors affecting autorhythmicity</b><span>Chronotropic factors · control of heart rate</span></div></div>
+
+<section class="rs" data-fig="chrono" data-v="all">
+  <h2><i>5.1</i>Chronotropic factors</h2>
+  <div class="cards">
+    <div class="card" data-fig="chrono" data-v="pos"><small>Positive chronotropic factors</small><ul><li>Sympathetic stimulation</li><li>Mild alkalosis</li><li>Mild hypoxia</li><li>Fever</li></ul></div>
+    <div class="card" data-fig="chrono" data-v="neg"><small>Negative chronotropic factors</small><ul><li>Parasympathetic stimulation</li><li>Severe hypoxia</li><li>Hypothermia</li><li>Mild acidosis</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="san" data-v="n" data-cap="Normal pacemaker potential, rising to the threshold">
+  <h2><i>5.2</i>Control of heart rate: chronotropic agents</h2>
+  <ul>
+    <li data-fig="san" data-v="n" data-cap="Normal, with the threshold marked">Normal (the figure marks the <b>threshold</b>).</li>
+    <li data-fig="san" data-v="sy" data-cap="Sympathetic (noradrenaline): faster decay">Sympathetic (noradrenaline): <b>faster decay</b>.</li>
+    <li data-fig="san" data-v="va" data-cap="Vagal (acetylcholine): slowed decay + hyperpolarization">Vagal (acetylcholine): <b>slowed decay + hyperpolarization</b>.</li>
+  </ul>
+</section>
+
+<div class="part" id="p6"><div class="n">06</div><div><small>PART 06</small><b>Master comparison</b><span>The two circulations and the two action potentials, side by side</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="p1-sys" data-cap="Systemic circulation">
+  <h2><i>6.1</i>Systemic against pulmonary circulation</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th></th><th>Systemic</th><th>Pulmonary</th></tr>
+    <tr data-fig="heart" data-v="p1-sys" data-cap="Systemic: starts from the left ventricle, ends in the right atrium"><td>Starts from</td><td>Left ventricle</td><td>Right ventricle</td></tr>
+    <tr data-fig="heart" data-v="p1-pul" data-cap="Pulmonary: starts from the right ventricle, ends in the left atrium"><td>Ends in</td><td>Right atrium</td><td>Left atrium</td></tr>
+    <tr><td>Transports</td><td>Oxygenated blood to all organs; non-oxygenated blood back to the heart</td><td>Non-oxygenated blood to the lungs; oxygenated blood back to the heart</td></tr>
+    <tr><td>Pressure</td><td>High</td><td>Low</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="ap" data-v="fast" data-cap="Fast response">
+  <h2><i>6.2</i>Fast against slow response</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th></th><th>Fast response</th><th>Slow response</th></tr>
+    <tr data-fig="ap" data-v="fast" data-cap="Fast response"><td>Found in</td><td>Ordinary atrial and ventricular myocytes, Purkinje fibers</td><td>SA node, AV node</td></tr>
+    <tr><td>Channels</td><td>Fast Na⁺ · L-type Ca²⁺ · voltage gated K⁺</td><td>Leaky Na⁺ and Ca²⁺ · L-type Ca²⁺ · K⁺</td></tr>
+    <tr data-fig="ap" data-v="san" data-cap="Slow response"><td>Resting potential</td><td>More negative · −85 to −90 mV (ventricular muscle)</td><td>Less negative · −55 to −60 mV</td></tr>
+    <tr><td>Upstroke · overshoot · amplitude</td><td>More steep · greater · greater</td><td>Less steep · smaller · smaller</td></tr>
+    <tr data-fig="ap" data-v="fast" data-cap="Fast response: phases 1 and 2"><td>Phases 1, 2</td><td>Present</td><td>Absent</td></tr>
+    <tr><td>Duration</td><td>250–300 ms</td><td>100–150 ms</td></tr>
+  </table></div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

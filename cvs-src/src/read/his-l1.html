@@ -1,0 +1,376 @@
+<!-- Histology L1 · The heart wall, cardiac muscle and arteries
+     Source: "lecture 1.pdf" (Medicine 2025 › Semester 3 › CVS › Histology › Lectures), Dr. Amira Fahmy, Head of Histology Department, BUC.
+     Reading-book format: the figs block holds the figures, the main block the text. See cvs-src/reader/reader.js. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"his1-anp": {"p":{}, "h":3, "c":[[-.30,.25,0],1.30,-.40,.10], "l":[["Right atrium: produces ANP",[-.40,.40,-.1],[-.34,.30]]]},
+"his1-wall": {"p":{}, "c":[[.65,-.33,0],.50,.12,.06], "l":[["Endocardium (inner)",[.595,-.35,0],[-.40,.30]],["Myocardium (middle)",[.625,-.35,0],[-.10,-.40]],["Epicardium (outer)",[.672,-.35,0],[.32,.30]]]},
+"his1-endo": {"p":{}, "c":[[.65,-.33,0],.50,.12,.06], "l":[["Endocardium: lines the inside of the heart",[.595,-.35,0],[-.40,.32]]]},
+"his1-sub": {"p":{"cond":1}, "rate":2.2, "c":[[.30,-.35,0],.95,.10,.06], "l":[["Subendocardium: Purkinje fibers and conducting system",[.32,-.66,-.02],[-.10,-.40]],["Endocardium",[.595,-.35,0],[.34,.32]]]},
+"his1-myo": {"p":{}, "c":[[.65,-.33,0],.50,.12,.06], "l":[["Myocardium: cardiac muscle",[.625,-.35,0],[-.10,-.40]]]},
+"his1-epi": {"p":{}, "c":[[.65,-.33,0],.50,.12,.06], "l":[["Epicardium (visceral pericardium)",[.672,-.35,0],[.30,.32]]]},
+"his1-pk": {"p":{"cond":1}, "rate":2.2, "c":[[.12,-.30,0],1.15,.05,.06], "l":[["AV bundle (bundle of His)",[-.05,.02,.03],[-.36,.30]],["Purkinje fibers: terminal branches",[.32,-.66,-.02],[.30,-.36]]]},
+"his1-ao": {"p":{}, "h":5, "c":[[.15,.55,0],1.45,.20,.12], "l":[["Aorta",[0,.50,.10],[-.36,.30]],["Arch of aorta",[.20,1.10,-.10],[.30,.30]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-wall" data-cap="Layers of the heart (the lecture's figure), from the inside of the heart to the outside">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 230">
+      <rect x="95" y="6" width="170" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 10px Poppins,sans-serif;fill:#fff">Layers of the heart</text>
+      <text class="lbl s" x="20" y="48">inside of heart</text>
+      <g class="zn" data-on="endo all"><rect x="20" y="54" width="320" height="34" rx="7"/></g>
+      <g class="zn" data-on="myo all"><rect x="20" y="92" width="320" height="26" rx="7"/></g>
+      <g class="zn" data-on="epi all"><rect x="20" y="122" width="320" height="34" rx="7"/></g>
+      <g class="zn" data-on="peri all"><rect x="20" y="170" width="320" height="44" rx="7"/></g>
+      <text class="lbl" x="32" y="75">Endocardium</text><text class="lbl s" x="150" y="68">smooth endothelium</text><text class="lbl s" x="150" y="80">loose connective tissue</text>
+      <text class="lbl" x="32" y="109">Myocardium</text><text class="lbl s" x="150" y="109">cardiac muscle</text>
+      <text class="lbl" x="32" y="136">Epicardium</text><text class="lbl s" x="32" y="148">(visceral pericardium)</text><text class="lbl s" x="150" y="136">loose connective tissue</text><text class="lbl s" x="150" y="148">mesothelium</text>
+      <text class="lbl s" x="180" y="166" text-anchor="middle">pericardial cavity (pericardial fluid)</text>
+      <text class="lbl" x="32" y="196">Parietal pericardium</text><text class="lbl s" x="150" y="184">mesothelium</text><text class="lbl s" x="150" y="196">loose connective tissue</text><text class="lbl s" x="150" y="208">dense fibrous layer</text>
+      <text class="lbl s" x="20" y="226">outside of heart</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All layers</button><button class="chip sm" data-v="endo">Endocardium</button><button class="chip sm" data-v="myo">Myocardium</button><button class="chip sm" data-v="epi">Epicardium</button><button class="chip sm" data-v="peri">Parietal pericardium</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-musc" data-cap="The cardiac muscle fiber: light microscope, electron microscope and the intercalated disc">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 230">
+      <rect x="110" y="6" width="140" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 10px Poppins,sans-serif;fill:#fff">Cardiac muscle fiber</text>
+      <path d="M180 32V42M60 42H300M60 42V50M180 42V50M300 42V50" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="lm all"><rect x="4" y="50" width="112" height="128" rx="8"/></g>
+      <g class="zn" data-on="em all"><rect x="124" y="50" width="112" height="128" rx="8"/></g>
+      <g class="zn" data-on="disc all"><rect x="244" y="50" width="112" height="128" rx="8"/></g>
+      <g class="zn" data-on="tr"><rect x="250" y="76" width="100" height="44" rx="6"/></g>
+      <g class="zn" data-on="lat"><rect x="250" y="126" width="100" height="46" rx="6"/></g>
+      <g class="zn" data-on="reg all"><rect x="4" y="186" width="352" height="38" rx="8"/></g>
+      <text class="lbl" x="60" y="66" text-anchor="middle">L/M</text>
+      <text class="lbl s" x="60" y="86" text-anchor="middle">Nucleus: mono or binucleated,</text><text class="lbl s" x="60" y="96" text-anchor="middle">oval and central</text>
+      <text class="lbl s" x="60" y="114" text-anchor="middle">Sarcoplasm: acidophilic,</text><text class="lbl s" x="60" y="124" text-anchor="middle">less distinct striation</text>
+      <text class="lbl s" x="60" y="142" text-anchor="middle">Intercalated discs: dark</text><text class="lbl s" x="60" y="152" text-anchor="middle">acidophilic transverse lines</text>
+      <text class="lbl" x="180" y="66" text-anchor="middle">E/M</text>
+      <text class="lbl s" x="180" y="84" text-anchor="middle">1 More mitochondria</text><text class="lbl s" x="180" y="100" text-anchor="middle">2 SR poorly developed</text>
+      <text class="lbl s" x="180" y="116" text-anchor="middle">3 Larger T tubules</text><text class="lbl s" x="180" y="132" text-anchor="middle">4 Diads at the Z line</text>
+      <text class="lbl s" x="180" y="148" text-anchor="middle">5 Glycogen, lipochrome</text><text class="lbl s" x="180" y="164" text-anchor="middle">+ Intercalated discs</text>
+      <text class="lbl" x="300" y="66" text-anchor="middle">Intercalated disc</text>
+      <text class="lbl s" x="300" y="90" text-anchor="middle">A · Transverse portion</text><text class="lbl s" x="300" y="102" text-anchor="middle">zonula adherens</text><text class="lbl s" x="300" y="112" text-anchor="middle">desmosomes</text>
+      <text class="lbl s" x="300" y="141" text-anchor="middle">B · Lateral portion</text><text class="lbl s" x="300" y="153" text-anchor="middle">large gap junctions</text><text class="lbl s" x="300" y="163" text-anchor="middle">→ functional syncytium</text>
+      <text class="lbl" x="180" y="202" text-anchor="middle">Regeneration: none (no satellite cells, can't divide)</text>
+      <text class="lbl s" x="180" y="215" text-anchor="middle">injuries repaired by fibrous (scar) tissue made by fibroblasts</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="lm">L/M</button><button class="chip sm" data-v="em">E/M</button><button class="chip sm" data-v="disc">Intercalated disc</button><button class="chip sm" data-v="tr">Transverse</button><button class="chip sm" data-v="lat">Lateral</button><button class="chip sm" data-v="reg">Regeneration</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-tree" data-cap="The circulatory system: heart and the three main types of blood vessels">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 200">
+      <rect x="140" y="6" width="80" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 10px Poppins,sans-serif;fill:#fff">Heart</text>
+      <path d="M180 32V42M60 42H300M60 42V52M180 42V52M300 42V52" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="art all"><rect x="4" y="52" width="112" height="40" rx="8"/></g>
+      <g class="zn" data-on="cap all"><rect x="124" y="52" width="112" height="40" rx="8"/></g>
+      <g class="zn" data-on="vein all"><rect x="244" y="52" width="112" height="40" rx="8"/></g>
+      <text class="lbl" x="60" y="69" text-anchor="middle">1 · Arteries</text><text class="lbl s" x="60" y="82" text-anchor="middle">carry blood away from the heart</text>
+      <text class="lbl" x="180" y="69" text-anchor="middle">2 · Capillaries</text><text class="lbl s" x="180" y="82" text-anchor="middle">exchange: blood ⇄ tissue</text>
+      <text class="lbl" x="300" y="69" text-anchor="middle">3 · Veins</text><text class="lbl s" x="300" y="82" text-anchor="middle">carry blood back to the heart</text>
+      <path d="M60 92V104M60 132V140M60 168V176" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="el"><rect x="8" y="104" width="104" height="28" rx="7"/></g>
+      <g class="zn" data-on="mu"><rect x="8" y="140" width="104" height="28" rx="7"/></g>
+      <g class="zn" data-on="ao"><rect x="8" y="176" width="104" height="20" rx="7"/></g>
+      <text class="lbl s" x="60" y="116" text-anchor="middle">Large: elastic (conducting)</text><text class="lbl s" x="60" y="126" text-anchor="middle">aorta and major branches</text>
+      <text class="lbl s" x="60" y="152" text-anchor="middle">Medium: muscular</text><text class="lbl s" x="60" y="162" text-anchor="middle">(distributing)</text>
+      <text class="lbl s" x="60" y="189" text-anchor="middle">Small: arteriole (0.1 mm)</text>
+      <text class="lbl s" x="180" y="116" text-anchor="middle">Continuous capillary</text><text class="lbl s" x="180" y="130" text-anchor="middle">Fenestrated capillary</text>
+      <text class="lbl s" x="300" y="116" text-anchor="middle">Large vein</text><text class="lbl s" x="300" y="130" text-anchor="middle">Medium sized vein</text><text class="lbl s" x="300" y="144" text-anchor="middle">Venule</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="art">Arteries</button><button class="chip sm" data-v="cap">Capillaries</button><button class="chip sm" data-v="vein">Veins</button><button class="chip sm" data-v="el">Elastic</button><button class="chip sm" data-v="mu">Muscular</button><button class="chip sm" data-v="ao">Arteriole</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-vessel" data-cap="Schematic cross-section of an artery wall · tap a layer to name it">
+  <div class="ix" data-ix="cvs_misc_vessel" data-start="muscular">
+    <canvas class="plot" style="aspect-ratio:1/.62;background:#fbf7f2;cursor:pointer"></canvas>
+    <div class="chips"><button class="chip sm" data-g="v" data-v="elastic">Elastic artery</button><button class="chip sm" data-g="v" data-v="muscular">Muscular artery</button><button class="chip sm" data-g="v" data-v="arteriole">Arteriole</button></div>
+    <div class="chips"><button class="chip sm" data-g="l" data-v="int">Intima</button><button class="chip sm" data-g="l" data-v="iel">IEL</button><button class="chip sm" data-g="l" data-v="med">Media</button><button class="chip sm" data-g="l" data-v="eel">EEL</button><button class="chip sm" data-g="l" data-v="adv">Adventitia</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{}</script>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>HISTOLOGY · LECTURE 1</small>
+  <h1>The heart wall, cardiac muscle and arteries</h1>
+  <p>Dr. Amira Fahmy · Head of Histology Department, BUC</p>
+  <ul class="toc"><li><a href="#p1">1 The cardiovascular system</a></li><li><a href="#p2">2 The heart wall</a></li><li><a href="#p3">3 Blood vessels: general structure</a></li><li><a href="#p4">4 Arteries</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>The cardiovascular system</b><span>Functions · components</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="n" data-cap="The heart beating">
+  <h2><i>1.1</i>Function of cardiovascular system</h2>
+  <ol>
+    <li>Transport O<sub>2</sub> &amp; nutrients to tissues, carries CO<sub>2</sub> and waste products from the tissues.</li>
+    <li>Transport hormones from the site of synthesis to their target cells.</li>
+    <li data-fig="heart" data-v="his1-anp" data-cap="The right atrium: its secretory function (ANP)"><b>Secretory function:</b> the <b>right atrium</b> produces <b>atrial natriuretic peptide (ANP)</b>: increases secretion of sodium and water by the kidneys, through inhibition of renin release, and thus decreasing blood pressure.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="tree" data-v="all">
+  <h2><i>1.2</i>Components of cardiovascular system</h2>
+  <ul>
+    <li>Heart</li>
+    <li>Blood vessels: (a) Arteries (b) Capillaries (c) Veins</li>
+  </ul>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>The heart wall</b><span>Endocardium · myocardium and cardiac muscle · epicardium · Purkinje fibers</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="his1-wall" data-cap="The three layers of the heart wall, seen on the cut left ventricular wall">
+  <h2><i>2.1</i>Cardiac layers</h2>
+  <p>The heart wall is composed of <b>three layers</b>:</p>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="his1-endo" data-cap="Endocardium: the inner layer"><small>a · Inner layer</small><b>Endocardium</b></div>
+    <div class="card" data-fig="heart" data-v="his1-myo" data-cap="Myocardium: the middle layer"><small>b · Middle layer</small><b>Myocardium</b> (muscle contraction)</div>
+    <div class="card" data-fig="heart" data-v="his1-epi" data-cap="Epicardium: the outer layer"><small>c · Outer layer</small><b>Epicardium</b> (protection)</div>
+  </div>
+  <div data-fig="wall" data-v="all"><p><b>Layers of the heart (the lecture's figure),</b> from the inside of the heart to the outside:</p>
+  <ul>
+    <li data-fig="wall" data-v="endo">Endocardium: smooth endothelium, loose connective tissue</li>
+    <li data-fig="wall" data-v="myo">Myocardium: cardiac muscle</li>
+    <li data-fig="wall" data-v="epi">Epicardium (visceral pericardium): loose connective tissue, mesothelium</li>
+    <li data-fig="wall" data-v="peri">Parietal pericardium: mesothelium, loose connective tissue, dense fibrous layer</li>
+  </ul></div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="his1-endo" data-cap="Endocardium: the inner layer of the heart wall">
+  <h2><i>2.2</i>Endocardium</h2>
+  <p>Composed of:</p>
+  <ol>
+    <li><b>Endothelium</b> made of <b>simple squamous epithelium</b>, providing a smooth lining for efficient blood flow.</li>
+    <li>Underlying <b>connective tissue</b> layer.</li>
+  </ol>
+  <div class="nb" data-fig="heart" data-v="his1-sub" data-cap="Subendocardium: houses the Purkinje fibers and the conducting system (yellow)"><b>Subendocardium:</b> a thin layer of <b>loose connective tissue</b> that lies between the endocardium and the myocardium, housing the <b>Purkinje fibers</b> and other components of the heart's <b>conducting system</b>.</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="his1-myo" data-cap="Myocardium: the middle muscular layer">
+  <h2><i>2.3</i>Myocardium</h2>
+  <ul>
+    <li>It is the <b>middle muscular layer</b> of the heart. The myocardium is composed of specialized <b>cardiac muscle fibers</b>.</li>
+    <li>It is <b>striated</b> and <b>involuntary</b>.</li>
+  </ul>
+  <p><b>Shape of cardiac muscle fibers:</b></p>
+  <ol>
+    <li>Fibers <b>branch &amp; anastomose</b> forming network.</li>
+    <li data-fig="musc" data-v="disc">Fibers are formed of individual short cylindrical cells called <b>cardiomyocytes</b> connected together by cell junction to form long fibers. These junctions are called <b>intercalated discs</b>.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="musc" data-v="lm">
+  <h2><i>2.4</i>Cardiac muscle: L/M</h2>
+  <div class="cards">
+    <div class="card"><small>Nucleus</small>Mono or binucleated, oval and central.</div>
+    <div class="card"><small>Cytoplasm (sarcoplasm)</small>Acidophilic and shows <b>less distinct transverse striation</b> relative to that of skeletal muscle.</div>
+    <div class="card"><small>Intercalated discs</small>Appear as <b>dark acidophilic lines</b> run transversely across the muscle fibers at the ends of the cells.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="musc" data-v="em">
+  <h2><i>2.5</i>Cardiac muscle: E/M</h2>
+  <p>Cytoplasm is packed with organelles that reflect its <b>high metabolic activity</b>.</p>
+  <ol>
+    <li><b>Mitochondria</b> are more abundant than in skeletal muscle.</li>
+    <li><b>Sarcoplasmic reticulum:</b> SER is poorly developed.</li>
+    <li><b>T tubules:</b> are larger than those in skeletal muscle.</li>
+    <li><b>Diads</b>, each of which consists of one T tubule and one expansion of SR at the level of <b>Z-line discs</b>, not at A–I junctions as in skeletal muscle.</li>
+    <li><b>Inclusions:</b> contain <b>glycogen granules</b>, especially at either pole of the nucleus, and <b>lipochrome pigment</b> (increases with the advance of age).</li>
+    <li data-fig="musc" data-v="disc">Intercalated discs (next section).</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="musc" data-v="disc">
+  <h2><i>2.6</i>Intercalated discs</h2>
+  <p>A <b>step-like junction</b> forming end-to-end attachments between adjacent cardiac muscle cells. It consists of <b>transverse &amp; lateral portions</b>.</p>
+  <div class="cards">
+    <div class="card" data-fig="musc" data-v="tr"><small>A · The transverse portion</small><ol><li><b>Zonula adherens:</b> act as anchoring sites for actin filaments to the cell membrane, transmitting contractile forces from one cell to the next.</li><li><b>Desmosomes (macula adherens):</b> bind muscle cells together and prevent their separation during forceful contraction.</li></ol></div>
+    <div class="card" data-fig="musc" data-v="lat"><small>B · The lateral portion</small><b>Large gap junctions.</b> These junctions form channels between cells that allow ions and action potentials to pass rapidly and directly from one cell to the next, and aid in coordinating contraction; thus, cardiac muscle behaves as a <b>functional syncytium</b>, where the cells act as a single unit.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="musc" data-v="reg">
+  <h2><i>2.7</i>Regeneration in cardiac muscle</h2>
+  <ul>
+    <li>Cardiac muscle <b>does not regenerate</b> because it has <b>NO satellite cells</b>, and it can <b>NOT divide</b>.</li>
+    <li>Injuries to cardiac muscle are repaired by the formation of <b>fibrous connective (scar) tissue</b> by fibroblasts.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="his1-epi" data-cap="Epicardium (visceral pericardium): the outer layer of the heart wall">
+  <h2><i>2.8</i>Epicardium</h2>
+  <p data-fig="wall" data-v="peri" data-cap="The pericardium: parietal layer outside, visceral layer (epicardium) on the heart, the pericardial cavity between">It is a <b>double-walled sac</b> containing the heart. It encloses the <b>pericardial cavity</b>, which contains <b>pericardial fluid</b>. It has two layers:</p>
+  <div class="cards">
+    <div class="card" data-fig="wall" data-v="peri"><small>A · Outer layer</small><b>Parietal pericardium:</b> lines the wall of thoracic cavity.</div>
+    <div class="card" data-fig="wall" data-v="epi"><small>B · Inner layer</small><b>Visceral layer</b>, that surrounds the heart.</div>
+  </div>
+  <p data-fig="wall" data-v="all">Each layer is composed of <b>mesothelium</b> (simple squamous epithelium, secretes pericardial fluid) and underlying <b>connective tissue</b> with nerves, vessels, adipocytes.</p>
+  <p data-fig="heart" data-v="his1-epi"><b>Functions:</b></p>
+  <ul>
+    <li>It separates the heart from the surrounding structures.</li>
+    <li>It protects heart against trauma, infection.</li>
+    <li>It lubricates the heart's movements.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="his1-pk" data-cap="Purkinje fibers: the terminal branches of the AV bundle (yellow)">
+  <h2><i>2.9</i>Purkinje fibers</h2>
+  <ul>
+    <li><b>Site:</b> they are the <b>terminal branches of the AV bundle</b>, located in the <b>subendocardial connective tissue</b>.</li>
+    <li data-fig="heart" data-v="cond" data-cap="The conducting system with a travelling impulse">They are <b>modified cardiomyocytes</b> specialized in propagation of electrical impulse more quickly and efficiently.</li>
+  </ul>
+  <div class="card" data-fig="heart" data-v="his1-pk"><small>Histological structure</small>
+    <ul><li>Large in diameter.</li><li>Present in groups.</li><li>Have 1–2 nuclei.</li><li>Few myofibrils.</li><li>Have many mitochondria and glycogen and <b>appear pale</b>.</li><li>More gap junctions.</li></ul>
+  </div>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Blood vessels: general structure</b><span>Types of vessels · the three tunics · vasa vasorum</span></div></div>
+
+<section class="rs" data-fig="tree" data-v="all">
+  <h2><i>3.1</i>The circulatory system</h2>
+  <p>Consists of: <b>heart</b> and <b>blood vessels</b>: 3 main types of vessels:</p>
+  <ol>
+    <li data-fig="tree" data-v="art"><b>Arteries:</b> carry blood away from the heart.</li>
+    <li data-fig="tree" data-v="cap"><b>Capillaries:</b> allow for exchange of materials between blood and tissue of the body.</li>
+    <li data-fig="tree" data-v="vein"><b>Veins:</b> carry blood back to the heart.</li>
+  </ol>
+  <div class="nb" data-fig="tree" data-v="all"><b>The lecture's figure</b> shows: large vein, elastic artery, medium sized vein, muscular artery, arteriole, venule, continuous capillary and fenestrated capillary.</div>
+</section>
+
+<section class="rs" data-fig="tree" data-v="art">
+  <h2><i>3.2</i>Arteries: types</h2>
+  <ol>
+    <li data-fig="tree" data-v="el"><b>Large sized arteries (elastic arteries) (conducting arteries):</b> are large and include aorta and its major branches.</li>
+    <li data-fig="tree" data-v="mu"><b>Medium sized arteries (muscular arteries) (distributing):</b> distribute blood to various organs.</li>
+    <li data-fig="tree" data-v="ao"><b>Small sized arteries (arteriole)</b> (0.1 mm in diameter): regulate blood pressure and are the terminal arterial vessel.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="vessel" data-v="muscular" data-cap="General structure of a blood vessel: three tunics (shown on a muscular artery)">
+  <h2><i>3.3</i>General structure of a blood vessel</h2>
+  <p>Composed of <b>3 layers</b>:</p>
+  <ol><li>Tunica intima (inner layer)</li><li>Tunica media (middle layer)</li><li>Tunica adventitia (outer layer)</li></ol>
+</section>
+
+<section class="rs" data-fig="vessel" data-v="int" data-cap="Tunica intima, the innermost layer (highlighted)">
+  <h2><i>3.4</i>1 · Tunica intima (innermost)</h2>
+  <ol type="A">
+    <li><b>Endothelium:</b> simple squamous cells (smooth lining that prevents formation of blood clots).</li>
+    <li><b>Sub-endothelial layer:</b> loose connective tissue containing <b>myointimal cells</b> (have character of smooth muscle, can secrete collagen fibers and have phagocytic function as macrophages).</li>
+    <li data-fig="vessel" data-v="iel" data-cap="Internal elastic lamina (highlighted)"><b>Internal elastic lamina:</b> fenestrated elastic membrane.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="vessel" data-v="med" data-cap="Tunica media, the middle layer (highlighted)">
+  <h2><i>3.5</i>2 · Tunica media (middle layer)</h2>
+  <p>Formed of <b>2 components</b> (related to function):</p>
+  <div class="cards">
+    <div class="card"><small>Smooth muscle fibers</small>Circularly arranged muscle fibers; there are <b>gap junctions</b> between them allowing ions &amp; depolarization to flow from cell to another (controlled by the <b>autonomic nervous system</b>).</div>
+    <div class="card"><small>Elastic fibers</small>Elastin is found mainly in arteries to allow them to <b>expand during systole</b> and <b>recoil during diastole</b>.</div>
+  </div>
+  <ul>
+    <li data-fig="vessel" data-v="eel" data-cap="External elastic lamina (highlighted)"><b>External elastic lamina.</b></li>
+    <li data-fig="vessel" data-v="med" data-cap="The tunica media of an artery (highlighted)">Tunica media is <b>prominent in arteries</b> (to allow arteries to resist great pressure generated by ventricular systole), <b>indistinct in veins</b> and <b>absent in small vessel</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="vessel" data-v="adv" data-cap="Tunica adventitia, the outermost layer (highlighted), with vasa vasorum">
+  <h2><i>3.6</i>3 · Tunica adventitia (outermost)</h2>
+  <ul>
+    <li><b>Most prominent in veins.</b></li>
+    <li>Formed of connective tissue: <b>fibro-elastic CT</b> containing fibroblasts + <b>collagen type I</b> + elastic fibers + <b>nerves</b> (innervate the smooth muscles of the media) + <b>vasa vasora</b>.</li>
+    <li>Collagen fibers reinforce the wall of the vessel so that it will not rupture under pressure &amp; also limiting vascular expansion.</li>
+  </ul>
+  <div class="nb"><b>Vasa vasorum (vessels of vessels):</b> small blood vessels that supply nutrients and oxygen to walls of large arteries and veins that can not take their nutrition by diffusion only.</div>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Arteries</b><span>Elastic arteries · aortic aneurysm · atherosclerosis · muscular arteries · arterioles</span></div></div>
+
+<section class="rs" data-fig="vessel" data-v="elastic" data-cap="Elastic artery (aorta): thick wall, wide lumen, many elastic laminae in the media">
+  <h2><i>4.1</i>Large sized (elastic, conducting) arteries: aorta</h2>
+  <p><b>Thick wall and wide lumen</b>, subjected to high systolic pressure.</p>
+  <div class="cards">
+    <div class="card" data-fig="vessel" data-v="int" data-cap="Elastic artery: tunica intima (highlighted)"><small>1 · Tunica intima</small><ul><li>Endothelium: simple squamous epithelium on basal lamina</li><li>Sub-endothelial layer: loose CT</li><li data-fig="vessel" data-v="iel" data-cap="Elastic artery: internal elastic lamina, present but not apparent">Internal elastic lamina: <b>present but NOT apparent</b></li></ul></div>
+    <div class="card" data-fig="vessel" data-v="med" data-cap="Elastic artery: very thick media of elastic laminae (purple rings)"><small>2 · Tunica media: very thick</small><ul><li><b>Elastic layers mainly (50 or more layers)</b>, called fenestrated elastic lamina, concentrically arranged &gt; smooth muscle fibers</li><li>Smooth muscle in-between elastic layers</li><li data-fig="vessel" data-v="eel" data-cap="Elastic artery: external elastic lamina, not apparent">External elastic lamina <b>NOT apparent</b></li></ul></div>
+    <div class="card" data-fig="vessel" data-v="adv" data-cap="Elastic artery: tunica adventitia (highlighted)"><small>3 · Tunica adventitia</small>Fibroblasts + type I collagen + elastic fibers + vasa vasorum + nerves</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="vessel" data-v="elastic" data-cap="Elastic artery: the wall expands with each beat and recoils">
+  <h2><i>4.2</i>Elastic arteries: function and adaptation</h2>
+  <div class="cards">
+    <div class="card"><small>Function</small><ol><li>Conducting blood away from the heart.</li><li>Minimizing the fluctuations in blood pressure during systole and diastole. Thus, blood flows continuously.</li></ol></div>
+    <div class="card"><small>Structure–function adaptation</small><ul><li>A <b>large lumen</b>.</li><li>They contain good amount of <b>elastic fibers and elastic laminae</b> in their coats. Elastin enables them to <b>expand</b> when the heart forces blood into them and then <b>recoiling</b> to push blood onward into the circulation when the heart relaxes.</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="his1-ao" data-cap="The aorta, the site of an aortic aneurysm (the dilatation itself is not shown)">
+  <h2><i>4.3</i>Aortic aneurysm</h2>
+  <ul>
+    <li>Is a <b>permanent dilatation (ballooning) of aorta</b> as a result of <b>weakness in the arterial wall</b>, which may result in rupture.</li>
+    <li>May be due to genetic connective tissue disorders such as <b>Marfan syndrome</b>.</li>
+    <li>It may rupture, <b>"life-threatening"</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="vessel" data-v="int" data-cap="Atherosclerosis affects the tunica intima (highlighted)">
+  <h2><i>4.4</i>Clinical correlation: atherosclerosis</h2>
+  <ul class="chain">
+    <li>Accumulation of fats (<b>atheroma</b>) in the <b>intima of large and medium sized arteries</b>, that accumulate in the <b>myointimal cells</b> with age + collagen deposition</li>
+    <li>Narrowing of the lumen</li>
+    <li>Decreasing blood flow</li>
+    <li>Ischemia or even death of the affected organ</li>
+  </ul>
+  <div class="nb"><b>NB:</b><ul><li>The intimal layer thickened: one of the 1st signs of atherosclerosis.</li><li>If the <b>coronaries</b> are the affected vessels, it will cause <b>ischemic heart disease</b>.</li></ul></div>
+</section>
+
+<section class="rs" data-fig="vessel" data-v="muscular" data-cap="Muscular artery: thick wall, thick muscular media, narrow rounded patent lumen, prominent IEL and EEL">
+  <h2><i>4.5</i>Muscular (distributing) arteries</h2>
+  <ul>
+    <li><b>Thick wall and narrow lumen.</b></li>
+    <li>They <b>distribute</b> blood to different body organs.</li>
+    <li data-fig="vessel" data-v="iel" data-cap="Muscular artery: prominent internal elastic lamina">The tunica intima has: endothelium, subendothelium &amp; <b>prominent internal elastic lamina</b>.</li>
+    <li data-fig="vessel" data-v="med" data-cap="Muscular artery: thick media, mainly smooth muscle">They have a <b>thick media, composed mainly of smooth muscle</b> (so they are able to contract or dilate to change amount of blood as needed) and <b>less elastic (less distensible)</b> than that of elastic arteries.</li>
+    <li data-fig="vessel" data-v="eel" data-cap="Muscular artery: prominent external elastic lamina"><b>Prominent external elastic laminae.</b></li>
+    <li data-fig="vessel" data-v="adv" data-cap="Muscular artery: thin adventitia with vasa vasorum and nerves">The tunica adventitia contains <b>vasa vasorum &amp; nerve supply</b>.</li>
+  </ul>
+  <div class="nb" data-fig="vessel" data-v="muscular" data-cap="Muscular artery: thick wall, thick muscular media, narrow rounded patent lumen, thin adventitia"><b>Muscular artery (medium sized artery), the lecture's figure:</b> thick wall · thick muscular media · narrow rounded patent lumen · thin adventitia.</div>
+  <div class="cards">
+    <div class="card"><small>Function</small>Control blood flow to different parts of the body.</div>
+    <div class="card" data-fig="vessel" data-v="med" data-cap="Muscular artery: the smooth muscle of the media is under autonomic control"><small>Structure–function adaptation</small><b>Thick media</b> that is mainly formed of smooth muscle fibers, which is under control of <b>autonomic nervous system</b>.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="vessel" data-v="arteriole" data-cap="Arteriole: the smallest artery, narrow lumen and muscular wall">
+  <h2><i>4.6</i>Arterioles</h2>
+  <ul><li>They are the <b>smallest of the arteries</b>.</li><li><b>Narrow lumen and muscular wall.</b></li></ul>
+  <div class="cards">
+    <div class="card" data-fig="vessel" data-v="int" data-cap="Arteriole: tunica intima, no internal elastic lamina"><small>1 · Tunica intima</small><ul><li>Endothelium</li><li>Subendothelial CT: thin</li><li><b>NO IEL</b></li></ul></div>
+    <div class="card" data-fig="vessel" data-v="med" data-cap="Arteriole: 1–5 layers of smooth muscle, no external elastic lamina"><small>2 · Tunica media</small><ul><li><b>1–5 layers</b> of smooth muscle</li><li><b>No EEL</b></li></ul></div>
+    <div class="card" data-fig="vessel" data-v="adv" data-cap="Arteriole: very thin adventitia"><small>3 · Tunica adventitia</small>Very thin</div>
+  </div>
+  <p data-fig="vessel" data-v="arteriole">Arterioles <b>regulate blood pressure</b> and are the <b>terminal arterial vessels</b>.</p>
+  <div class="cards">
+    <div class="card"><small>Functions</small><ol><li>Maintenance of blood pressure.</li><li>Deliver the arterial blood to the capillary beds at a relatively low pressure.</li></ol></div>
+    <div class="card" data-fig="vessel" data-v="med" data-cap="Arteriole: the tonus of the smooth muscle offers resistance to blood flow"><small>Structure–function adaptation</small><ol><li>Narrow lumen and a relative muscular wall.</li><li>Offer a resistance to the blood flow to capillaries by a tonus of the smooth muscle.</li></ol></div>
+  </div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>
