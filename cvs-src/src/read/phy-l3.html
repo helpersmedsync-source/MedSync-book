@@ -1,0 +1,277 @@
+<!-- Physiology L3 · Cardiac cycle
+     Source: "CVS Med-3.pdf" (Medicine 2025 › Semester 3 › CVS › Physiology › Lectures), Cardiovascular Physiology Lecture (3), Dr. Sahar Greish.
+     Reading-book format: the figs block holds the figures, the main block the text. See cvs-src/reader/reader.js. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"p3-four": {"p":{}, "rate":2.4, "c":[[0,.06,0],1.40,.05,.10], "l":[["Right atrium",[-.40,.40,-.1],[-.34,.32]],["Left atrium",[.37,.39,-.16],[.34,.34]],["Right ventricle",[-.56,-.36,0],[-.30,-.36]],["Left ventricle",[.55,-.35,-.05],[.30,-.36]]]},
+"p3-a": {"p":{}, "h":1, "rate":2.4, "c":[[0,.10,0],1.30,.05,.10], "l":[["Atria: contract",[.37,.39,-.16],[.30,.34]],["Semilunar valves: closed",[.121,.10,.018],[-.32,.34]],["A-V valves: open",[-.40,.035,-.03],[-.32,-.10]],["Ventricles: relaxed",[.55,-.35,-.05],[.30,-.34]]]},
+"p3-b": {"p":{}, "h":2, "rate":2.4, "c":[[0,.10,0],1.30,.05,.10], "l":[["Atria: relaxed",[.37,.39,-.16],[.30,.34]],["Semilunar valves: closed",[.121,.10,.018],[-.32,.34]],["A-V valves: closed",[-.40,.035,-.03],[-.32,-.10]],["Ventricles: contract · pressure rises",[.55,-.35,-.05],[.26,-.34]]]},
+"p3-c": {"p":{}, "h":5, "rate":2.4, "c":[[0,.16,0],1.36,.05,.10], "l":[["Atria: relaxed",[.37,.39,-.16],[.30,.34]],["Semilunar valves: opened · stroke volume out",[.121,.10,.018],[-.26,.36]],["A-V valves: closed",[-.40,.035,-.03],[-.32,-.10]],["Ventricles: contract",[.55,-.35,-.05],[.30,-.34]]]},
+"p3-d": {"p":{}, "h":5, "rate":2.4, "c":[[0,.16,0],1.36,.05,.10], "l":[["Atria: relaxed",[.37,.39,-.16],[.30,.34]],["Semilunar valves: opened",[.121,.10,.018],[-.32,.36]],["A-V valves: closed",[-.40,.035,-.03],[-.32,-.10]],["Ventricles: contract",[.55,-.35,-.05],[.30,-.34]]]},
+"p3-e": {"p":{}, "h":2, "rate":2.4, "c":[[0,.10,0],1.30,.05,.10], "l":[["Atria: relaxed",[.37,.39,-.16],[.30,.34]],["Semilunar valves: closed",[.121,.10,.018],[-.32,.34]],["A-V valves: closed",[-.40,.035,-.03],[-.32,-.10]],["Ventricles: relaxed · pressure drops",[.55,-.35,-.05],[.26,-.34]]]},
+"p3-f": {"p":{}, "h":10, "rate":2.4, "c":[[0,.10,0],1.30,.05,.10], "l":[["Atria: relaxed",[.37,.39,-.16],[.30,.34]],["Semilunar valves: closed",[.121,.10,.018],[-.32,.34]],["A-V valves: open",[-.40,.035,-.03],[-.32,-.10]],["Ventricles: relaxed · fill",[.55,-.35,-.05],[.30,-.34]]]},
+"p3-g": {"p":{}, "h":10, "rate":2.4, "c":[[0,.10,0],1.30,.05,.10], "l":[["Atria: relaxed",[.37,.39,-.16],[.30,.34]],["Semilunar valves: closed",[.121,.10,.018],[-.32,.34]],["A-V valves: open",[-.40,.035,-.03],[-.32,-.10]],["Ventricles: relaxed",[.55,-.35,-.05],[.30,-.34]]]},
+"p3-sv": {"p":{}, "h":5, "rate":2.4, "c":[[.10,.30,0],1.40,.12,.10], "l":[["Stroke volume: ejected in one beat",[.20,1.10,-.10],[-.32,.10]],["Left ventricle",[.55,-.35,-.05],[.30,-.34]]]},
+"p3-lv": {"p":{}, "h":2, "rate":2.4, "c":[[.20,-.10,0],1.15,.20,.10], "l":[["Left ventricle",[.55,-.35,-.05],[.30,-.32]],["Mitral valve",[.375,.035,-.04],[.32,.30]],["Aortic valve",[.121,.10,.018],[-.32,.32]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-time" data-cap="Atrial and ventricular events of the cardiac cycle (0.8 s)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 170">
+      <rect x="90" y="4" width="180" height="24" rx="8" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Cardiac cycle · 0.8 sec</text>
+      <text class="lbl" x="36" y="58" text-anchor="end">Atria</text><text class="lbl" x="36" y="102" text-anchor="end">Ventricles</text>
+      <g class="zn" data-on="as sys all"><rect x="40" y="44" width="37" height="24" rx="5"/></g>
+      <g class="zn" data-on="ad dia all"><rect x="79" y="44" width="261" height="24" rx="5"/></g>
+      <g class="zn" data-on="vd dia all"><rect x="40" y="88" width="37" height="24" rx="5"/><rect x="192" y="88" width="148" height="24" rx="5"/></g>
+      <g class="zn" data-on="vs sys all"><rect x="79" y="88" width="111" height="24" rx="5"/></g>
+      <text class="lbl s" x="58" y="59" text-anchor="middle">AS</text><text class="lbl" x="210" y="60" text-anchor="middle">Atrial diastole</text>
+      <text class="lbl" x="134" y="104" text-anchor="middle">Ventricular systole</text><text class="lbl" x="266" y="104" text-anchor="middle">Ventricular diastole</text>
+      <path d="M40 124H340M40 120V128M77.5 120V128M115 120V128M152.5 120V128M190 120V128M227.5 120V128M265 120V128M302.5 120V128M340 120V128" stroke="#9aa5b8" stroke-width="1.2" fill="none"/>
+      <text class="lbl s" x="40" y="140" text-anchor="middle">0</text><text class="lbl s" x="77.5" y="140" text-anchor="middle">0.1</text><text class="lbl s" x="115" y="140" text-anchor="middle">0.2</text><text class="lbl s" x="152.5" y="140" text-anchor="middle">0.3</text><text class="lbl s" x="190" y="140" text-anchor="middle">0.4</text><text class="lbl s" x="227.5" y="140" text-anchor="middle">0.5</text><text class="lbl s" x="265" y="140" text-anchor="middle">0.6</text><text class="lbl s" x="302.5" y="140" text-anchor="middle">0.7</text><text class="lbl s" x="340" y="140" text-anchor="middle">0.8 sec</text>
+      <text class="lbl s" x="180" y="160" text-anchor="middle">Systole and diastole, read from the lecture's circular figure</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Both</button><button class="chip sm" data-v="sys">Systole</button><button class="chip sm" data-v="dia">Diastole</button><button class="chip sm" data-v="as">Atrial systole</button><button class="chip sm" data-v="ad">Atrial diastole</button><button class="chip sm" data-v="vs">Ventricular systole</button><button class="chip sm" data-v="vd">Ventricular diastole</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-cyc" data-cap="Live cardiac cycle · left heart, schematic timing">
+  <div class="ix" data-ix="cvs_phya_cycle" data-start="w">
+    <div class="cap"><span>Live · play, drag or jump to a phase</span><em>left heart, schematic timing</em></div>
+    <canvas class="plot" data-k="cv" style="aspect-ratio:1/.74"></canvas>
+    <div class="row"><button class="btn gh" data-a="play" style="flex:0 0 auto">Pause</button><input type="range" min="0" max="799" value="0" data-k="t" aria-label="Time in the cycle" style="flex:1"></div>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-j="0">A</button><button class="chip sm" data-j="1">B</button><button class="chip sm" data-j="2">C</button><button class="chip sm" data-j="3">D</button><button class="chip sm" data-j="4">E</button><button class="chip sm" data-j="5">F</button><button class="chip sm" data-j="6">G</button></div>
+    <div class="row" style="justify-content:center"><div class="seg"><button data-v="w">Wiggers diagram</button><button data-v="p">Pressure–volume loop</button></div></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PHYSIOLOGY · LECTURE 3</small>
+  <h1>Cardiac cycle</h1>
+  <p>Dr. Sahar Greish · Professor of Physiology</p>
+  <ul class="toc"><li><a href="#p1">1 The cardiac cycle</a></li><li><a href="#p2">2 Phase by phase: chambers and valves</a></li><li><a href="#p3">3 Changes during the cardiac cycle</a></li><li><a href="#p4">4 Phases: events, ECG, valves, sounds</a></li><li><a href="#p5">5 Definitions</a></li><li><a href="#p6">6 The pressure–volume loop</a></li><li><a href="#p7">7 Master comparison</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>The cardiac cycle</b><span>Definition · 0.8 s · systole and diastole · the seven events</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="n" data-cap="One heart beat">
+  <h2><i>1.1</i>Cardiac cycle</h2>
+  <ul>
+    <li>It is the <b>sequence of mechanical events</b> that occur in the heart in <b>one heart beat</b>.</li>
+    <li data-fig="time" data-v="all">Its duration is <b>0.8 seconds</b>. It consists of two major phases:
+      <ol><li data-fig="time" data-v="sys"><b>Systole</b></li><li data-fig="time" data-v="dia"><b>Diastole</b></li></ol></li>
+  </ul>
+  <p data-fig="time" data-v="all">The lecture's figure: cardiac systole and cardiac diastole follow each other round a circle.</p>
+</section>
+
+<section class="rs" data-fig="time" data-v="as">
+  <h2><i>1.2</i>The sequence</h2>
+  <ul class="chain">
+    <li data-fig="time" data-v="as">Atrial systole</li>
+    <li data-fig="time" data-v="vs">Ventricular systole</li>
+    <li data-fig="time" data-v="dia">Diastole</li>
+  </ul>
+  <p data-fig="heart" data-v="p3-four" data-cap="During diastole all four chambers are relaxed">The parts of the heart normally beat in <b>orderly sequence</b>: contraction of the atria (<b>atrial systole</b>) → is followed by contraction of the ventricles (<b>ventricular systole</b>) → and during <b>diastole</b> all four chambers are relaxed.</p>
+</section>
+
+<section class="rs" data-fig="time" data-v="all">
+  <h2><i>1.3</i>Atrial and ventricular events of cardiac cycle</h2>
+  <p>The lecture's circular figure marks <b>0.1 to 0.8 sec</b> round the cycle (<span style="color:#d64545">systole</span> and <span style="color:#2e86de">diastole</span>):</p>
+  <div class="cards">
+    <div class="card" data-fig="time" data-v="as"><small>Atria</small><ul><li><b>AS</b> (atrial systole): 0 to 0.1 sec.</li><li data-fig="time" data-v="ad"><b>Atrial diastole</b>: 0.1 to 0.8 sec.</li></ul></div>
+    <div class="card" data-fig="time" data-v="vs"><small>Ventricles</small><ul><li><b>Ventricular systole</b>: 0.1 to 0.4 sec.</li><li data-fig="time" data-v="vd"><b>Ventricular diastole</b>: 0.4 to 0.8 sec, and on to 0.1 sec during atrial systole.</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="cyc" data-v="w" data-cap="The seven events A–G on one clock">
+  <h2><i>1.4</i>Events of cardiac cycle</h2>
+  <ol>
+    <li data-fig="heart" data-v="p3-a" data-cap="A · Atrial systole"><b>Atrial systole (A)</b></li>
+    <li data-fig="heart" data-v="p3-b" data-cap="B · Isovolumetric ventricular contraction"><b>Isovolumetric ventricular contraction (B)</b></li>
+    <li data-fig="heart" data-v="p3-c" data-cap="C · Rapid ventricular ejection"><b>Rapid ventricular ejection (C)</b></li>
+    <li data-fig="heart" data-v="p3-d" data-cap="D · Reduced ventricular ejection"><b>Reduced ventricular ejection (D)</b></li>
+    <li data-fig="heart" data-v="p3-e" data-cap="E · Isovolumetric ventricular relaxation"><b>Isovolumetric ventricular relaxation (E)</b></li>
+    <li data-fig="heart" data-v="p3-f" data-cap="F · Rapid ventricular filling"><b>Rapid ventricular filling (F)</b></li>
+    <li data-fig="heart" data-v="p3-g" data-cap="G · Reduced ventricular filling"><b>Reduced ventricular filling (G)</b></li>
+  </ol>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Phase by phase: chambers and valves</b><span>Atria · ventricles · A-V valves · semilunar valves in each phase</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="p3-a" data-cap="A · Atrial systole: atria contract, A-V valves open">
+  <h2><i>2.1</i>Atrial systole</h2>
+  <ul><li>Atria: <b>contract</b></li><li>Ventricles: relaxed</li><li>A-V valves: <b>open</b></li><li>Semilunar valves: closed</li></ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p3-b" data-cap="B · Isovolumetric contraction: all valves closed, pressure rises">
+  <h2><i>2.2</i>Isovolumetric contraction</h2>
+  <ul><li>Atria: relaxed</li><li>Ventricles: <b>contract</b></li><li>A-V valves: <b>closed</b></li><li>Semilunar valves: <b>closed</b></li><li><b>First heart sound</b>.</li></ul>
+  <p>The figure shows <b>pressure rises</b> in both ventricles.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p3-c" data-cap="C · Rapid ejection: semilunar valves open, stroke volume ejected">
+  <h2><i>2.3</i>Rapid ejection phase</h2>
+  <ul><li>Atria: relaxed</li><li>Ventricles: <b>contract</b></li><li>A-V valves: closed</li><li>Semilunar valves: <b>opened</b></li></ul>
+  <p data-fig="heart" data-v="p3-sv" data-cap="Stroke volume leaves the ventricle">The figure shows the <b>stroke volume</b> leaving both ventricles.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p3-d" data-cap="D · Reduced ejection: semilunar valves still open">
+  <h2><i>2.4</i>Reduced ejection phase</h2>
+  <ul><li>Atria: relaxed</li><li>Ventricles: <b>contract</b></li><li>A-V valves: closed</li><li>Semilunar valves: <b>opened</b></li></ul>
+  <p>The figure shows the <b>stroke volume</b> with smaller arrows.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p3-e" data-cap="E · Isovolumetric relaxation: all valves closed, pressure drops">
+  <h2><i>2.5</i>Isovolumetric relaxation</h2>
+  <ul><li>Atria: relaxed</li><li>Ventricles: <b>relaxed</b></li><li>A-V valves: <b>closed</b></li><li>Semilunar valves: <b>closed</b></li><li><b>Second heart sound</b>.</li></ul>
+  <p>The figure shows <b>pressure drops</b> in both ventricles.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p3-f" data-cap="F · Rapid filling: A-V valves open">
+  <h2><i>2.6</i>Rapid filling</h2>
+  <ul><li>Atria: relaxed</li><li>Ventricles: relaxed</li><li>A-V valves: <b>open</b></li><li>Semilunar valves: closed</li></ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p3-g" data-cap="G · Reduced filling: A-V valves open">
+  <h2><i>2.7</i>Reduced filling</h2>
+  <ul><li>Atria: relaxed</li><li>Ventricles: relaxed</li><li>A-V valves: <b>open</b></li><li>Semilunar valves: closed</li></ul>
+  <p data-fig="heart" data-v="p3-a" data-cap="Back to atrial systole: the next cycle">Then <b>atrial systole</b> again: atria contract, ventricles relaxed, A-V valves open, semilunar valves closed.</p>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Changes during the cardiac cycle</b><span>Pressures · ventricular volume · heart sounds · jugular venous pulse · ECG</span></div></div>
+
+<section class="rs" data-fig="cyc" data-v="w" data-cap="Pressures, volume, heart sounds and ECG on one clock">
+  <h2><i>3.1</i>The cardiac cycle diagram (first figure)</h2>
+  <p>Time axis <b>0 to 0.8 sec</b>. Across the top: <b>diastole</b> (atrial systole) · <b>systole</b> (isovolumetric contraction, rapid ejection, reduced ejection) · <b>diastole</b> (isovolumetric relaxation, rapid ventricular filling, reduced ventricular filling).</p>
+  <ul>
+    <li data-fig="cyc" data-v="w" data-cap="Aortic, left ventricular and left atrial pressures"><b>Pressure (mm Hg), 0–120:</b> aortic pressure, left ventricular pressure and left atrial pressure (waves <b>a</b>, <b>c</b>, <b>v</b>).</li>
+    <li data-fig="heart" data-v="p3-lv" data-cap="The mitral and aortic valves of the left ventricle"><b>Valve events:</b> mitral valve closes → aortic valve opens → aortic valve closes → mitral valve opens. The <b>dicrotic notch</b> is labelled on the aortic pressure curve.</li>
+    <li data-fig="cyc" data-v="w" data-cap="Heart sounds S4, S1, S2, S3"><b>Heart sounds:</b> S4, S1, S2, S3.</li>
+    <li data-fig="cyc" data-v="w" data-cap="Ventricular volume"><b>Ventricular volume</b> (axis marked 70 and 160).</li>
+    <li><b>Jugular venous pulse:</b> waves a, c, x, v, y.</li>
+    <li data-fig="cyc" data-v="w" data-cap="ECG"><b>ECG:</b> P, Q, R, S, T, then the next P.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="cyc" data-v="w" data-cap="Changes during the cardiac cycle">
+  <h2><i>3.2</i>Changes during cardiac cycle (second figure)</h2>
+  <ul>
+    <li>Systole and diastole marked over phases <b>1–7</b>, time <b>0 to 0.8 sec</b>.</li>
+    <li><b>Press (mmHg), 0 / 60 / 120:</b> AP (aortic pressure), LVP (left ventricular pressure), LAP (left atrial pressure, waves a, c, v).</li>
+    <li><b>LV Vol (ml), 40 / 80 / 120:</b> LVEDV and LVESV.</li>
+    <li><b>ECG</b> and <b>sounds</b>: S4, S1, S2, S3.</li>
+    <li>Phases 2 and 5 are shaded.</li>
+  </ul>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Phases: events, ECG, valves, sounds</b><span>The lecture's phase table</span></div></div>
+
+<section class="rs" data-fig="cyc" data-v="w" data-cap="The seven phases with their ECG and heart sounds">
+  <h2><i>4.1</i>Phase of cardiac cycle: systole</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Phase of cardiac cycle</th><th>Major events</th><th>Electrocardiogram</th><th>Valves</th><th>Heart sounds</th></tr>
+    <tr data-fig="heart" data-v="p3-a" data-cap="A · Atrial systole"><td>Atrial systole (A)</td><td>Atria contract · Final phase of ventricular filling</td><td>P wave · PR interval</td><td>–</td><td>Fourth heart sound</td></tr>
+    <tr data-fig="heart" data-v="p3-b" data-cap="B · Isovolumetric ventricular contraction: the mitral valve closes"><td>Isovolumetric ventricular contraction (B)</td><td>Ventricles contract · Ventricular pressure increases · Ventricular volume is constant (all valves are closed)</td><td>QRS complex</td><td>Mitral valve closes</td><td>First heart sound</td></tr>
+    <tr data-fig="heart" data-v="p3-c" data-cap="C · Rapid ventricular ejection: the aortic valve opens"><td>Rapid ventricular ejection (C)</td><td>Ventricles contract · Ventricular pressure increases and reaches maximum · Ventricles eject blood into arteries · Ventricular volume decreases · Aortic pressure increases and reaches maximum</td><td>ST segment</td><td>Aortic valve opens</td><td>–</td></tr>
+    <tr data-fig="heart" data-v="p3-d" data-cap="D · Reduced ventricular ejection"><td>Reduced ventricular ejection (D)</td><td>Ventricles eject blood into arteries (slower rate) · Ventricular volume reaches minimum · Aortic pressure starts to fall as blood runs off into arteries</td><td>T wave</td><td>–</td><td>–</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="cyc" data-v="w" data-cap="The diastolic phases with their heart sounds">
+  <h2><i>4.2</i>Phase of cardiac cycle: diastole</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Phase of cardiac cycle</th><th>Major events</th><th>Electrocardiogram</th><th>Valves</th><th>Heart sounds</th></tr>
+    <tr data-fig="heart" data-v="p3-e" data-cap="E · Isovolumetric ventricular relaxation: the aortic valve closes"><td>Isovolumetric ventricular relaxation (E)</td><td>Ventricles relaxed · Ventricular pressure decreases · Ventricular volume is constant (all valves are closed)</td><td>–</td><td>Aortic valve closes</td><td>Second heart sound</td></tr>
+    <tr data-fig="heart" data-v="p3-f" data-cap="F · Rapid ventricular filling: the mitral valve opens"><td>Rapid ventricular filling (F)</td><td>Ventricles relaxed · Ventricles fill passively with blood from atria · Ventricular volume increases · Ventricular pressure is low and constant</td><td>–</td><td>Mitral valve opens</td><td>Third heart sound</td></tr>
+    <tr data-fig="heart" data-v="p3-g" data-cap="G · Reduced ventricular filling, or diastasis"><td>Reduced ventricular filling, or diastasis (G)</td><td>Ventricles relaxed · Final phase of ventricular filling</td><td>–</td><td>–</td><td>–</td></tr>
+  </table></div>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Definitions</b><span>Stroke volume · cardiac output · EDV · ESV · ejection fraction</span></div></div>
+
+<section class="rs" data-fig="cyc" data-v="p" data-cap="Pressure–volume loop: EDV 120 mL, ESV 50 mL, stroke volume 70 mL">
+  <h2><i>5.1</i>Definitions</h2>
+  <ul>
+    <li data-fig="heart" data-v="p3-sv" data-cap="Stroke volume: blood ejected by the ventricle in one beat"><b>Stroke volume (SV):</b> the amount of blood ejected by the ventricle in one beat, <b>∼70 mL</b>.</li>
+    <li data-fig="heart" data-v="p3-sv" data-cap="Cardiac output = stroke volume × heart rate"><b>Cardiac output:</b> the volume ejected per minute (<b>SV × heart rate</b>).</li>
+    <li data-fig="cyc" data-v="p" data-cap="EDV: ventricular volume after filling, ~120 mL"><b>End-diastolic volume (EDV):</b> ventricular volume after filling, is <b>∼120 mL</b>.</li>
+    <li data-fig="cyc" data-v="p" data-cap="120 − 70 = 50 mL left: the end-systolic volume">The ventricle ejects ∼70 mL of blood (SV), so if EDV is 120 mL, <b>50 mL</b> is left in the ventricle at the end of systole <b>(end-systolic volume)</b>.</li>
+    <li data-fig="heart" data-v="p3-lv" data-cap="Ejection fraction: the proportion of EDV that is ejected"><b>Ejection fraction:</b> the proportion of EDV that is ejected (stroke volume/EDV) = 70/120 = <b>60%</b>.</li>
+  </ul>
+</section>
+
+<div class="part" id="p6"><div class="n">06</div><div><small>PART 06</small><b>The pressure–volume loop</b><span>Volume-pressure diagram during the cardiac cycle · cardiac work output · phases I–IV</span></div></div>
+
+<section class="rs" data-fig="cyc" data-v="p" data-cap="The pressure–volume loop of the left ventricle">
+  <h2><i>6.1</i>The pressure–volume loop: the lecture's figure</h2>
+  <p>Left intraventricular pressure (mm Hg, 0–120) against left ventricular volume (ml, 50–130). Labels:</p>
+  <ul>
+    <li><b>A</b>: mitral valve opens (end-systolic volume)</li>
+    <li><b>B</b>: mitral valve closes (end-diastolic volume)</li>
+    <li><b>C</b>: aortic valve opens</li>
+    <li><b>D</b>: aortic valve closes</li>
+    <li>Period of filling · isovolumetric contraction · period of ejection · isovolumetric relaxation</li>
+    <li>Stroke volume (the width of the loop) · <b>EW</b> (inside the loop)</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="cyc" data-v="p" data-cap="Phase I · filling (A → B)">
+  <h2><i>6.2</i>Phase I: period of filling (A → B)</h2>
+  <ul>
+    <li>Begins at a ventricular volume of about <b>50 ml</b> and a diastolic pressure of <b>2 to 3 mm Hg</b>.</li>
+    <li>The amount of blood that remains in the ventricle after the previous heartbeat, 50 ml, is called the <b>end-systolic volume</b>.</li>
+    <li>As venous blood flows into the ventricle from the left atrium, the ventricular volume normally increases to about <b>120 ml</b>, called the <b>end-diastolic volume</b>, an increase of <b>70 ml</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="cyc" data-v="p" data-cap="Phase II · isovolumic contraction (B → C)">
+  <h2><i>6.3</i>Phase II: period of isovolumic contraction (B → C)</h2>
+  <ul>
+    <li data-fig="heart" data-v="p3-b" data-cap="All valves closed: the volume does not change">The volume of the ventricle <b>does not change</b> because <b>all valves are closed</b>.</li>
+    <li data-fig="cyc" data-v="p" data-cap="Pressure rises to equal aortic pressure, about 80 mm Hg">However, the pressure inside the ventricle increases to equal the pressure in the aorta, about <b>80 mm Hg</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="cyc" data-v="p" data-cap="Phase III · ejection (C → D)">
+  <h2><i>6.4</i>Phase III: period of ejection (C → D)</h2>
+  <ul>
+    <li>The systolic pressure rises even higher because of still more contraction of the ventricle.</li>
+    <li data-fig="heart" data-v="p3-c" data-cap="The aortic valve has opened: blood flows into the aorta">At the same time, the volume of the ventricle decreases because the <b>aortic valve has now opened</b> and blood flows out of the ventricle into the aorta.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="cyc" data-v="p" data-cap="Phase IV · isovolumic relaxation (D → A)">
+  <h2><i>6.5</i>Phase IV: period of isovolumic relaxation (D → A)</h2>
+  <ul>
+    <li data-fig="heart" data-v="p3-e" data-cap="The aortic valve closes; pressure falls with no change in volume">At the end of the period of ejection (point D), the <b>aortic valve closes</b>, and the ventricular pressure falls back to the diastolic pressure level <b>without any change in volume</b>.</li>
+    <li data-fig="cyc" data-v="p" data-cap="Back to the starting point: about 50 ml at 2 to 3 mm Hg">Thus, the ventricle returns to its starting point, with about <b>50 ml</b> of blood left in the ventricle and at an atrial pressure of <b>2 to 3 mm Hg</b>.</li>
+  </ul>
+</section>
+
+<div class="part" id="p7"><div class="n">07</div><div><small>PART 07</small><b>Master comparison</b><span>Every phase in one table</span></div></div>
+
+<section class="rs" data-fig="cyc" data-v="w" data-cap="All seven phases on one clock">
+  <h2><i>7.1</i>The seven phases side by side</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Phase</th><th>Atria</th><th>Ventricles</th><th>A-V valves</th><th>Semilunar valves</th><th>ECG</th><th>Heart sound</th></tr>
+    <tr data-fig="heart" data-v="p3-a" data-cap="A · Atrial systole"><td>A · Atrial systole</td><td>Contract</td><td>Relaxed</td><td>Open</td><td>Closed</td><td>P wave · PR interval</td><td>Fourth</td></tr>
+    <tr data-fig="heart" data-v="p3-b" data-cap="B · Isovolumetric contraction"><td>B · Isovolumetric contraction</td><td>Relaxed</td><td>Contract</td><td>Closed (mitral valve closes)</td><td>Closed</td><td>QRS complex</td><td>First</td></tr>
+    <tr data-fig="heart" data-v="p3-c" data-cap="C · Rapid ejection"><td>C · Rapid ejection</td><td>Relaxed</td><td>Contract</td><td>Closed</td><td>Opened (aortic valve opens)</td><td>ST segment</td><td>–</td></tr>
+    <tr data-fig="heart" data-v="p3-d" data-cap="D · Reduced ejection"><td>D · Reduced ejection</td><td>Relaxed</td><td>Contract</td><td>Closed</td><td>Opened</td><td>T wave</td><td>–</td></tr>
+    <tr data-fig="heart" data-v="p3-e" data-cap="E · Isovolumetric relaxation"><td>E · Isovolumetric relaxation</td><td>Relaxed</td><td>Relaxed</td><td>Closed</td><td>Closed (aortic valve closes)</td><td>–</td><td>Second</td></tr>
+    <tr data-fig="heart" data-v="p3-f" data-cap="F · Rapid filling"><td>F · Rapid filling</td><td>Relaxed</td><td>Relaxed</td><td>Open (mitral valve opens)</td><td>Closed</td><td>–</td><td>Third</td></tr>
+    <tr data-fig="heart" data-v="p3-g" data-cap="G · Reduced filling (diastasis)"><td>G · Reduced filling (diastasis)</td><td>Relaxed</td><td>Relaxed</td><td>Open</td><td>Closed</td><td>–</td><td>–</td></tr>
+  </table></div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

@@ -1,0 +1,228 @@
+<!-- Pharmacology L4 · Drug treatment of ischemic heart disease. Source: "Lec 4 (ischemic heart).pdf" (Medicine 2025 › Semester 3 › CVS › Pharma › Lectures), Pharmacology, BUC. Reading-book format (see cvs-src/AUTHORING_READER.md). -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"pha4-ang":{"p":{},"c":[[.15,-.15,0],1.25,.20,.10],"l":[["Myocardium: oxygen delivery inadequate for requirement",[.55,-.35,-.05],[.22,-.36]]]},
+"pha4-mi":{"p":{"inf":1},"c":[[.20,-.20,0],1.20,.20,.10],"l":[["Dying muscle (heart attack)",[.50,-.40,-.1],[.30,-.36]],["Healthy muscle",[-.56,-.36,0],[-.30,-.38]]]},
+"pha4-pre":{"p":{},"c":[[-.25,.10,0],1.40,-.35,.08],"l":[["Venodilation",[-.43,.92,.02],[-.32,.30]],["↓ preload",[-.42,-.92,-.25],[-.30,-.20]]]},
+"pha4-work":{"p":{},"rate":1.7,"c":[[0,.12,0],1.36,.10,.10],"l":[["↓ cardiac work → ↓ oxygen requirement",[.55,-.35,-.05],[.26,-.36]]]},
+"pha4-tachy":{"p":{},"rate":.65,"c":[[0,.12,0],1.36,.10,.10],"l":[["Reflex tachycardia: faster beat",[.55,-.35,-.05],[.30,-.34]]]},
+"pha4-lv":{"p":{},"h":2,"c":[[.25,-.25,0],1.20,.22,.10],"l":[["Left ventricle: ↓ end-diastolic pressure",[.31,-.33,-.13],[.28,-.36]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-strat" data-cap="Angina and the drug strategies">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 222">
+      <rect x="80" y="6" width="200" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Angina pectoris</text>
+      <text class="lbl s" x="180" y="44" text-anchor="middle">O₂ delivery to the heart inadequate for myocardial requirement</text>
+      <g class="zn" data-on="stable all"><rect x="6" y="52" width="170" height="40" rx="8"/></g>
+      <g class="zn" data-on="vaso all"><rect x="184" y="52" width="170" height="40" rx="8"/></g>
+      <g class="zn" data-on="req all nit ccb bb"><rect x="6" y="106" width="170" height="40" rx="8"/></g>
+      <g class="zn" data-on="del all nit ccb"><rect x="184" y="106" width="170" height="40" rx="8"/></g>
+      <g class="zn" data-on="nit all"><rect x="6" y="172" width="110" height="44" rx="8"/></g>
+      <g class="zn" data-on="ccb all"><rect x="125" y="172" width="110" height="44" rx="8"/></g>
+      <g class="zn" data-on="bb all"><rect x="244" y="172" width="110" height="44" rx="8"/></g>
+      <path d="M61 172V146M180 172L91 146M180 172L269 146M61 172L269 146M299 172L91 146" stroke="#9aa5b8" stroke-width="1.1" fill="none"/>
+      <text class="lbl" x="91" y="67" text-anchor="middle">Stable / classic</text><text class="lbl s" x="91" y="78" text-anchor="middle">angina of effort or exercise</text><text class="lbl s" x="91" y="87" text-anchor="middle">coronary atherosclerotic occlusion</text>
+      <text class="lbl" x="269" y="67" text-anchor="middle">Vasospastic / variant</text><text class="lbl s" x="269" y="78" text-anchor="middle">(Prinzmetal)</text><text class="lbl s" x="269" y="87" text-anchor="middle">reversible ↓ coronary blood flow</text>
+      <text class="lbl" x="91" y="122" text-anchor="middle">↓ Oxygen requirement</text><text class="lbl s" x="91" y="135" text-anchor="middle">by ↓ TPR, CO, or both</text>
+      <text class="lbl" x="269" y="122" text-anchor="middle">↑ Oxygen delivery</text><text class="lbl s" x="269" y="135" text-anchor="middle">by ↓ vasospasm</text>
+      <text class="lbl" x="61" y="190" text-anchor="middle">Nitrates</text><text class="lbl s" x="61" y="203" text-anchor="middle">both strategies</text>
+      <text class="lbl" x="180" y="190" text-anchor="middle">CCBs</text><text class="lbl s" x="180" y="203" text-anchor="middle">both strategies</text>
+      <text class="lbl" x="299" y="190" text-anchor="middle">Beta blockers</text><text class="lbl s" x="299" y="203" text-anchor="middle">↓ requirement</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="stable">Stable</button><button class="chip sm" data-v="vaso">Vasospastic</button><button class="chip sm" data-v="req">↓ Requirement</button><button class="chip sm" data-v="del">↑ Delivery</button></div>
+    <div class="chips"><button class="chip sm" data-v="nit">Nitrates</button><button class="chip sm" data-v="ccb">CCBs</button><button class="chip sm" data-v="bb">Beta blockers</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-nit" data-cap="Nitrates: from nitric oxide to less oxygen requirement">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 222">
+      <defs><marker id="pn4" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#5b6375"/></marker></defs>
+      <rect x="110" y="6" width="140" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Nitrates</text>
+      <g class="zn" data-on="mech all"><rect x="6" y="40" width="348" height="30" rx="8"/></g>
+      <g class="zn" data-on="prep all"><rect x="6" y="80" width="170" height="54" rx="8"/></g>
+      <g class="zn" data-on="se all"><rect x="184" y="80" width="170" height="54" rx="8"/></g>
+      <g class="zn" data-on="sil all"><rect x="6" y="144" width="348" height="72" rx="8"/></g>
+      <text class="lbl s" x="180" y="52" text-anchor="middle">Prodrugs of nitric oxide → venodilation → ↓ preload</text>
+      <text class="lbl s" x="180" y="63" text-anchor="middle">→ ↓ cardiac work → ↓ oxygen requirement · ↓ infarct size, post-MI mortality</text>
+      <text class="lbl" x="91" y="95" text-anchor="middle">Drugs</text>
+      <text class="lbl s" x="91" y="108" text-anchor="middle">Nitroglycerin: sublingual,</text><text class="lbl s" x="91" y="117" text-anchor="middle">transdermal, IV</text>
+      <text class="lbl s" x="91" y="128" text-anchor="middle">Isosorbide: oral, extended release</text>
+      <text class="lbl" x="269" y="95" text-anchor="middle">Side effects · cautions</text>
+      <text class="lbl s" x="269" y="108" text-anchor="middle">flushing, headache, orthostatic ↓ BP</text>
+      <text class="lbl s" x="269" y="118" text-anchor="middle">reflex tachycardia, fluid retention</text>
+      <text class="lbl s" x="269" y="128" text-anchor="middle">tachyphylaxis with repeated use</text>
+      <text class="lbl" x="180" y="160" text-anchor="middle">With sildenafil</text>
+      <text class="lbl s" x="180" y="172" text-anchor="middle">Sildenafil inhibits PDE5 → ↑ cGMP → vasodilation</text>
+      <text class="lbl s" x="180" y="182" text-anchor="middle">→ ↑ blood flow → ↑ erectile response</text>
+      <text class="lbl s" x="180" y="196" text-anchor="middle">with nitrates or other potent vasodilators: excessive fall in blood pressure</text>
+      <text class="lbl s" x="180" y="206" text-anchor="middle">→ may lead to death from cardiovascular causes, including myocardial infarct</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="mech">Mechanism</button><button class="chip sm" data-v="prep">Drugs</button><button class="chip sm" data-v="se">Side effects</button><button class="chip sm" data-v="sil">Sildenafil</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-rano" data-cap="Ranolazine: blocking the late inward Na⁺ current">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 206">
+      <defs><marker id="pr4" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#5b6375"/></marker></defs>
+      <rect x="110" y="6" width="140" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Ranolazine</text>
+      <g class="zn" data-on="isch all"><rect x="6" y="42" width="200" height="30" rx="8"/></g>
+      <g class="zn" data-on="isch all"><rect x="6" y="84" width="200" height="30" rx="8"/></g>
+      <g class="zn" data-on="isch all"><rect x="6" y="126" width="200" height="30" rx="8"/></g>
+      <g class="zn" data-on="rano all"><rect x="222" y="84" width="132" height="30" rx="8"/></g>
+      <g class="zn" data-on="res all"><rect x="6" y="168" width="348" height="32" rx="8"/></g>
+      <path d="M106 72V83M106 114V125M106 156V167" stroke="#5b6375" stroke-width="1.1" fill="none" marker-end="url(#pr4)"/>
+      <path d="M222 99H207" stroke="#d93a3a" stroke-width="1.6" fill="none"/><path d="M207 93V105" stroke="#d93a3a" stroke-width="2"/>
+      <text class="lbl" x="106" y="55" text-anchor="middle">Ischemia (hypoxic conditions)</text><text class="lbl s" x="106" y="66" text-anchor="middle">↑ sodium flux into the cell</text>
+      <text class="lbl" x="106" y="97" text-anchor="middle">Late inward Na⁺ current</text><text class="lbl s" x="106" y="108" text-anchor="middle">↑ sodium: Na⁺/Ca²⁺ exchanger can't remove Ca²⁺</text>
+      <text class="lbl" x="106" y="139" text-anchor="middle">Calcium accumulation</text><text class="lbl s" x="106" y="150" text-anchor="middle">(calcium overload)</text>
+      <text class="lbl" x="288" y="97" text-anchor="middle">Ranolazine</text><text class="lbl s" x="288" y="108" text-anchor="middle">blocks it → ↓ Ca²⁺ accumulation</text>
+      <text class="lbl s" x="180" y="182" text-anchor="middle">Result: ↓ end-diastolic pressure</text>
+      <text class="lbl s" x="180" y="193" text-anchor="middle">and improvement of diastolic coronary flow</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="isch">Ischemia</button><button class="chip sm" data-v="rano">Ranolazine</button><button class="chip sm" data-v="res">Result</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PHARMACOLOGY · LECTURE 4</small>
+  <h1>Drug treatment of ischemic heart disease</h1>
+  <p>Pharmacology · BUC</p>
+  <ul class="toc"><li><a href="#p1">1 Ischemic heart disease &amp; rationale for use</a></li><li><a href="#p2">2 Nitrates</a></li><li><a href="#p3">3 Beta blockers, carvedilol &amp; CCBs</a></li><li><a href="#p4">4 Ranolazine</a></li><li><a href="#p5">5 Clinical correlate &amp; drug pairs</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Ischemic heart disease &amp; rationale for use</b><span>Coronary artery disease · angina · drug strategies</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="pha4-mi" data-cap="Heart attack: dying muscle beside healthy muscle">
+  <h2><i>1.1</i>Ischemic heart disease (title slide figures)</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="pha4-mi" data-cap="Heart attack: dying muscle beside healthy muscle"><small>Ischemic heart disease</small>Coronary arteries · cholesterol plaque · blood clot · <b>dying muscle</b> and <b>healthy muscle</b> · heart attack.</div>
+    <div class="card"><small>Coronary artery disease</small>
+      <ul class="chain">
+        <li data-fig="heart" data-v="pha4-ang" data-cap="Angina: oxygen delivery falls short of the requirement">Plaque builds up in an artery → it is harder for blood to get through the artery → <b>angina</b></li>
+        <li data-fig="heart" data-v="pha4-mi" data-cap="Heart attack: a blood clot blocks the artery">Plaque cracks and a blood clot blocks the artery → <b>heart attack</b></li>
+      </ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="strat" data-v="all">
+  <h2><i>1.2</i>Rationale for use</h2>
+  <ul>
+    <li data-fig="heart" data-v="pha4-ang" data-cap="Angina: oxygen delivery inadequate for myocardial requirement"><b>Angina pectoris</b> is the principal syndrome of ischemic heart disease, angina pain occurring when <b>oxygen delivery</b> to the heart is <b>inadequate for myocardial requirement</b>.</li>
+    <li data-fig="strat" data-v="stable"><b>Stable/classic angina</b> (angina of effort or exercise) is due to <b>coronary atherosclerotic occlusion</b>.</li>
+    <li data-fig="strat" data-v="vaso"><b>Vasospastic or variant angina (Prinzmetal)</b> is due to a <b>reversible decrease in coronary blood flow</b>.</li>
+  </ul>
+  <p>Drug strategies in stable and vasospastic angina involve:</p>
+  <div class="cards">
+    <div class="card" data-fig="strat" data-v="req"><small>↓ Oxygen requirement</small>By ↓ TPR, CO, or both (<b>nitrates, CCBs and beta blockers</b>).</div>
+    <div class="card" data-fig="strat" data-v="del"><small>↑ Oxygen delivery</small>By ↓ vasospasm (<b>nitrates and CCBs</b>).</div>
+  </div>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Nitrates</b><span>Mechanism · drugs · side effects · cautions · sildenafil</span></div></div>
+
+<section class="rs" data-fig="nit" data-v="mech">
+  <h2><i>2.1</i>Nitrates: mechanism</h2>
+  <p>Nitrates are <b>prodrugs of nitric oxide</b>.</p>
+  <ul class="chain">
+    <li data-fig="heart" data-v="pha4-pre" data-cap="Venodilation → ↓ preload">Venodilation → ↓ preload</li>
+    <li data-fig="heart" data-v="pha4-work" data-cap="↓ cardiac work → ↓ oxygen requirement">→ ↓ cardiac work</li>
+    <li data-fig="strat" data-v="req" data-cap="↓ oxygen requirement">→ ↓ oxygen requirement</li>
+  </ul>
+  <p data-fig="heart" data-v="pha4-mi" data-cap="Infarct (dying muscle): nitrates ↓ its size">Nitrates <b>↓ infarct size</b> and <b>post-MI mortality</b>.</p>
+</section>
+
+<section class="rs" data-fig="nit" data-v="prep">
+  <h2><i>2.2</i>Drugs, side effects, cautions and contraindications</h2>
+  <div class="cards">
+    <div class="card" data-fig="nit" data-v="prep"><small>Drugs</small><ul><li><b>Nitroglycerin:</b> sublingual, transdermal and IV formulations</li><li><b>Isosorbide:</b> oral, extended release for chronic use</li></ul></div>
+    <div class="card" data-fig="nit" data-v="se"><small>Side effects</small><ul><li>Flushing, headache, orthostatic hypotension</li><li data-fig="heart" data-v="pha4-tachy" data-cap="Reflex tachycardia">Reflex tachycardia and fluid retention</li></ul></div>
+    <div class="card" data-fig="nit" data-v="se"><small>Cautions and contraindications</small><ul><li><b>Tachyphylaxis</b> with repeated use</li><li data-fig="nit" data-v="sil">Cardiovascular toxicity with <b>sildenafil</b></li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="nit" data-v="sil">
+  <h2><i>2.3</i>Clinical correlate: sildenafil (Viagra)</h2>
+  <ul>
+    <li>Phosphodiesterase 5 (<b>PDE5</b>) is found in blood vessels supplying the corpora cavernosa.</li>
+  </ul>
+  <ul class="chain">
+    <li>Sildenafil inhibits PDE5</li><li>↑ cGMP</li><li>Vasodilation</li><li>↑ blood flow</li><li>↑ erectile response</li>
+  </ul>
+  <div class="nb">If used concomitantly with <b>nitrates or other potent vasodilators</b>, the <b>excessive fall in blood pressure</b> may lead to death from cardiovascular causes, including <b>myocardial infarct</b>.</div>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Beta blockers, carvedilol &amp; CCBs</b><span>Angina of effort · vasospastic angina</span></div></div>
+
+<section class="rs" data-fig="strat" data-v="bb">
+  <h2><i>3.1</i>Beta blockers and carvedilol</h2>
+  <ul>
+    <li data-fig="strat" data-v="stable" data-cap="Angina of effort (stable angina)">Used in <b>angina of effort</b>.</li>
+    <li data-fig="strat" data-v="vaso" data-cap="Vasospastic (Prinzmetal) angina">β-blockers are <b>contraindicated in vasospastic angina</b>.</li>
+    <li data-fig="heart" data-v="pha4-work" data-cap="Less cardiac work, less oxygen requirement">Carvedilol is clinically equivalent to <b>isosorbide</b> in angina of effort.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="strat" data-v="ccb">
+  <h2><i>3.2</i>Calcium channel blockers (CCBs)</h2>
+  <ul>
+    <li>All CCBs can be used.</li>
+    <li data-fig="strat" data-v="vaso" data-cap="Vasospastic angina">Nifedipine is important for <b>vasospastic angina</b>.</li>
+  </ul>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Ranolazine</b><span>Late inward Na⁺ current · results · side effects</span></div></div>
+
+<section class="rs" data-fig="rano" data-v="all">
+  <h2><i>4.1</i>Ranolazine: mechanism</h2>
+  <ul class="chain">
+    <li data-fig="rano" data-v="isch">Ischemia causes <b>increased sodium</b>, which prevents calcium exit through the <b>Na⁺/Ca²⁺ exchanger pump</b>.</li>
+    <li data-fig="rano" data-v="rano">Ranolazine <b>blocks late inward Na⁺ current</b> in cardiac myocytes, thereby <b>decreasing calcium accumulation</b>.</li>
+    <li data-fig="heart" data-v="pha4-lv" data-cap="Left ventricle: ↓ end-diastolic pressure">Results in <b>decreased end diastolic pressure</b> and improvement of <b>diastolic coronary flow</b>.</li>
+  </ul>
+  <div class="card" data-fig="rano" data-v="isch"><small>Slide text</small>Sodium overload is caused by an increase in sodium flux into the intracellular space under ischemic and hypoxic conditions. The mechanism by which sodium overload induces ischemia/reperfusion injury was suggested to eventually induce <b>calcium overload</b> through the sodium/calcium exchanger during the early phase of reperfusion.</div>
+  <div class="nb" data-fig="rano" data-v="rano">Also on the ranolazine slides: <b>"1st line agent for chronic angina"</b>.</div>
+</section>
+
+<section class="rs" data-fig="rano" data-v="rano">
+  <h2><i>4.2</i>Ranolazine: side effects</h2>
+  <ul>
+    <li>Constipation and nausea</li>
+    <li>Increased QT (the drug is contraindicated in patients with <b>long QT syndrome</b> or taking drugs which increase QT)</li>
+  </ul>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Clinical correlate &amp; drug pairs</b><span>Drugs that ↓ mortality · acute management · combinations on the slide</span></div></div>
+
+<section class="rs" data-fig="strat" data-v="all">
+  <h2><i>5.1</i>Clinical correlate</h2>
+  <ul>
+    <li data-fig="strat" data-v="stable">Drugs that <b>decrease mortality</b> in patients with stable angina include <b>aspirin, nitroglycerin and beta blockers</b>.</li>
+    <li data-fig="nit" data-v="prep" data-cap="Nitroglycerin: sublingual, transdermal and IV">Nitroglycerin is the <b>preferred drug for acute management</b> of both stable and vasospastic angina.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="strat" data-v="all">
+  <h2><i>5.2</i>Drug pairs listed on the last slide</h2>
+  <ul>
+    <li data-fig="strat" data-v="ccb">Nifedipine + beta blockers</li>
+    <li data-fig="strat" data-v="ccb">Verapamil + beta blockers</li>
+    <li data-fig="strat" data-v="nit">Nitrates + beta blockers</li>
+    <li data-fig="strat" data-v="nit">Nitrates + verapamil</li>
+    <li data-fig="strat" data-v="nit">Nitrates + nifedipine</li>
+  </ul>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

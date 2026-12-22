@@ -1,0 +1,402 @@
+<!-- Physiology L2 · Cardiac properties II
+     Source: "CVS Med-2.pdf" (Medicine 2025 › Semester 3 › CVS › Physiology › Lectures), Cardiovascular Physiology Lecture (2), Dr. Sahar Greish.
+     Reading-book format: the figs block holds the figures, the main block the text. See cvs-src/reader/reader.js. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"p2-wave": {"p":{"cond":1}, "rate":2.2, "c":[[0,.0,0],1.40,-.10,.08], "l":[["SA node",[-.36,.62,.03],[-.32,.30]],["AV node",[-.11,.10,.03],[-.38,-.06]],["Bundle of His and branches",[-.05,.02,.03],[.32,.30]],["Purkinje fibres",[.32,-.66,-.02],[.30,-.34]]]},
+"p2-san": {"p":{"cond":1}, "rate":2.2, "c":[[-.34,.56,0],.72,-.28,.10], "l":[["SA node",[-.36,.62,.03],[.30,.26]],["Superior vena cava",[-.43,.92,.02],[-.30,.30]],["Right atrium",[-.40,.40,-.1],[-.30,-.30]]]},
+"p2-atr": {"p":{"cond":1}, "rate":2.2, "c":[[-.02,.34,0],1.05,-.05,.10], "l":[["SA node",[-.36,.62,.03],[-.30,.32]],["Across the atria · ~1 m/s",[.37,.39,-.16],[.30,.32]],["AV node",[-.11,.10,.03],[-.30,-.30]]]},
+"p2-avn": {"p":{"cond":1}, "rate":2.2, "c":[[-.16,.12,0],.82,-.15,.22], "l":[["AV node · ~0.05 m/s",[-.11,.10,.03],[.32,.30]],["Right atrium",[-.40,.40,-.1],[-.30,.30]],["Annulus fibrosus (fibrous ring)",[-.40,.035,-.03],[-.30,-.32]]]},
+"p2-his": {"p":{"cond":1}, "rate":2.2, "c":[[-.02,-.16,0],1.00,-.05,.06], "l":[["Bundle of His",[-.05,.02,.03],[-.34,.30]],["Top of the interventricular septum",[-.01,-.08,-.04],[.30,.32]],["Left and right bundle branches",[.03,-.25,.03],[.30,-.24]]]},
+"p2-purk": {"p":{"cond":1}, "rate":2.2, "c":[[.05,-.32,0],1.10,.05,.06], "l":[["Purkinje fibres · ~4 m/s",[.32,-.66,-.02],[.30,-.32]],["Inner walls of the ventricles",[-.26,-.66,-.01],[-.30,-.32]],["Endocardium → epicardium · 0.3–1 m/s",[.55,-.35,-.05],[.28,.30]]]},
+"p2-one": {"p":{"cond":1}, "rate":2.2, "c":[[0,.06,0],1.00,.05,.30], "l":[["Fibrous barrier (insulator)",[.375,.035,-.04],[.32,-.30]],["AV bundle: the only connection",[-.05,.02,.03],[-.34,-.30]],["Atria",[-.40,.40,-.1],[-.32,.32]],["Ventricles",[.55,-.35,-.05],[.32,.30]]]},
+"p2-nerve": {"p":{"cond":1}, "rate":2.2, "c":[[-.22,.36,0],.95,-.20,.10], "l":[["SAN: sympathetic + right vagal endings",[-.36,.62,.03],[-.26,.32]],["AVN: sympathetic + left vagal nerves",[-.11,.10,.03],[.28,-.30]]]},
+"p2-vel": {"p":{"cond":1}, "rate":2.2, "c":[[0,.0,0],1.40,-.05,.08], "l":[["Atria · 1 m/s",[.37,.39,-.16],[.32,.32]],["AV node · 0.01–0.05 m/s",[-.11,.10,.03],[-.36,.26]],["His–Purkinje · 2–4 m/s",[-.26,-.66,-.01],[-.30,-.32]],["Ventricle · 1 m/s",[.55,-.35,-.05],[.32,-.28]]]},
+"p2-after": {"p":{}, "h":5, "c":[[.12,.30,0],1.35,.14,.10], "l":[["Afterload: aortic pressure",[.20,1.10,-.10],[-.32,.10]],["Left ventricle",[.55,-.35,-.05],[.30,-.32]]]},
+"p2-atria": {"p":{}, "c":[[0,.28,0],1.25,.02,.12], "l":[["Right atrium",[-.40,.40,-.1],[-.34,.32]],["Left atrium",[.37,.39,-.16],[.34,.34]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-refr" data-cap="Live ventricular action potential · tap Stimulate at any moment">
+  <div class="ix" data-ix="cvs_phya_ap" data-mode="refr">
+    <div class="cap"><span>Live · stimulate at any moment</span><em>ventricular fibre, schematic</em></div>
+    <canvas class="plot" data-k="cv"></canvas>
+    <div class="row" style="justify-content:center"><button class="btn" data-a="stim">Stimulate</button></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</div>
+
+<div class="fig" id="f-cond" data-cap="Live conduction of one beat · tap a station, try the nerves">
+  <div class="ix" data-ix="cvs_phya_cond">
+    <div class="cap"><span>Live · tap a station, try the nerves</span><em>schematic</em></div>
+    <canvas class="plot" data-k="cv"></canvas>
+    <div class="chips" style="justify-content:center"><button class="chip sm" data-v="san">SAN</button><button class="chip sm" data-v="atria">Atria · 1 m/s</button><button class="chip sm" data-v="avn">AVN · 0.05 m/s</button><button class="chip sm" data-v="his">His–Purkinje · 4 m/s</button><button class="chip sm" data-v="epi">Endo → epi · 0.3 m/s</button></div>
+    <div class="row" style="justify-content:center"><div class="seg" data-k="ns"><button class="on" data-v="n">Normal</button><button data-v="sy">Sympathetic</button><button data-v="va">Vagal</button></div></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</div>
+
+<div class="fig" id="f-gap" data-cap="Conduction mechanism in cardiac muscle">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 262">
+      <rect x="90" y="6" width="180" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Conduction mechanism</text>
+      <g class="zn" data-on="gj all"><rect x="10" y="40" width="340" height="22" rx="7"/><rect x="10" y="68" width="340" height="22" rx="7"/></g>
+      <g class="zn" data-on="syn all"><rect x="10" y="96" width="340" height="22" rx="7"/></g>
+      <g class="zn" data-on="wave all"><rect x="10" y="124" width="340" height="22" rx="7"/><rect x="10" y="152" width="340" height="22" rx="7"/></g>
+      <g class="zn" data-on="isch all"><rect x="10" y="180" width="340" height="22" rx="7"/></g>
+      <g class="zn" data-on="avn all"><rect x="10" y="212" width="164" height="44" rx="8"/></g>
+      <g class="zn" data-on="pk all"><rect x="186" y="212" width="164" height="44" rx="8"/></g>
+      <text class="lbl s" x="180" y="54" text-anchor="middle">Gap junctions form low-resistance junctions between cells</text>
+      <text class="lbl s" x="180" y="82" text-anchor="middle">They allow the transfer of small ions and thus electrical current</text>
+      <text class="lbl s" x="180" y="110" text-anchor="middle">All cells electrically connected: a functional (electrical) syncytium</text>
+      <text class="lbl s" x="180" y="138" text-anchor="middle">AP in one cell → local currents via gap junctions → adjacent cells depolarize, own AP</text>
+      <text class="lbl s" x="180" y="166" text-anchor="middle">A wave of depolarization is conducted cell to cell throughout the myocardium</text>
+      <text class="lbl s" x="180" y="194" text-anchor="middle">Ischaemia may ↑ gap junction resistance → slow or abolish conduction</text>
+      <text class="lbl" x="92" y="229" text-anchor="middle">AV node: fewer gap junctions</text><text class="lbl s" x="92" y="245" text-anchor="middle">→ delayed conduction of impulse</text>
+      <text class="lbl" x="268" y="226" text-anchor="middle">Purkinje fibers: more, highly</text><text class="lbl" x="268" y="238" text-anchor="middle">permeable gap junctions</text><text class="lbl s" x="268" y="250" text-anchor="middle">→ increased conduction velocity</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="gj">Gap junctions</button><button class="chip sm" data-v="syn">Syncytium</button><button class="chip sm" data-v="wave">Wave</button><button class="chip sm" data-v="isch">Ischaemia</button><button class="chip sm" data-v="avn">AV node</button><button class="chip sm" data-v="pk">Purkinje</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-ecc" data-cap="Excitation–contraction coupling and relaxation of cardiac muscle">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 258">
+      <rect x="60" y="6" width="240" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Excitation–contraction coupling</text>
+      <g class="zn" data-on="src all"><rect x="10" y="40" width="340" height="30" rx="8"/></g>
+      <text class="lbl s" x="180" y="52" text-anchor="middle">Contraction is triggered by ↑ intracellular Ca⁺⁺. Two sources:</text>
+      <text class="lbl" x="180" y="64" text-anchor="middle">A · Extracellular fluid (ECF) · B · Sarcoplasmic reticulum (SR)</text>
+      <g class="zn" data-on="act all"><rect x="10" y="78" width="164" height="172" rx="8"/></g>
+      <g class="zn" data-on="rel all"><rect x="186" y="78" width="164" height="172" rx="8"/></g>
+      <text class="lbl" x="92" y="94" text-anchor="middle">(a) Activation</text><text class="lbl" x="268" y="94" text-anchor="middle">(b) Relaxation</text>
+      <text class="lbl s" x="92" y="112" text-anchor="middle">1 Arrival of action potential:</text>
+      <text class="lbl s" x="92" y="123" text-anchor="middle">depolarization, Ca²⁺ entry via L-type</text>
+      <text class="lbl s" x="92" y="134" text-anchor="middle">channels in sarcolemma and T-tubules</text>
+      <text class="lbl s" x="92" y="150" text-anchor="middle">↓</text>
+      <text class="lbl s" x="92" y="166" text-anchor="middle">2 Calcium induced calcium release:</text>
+      <text class="lbl s" x="92" y="177" text-anchor="middle">Ca²⁺ entry ↑ local [Ca²⁺] and activates</text>
+      <text class="lbl s" x="92" y="188" text-anchor="middle">Ca²⁺ release channels of the SR</text>
+      <text class="lbl s" x="92" y="204" text-anchor="middle">↓</text>
+      <text class="lbl" x="92" y="222" text-anchor="middle">Rapid ↑ [Ca²⁺]</text>
+      <text class="lbl" x="92" y="236" text-anchor="middle">→ contraction</text>
+      <text class="lbl s" x="268" y="112" text-anchor="middle">1 Sequestration of Ca²⁺:</text>
+      <text class="lbl s" x="268" y="123" text-anchor="middle">SERCA (ATP) rapidly pumps Ca²⁺ from</text>
+      <text class="lbl s" x="268" y="134" text-anchor="middle">cytosol back into the SR,</text>
+      <text class="lbl s" x="268" y="145" text-anchor="middle">terminating contraction</text>
+      <text class="lbl s" x="268" y="166" text-anchor="middle">2 Calcium extrusion from cell:</text>
+      <text class="lbl s" x="268" y="177" text-anchor="middle">Ca²⁺ pumped out by the Na⁺–Ca²⁺</text>
+      <text class="lbl s" x="268" y="188" text-anchor="middle">exchanger (NCX): 3 Na⁺ in per Ca²⁺ out</text>
+      <text class="lbl s" x="268" y="210" text-anchor="middle">Minor role for sarcolemmal</text>
+      <text class="lbl s" x="268" y="221" text-anchor="middle">Ca²⁺ ATPase</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="src">Ca²⁺ sources</button><button class="chip sm" data-v="act">Activation</button><button class="chip sm" data-v="rel">Relaxation</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-force" data-cap="Determinants of the force of contraction · inotropic factors">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 250">
+      <rect x="50" y="4" width="260" height="24" rx="8" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Determinants of the force of contraction</text>
+      <g class="zn" data-on="aft det all"><rect x="8" y="36" width="108" height="46" rx="8"/></g>
+      <g class="zn" data-on="con det all"><rect x="126" y="36" width="108" height="46" rx="8"/></g>
+      <g class="zn" data-on="pre det all"><rect x="244" y="36" width="108" height="46" rx="8"/></g>
+      <text class="lbl" x="62" y="52" text-anchor="middle">Afterload</text><text class="lbl s" x="62" y="64" text-anchor="middle">(aortic pressure)</text><text class="lbl s" x="62" y="75" text-anchor="middle">↑ → less shortening</text>
+      <text class="lbl" x="180" y="62" text-anchor="middle">Contractility</text>
+      <text class="lbl" x="298" y="52" text-anchor="middle">Preload</text><text class="lbl s" x="298" y="64" text-anchor="middle">(Frank-Starling law)</text><text class="lbl s" x="298" y="75" text-anchor="middle">↑ → more shortening</text>
+      <path d="M62 82L130 98M180 82V96M298 82L230 98" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="det all"><rect x="90" y="98" width="180" height="26" rx="13"/></g>
+      <text class="lbl" x="180" y="115" text-anchor="middle">Extent of myocardial fiber shortening</text>
+      <g class="zn" data-on="pos all"><rect x="8" y="136" width="166" height="108" rx="8"/></g>
+      <g class="zn" data-on="neg all"><rect x="186" y="136" width="166" height="108" rx="8"/></g>
+      <text class="lbl" x="91" y="154" text-anchor="middle">Positive inotropic factors</text>
+      <text class="lbl s" x="91" y="176" text-anchor="middle">Sympathetic stimulation</text><text class="lbl s" x="91" y="187" text-anchor="middle">via β₁ receptors</text>
+      <text class="lbl s" x="91" y="207" text-anchor="middle">Catecholamines, digitalis</text>
+      <text class="lbl s" x="91" y="227" text-anchor="middle">Mild heat, ↑ Ca⁺⁺ in ECF</text>
+      <text class="lbl" x="269" y="154" text-anchor="middle">Negative inotropic factors</text>
+      <text class="lbl s" x="269" y="176" text-anchor="middle">Parasympathetic stimulation</text><text class="lbl s" x="269" y="187" text-anchor="middle">decrease atrial contractility</text>
+      <text class="lbl s" x="269" y="203" text-anchor="middle">Ether chloroform and bacterial</text><text class="lbl s" x="269" y="214" text-anchor="middle">toxins, ischemia</text>
+      <text class="lbl s" x="269" y="231" text-anchor="middle">Mild cold, ↑ K⁺ in ECF</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="det">Determinants</button><button class="chip sm" data-v="pre">Preload</button><button class="chip sm" data-v="con">Contractility</button><button class="chip sm" data-v="aft">Afterload</button><button class="chip sm" data-v="pos">Positive</button><button class="chip sm" data-v="neg">Negative</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-ans" data-cap="Sympathetic and parasympathetic effects on the heart">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 214">
+      <rect x="4" y="4" width="352" height="34" rx="8" fill="#0b1f45"/>
+      <text x="150" y="18" text-anchor="middle" style="font:700 9px Poppins,sans-serif;fill:#fff">Sympathetic</text><text x="282" y="18" text-anchor="middle" style="font:700 9px Poppins,sans-serif;fill:#fff">Parasympathetic</text>
+      <text x="150" y="31" text-anchor="middle" style="font:600 7px Poppins,sans-serif;fill:#c9d1df">action · receptor · mechanism</text><text x="282" y="31" text-anchor="middle" style="font:600 7px Poppins,sans-serif;fill:#c9d1df">action · receptor · mechanism</text>
+      <g class="zn" data-on="hr all"><rect x="4" y="46" width="352" height="50" rx="8"/></g>
+      <g class="zn" data-on="cv all"><rect x="4" y="102" width="352" height="46" rx="8"/></g>
+      <g class="zn" data-on="ct all"><rect x="4" y="154" width="352" height="54" rx="8"/></g>
+      <path d="M84 46V208M216 46V208" stroke="#c9b49a" stroke-width="1" fill="none"/>
+      <text class="lbl" x="44" y="74" text-anchor="middle">Heart rate</text>
+      <text class="lbl" x="150" y="64" text-anchor="middle">↑ · β₁</text><text class="lbl s" x="150" y="78" text-anchor="middle">↑ I(f) · ↑ I(Ca)</text>
+      <text class="lbl" x="282" y="64" text-anchor="middle">↓ · M₂</text><text class="lbl s" x="282" y="78" text-anchor="middle">↓ I(f) · ↑ I(K-ACh) · ↓ I(Ca)</text>
+      <text class="lbl" x="44" y="122" text-anchor="middle">Conduction</text><text class="lbl" x="44" y="134" text-anchor="middle">velocity</text>
+      <text class="lbl" x="150" y="120" text-anchor="middle">↑ · β₁</text><text class="lbl s" x="150" y="134" text-anchor="middle">↑ I(Ca)</text>
+      <text class="lbl" x="282" y="120" text-anchor="middle">↓ · M₂</text><text class="lbl s" x="282" y="134" text-anchor="middle">↓ I(Ca) · ↑ I(K-ACh)</text>
+      <text class="lbl" x="44" y="184" text-anchor="middle">Contractility</text>
+      <text class="lbl" x="150" y="172" text-anchor="middle">↑ · β₁</text><text class="lbl s" x="150" y="186" text-anchor="middle">↑ I(Ca)</text><text class="lbl s" x="150" y="198" text-anchor="middle">phosphorylation of phospholamban</text>
+      <text class="lbl" x="282" y="172" text-anchor="middle">↓ (atria only) · M₂</text><text class="lbl s" x="282" y="186" text-anchor="middle">↓ I(Ca) · ↑ I(K-ACh)</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="hr">Heart rate</button><button class="chip sm" data-v="cv">Conduction velocity</button><button class="chip sm" data-v="ct">Contractility</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PHYSIOLOGY · LECTURE 2</small>
+  <h1>Cardiac properties II</h1>
+  <p>Dr. Sahar Greish · Professor of Physiology</p>
+  <ul class="toc"><li><a href="#p1">1 Excitability</a></li><li><a href="#p2">2 Conductivity</a></li><li><a href="#p3">3 Conduction pathways in the heart</a></li><li><a href="#p4">4 Contractility</a></li><li><a href="#p5">5 Autonomic effects on the heart</a></li><li><a href="#p6">6 Master comparison</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Excitability</b><span>The four cardiac properties · excitability · refractory periods</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="n" data-cap="The heart beating">
+  <h2><i>1.1</i>Cardiac properties</h2>
+  <p>The heart (cardiac muscle) is characterized by being:</p>
+  <ol><li>Automatic and Rhythmic (i.e. autorhythmic)</li><li><b>Excitable</b></li><li><b>Conductive</b></li><li><b>Contractile</b></li></ol>
+</section>
+
+<section class="rs" data-fig="refr" data-cap="Live ventricular action potential: stimulate it and see whether it answers">
+  <h2><i>1.2</i>Excitability</h2>
+  <ul>
+    <li>It is the ability of the cardiac muscle to <b>generate action potential</b> in response to <b>adequate stimulation</b>.</li>
+    <li data-fig="refr" data-cap="Absolute refractory period (red band): no response at all">In the <b>absolute refractory period</b>, excitability of cardiac muscle is <b>zero</b>.</li>
+    <li data-fig="refr" data-cap="Relative refractory period (amber band): a smaller response">In the <b>relative refractory period</b>, excitability of cardiac muscle is <b>improved but still subnormal</b>.</li>
+    <li data-fig="refr" data-cap="Long refractory period: no second response piles on the first">The cardiac muscle has <b>long refractory period</b>, so it <b>can not be tetanized</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="refr" data-cap="Excitability changes during the action potential">
+  <h2><i>1.3</i>Excitability changes during action potential</h2>
+  <p><b>(Absolute and relative refractory periods)</b></p>
+  <p>The lecture's figure plots, against time (<b>0–300 milliseconds</b>):</p>
+  <ul>
+    <li data-fig="refr" data-cap="The action potential, in millivolts">The <b>action potential</b> (millivolts, from <b>−100</b> to <b>+20</b>).</li>
+    <li>The <b>contraction</b> (measured by tension developed).</li>
+    <li data-fig="refr" data-cap="The absolute refractory period, then the relative refractory period">The <b>absolute refractory period</b>, followed by the <b>relative refractory period</b>.</li>
+  </ul>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Conductivity</b><span>Definition · the conductive system · conduction mechanism · gap junctions</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="p2-wave" data-cap="The conductive system of the heart">
+  <h2><i>2.1</i>Conductivity</h2>
+  <p>It is the ability of cardiac muscle to <b>transmit action potential from one cell to the next</b>.</p>
+  <div class="nb"><b>NB:</b> Although the cardiac muscle is conductive, the heart is provided with a <b>conductive system</b> (the lecture asks: list its parts and explain its function).</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="cond" data-cap="Generation and propagation of the cardiac excitation wave">
+  <h2><i>2.2</i>Generation and propagation of cardiac excitation wave</h2>
+  <p>The lecture's figure labels:</p>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="p2-wave" data-cap="The conductive system, from the SA node to the Purkinje fibres"><small>Conductive system</small><ul><li>Sinoatrial node</li><li>Atrioventricular node</li><li>Bundle of His</li><li>Bundle branches</li><li>Purkinje fibers</li></ul></div>
+    <div class="card" data-fig="heart" data-v="n" data-cap="The chambers and vessels"><small>Heart</small><ul><li>Superior vena cava</li><li>Right atrium · Left atrium</li><li>Right ventricle · Left ventricle</li><li>Papillary muscle</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="cond" data-cap="Conduction pathways, station by station">
+  <h2><i>2.3</i>Conduction pathways</h2>
+  <ol>
+    <li data-fig="cond" data-v="san" data-cap="1 · Stimulus initiated in the SAN">Stimulus initiated in <b>SAN</b>.</li>
+    <li data-fig="cond" data-v="atria" data-cap="2 · Atrial muscle and internodal tracts: 1 m/s">Conduction via <b>atrial muscle and internodal tracts</b> (<b>1 m/s</b>).</li>
+    <li data-fig="cond" data-v="avn" data-cap="3 · AV node: 0.05 m/s">Conduction via <b>AVN</b> (<b>0.05 m/s</b>).</li>
+    <li data-fig="cond" data-v="his" data-cap="4 · Bundle of His, bundles and Purkinje fibres: 4 m/s">Dispersal via <b>bundle of His, left and right bundles, and Purkinje fibres</b> to ventricular mass (<b>4 m/s</b>).</li>
+    <li data-fig="cond" data-v="epi" data-cap="5 · Endocardium to epicardium: 0.3 m/s">Finally from <b>endocardium to epicardium</b> (<b>0.3 m/s</b>).</li>
+  </ol>
+  <p>The figure also labels the SVC, IVC and aorta.</p>
+</section>
+
+<section class="rs" data-fig="gap" data-v="all">
+  <h2><i>2.4</i>Conduction mechanism: the lecture's figure</h2>
+  <p>Conduction of action potentials <b>via intercalated discs</b>. The figure labels (scale bar <b>50 μm</b>):</p>
+  <ul>
+    <li data-fig="gap" data-v="gj">Intercalated disc · capillary · nucleus · desmosome</li>
+    <li data-fig="gap" data-v="gj"><b>Gap junction (nexus)</b> · connexons</li>
+    <li data-fig="gap" data-v="wave"><b>Local currents</b></li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="gap" data-v="avn">
+  <h2><i>2.5</i>AV node and Purkinje fibers: gap junctions</h2>
+  <div class="cards">
+    <div class="card" data-fig="gap" data-v="avn"><small>AV node</small><b>Less number of gap junctions</b> → AV nodal <b>delayed conduction</b> of impulse.</div>
+    <div class="card" data-fig="gap" data-v="pk"><small>Purkinje fibers</small><b>More number of highly permeable gap junctions</b> → <b>increased conduction velocity</b>.</div>
+  </div>
+  <p>The figure shows electrical connections between cardiac muscle cells, labelled: SA node, muscle cells, intercalated disk, gap junction, desmosome, sarcomere, plasma membrane, electrical current.</p>
+</section>
+
+<section class="rs" data-fig="gap" data-v="all">
+  <h2><i>2.6</i>Conduction mechanism in cardiac muscle</h2>
+  <ul>
+    <li data-fig="gap" data-v="gj"><b>Gap junctions</b> form <b>low-resistance junctions</b> between cells.</li>
+    <li data-fig="gap" data-v="gj">They allow the transfer of <b>small ions</b> and thus <b>electrical current</b>.</li>
+    <li data-fig="gap" data-v="syn">All cells are electrically connected, cardiac muscle is said to be a <b>functional (or electrical) syncytium</b>.</li>
+    <li data-fig="gap" data-v="wave">If an action potential (AP) is initiated in one cell, <b>local currents via gap junctions</b> will cause adjacent cells to depolarize, initiating their own AP.</li>
+    <li data-fig="gap" data-v="wave">A <b>wave of depolarization</b> will therefore be conducted from cell to cell throughout the myocardium.</li>
+    <li data-fig="gap" data-v="gj">The rate of conduction is partly dependent on <b>gap junction resistance</b>.</li>
+  </ul>
+  <div class="nb" data-fig="gap" data-v="isch"><b>NB:</b> Pathological conditions such as <b>ischaemia</b> may increase gap junction resistance, and <b>slow or abolish conduction</b>.</div>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Conduction pathways in the heart</b><span>SA node · atrial conduction · AV node · bundle of His and Purkinje system · one-way conduction · velocities</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="p2-san" data-cap="The SA node at the junction of the superior vena cava and right atrium">
+  <h2><i>3.1</i>Sinoatrial node</h2>
+  <ul>
+    <li>The heart beat is normally <b>initiated in the SAN</b>, located at the <b>junction of the superior vena cava and right atrium</b>.</li>
+    <li>The SAN is a <b>∼2-mm-wide</b> group of small elongated muscle cells.</li>
+    <li data-fig="heart" data-v="p2-nerve" data-cap="Nerve endings at the SA node: sympathetic and right vagal">It has a <b>rich capillary supply</b> and sympathetic and parasympathetic (<b>right vagal</b>) nerve endings.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p2-atr" data-cap="Atrial conduction: from the SA node across the atria to the AV node">
+  <h2><i>3.2</i>Atrial conduction</h2>
+  <p>The impulse spreads from the SAN across the atria at <b>∼1 m/s</b>.</p>
+  <p data-fig="heart" data-v="p2-atr" data-cap="The internodal tracts carry the impulse to the AV node">Conduction to the <b>atrioventricular node (AVN)</b> is facilitated by larger cells in the <b>three internodal tracts</b>.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p2-avn" data-cap="The AV node: the only conducting route through the annulus fibrosus">
+  <h2><i>3.3</i>The atrioventricular node</h2>
+  <ul>
+    <li data-fig="heart" data-v="p2-one" data-cap="Atria and ventricles separated by the non-conducting annulus fibrosus">The atria and ventricles are separated by the <b>non-conducting annulus fibrosus</b>.</li>
+    <li data-fig="heart" data-v="p2-avn" data-cap="The AV node: the only conducting route through this band">The AVN is the <b>only conducting route</b> through this band.</li>
+    <li data-fig="heart" data-v="p2-nerve" data-cap="AV node: sympathetic and left vagal nerves">It is similar in structure to the SAN, situated near the <b>interatrial septum</b> and innervated by sympathetic and <b>left vagal</b> nerves.</li>
+    <li data-fig="cond" data-v="avn" data-cap="AV node: very slow conduction, ~0.05 m/s">The complex arrangement of small cells result in a <b>very slow conduction velocity (∼0.05 m/s)</b>.</li>
+    <li data-fig="cond" data-v="n" data-cap="Normal: a delay of about 0.1 s at the AV node">This provides a functionally significant <b>delay of ∼0.1 s</b> between contraction of the atria and ventricles.</li>
+    <li data-fig="cond" data-v="sy" data-cap="Sympathetic: faster AV conduction, shorter delay">Sympathetic stimulation <b>increases conduction velocity and reduces the delay</b>, <span data-fig="cond" data-v="va" data-cap="Vagal: slower AV conduction, longer delay">whereas vagal stimulation <b>slows conduction and increases the delay</b>.</span></li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p2-his" data-cap="Bundle of His to the top of the interventricular septum">
+  <h2><i>3.4</i>Bundle of His and Purkinje system</h2>
+  <ul>
+    <li data-fig="heart" data-v="p2-his" data-cap="Bundle of His: from the AV node to the top of the interventricular septum">The <b>bundle of His</b> transfers the impulse from the AVN to the <b>top of the interventricular septum</b>.</li>
+    <li data-fig="heart" data-v="p2-his" data-cap="Left and right bundle branches down the walls of the septum">Then it branches to form the <b>left and right bundle branches</b>. The bundles travel <b>under the endocardium</b> down the walls of the septum, and at the base divide into the multiple fibres of the <b>Purkinje system</b>.</li>
+    <li data-fig="heart" data-v="p2-purk" data-cap="Purkinje fibres spread over the inner walls of the ventricles">This distributes the impulse over the <b>inner walls of the ventricles</b>.</li>
+    <li data-fig="cond" data-v="his" data-cap="His–Purkinje: large cells, fast conduction, ~4 m/s">Cells in the bundle of His and Purkinje system have <b>large diameters (∼40 μm)</b> and consequently <b>fast conduction (∼4 m/s)</b>.</li>
+    <li data-fig="heart" data-v="p2-purk" data-cap="From the Purkinje cells, endocardium to epicardium at 0.3–1 m/s">The impulse spreads from the Purkinje cells through the <b>endocardium towards the epicardium</b> at <b>0.3–1 m/s</b>, thereby <b>initiating contraction</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p2-one" data-cap="The fibrous barrier insulates atria from ventricles, except at the AV bundle">
+  <h2><i>3.5</i>Normally, one-way conduction through the A-V bundle</h2>
+  <p><b>Because</b> the atrial muscle is separated from the ventricular muscle by a <b>continuous fibrous barrier</b> (acts as an <b>insulator</b>), <b>except AV bundle</b>.</p>
+  <div class="nb"><b>Benefit:</b> prevent <b>re-entry</b> of cardiac impulses from the ventricles to the atria, allowing <b>only forward conduction</b> from the atria to the ventricles.</div>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="p2-avn" data-cap="Organization of the AV node"><small>Figure 10-3 · Organization of the A-V node</small>Labels: internodal pathways, transitional fibers, A-V node, atrioventricular fibrous tissue, penetrating portion of A-V bundle, distal portion of A-V bundle, right bundle branch, left bundle branch, ventricular septum. The numbers represent the interval of time from the origin of the impulse in the sinus node: <b>(0.03)</b>, <b>(0.12)</b>, <b>(0.16)</b>. The values have been extrapolated to human beings.</div>
+    <div class="card" data-fig="heart" data-v="p2-wave" data-cap="Electrical system of the heart"><small>Electrical system of the heart</small>Labels: sinoatrial (SA) node, Bachmann's bundle, anterior, middle and posterior internodal tracts, atrioventricular (AV) node, right bundle branch, left bundle branch, conduction pathways.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p2-vel" data-cap="Conduction velocity in each part of the heart">
+  <h2><i>3.6</i>Conduction velocity</h2>
+  <p data-fig="cond" data-v="n" data-cap="One beat at normal speed through each station">The lecture's table:</p>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Conduction velocity</th><th></th></tr>
+    <tr data-fig="cond" data-v="atria" data-cap="Atria: 1 m/s"><td>Atria</td><td>1 m/s</td></tr>
+    <tr data-fig="cond" data-v="avn" data-cap="AV node: 0.01–0.05 m/s"><td>AV node</td><td>0.01–0.05 m/s</td></tr>
+    <tr data-fig="cond" data-v="his" data-cap="His–Purkinje: 2–4 m/s"><td>His-Purkinje</td><td>2–4 m/s</td></tr>
+    <tr data-fig="cond" data-v="epi" data-cap="Ventricle: 1 m/s"><td>Ventricle</td><td>1 m/s</td></tr>
+  </table></div>
+  <p data-fig="heart" data-v="p2-vel" data-cap="Conduction velocity in each part of the heart">The diagram beside the table writes these numbers on the heart (no unit given): <b>0</b> at the SA node · <b>50</b> in the right atrium · <b>50</b> and <b>90</b> in the left atrium · <b>60</b> and <b>70</b> at the AV node · <b>160</b> at the bundle · <b>170</b> down both sides of the septum · <b>200</b> at the apex · <b>190</b> and <b>210</b> on the right ventricle · <b>190</b> and <b>220</b> on the left ventricle.</p>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Contractility</b><span>Definition · Ca⁺⁺ sources · excitation–contraction coupling · relaxation · force of contraction · inotropic factors</span></div></div>
+
+<section class="rs" data-fig="ecc" data-v="src">
+  <h2><i>4.1</i>Contractility</h2>
+  <ul>
+    <li data-fig="heart" data-v="n" data-cap="The heart beating">It is the ability of cardiac muscle to <b>convert chemical energy into mechanical energy</b> in the form of <b>tension, work and pressure</b>.</li>
+    <li data-fig="ecc" data-v="src">Contraction is triggered by <b>increased intracellular Ca⁺⁺</b>. There are two sources of Ca⁺⁺:
+      <ol type="A"><li><b>Extracellular fluid (ECF)</b>.</li><li><b>Sarcoplasmic reticulum (SR)</b>.</li></ol></li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="ecc" data-v="all">
+  <h2><i>4.2</i>Excitation–contraction coupling and relaxation of cardiac muscle</h2>
+  <p>Figure 9-6, mechanisms of excitation–contraction coupling and relaxation in cardiac muscle, labels: extracellular fluid, sarcolemma, cytoplasm, sarcoplasmic reticulum, T tubule, Ca⁺⁺ spark, Ca⁺⁺ signal, contraction, Ca⁺⁺ stores, ATP, Ca⁺⁺ / Na⁺ and K⁺ across the sarcolemma, Ca⁺⁺ relaxation.</p>
+  <div class="cards">
+    <div class="card" data-fig="ecc" data-v="act"><small>(a) Activation</small><ul><li><b>Arrival of action potential:</b> depolarization, activation of Ca²⁺ entry via <b>L-type channels</b> in sarcolemma and T-tubules.</li><li><b>Calcium induced calcium release:</b> Ca²⁺ entry increases local [Ca²⁺] and activates <b>Ca²⁺ release channels</b>.</li></ul><p>Labels: extracellular, cytosol, SR, L-type channel, Ca²⁺ release channel, T tubule.</p></div>
+    <div class="card" data-fig="ecc" data-v="rel"><small>(b) Relaxation</small><ul><li><b>Sequestration of Ca²⁺:</b> <b>SERCA</b> rapidly pumps Ca²⁺ from cytosol back into the SR, terminating contraction.</li><li><b>Calcium extrusion from cell:</b> Ca²⁺ pumped out of cell by <b>Na⁺–Ca²⁺ exchanger</b>. Minor role for sarcolemmal Ca²⁺ ATPase.</li></ul><p>Labels: NCX (3Na⁺), SERCA (ATP), Ca²⁺ ATPase (ATP), T tubule.</p></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="ecc" data-v="act">
+  <h2><i>4.3</i>Initiation of contraction</h2>
+  <ul class="chain">
+    <li>During the <b>plateau phase</b> of the AP, Ca²⁺ enters the cell through <b>L-type voltage-gated Ca²⁺ channels</b>.</li>
+    <li>This rise in [Ca²⁺] activates <b>Ca²⁺-sensitive Ca²⁺ release channels</b> in the SR, through which stored Ca²⁺ floods into the cytoplasm.</li>
+    <li>This is called <b>calcium-induced calcium release (CICR)</b>.</li>
+    <li>Ca²⁺ release and entry combine to cause a <b>rapid increase in [Ca²⁺]</b>, which <b>initiates contraction</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="ecc" data-v="rel">
+  <h2><i>4.4</i>Relaxation mechanisms</h2>
+  <ul>
+    <li>When [Ca²⁺]i rises above resting levels (<b>∼100 nmol/L</b>), ATP dependent Ca²⁺ pumps in the SR (sarcoendoplasmic reticulum Ca²⁺-ATPase; <b>SERCA</b>) are activated, and start to pump (<b>sequester</b>) Ca²⁺ from the cytosol back into the SR.</li>
+    <li>However, the Ca²⁺ originally entering the cell must now be <b>expelled</b>. Ca²⁺ is transported out of the cell by the membrane <b>Na⁺–Ca²⁺ exchanger (NCX)</b>, and <b>three Na⁺</b> enter the cell for each Ca²⁺ removed.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="force" data-v="det">
+  <h2><i>4.5</i>Determinants of the force of contraction of the heart</h2>
+  <p>Afterload, contractility and preload determine the <b>extent of myocardial fiber shortening</b>.</p>
+  <ol>
+    <li data-fig="force" data-v="pre"><b>Preload</b>, Frank-Starling law (length tension relationship). ↑ preload → <b>more shortening</b> of cardiac muscle.</li>
+    <li data-fig="force" data-v="con"><b>Contractility</b>.</li>
+    <li data-fig="heart" data-v="p2-after" data-cap="Afterload: the aortic pressure the left ventricle ejects against"><b>Afterload</b> (aortic pressure). ↑ afterload → <b>less shortening</b> of cardiac muscle.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="force" data-v="all">
+  <h2><i>4.6</i>Factors affecting contractility</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Positive inotropic factors</th><th>Negative inotropic factors</th></tr>
+    <tr data-fig="force" data-v="pos"><td>Sympathetic stimulation via β₁ receptors</td><td>Parasympathetic stimulation decrease atrial contractility</td></tr>
+    <tr data-fig="force" data-v="neg"><td>Catecholamines, digitalis</td><td>Ether chloroform and bacterial toxins, ischemia</td></tr>
+    <tr data-fig="force" data-v="all"><td>Mild heat, ↑ Ca⁺⁺ in ECF</td><td>Mild cold, ↑ K⁺ in ECF</td></tr>
+  </table></div>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Autonomic effects on the heart</b><span>Sympathetic and parasympathetic: action, receptor, mechanism</span></div></div>
+
+<section class="rs" data-fig="ans" data-v="all">
+  <h2><i>5.1</i>Sympathetic and parasympathetic effects</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th></th><th>Sympathetic<br>action · receptor · mechanism</th><th>Parasympathetic<br>action · receptor · mechanism</th></tr>
+    <tr data-fig="ans" data-v="hr"><td>Heart rate</td><td>↑ · β<sub>1</sub> · ↑ I<sub>f</sub>, ↑ I<sub>Ca</sub></td><td>↓ · M<sub>2</sub> · ↓ I<sub>f</sub>, ↑ I<sub>K-ACh</sub>, ↓ I<sub>Ca</sub></td></tr>
+    <tr data-fig="ans" data-v="cv"><td>Conduction velocity</td><td>↑ · β<sub>1</sub> · ↑ I<sub>Ca</sub></td><td>↓ · M<sub>2</sub> · ↓ I<sub>Ca</sub>, ↑ I<sub>K-ACh</sub></td></tr>
+    <tr data-fig="ans" data-v="ct"><td>Contractility</td><td>↑ · β<sub>1</sub> · ↑ I<sub>Ca</sub>, phosphorylation of phospholamban</td><td>↓ (atria only) · M<sub>2</sub> · ↓ I<sub>Ca</sub>, ↑ I<sub>K-ACh</sub></td></tr>
+  </table></div>
+  <p data-fig="heart" data-v="p2-atria" data-cap="The atria: the parasympathetic decreases contractility here only">Parasympathetic: contractility ↓ in the <b>atria only</b>.</p>
+</section>
+
+<div class="part" id="p6"><div class="n">06</div><div><small>PART 06</small><b>Master comparison</b><span>Each station of the conduction pathway, side by side</span></div></div>
+
+<section class="rs" data-fig="cond" data-cap="The conduction pathway, station by station">
+  <h2><i>6.1</i>The conduction pathway, station by station</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Station</th><th>Structure and site</th><th>Velocity</th><th>Nerves / notes</th></tr>
+    <tr data-fig="cond" data-v="san" data-cap="SA node"><td>SAN</td><td>∼2-mm-wide group of small elongated cells, junction of SVC and right atrium</td><td>–</td><td>Sympathetic and right vagal endings; rich capillary supply</td></tr>
+    <tr data-fig="cond" data-v="atria" data-cap="Atria and internodal tracts"><td>Atria</td><td>Atrial muscle and three internodal tracts (larger cells)</td><td>∼1 m/s</td><td>–</td></tr>
+    <tr data-fig="cond" data-v="avn" data-cap="AV node"><td>AVN</td><td>Small cells, complex arrangement, fewer gap junctions, near the interatrial septum</td><td>∼0.05 m/s (table: 0.01–0.05)</td><td>Sympathetic and left vagal; delay ∼0.1 s</td></tr>
+    <tr data-fig="cond" data-v="his" data-cap="His–Purkinje system"><td>Bundle of His, branches, Purkinje</td><td>Large diameters (∼40 μm), more highly permeable gap junctions</td><td>∼4 m/s (table: 2–4)</td><td>Only connection through the fibrous barrier</td></tr>
+    <tr data-fig="cond" data-v="epi" data-cap="Endocardium to epicardium"><td>Ventricular muscle</td><td>Endocardium → epicardium</td><td>0.3–1 m/s (table: 1)</td><td>Initiates contraction</td></tr>
+  </table></div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

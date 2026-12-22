@@ -1,0 +1,430 @@
+<!-- Biochemistry L1 · Plasma lipids. Source: LAST YEAR's CVS biochemistry study material, "study material of Biochemistry .pdf" (The Helpers), used until this year's biochemistry lecture is uploaded. Reading-book format (see cvs-src/AUTHORING_READER.md). -->
+<div id="figs">
+<div class="fig" id="f-lip" data-cap="Normal levels of the plasma lipids (mg/dL, bars to scale)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 200">
+      <rect x="70" y="6" width="220" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Plasma lipids · 400–700 mg/dL in total</text>
+      <path d="M90 150V46M129 150V46M168 150V46M207 150V46M246 150V46M285 150V46" stroke="#e3e7ef" stroke-width="1"/>
+      <g class="zn" data-on="chol all"><rect x="4" y="44" width="352" height="22" rx="6"/></g>
+      <g class="zn" data-on="tg all"><rect x="4" y="70" width="352" height="22" rx="6"/></g>
+      <g class="zn" data-on="pl all"><rect x="4" y="96" width="352" height="22" rx="6"/></g>
+      <g class="zn" data-on="ffa all"><rect x="4" y="122" width="352" height="22" rx="6"/></g>
+      <text class="lbl s" x="10" y="59">Cholesterol</text><rect x="183.6" y="51" width="62.4" height="8" rx="3" fill="#f0a796"/><text class="lbl s" x="346" y="59" text-anchor="end">120–200</text>
+      <text class="lbl s" x="10" y="85">Triacylglycerols</text><rect x="129" y="77" width="78" height="8" rx="3" fill="#f0a796"/><text class="lbl s" x="346" y="85" text-anchor="end">50–150</text>
+      <text class="lbl s" x="10" y="111">Phospholipids</text><rect x="207" y="103" width="78" height="8" rx="3" fill="#f0a796"/><text class="lbl s" x="346" y="111" text-anchor="end">150–250</text>
+      <text class="lbl s" x="10" y="137">Free fatty acids</text><rect x="97.8" y="129" width="7.8" height="8" rx="2" fill="#f0a796"/><text class="lbl s" x="346" y="137" text-anchor="end">10–20</text>
+      <text class="lbl s" x="90" y="162" text-anchor="middle">0</text><text class="lbl s" x="129" y="162" text-anchor="middle">50</text><text class="lbl s" x="168" y="162" text-anchor="middle">100</text><text class="lbl s" x="207" y="162" text-anchor="middle">150</text><text class="lbl s" x="246" y="162" text-anchor="middle">200</text><text class="lbl s" x="285" y="162" text-anchor="middle">250</text>
+      <text class="lbl s" x="180" y="176" text-anchor="middle">mg/dL · bars: normal range</text>
+      <text class="lbl s" x="180" y="192" text-anchor="middle">Also present: fat-soluble vitamins, carotenoids, steroid hormones</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="chol">Cholesterol</button><button class="chip sm" data-v="tg">TAG</button><button class="chip sm" data-v="pl">Phospholipids</button><button class="chip sm" data-v="ffa">FFA</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-trans" data-cap="Plasma cholesterol and transport: LDL versus HDL">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 200">
+      <rect x="70" y="6" width="220" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Cholesterol circulates as lipoproteins</text>
+      <rect x="10" y="50" width="70" height="80" rx="10" fill="#eef1f7" stroke="#c9d1df"/><text class="lbl" x="45" y="94" text-anchor="middle">Liver</text>
+      <rect x="280" y="50" width="70" height="80" rx="10" fill="#eef1f7" stroke="#c9d1df"/><text class="lbl" x="315" y="94" text-anchor="middle">Tissues</text>
+      <g class="zn" data-on="ldl all"><rect x="90" y="50" width="180" height="36" rx="8"/></g>
+      <g class="zn" data-on="hdl all"><rect x="90" y="94" width="180" height="36" rx="8"/></g>
+      <path d="M100 80H262" stroke="#9aa5b8" stroke-width="1.4" fill="none"/><path d="M256 76L262 80L256 84" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <path d="M260 122H98" stroke="#9aa5b8" stroke-width="1.4" fill="none"/><path d="M104 118L98 122L104 126" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <text class="lbl" x="180" y="63" text-anchor="middle">LDL (bad cholesterol)</text><text class="lbl s" x="180" y="74" text-anchor="middle">atherogenic</text>
+      <text class="lbl" x="180" y="110" text-anchor="middle">HDL (good cholesterol)</text>
+      <g class="zn" data-on="ord all"><rect x="40" y="142" width="280" height="52" rx="10"/></g>
+      <text class="lbl s" x="180" y="158" text-anchor="middle">Majority with LDL (~75%) · smaller amount with HDL</text><text class="lbl s" x="180" y="171" text-anchor="middle">little with VLDL · order: LDL &gt; HDL &gt; VLDL</text>
+      <text class="lbl s" x="180" y="185" text-anchor="middle">LDL/HDL ratio &gt; 4: high risk of cardiovascular disease</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="ldl">LDL</button><button class="chip sm" data-v="hdl">HDL</button><button class="chip sm" data-v="ord">Amounts</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-path" data-cap="Cholesterol synthesis and its regulation (the material's figure)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 266">
+      <g class="zn" data-on="path all"><rect x="4" y="4" width="150" height="258" rx="10"/></g>
+      <text class="lbl s" x="14" y="22">(2C)</text><text class="lbl" x="100" y="22" text-anchor="middle">Acetyl-CoA</text>
+      <text class="lbl s" x="14" y="48">(4C)</text><text class="lbl" x="100" y="48" text-anchor="middle">Acetoacetyl-CoA</text>
+      <text class="lbl s" x="14" y="74">(6C)</text><text class="lbl" x="100" y="74" text-anchor="middle">HMG-CoA</text>
+      <text class="lbl s" x="14" y="110">(6C)</text><text class="lbl" x="100" y="110" text-anchor="middle">Mevalonate</text>
+      <text class="lbl s" x="14" y="136">(15C)</text><text class="lbl" x="100" y="136" text-anchor="middle">Farnesyl PPi</text>
+      <text class="lbl s" x="14" y="162">(30C)</text><text class="lbl" x="100" y="162" text-anchor="middle">Squalene</text>
+      <text class="lbl s" x="14" y="188">(30C)</text><text class="lbl" x="100" y="188" text-anchor="middle">Lanosterol</text>
+      <text class="lbl s" x="14" y="224">(27C)</text><text class="lbl" x="100" y="224" text-anchor="middle">Cholesterol</text>
+      <path d="M100 27V38M100 53V64M100 79V100M100 115V126M100 141V152M100 167V178M100 193V214" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <text class="lbl s" x="106" y="208">NADPH</text>
+      <g class="zn" data-on="hmg all"><rect x="162" y="62" width="194" height="70" rx="10"/></g>
+      <path d="M162 90H104" stroke="#9aa5b8" stroke-width="1.2" stroke-dasharray="3 2" fill="none"/>
+      <text class="lbl" x="259" y="78" text-anchor="middle">HMG-CoA reductase (ER)</text>
+      <text class="lbl s" x="259" y="92" text-anchor="middle">gene repressed by cholesterol</text>
+      <text class="lbl s" x="259" y="106" text-anchor="middle">⊖ glucagon · ⊕ insulin</text><text class="lbl s" x="259" y="120" text-anchor="middle">⊖ statin drugs</text>
+      <g class="zn" data-on="far all"><rect x="162" y="140" width="194" height="52" rx="10"/></g>
+      <path d="M162 150H150" stroke="#9aa5b8" stroke-width="1.2" stroke-dasharray="3 2" fill="none"/>
+      <text class="lbl s" x="259" y="155" text-anchor="middle">Farnesyl PPi important for:</text><text class="lbl s" x="259" y="168" text-anchor="middle">synthesis of CoQ (ETC)</text><text class="lbl s" x="259" y="181" text-anchor="middle">dolichol PPi: N-linked glycosylation</text>
+      <g class="zn" data-on="prod all"><rect x="162" y="200" width="194" height="62" rx="10"/></g>
+      <path d="M162 222H146" stroke="#9aa5b8" stroke-width="1.2" fill="none"/>
+      <text class="lbl s" x="259" y="215" text-anchor="middle">cell membranes · vitamin D</text><text class="lbl s" x="259" y="229" text-anchor="middle">bile acids (liver)</text><text class="lbl s" x="259" y="243" text-anchor="middle">steroids (adrenal,</text><text class="lbl s" x="259" y="255" text-anchor="middle">ovaries, testes)</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Whole figure</button><button class="chip sm" data-v="path">Pathway</button><button class="chip sm" data-v="hmg">HMG-CoA reductase</button><button class="chip sm" data-v="far">Farnesyl PPi</button><button class="chip sm" data-v="prod">Products</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-ath" data-cap="Atherosclerosis: why macrophages take up excess LDL, and the sequence of events">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 260">
+      <rect x="40" y="6" width="280" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Excessive LDL uptake by macrophages</text>
+      <g class="zn" data-on="why all"><rect x="4" y="42" width="352" height="40" rx="10"/></g>
+      <text class="lbl s" x="62" y="58" text-anchor="middle">High plasma</text><text class="lbl s" x="62" y="70" text-anchor="middle">LDL levels</text>
+      <text class="lbl s" x="180" y="58" text-anchor="middle">Modified / oxidized LDL</text><text class="lbl s" x="180" y="70" text-anchor="middle">(reactive oxygen species)</text>
+      <text class="lbl s" x="298" y="58" text-anchor="middle">Glycated LDL</text><text class="lbl s" x="298" y="70" text-anchor="middle">(especially in diabetes)</text>
+      <text class="lbl" x="180" y="100" text-anchor="middle">Sequence of events</text>
+      <g class="zn" data-on="s1 all"><rect x="4" y="108" width="352" height="22" rx="6"/></g>
+      <g class="zn" data-on="s2 all"><rect x="4" y="132" width="352" height="22" rx="6"/></g>
+      <g class="zn" data-on="s3 all"><rect x="4" y="156" width="352" height="22" rx="6"/></g>
+      <g class="zn" data-on="s4 all"><rect x="4" y="180" width="352" height="22" rx="6"/></g>
+      <g class="zn" data-on="s5 all"><rect x="4" y="204" width="352" height="22" rx="6"/></g>
+      <g class="zn" data-on="s6 all"><rect x="4" y="228" width="352" height="26" rx="6"/></g>
+      <text class="lbl s" x="14" y="123">1</text><text class="lbl s" x="34" y="123">LDL accumulates in vessel wall</text>
+      <text class="lbl s" x="14" y="147">2</text><text class="lbl s" x="34" y="147">Macrophages ingest LDL → foam cells form</text>
+      <text class="lbl s" x="14" y="171">3</text><text class="lbl s" x="34" y="171">Foam cells stimulate release of growth factors</text>
+      <text class="lbl s" x="14" y="195">4</text><text class="lbl s" x="34" y="195">Smooth muscle proliferation occurs</text>
+      <text class="lbl s" x="14" y="219">5</text><text class="lbl s" x="34" y="219">Atheromatous plaque (atheroma) forms</text>
+      <text class="lbl s" x="14" y="245">6</text><text class="lbl s" x="34" y="245">Vessel lumen narrows → predisposes to thrombosis</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="why">Causes</button><button class="chip sm" data-v="s1">1</button><button class="chip sm" data-v="s2">2</button><button class="chip sm" data-v="s3">3</button><button class="chip sm" data-v="s4">4</button><button class="chip sm" data-v="s5">5</button><button class="chip sm" data-v="s6">6</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-risk" data-cap="Atherosclerosis: risk factors and complications">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 250">
+      <rect x="110" y="6" width="140" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Risk factors</text>
+      <path d="M180 34V42M90 42H270M90 42V50M270 42V50" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="mod all"><rect x="6" y="50" width="168" height="112" rx="10"/></g>
+      <g class="zn" data-on="non all"><rect x="186" y="50" width="168" height="112" rx="10"/></g>
+      <text class="lbl" x="90" y="66" text-anchor="middle">Modifiable</text>
+      <text class="lbl s" x="90" y="82" text-anchor="middle">Hyperlipidemia</text><text class="lbl s" x="90" y="94" text-anchor="middle">Diabetes mellitus</text><text class="lbl s" x="90" y="106" text-anchor="middle">Hypertension</text><text class="lbl s" x="90" y="118" text-anchor="middle">Smoking</text><text class="lbl s" x="90" y="130" text-anchor="middle">Obesity</text><text class="lbl s" x="90" y="142" text-anchor="middle">Sedentary lifestyle</text><text class="lbl s" x="90" y="154" text-anchor="middle">Oral contraceptive use</text>
+      <text class="lbl" x="270" y="66" text-anchor="middle">Non modifiable</text>
+      <text class="lbl s" x="270" y="82" text-anchor="middle">Increasing age</text><text class="lbl s" x="270" y="94" text-anchor="middle">Male gender and</text><text class="lbl s" x="270" y="106" text-anchor="middle">postmenopausal females</text><text class="lbl s" x="270" y="118" text-anchor="middle">Family history</text><text class="lbl s" x="270" y="130" text-anchor="middle">Homocystinuria</text>
+      <g class="zn" data-on="comp all"><rect x="6" y="172" width="348" height="72" rx="10"/></g>
+      <text class="lbl" x="180" y="188" text-anchor="middle">Complications of atherosclerosis</text>
+      <text class="lbl s" x="180" y="203" text-anchor="middle">Unstable angina · stroke or transient ischemic attacks</text>
+      <text class="lbl s" x="180" y="217" text-anchor="middle">Renal thrombosis → activation of RAAS → hypertension</text>
+      <text class="lbl s" x="180" y="231" text-anchor="middle">Degeneration of arterial wall → aneurysm formation</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="mod">Modifiable</button><button class="chip sm" data-v="non">Non modifiable</button><button class="chip sm" data-v="comp">Complications</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="inf" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+  </div>
+</div>
+
+<div class="fig" id="f-mi" data-cap="Cardiac markers after myocardial infarction · bar: from the rise to the return to normal; dark mark: the peak (time axis not linear)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 214">
+      <rect x="40" y="6" width="280" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Diagnosis of myocardial infarction</text>
+      <path d="M108 44V166M146 44V166M180 44V166M204 44V166M238 44V166M266 44V166M296 44V166M330 44V166" stroke="#eef1f7" stroke-width="1"/>
+      <g class="zn" data-on="ck all"><rect x="4" y="46" width="352" height="20" rx="6"/></g>
+      <text class="lbl s" x="10" y="60">CK-MB</text>
+      <rect x="68.3" y="54" width="94.7" height="8" rx="3" fill="#f0a796"/>
+      <circle cx="146" cy="58" r="4.5" fill="#c0392b"/>
+      <g class="zn" data-on="tn all"><rect x="4" y="70" width="352" height="20" rx="6"/></g>
+      <text class="lbl s" x="10" y="84">Troponin I</text>
+      <rect x="66" y="78" width="172" height="8" rx="3" fill="#f0a796"/>
+      <rect x="238" y="78" width="58" height="8" rx="3" fill="#f7cfc4"/>
+      <g class="zn" data-on="tn all"><rect x="4" y="94" width="352" height="20" rx="6"/></g>
+      <text class="lbl s" x="10" y="108">Troponin T</text>
+      <rect x="66" y="102" width="264" height="8" rx="3" fill="#f0a796"/>
+      <g class="zn" data-on="ast all"><rect x="4" y="118" width="352" height="20" rx="6"/></g>
+      <text class="lbl s" x="10" y="132">AST</text>
+      <rect x="108" y="126" width="130" height="8" rx="3" fill="#f0a796"/>
+      <rect x="146" y="125" width="34" height="10" rx="4" fill="#c0392b"/>
+      <g class="zn" data-on="ldh all"><rect x="4" y="142" width="352" height="20" rx="6"/></g>
+      <text class="lbl s" x="10" y="156">LDH</text>
+      <rect x="108" y="150" width="158" height="8" rx="3" fill="#f0a796"/>
+      <path d="M266 154H282" stroke="#f0a796" stroke-width="3" stroke-dasharray="3 2" fill="none"/>
+      <rect x="180" y="149" width="24" height="10" rx="4" fill="#c0392b"/>
+      <path d="M52 172H340" stroke="#9aa5b8" stroke-width="1.2" fill="none"/>
+      <text class="lbl s" x="52" y="186" text-anchor="middle">0</text><text class="lbl s" x="108" y="186" text-anchor="middle">12 h</text><text class="lbl s" x="146" y="186" text-anchor="middle">1 d</text><text class="lbl s" x="180" y="186" text-anchor="middle">2 d</text><text class="lbl s" x="204" y="186" text-anchor="middle">3 d</text><text class="lbl s" x="238" y="186" text-anchor="middle">5 d</text><text class="lbl s" x="266" y="186" text-anchor="middle">1 wk</text><text class="lbl s" x="296" y="186" text-anchor="middle">10 d</text><text class="lbl s" x="330" y="186" text-anchor="middle">2 wk</text>
+      <text class="lbl s" x="180" y="204" text-anchor="middle">used in combination: confirm MI, assess timing, monitor progression</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All four</button><button class="chip sm" data-v="ck">CK-MB</button><button class="chip sm" data-v="tn">Troponins</button><button class="chip sm" data-v="ast">AST</button><button class="chip sm" data-v="ldh">LDH</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-hyp" data-cap="Hyperlipidemias: primary hyperlipidemias, type I and type IIa">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 262">
+      <rect x="40" y="6" width="280" height="40" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Hyperlipidemias</text><text x="180" y="38" text-anchor="middle" style="font:600 8.5px Poppins,sans-serif;fill:#fff">↑ cholesterol, triacylglycerols or both</text>
+      <g class="zn" data-on="def all"><rect x="40" y="52" width="280" height="34" rx="8"/></g>
+      <text class="lbl s" x="180" y="66" text-anchor="middle">primary (genetic) or secondary to other diseases</text><text class="lbl s" x="180" y="79" text-anchor="middle">↑ LDL: ↑ risk of atherosclerosis, MI and stroke</text>
+      <path d="M180 86V94M90 94H270M90 94V102M270 94V102" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="t1 all"><rect x="6" y="102" width="168" height="154" rx="10"/></g>
+      <g class="zn" data-on="t2 all"><rect x="186" y="102" width="168" height="154" rx="10"/></g>
+      <text class="lbl" x="90" y="118" text-anchor="middle">Type I</text><text class="lbl s" x="90" y="130" text-anchor="middle">hypertriglyceridemia</text>
+      <text class="lbl s" x="90" y="146" text-anchor="middle">rare, inherited</text><text class="lbl s" x="90" y="158" text-anchor="middle">absence of lipoprotein lipase</text><text class="lbl s" x="90" y="170" text-anchor="middle">→ chylomicrons accumulate</text><text class="lbl s" x="90" y="182" text-anchor="middle">→ very high triglycerides</text>
+      <text class="lbl s" x="90" y="200" text-anchor="middle">pancreatitis · abdominal pain</text><text class="lbl s" x="90" y="212" text-anchor="middle">xanthomas · hepatosplenomegaly</text><text class="lbl s" x="90" y="224" text-anchor="middle">intolerance to fatty foods</text>
+      <text class="lbl s" x="90" y="242" text-anchor="middle">milky or turbid serum</text>
+      <text class="lbl" x="270" y="118" text-anchor="middle">Type IIa</text><text class="lbl s" x="270" y="130" text-anchor="middle">familial hypercholesterolemia</text>
+      <text class="lbl s" x="270" y="146" text-anchor="middle">autosomal dominant</text><text class="lbl s" x="270" y="158" text-anchor="middle">defect in LDL receptors</text><text class="lbl s" x="270" y="170" text-anchor="middle">→ marked ↑ plasma LDL</text><text class="lbl s" x="270" y="182" text-anchor="middle">→ atherosclerosis, CAD risk</text>
+      <text class="lbl s" x="270" y="200" text-anchor="middle">tendon xanthomas (Achilles)</text><text class="lbl s" x="270" y="212" text-anchor="middle">xanthelasma (eyelids)</text><text class="lbl s" x="270" y="224" text-anchor="middle">tuberous xanthomas (elbows)</text><text class="lbl s" x="270" y="236" text-anchor="middle">corneal arcus</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="def">Definition</button><button class="chip sm" data-v="t1">Type I</button><button class="chip sm" data-v="t2">Type IIa</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>BIOCHEMISTRY · LECTURE 1</small>
+  <h1>Plasma lipids</h1>
+  <p>The Helpers · study material of Biochemistry (last year's CVS material, used until this year's lecture is uploaded)</p>
+  <ul class="toc"><li><a href="#p1">1 Plasma lipids and cholesterol transport</a></li><li><a href="#p2">2 Cholesterol metabolism and statins</a></li><li><a href="#p3">3 Hypercholesterolemia and atherosclerosis</a></li><li><a href="#p4">4 Diagnosis of myocardial infarction</a></li><li><a href="#p5">5 Hyperlipidemias</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Plasma lipids and cholesterol transport</b><span>Normal levels · lipoproteins · LDL versus HDL</span></div></div>
+
+<section class="rs" data-fig="lip" data-v="all">
+  <h2><i>1.1</i>Plasma lipids</h2>
+  <ul>
+    <li><b>Total plasma lipid range:</b> 400–700 mg/dL.</li>
+    <li><b>Fasting requirement:</b> 12 hours (to minimize variability in triglyceride level).</li>
+  </ul>
+  <p><b>Types and normal levels</b></p>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Lipid</th><th>Normal level</th></tr>
+    <tr data-fig="lip" data-v="chol"><td>Cholesterol</td><td>120–200 mg/dL</td></tr>
+    <tr data-fig="lip" data-v="tg"><td>Triacylglycerols</td><td>50–150 mg/dL</td></tr>
+    <tr data-fig="lip" data-v="pl"><td>Phospholipids</td><td>150–250 mg/dL</td></tr>
+    <tr data-fig="lip" data-v="ffa"><td>Free fatty acids</td><td>10–20 mg/dL</td></tr>
+  </table></div>
+  <p data-fig="lip" data-v="all">Also present: <b>fat-soluble vitamins, carotenoids, steroid hormones</b>.</p>
+</section>
+
+<section class="rs" data-fig="trans" data-v="ord">
+  <h2><i>1.2</i>Plasma cholesterol &amp; transport</h2>
+  <ul>
+    <li>Cholesterol circulates in blood as <b>lipoproteins</b>.</li>
+    <li>Majority carried with <b>LDL (~75%)</b>.</li>
+    <li>Smaller amount with <b>HDL</b>.</li>
+    <li>Little with <b>VLDL</b>.</li>
+    <li><b>Order: LDL &gt; HDL &gt; VLDL</b></li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="trans" data-v="all">
+  <h2><i>1.3</i>LDL vs HDL</h2>
+  <div class="cards">
+    <div class="card" data-fig="trans" data-v="ldl"><small>LDL (bad cholesterol)</small>Carries cholesterol <b>from liver → tissues</b>; <b>atherogenic</b>.</div>
+    <div class="card" data-fig="trans" data-v="hdl"><small>HDL (good cholesterol)</small>Carries cholesterol <b>from tissues → liver</b>.</div>
+  </div>
+  <div class="nb" data-fig="trans" data-v="ord"><b>LDL/HDL ratio &gt; 4</b> indicates high risk of cardiovascular disease.</div>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Cholesterol metabolism and statins</b><span>Needs · key enzyme · regulation · farnesyl pyrophosphate · statin drugs</span></div></div>
+
+<section class="rs" data-fig="path" data-v="prod">
+  <h2><i>2.1</i>Cholesterol metabolism: needed for</h2>
+  <ul>
+    <li>Cell membrane synthesis</li>
+    <li>Steroid hormones</li>
+    <li>Vitamin D</li>
+    <li>Bile acids</li>
+  </ul>
+  <ul>
+    <li data-fig="trans" data-v="all">Most cells obtain cholesterol from <b>LDL/HDL</b>.</li>
+    <li data-fig="path" data-v="path">Some cholesterol is synthesized <b>de novo</b>, mainly in <b>liver cytoplasm</b> from <b>acetyl-CoA</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="path" data-v="path">
+  <h2><i>2.2</i>The pathway (the material's figure)</h2>
+  <ul class="chain">
+    <li>(2C) Acetyl-CoA</li>
+    <li>(4C) Acetoacetyl-CoA</li>
+    <li>(6C) HMG-CoA</li>
+    <li data-fig="path" data-v="hmg">HMG-CoA reductase (ER) → (6C) Mevalonate</li>
+    <li data-fig="path" data-v="far">(15C) Farnesyl PPi</li>
+    <li data-fig="path" data-v="path">(30C) Squalene</li>
+    <li>(30C) Lanosterol</li>
+    <li>NADPH → (27C) Cholesterol</li>
+    <li data-fig="path" data-v="prod">Cell membranes · vitamin D · bile acids (liver) · steroids (adrenal, ovaries, testes)</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="path" data-v="hmg">
+  <h2><i>2.3</i>Key enzyme and its regulation</h2>
+  <div class="cards">
+    <div class="card"><small>Key enzyme</small><b>HMG-CoA reductase</b> (rate-limiting enzyme in SER)<ul><li>Activated by <b>insulin</b></li><li>Inhibited by <b>glucagon</b></li><li>Produces <b>mevalonate</b></li><li><b>Statins competitively inhibit</b> HMG-CoA reductase</li></ul></div>
+    <div class="card"><small>Regulation · cholesterol</small><ul><li>Suppresses HMG-CoA reductase <b>gene expression</b></li><li>Increases <b>enzyme degradation</b></li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="path" data-v="far">
+  <h2><i>2.4</i>Important intermediate: farnesyl pyrophosphate</h2>
+  <ul>
+    <li>Needed for <b>co-enzyme Q synthesis</b></li>
+    <li>Needed for <b>glycosylation of proteins</b></li>
+    <li>Needed for <b>protein prenylation</b></li>
+  </ul>
+  <div class="nb"><b>The material's figure:</b> farnesyl PPi important for synthesis of CoQ (ETC); synthesis of dolichol PPi for N-linked glycosylation of proteins.</div>
+</section>
+
+<section class="rs" data-fig="path" data-v="hmg">
+  <h2><i>2.5</i>Statin drugs</h2>
+  <ul>
+    <li>Competitively inhibit <b>HMG-CoA reductase</b>.</li>
+    <li>Generally effective and safe.</li>
+    <li><b>Liver function tests</b> should be checked after <b>2–3 months</b>.</li>
+  </ul>
+  <ul class="chain">
+    <li data-fig="path" data-v="far">May reduce co-enzyme Q synthesis</li>
+    <li>↓ ATP in muscles</li>
+    <li>Possible muscle symptoms</li>
+  </ul>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Hypercholesterolemia and atherosclerosis</b><span>Causes · definition · risk factors · mechanism · complications · vitamin E</span></div></div>
+
+<section class="rs" data-fig="lip" data-v="chol" data-cap="Normal cholesterol is 120–200 mg/dL; hypercholesterolemia is above 240 mg/dL">
+  <h2><i>3.1</i>Hypercholesterolemia</h2>
+  <p><b>Definition:</b> cholesterol level <b>&gt; 240 mg/dL</b>.</p>
+  <p><b>Causes</b></p>
+  <ul>
+    <li>Familial hyperlipoproteinemia</li>
+    <li>Dietary causes</li>
+    <li>Diabetes</li>
+    <li>Obesity</li>
+    <li>Obstructive jaundice</li>
+    <li>Nephrosis</li>
+    <li>Hypothyroidism</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="ath" data-v="s5">
+  <h2><i>3.2</i>Atherosclerosis: definition</h2>
+  <p>Atherosclerosis is a <b>chronic disease</b> characterized by:</p>
+  <ul>
+    <li>Deposition of <b>cholesteryl plaques</b></li>
+    <li>Accumulation of <b>inflammatory cells</b></li>
+    <li>Occurring in the <b>intima of medium and large arteries</b></li>
+  </ul>
+  <p data-fig="ath" data-v="s6">These plaques may lead to <b>thrombus formation</b> and <b>blockage of blood flow</b>.</p>
+  <p>The most commonly affected vessels are:</p>
+  <ul><li>Abdominal aorta</li><li>Coronary arteries</li></ul>
+</section>
+
+<section class="rs" data-fig="risk" data-v="all">
+  <h2><i>3.3</i>Risk factors</h2>
+  <div class="cards">
+    <div class="card" data-fig="risk" data-v="mod"><small>Modifiable</small><ul><li>Hyperlipidemia</li><li>Diabetes mellitus</li><li>Hypertension</li><li>Smoking</li><li>Obesity</li><li>Sedentary lifestyle</li><li>Oral contraceptive use</li></ul></div>
+    <div class="card" data-fig="risk" data-v="non"><small>Non modifiable</small><ul><li>Increasing age</li><li>Male gender and postmenopausal females</li><li>Family history</li><li>Homocystinuria</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="ath" data-v="why">
+  <h2><i>3.4</i>Pathophysiology (mechanism)</h2>
+  <p>Atherosclerosis develops due to <b>excessive LDL uptake by macrophages</b>, either because of:</p>
+  <ul>
+    <li>High plasma LDL levels</li>
+    <li>Modified/oxidized LDL (due to reactive oxygen species)</li>
+    <li>Glycated LDL (especially in diabetes)</li>
+  </ul>
+  <p><b>Sequence of events</b></p>
+  <ol>
+    <li data-fig="ath" data-v="s1">LDL accumulates in vessel wall.</li>
+    <li data-fig="ath" data-v="s2">Macrophages ingest LDL → <b>foam cells</b> form.</li>
+    <li data-fig="ath" data-v="s3">Foam cells stimulate release of <b>growth factors</b>.</li>
+    <li data-fig="ath" data-v="s4"><b>Smooth muscle proliferation</b> occurs.</li>
+    <li data-fig="ath" data-v="s5"><b>Atheromatous plaque (atheroma)</b> forms.</li>
+    <li data-fig="ath" data-v="s6">Vessel lumen narrows → predisposes to <b>thrombosis</b>.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="risk" data-v="comp">
+  <h2><i>3.5</i>Complications of atherosclerosis</h2>
+  <ul>
+    <li>Unstable angina</li>
+    <li>Stroke or transient ischemic attacks</li>
+    <li>Renal thrombosis → activation of RAAS → hypertension</li>
+    <li>Degeneration of arterial wall → aneurysm formation</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="ath" data-v="why" data-cap="Oxidized LDL is one cause of excessive LDL uptake by macrophages">
+  <h2><i>3.6</i>Role of vitamin E in atherosclerosis</h2>
+  <ul>
+    <li><b>Oxidation of LDL</b> at sites of endothelial injury is a major trigger for macrophage uptake and plaque formation.</li>
+    <li>Vitamin E is a <b>lipid-soluble antioxidant</b> that:
+      <ul><li>Protects LDL from oxidation</li><li>Prevents peroxidation of membrane lipids</li></ul>
+    </li>
+    <li>Some studies show it may have a <b>protective effect</b> against atherosclerosis progression.</li>
+  </ul>
+  <div class="nb">Vitamins <b>C and A do NOT</b> provide the same protective effect, despite being antioxidants.</div>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Diagnosis of myocardial infarction</b><span>CK-MB · troponins · AST · LDH</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="inf" data-cap="Myocardial infarction: the pale, infarcted left ventricle">
+  <h2><i>4.1</i>Diagnosis of myocardial infarction (MI)</h2>
+  <p data-fig="mi" data-v="all">These biomarkers are used <b>in combination</b> to confirm myocardial infarction, assess timing, and monitor progression.</p>
+</section>
+
+<section class="rs" data-fig="mi" data-v="all">
+  <h2><i>4.2</i>The four markers</h2>
+  <div class="cards">
+    <div class="card" data-fig="mi" data-v="ck"><small>1 · Creatine kinase-MB (CK-MB)</small><ul><li>More specific for cardiac muscle</li><li>Rises within <b>3–4 hours</b> after myocardial necrosis</li><li>Peaks at <b>24 hours</b></li><li>Returns to normal within <b>36 hours</b></li></ul></div>
+    <div class="card" data-fig="mi" data-v="tn"><small>2 · Troponins (I &amp; T)</small><ul><li>Structural proteins of cardiac muscle</li><li><b>Highly specific</b> for myocardial injury (more than CK-MB)</li><li>Rises within <b>3–12 hours</b></li><li>Troponin I: remains elevated <b>5–10 days</b></li><li>Troponin T: remains elevated <b>up to 2 weeks</b></li></ul></div>
+    <div class="card" data-fig="mi" data-v="ast"><small>3 · Plasma AST (aspartate aminotransferase)</small><ul><li>Rises after <b>~12 hours</b></li><li>Peaks <b>1–2 days</b></li><li>Returns to normal by <b>day 5</b></li></ul></div>
+    <div class="card" data-fig="mi" data-v="ldh"><small>4 · Plasma LDH (lactate dehydrogenase)</small><ul><li>Rises after <b>~12 hours</b></li><li>Peaks <b>2–3 days</b></li><li>Returns to normal after <b>1 week or more</b></li></ul></div>
+  </div>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Hyperlipidemias</b><span>Definition · primary hyperlipidemias: type I and type IIa</span></div></div>
+
+<section class="rs" data-fig="hyp" data-v="def">
+  <h2><i>5.1</i>Hyperlipidemias</h2>
+  <ul>
+    <li>Hyperlipidemias are disorders in which blood levels of <b>cholesterol, triacylglycerols, or both</b> are elevated due to <b>overproduction of lipoproteins</b> or <b>defects in their metabolism and degradation</b>.</li>
+    <li>Elevated blood lipid levels, particularly <b>LDL</b>, are associated with an increased risk of <b>atherosclerosis, myocardial infarction, and stroke</b>.</li>
+    <li>They may occur as <b>primary (genetic)</b> disorders or <b>secondary</b> to other diseases.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="hyp" data-v="t1">
+  <h2><i>5.2</i>Primary hyperlipidemias: type I hypertriglyceridemia</h2>
+  <p>Type I hypertriglyceridemia is a <b>rare inherited</b> disorder caused by the <b>absence of lipoprotein lipase</b>, leading to failure of triglyceride hydrolysis in chylomicrons. As a result, <b>chylomicrons accumulate</b> in the circulation, causing <b>very high triglyceride</b> levels.</p>
+  <div class="cards">
+    <div class="card"><small>Clinical features</small><ul><li>Pancreatitis</li><li>Recurrent abdominal pain</li><li>Xanthomas</li><li>Hepatosplenomegaly</li><li>Intolerance to fatty foods</li></ul></div>
+    <div class="card"><small>Diagnosis</small><ul><li>Fasting chylomicronemia</li><li>Serum or plasma appears <b>milky or turbid</b></li><li data-fig="lip" data-v="tg" data-cap="Normal triacylglycerols: 50–150 mg/dL">Normal triglyceride level is <b>&lt; 150 mg/dL</b></li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="hyp" data-v="t2">
+  <h2><i>5.3</i>Primary hyperlipidemias: type IIa hypercholesterolemia</h2>
+  <p>Type IIa hypercholesterolemia, also known as <b>familial hypercholesterolemia</b>, is caused by a <b>defect in LDL receptors</b> on cell membranes. This defect impairs LDL uptake and degradation, leading to a <b>marked increase in plasma LDL cholesterol</b>, which significantly raises the risk of <b>atherosclerosis and coronary artery disease</b>. It is an <b>autosomal dominant</b> disorder.</p>
+  <div class="cards">
+    <div class="card"><small>Clinical manifestations</small><ul><li><b>Tendon xanthomas</b> (especially Achilles tendon)</li><li><b>Xanthelasma</b> (lipid deposits in eyelids)</li><li>Subcutaneous <b>tuberous xanthomas</b> over elbows</li><li><b>Corneal arcus</b></li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="hyp" data-v="all">
+  <h2><i>5.4</i>Master comparison: type I and type IIa</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th></th><th>Type I hypertriglyceridemia</th><th>Type IIa hypercholesterolemia</th></tr>
+    <tr data-fig="hyp" data-v="t1"><td>Inheritance</td><td>Rare inherited disorder</td><td>Autosomal dominant</td></tr>
+    <tr><td>Defect</td><td>Absence of lipoprotein lipase</td><td>Defect in LDL receptors on cell membranes</td></tr>
+    <tr data-fig="hyp" data-v="t2"><td>Result</td><td>Chylomicrons accumulate; very high triglyceride levels</td><td>Marked increase in plasma LDL cholesterol</td></tr>
+    <tr><td>Features</td><td>Pancreatitis, recurrent abdominal pain, xanthomas, hepatosplenomegaly, intolerance to fatty foods</td><td>Tendon xanthomas, xanthelasma, tuberous xanthomas over elbows, corneal arcus</td></tr>
+  </table></div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

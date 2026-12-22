@@ -1,0 +1,438 @@
+<!-- Pharmacology L3 · Antiarrhythmics. Source: "Lec 3 pharma (Antiarrythmic).pdf" (Medicine 2025 › Semester 3 › CVS › Pharma › Lectures), Pharmacology, BUC. Reading-book format (see cvs-src/AUTHORING_READER.md). -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="cond" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"pha3-nodes":{"p":{"cond":1},"rate":2.2,"c":[[-.18,.30,0],1.10,-.22,.10],"l":[["SA node: slow-response fibres",[-.36,.62,.03],[-.30,.32]],["AV node: slow-response fibres",[-.11,.10,.03],[.30,-.30]]]},
+"pha3-fast":{"p":{"cond":1},"rate":2.2,"c":[[-.02,-.10,0],1.30,-.10,.06],"l":[["Bundle of His",[-.05,.02,.03],[.30,.32]],["Purkinje fibres",[.32,-.66,-.02],[.30,-.34]],["Ventricular muscle",[-.56,-.36,0],[-.30,-.38]]]},
+"pha3-san":{"p":{"cond":1},"rate":2.2,"c":[[-.25,.40,0],1.00,-.30,.12],"l":[["SA node: fastest phase 4 slope, normally the pacemaker",[-.36,.62,.03],[-.26,.34]]]},
+"pha3-nodal":{"p":{"cond":1},"rate":2.0,"c":[[-.18,.30,0],1.10,-.22,.10],"l":[["↓ SA nodal activity",[-.36,.62,.03],[-.30,.32]],["↓ AV nodal activity",[-.11,.10,.03],[.30,-.30]]]},
+"pha3-ic":{"p":{"cond":1},"rate":2.2,"c":[[-.02,-.10,0],1.30,-.10,.06],"l":[["His–Purkinje tissue: class IC acts especially here",[-.05,.02,.03],[.28,.32]],["Purkinje fibres",[.32,-.66,-.02],[.30,-.34]]]},
+"pha3-brady":{"p":{"cond":1},"rate":2.0,"c":[[-.25,.40,0],1.00,-.30,.12],"l":[["Sinus bradycardia: atropine IV",[-.36,.62,.03],[-.28,.34]]]},
+"pha3-isch":{"p":{"inf":1},"c":[[.20,-.20,0],1.20,.20,.10],"l":[["Ischemic tissue: cells may be partly depolarized at rest",[.50,-.40,-.1],[.24,-.36]]]},
+"pha3-vent":{"p":{"cond":1},"c":[[.0,-.20,0],1.30,.05,.06],"l":[["Ventricular arrhythmias",[.55,-.35,-.05],[.30,-.36]],["Purkinje fibres",[.32,-.66,-.02],[-.30,-.36]]]},
+"pha3-sv":{"p":{"cond":1},"c":[[-.10,.30,0],1.15,-.10,.10],"l":[["Supraventricular arrhythmias",[-.40,.40,-.1],[-.30,.34]],["AV node",[-.11,.10,.03],[.30,-.30]]]},
+"pha3-af":{"p":{"af":1},"c":[[.0,.32,-.05],1.15,.05,.12],"l":[["Atria: rapid, irregular beating",[.37,.39,-.16],[.30,.34]],["Right atrium",[-.40,.40,-.1],[-.32,.30]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-ap" data-cap="Cardiac action potential, schematic · dashed = control">
+  <div class="ix" data-ix="cvs_pha_ap" data-start="none">
+    <div class="cap"><span>Live · dashed = control</span><em>schematic · <b data-k="rd">–</b></em></div>
+    <canvas class="plot" style="aspect-ratio:1/.6;background:#fbf7ef"></canvas>
+    <div class="chips"><button class="chip sm" data-v="none">Fast fibre</button><button class="chip sm" data-v="ia">IA</button><button class="chip sm" data-v="ib">IB</button><button class="chip sm" data-v="ic">IC</button><button class="chip sm" data-v="iii">III</button></div>
+    <div class="chips"><button class="chip sm" data-v="node">Nodal fibre</button><button class="chip sm" data-v="ii">II</button><button class="chip sm" data-v="iv">IV</button><button class="chip sm" data-v="ado">Adenosine</button><button class="chip sm" data-v="bup">↑ cAMP</button><button class="chip sm" data-v="bdn">↓ cAMP</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{
+"none":{"f":"v","t":"Fast-response fibre (cardiac muscle, His–Purkinje).","m":"Phase 0 Na⁺ entry; 1 notch; 2 plateau (Ca-L balanced by IK); 3 repolarization (IK); 4 resting potential (Na⁺/K⁺-ATPase). The orange bar is the ERP."},
+"ia":{"f":"v","up":2.5,"pl":1.2,"rp":1.25,"t":"Class IA (quinidine, procainamide, disopyramide).","m":"Block fast Na⁺ channels; also block K⁺ channels: ↑ APD and ↑ ERP."},
+"ib":{"f":"v","up":1.3,"pl":0.8,"rp":0.85,"t":"Class IB (lidocaine, mexiletine, phenytoin).","m":"Block inactivated Na⁺ channels; ↓ APD."},
+"ic":{"f":"v","up":4,"t":"Class IC (flecainide, propafenone).","m":"Block fast Na⁺ channels, especially His–Purkinje tissue; no effect on APD."},
+"iii":{"f":"v","pl":1.25,"rp":1.6,"t":"Class III (amiodarone, sotalol).","m":"↓ IK slowing phase 3: ↑ APD and ERP."},
+"node":{"f":"n","t":"Slow-response fibre (SA and AV nodes).","m":"Depolarization depends on Ca²⁺ channels (ICa-L, ICa-T); phase 4 rises spontaneously (pacemaker potential)."},
+"ii":{"f":"n","s4":0.6,"t":"Class II (β blockers).","m":"↓ slope of phase 4 in pacemakers; ↓ SA and AV nodal activity."},
+"iv":{"f":"n","s4":0.72,"up":2.4,"t":"Class IV (verapamil, diltiazem).","m":"↓ phase 0, ↓ phase 4; ↓ SA, ↓ AV nodal activity."},
+"ado":{"f":"n","s4":0.6,"t":"Adenosine.","m":"Gi-coupled ↓ cAMP; ↓ SA and AV nodal activity."},
+"bup":{"f":"n","s4":1.35,"up":0.7,"t":"Increase in cAMP (β1).","m":"↑ upstroke velocity (phase 0) and ↑ slope of phase 4 → ↑ HR."},
+"bdn":{"f":"n","s4":0.6,"t":"Decrease in cAMP (M2).","m":"Slower phase 4 → ↓ HR."}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-na" data-cap="The Na⁺ channel: three conformations">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 214">
+      <defs><marker id="pn3" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#5b6375"/></marker></defs>
+      <rect x="80" y="6" width="200" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Na⁺ channel (fast Na current, INa)</text>
+      <text class="lbl s" x="180" y="46" text-anchor="middle">Two voltage-sensitive gates: M (activating) and h (inactivating)</text>
+      <g class="zn" data-on="rest all"><rect x="8" y="62" width="100" height="50" rx="8"/></g>
+      <g class="zn" data-on="open all ia"><rect x="130" y="62" width="100" height="50" rx="8"/></g>
+      <g class="zn" data-on="inact all ib"><rect x="252" y="62" width="100" height="50" rx="8"/></g>
+      <g class="zn" data-on="rec all"><rect x="40" y="150" width="280" height="40" rx="8"/></g>
+      <path d="M108 87H128M230 87H250" stroke="#5b6375" stroke-width="1.3" fill="none" marker-end="url(#pn3)"/>
+      <path d="M302 112V170H322M40 170H58V114" stroke="#5b6375" stroke-width="1.3" fill="none"/>
+      <path d="M58 120V114" stroke="#5b6375" stroke-width="1.3" fill="none" marker-end="url(#pn3)"/>
+      <text class="lbl" x="58" y="83" text-anchor="middle">Resting</text><text class="lbl s" x="58" y="96" text-anchor="middle">ready state</text>
+      <text class="lbl" x="180" y="83" text-anchor="middle">Open</text><text class="lbl s" x="180" y="96" text-anchor="middle">active state</text>
+      <text class="lbl" x="302" y="83" text-anchor="middle">Inactivated</text><text class="lbl s" x="302" y="96" text-anchor="middle">refractory state</text>
+      <text class="lbl s" x="180" y="126" text-anchor="middle">Class IA: blocks preferentially</text><text class="lbl s" x="180" y="135" text-anchor="middle">the open (activated) state</text>
+      <text class="lbl s" x="302" y="126" text-anchor="middle">Class IB: blocks</text><text class="lbl s" x="302" y="135" text-anchor="middle">inactivated channels</text>
+      <text class="lbl" x="180" y="164" text-anchor="middle">Recovery depends on resting potential</text>
+      <text class="lbl s" x="180" y="177" text-anchor="middle">fastest at normal RP · slower in ischemic tissue</text>
+      <text class="lbl s" x="180" y="186" text-anchor="middle">Na channel blockers also slow it there</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All states</button><button class="chip sm" data-v="rest">Resting</button><button class="chip sm" data-v="open">Open</button><button class="chip sm" data-v="inact">Inactivated</button><button class="chip sm" data-v="rec">Recovery</button></div>
+    <div class="chips"><button class="chip sm" data-v="ia">Class IA</button><button class="chip sm" data-v="ib">Class IB</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-ans" data-cap="ANS regulation of heart rate through cAMP">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 214">
+      <defs><marker id="pa3" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#5b6375"/></marker></defs>
+      <rect x="90" y="6" width="180" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">ANS regulation of heart rate</text>
+      <g class="zn" data-on="up all"><rect x="8" y="42" width="110" height="20" rx="6"/></g>
+      <g class="zn" data-on="up all"><rect x="8" y="74" width="110" height="20" rx="6"/></g>
+      <g class="zn" data-on="up all"><rect x="8" y="106" width="110" height="20" rx="6"/></g>
+      <g class="zn" data-on="dn all"><rect x="242" y="42" width="110" height="20" rx="6"/></g>
+      <g class="zn" data-on="dn all"><rect x="242" y="74" width="110" height="20" rx="6"/></g>
+      <g class="zn" data-on="dn all ado"><rect x="242" y="106" width="110" height="20" rx="6"/></g>
+      <g class="zn" data-on="bb all"><rect x="128" y="74" width="104" height="20" rx="6"/></g>
+      <g class="zn" data-on="ado all"><rect x="128" y="106" width="104" height="20" rx="6"/></g>
+      <g class="zn" data-on="up all"><rect x="6" y="140" width="170" height="66" rx="8"/></g>
+      <g class="zn" data-on="dn all"><rect x="184" y="140" width="170" height="66" rx="8"/></g>
+      <path d="M63 62V73M63 94V105M63 126V139M297 62V73M297 94V105M297 126V139" stroke="#5b6375" stroke-width="1.1" fill="none" marker-end="url(#pa3)"/>
+      <path d="M128 84H119" stroke="#d93a3a" stroke-width="1.6" fill="none"/><path d="M119 78V90" stroke="#d93a3a" stroke-width="2"/>
+      <path d="M232 116H241" stroke="#5b6375" stroke-width="1.1" fill="none" marker-end="url(#pa3)"/>
+      <text class="lbl" x="63" y="56" text-anchor="middle">SANS fibres</text><text class="lbl" x="63" y="88" text-anchor="middle">β1 receptor</text><text class="lbl" x="63" y="120" text-anchor="middle">↑ cAMP</text>
+      <text class="lbl" x="297" y="56" text-anchor="middle">PANS fibres</text><text class="lbl" x="297" y="88" text-anchor="middle">M2 receptor</text><text class="lbl" x="297" y="120" text-anchor="middle">↓ cAMP</text>
+      <text class="lbl" x="180" y="88" text-anchor="middle">β blockers</text><text class="lbl" x="180" y="120" text-anchor="middle">Adenosine (Gi)</text>
+      <text class="lbl s" x="91" y="156" text-anchor="middle">↑ upstroke velocity (phase 0): ↑ Ca-L</text>
+      <text class="lbl s" x="91" y="168" text-anchor="middle">shorter APD: ↑ IK (phase 3)</text>
+      <text class="lbl s" x="91" y="180" text-anchor="middle">↑ inward Na⁺ → ↑ slope of phase 4</text>
+      <text class="lbl" x="91" y="197" text-anchor="middle">↑ HR</text>
+      <text class="lbl s" x="269" y="156" text-anchor="middle">the opposite, plus an outward</text>
+      <text class="lbl s" x="269" y="168" text-anchor="middle">K⁺ current that slows diastolic</text>
+      <text class="lbl s" x="269" y="180" text-anchor="middle">depolarization (phase 4)</text>
+      <text class="lbl" x="269" y="197" text-anchor="middle">↓ HR</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Both</button><button class="chip sm" data-v="up">↑ cAMP (β1)</button><button class="chip sm" data-v="dn">↓ cAMP (M2)</button><button class="chip sm" data-v="bb">β blockers</button><button class="chip sm" data-v="ado">Adenosine</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-cls" data-cap="Classification of antiarrhythmic drugs">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 222">
+      <rect x="100" y="6" width="160" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Antiarrhythmics</text>
+      <g class="zn" data-on="i all"><rect x="6" y="40" width="348" height="86" rx="8"/></g>
+      <g class="zn" data-on="ia i all"><rect x="14" y="60" width="106" height="60" rx="7"/></g>
+      <g class="zn" data-on="ib i all"><rect x="127" y="60" width="106" height="60" rx="7"/></g>
+      <g class="zn" data-on="ic i all"><rect x="240" y="60" width="106" height="60" rx="7"/></g>
+      <g class="zn" data-on="ii all"><rect x="6" y="132" width="84" height="84" rx="8"/></g>
+      <g class="zn" data-on="iii all"><rect x="94" y="132" width="84" height="84" rx="8"/></g>
+      <g class="zn" data-on="iv all"><rect x="182" y="132" width="84" height="84" rx="8"/></g>
+      <g class="zn" data-on="v all"><rect x="270" y="132" width="84" height="84" rx="8"/></g>
+      <text class="lbl" x="180" y="54" text-anchor="middle">Class I · Na⁺ channel blockers · ↓ slope of phase 0</text>
+      <text class="lbl" x="67" y="73" text-anchor="middle">IA · ↑ APD, ↑ ERP</text><text class="lbl s" x="67" y="86" text-anchor="middle">quinidine</text><text class="lbl s" x="67" y="96" text-anchor="middle">procainamide</text><text class="lbl s" x="67" y="106" text-anchor="middle">disopyramide</text>
+      <text class="lbl" x="180" y="73" text-anchor="middle">IB · ↓ APD</text><text class="lbl s" x="180" y="86" text-anchor="middle">lidocaine</text><text class="lbl s" x="180" y="96" text-anchor="middle">mexiletine</text><text class="lbl s" x="180" y="106" text-anchor="middle">phenytoin</text>
+      <text class="lbl" x="293" y="73" text-anchor="middle">IC · APD normal</text><text class="lbl s" x="293" y="86" text-anchor="middle">flecainide</text><text class="lbl s" x="293" y="96" text-anchor="middle">propafenone</text>
+      <text class="lbl" x="48" y="147" text-anchor="middle">Class II</text><text class="lbl s" x="48" y="159" text-anchor="middle">β blockers</text><text class="lbl s" x="48" y="171" text-anchor="middle">↓ slope of phase 4</text><text class="lbl s" x="48" y="185" text-anchor="middle">propranolol</text><text class="lbl s" x="48" y="195" text-anchor="middle">acebutolol</text><text class="lbl s" x="48" y="205" text-anchor="middle">esmolol</text>
+      <text class="lbl" x="136" y="147" text-anchor="middle">Class III</text><text class="lbl s" x="136" y="159" text-anchor="middle">K⁺ channel blockers</text><text class="lbl s" x="136" y="171" text-anchor="middle">↑ APD, ↑ ERP</text><text class="lbl s" x="136" y="185" text-anchor="middle">amiodarone</text><text class="lbl s" x="136" y="195" text-anchor="middle">sotalol</text>
+      <text class="lbl" x="224" y="147" text-anchor="middle">Class IV</text><text class="lbl s" x="224" y="159" text-anchor="middle">Ca²⁺ channel blockers</text><text class="lbl s" x="224" y="171" text-anchor="middle">↓ phase 0, ↓ phase 4</text><text class="lbl s" x="224" y="185" text-anchor="middle">verapamil</text><text class="lbl s" x="224" y="195" text-anchor="middle">diltiazem</text>
+      <text class="lbl" x="312" y="147" text-anchor="middle">Class V</text><text class="lbl s" x="312" y="159" text-anchor="middle">miscellaneous</text><text class="lbl s" x="312" y="171" text-anchor="middle">unclassified:</text><text class="lbl s" x="312" y="185" text-anchor="middle">adenosine</text><text class="lbl s" x="312" y="195" text-anchor="middle">magnesium</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All classes</button><button class="chip sm" data-v="i">I</button><button class="chip sm" data-v="ia">IA</button><button class="chip sm" data-v="ib">IB</button><button class="chip sm" data-v="ic">IC</button><button class="chip sm" data-v="ii">II</button><button class="chip sm" data-v="iii">III</button><button class="chip sm" data-v="iv">IV</button><button class="chip sm" data-v="v">V</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PHARMACOLOGY · LECTURE 3</small>
+  <h1>Antiarrhythmics</h1>
+  <p>Pharmacology · BUC</p>
+  <ul class="toc"><li><a href="#p1">1 Overview &amp; the cardiac action potential</a></li><li><a href="#p2">2 Na⁺ channels &amp; ANS regulation of heart rate</a></li><li><a href="#p3">3 The antiarrhythmic classes</a></li><li><a href="#p4">4 Class I: Na⁺ channel blockers</a></li><li><a href="#p5">5 Classes II, III, IV &amp; unclassified drugs</a></li><li><a href="#p6">6 Clinical correlates</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Overview &amp; the cardiac action potential</b><span>Opening diagram · arrhythmia · fast and slow fibres · ECG · refractoriness</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="cond" data-cap="The conduction system: SA node, AV node, bundle of His, bundle branches, Purkinje fibres">
+  <h2><i>1.1</i>Antiarrhythmics at a glance (opening slide figure)</h2>
+  <p>The opening diagram shows the SAN, AVN and bundle of His, the cardiac action potential with its pacemaker potential (composite diagram: pacemaker potentials occur only in the SAN and AVN), threshold and effective refractory period, and which drugs are used where:</p>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Where</th><th>Drugs on the diagram</th></tr>
+    <tr data-fig="heart" data-v="pha3-sv" data-cap="Supraventricular arrhythmias"><td>Supraventricular</td><td>Adenosine IV · digoxin · verapamil</td></tr>
+    <tr data-fig="heart" data-v="pha3-brady" data-cap="Sinus bradycardia: atropine IV (vagal fibres release ACh)"><td>Sinus bradycardia (vagal fibres, ACh)</td><td>Atropine IV</td></tr>
+    <tr data-fig="heart" data-v="pha3-fast" data-cap="Ventricular and supraventricular arrhythmias"><td>Ventricular and supraventricular</td><td>Amiodarone, sotalol · class IA: procainamide, disopyramide · class IC: flecainide, propafenone</td></tr>
+    <tr data-fig="heart" data-v="pha3-vent" data-cap="Ventricular arrhythmias"><td>Ventricular</td><td>Class IB: lidocaine IV, mexiletine</td></tr>
+    <tr data-fig="heart" data-v="pha3-nodal" data-cap="Stress → norepinephrine release → β receptors"><td>Stress-induced (stress → norepinephrine release → β receptors)</td><td>Class II: β-blockers propranolol, atenolol, sotalol</td></tr>
+  </table></div>
+  <p data-fig="ap" data-v="none" data-cap="Fast-response action potential with its effective refractory period">Other labels on the diagram: <b>decrease fast Na current</b>; Ca channel; pacemaker potential (K decreasing, Na increasing); <b>most drugs: increase refractory period vs AP duration</b>.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="cond" data-cap="The conduction system">
+  <h2><i>1.2</i>Arrhythmia</h2>
+  <p>Arrhythmia is any abnormality in the <b>site of origin</b> of cardiac impulse, its <b>rate</b>, <b>regularity</b> or its <b>conduction</b>.</p>
+</section>
+
+<section class="rs" data-fig="ap" data-v="none" data-cap="Fast-response fibre: phases 0 to 4 (schematic)">
+  <h2><i>1.3</i>Cardiac action potential: fast-response fibers</h2>
+  <p data-fig="heart" data-v="pha3-fast" data-cap="Fast-response fibres: cardiac muscle and the His–Purkinje system">Fast-response fibers: <b>cardiac muscle, His–Purkinje system</b>.</p>
+  <div class="cards">
+    <div class="card" data-fig="ap" data-v="none" data-cap="Phase 0: Na⁺ channels open, fast upstroke"><small>Phase 0</small><ul><li>Na⁺ channels open: sodium enters the cell down its concentration gradient (<b>fast Na</b>), causing membrane depolarization.</li><li>Rate of depolarization depends on number of Na⁺ channels open, which in turn depends on resting membrane potential of the cell.</li><li data-fig="ap" data-v="ia" data-cap="Class I slows phase 0 (here class IA)"><b>Class I</b> antiarrhythmic drugs can slow or block phase 0 in fast-response fibers.</li></ul></div>
+    <div class="card" data-fig="ap" data-v="none" data-cap="Phase 1: the notch"><small>Phase 1</small><ul><li>Na⁺ channels are inactivated.</li><li>In some His–Purkinje cells, transient outward K⁺ currents and inward Cl⁻ currents contribute to the "notch" and overshoot.</li><li>Antiarrhythmic drugs have <b>no significant effects</b> on these transient currents.</li></ul></div>
+    <div class="card" data-fig="ap" data-v="none" data-cap="Phase 2: the plateau"><small>Phase 2</small><ul><li>Plateau phase in which a slow influx of Ca²⁺ (Ca-L) is "balanced" by a late-appearing outward K⁺ current (the delayed rectifier current <b>IK</b>).</li><li>Antiarrhythmic drugs have <b>no significant effects</b> on these currents during this phase of the AP.</li></ul></div>
+    <div class="card" data-fig="ap" data-v="iii" data-cap="Class III slows phase 3: longer AP"><small>Phase 3</small><ul><li>Repolarization phase in which the delayed rectifier K⁺ current rapidly increases as the Ca²⁺ current dies out because of time-dependent channel inactivation.</li><li><b>Class III</b> antiarrhythmic drugs slow this repolarization phase.</li></ul></div>
+    <div class="card" data-fig="ap" data-v="none" data-cap="Phase 4: resting potential"><small>Phase 4</small>Return of membrane to resting potential, maintained by activity of the <b>Na⁺/K⁺-ATPase</b>.</div>
+  </div>
+  <div class="nb"><b>Note:</b> during phases 0 through 3 a slow Na⁺ current (<b>"window current"</b>) occurs, which can help prolong the duration of the action potential.</div>
+</section>
+
+<section class="rs" data-fig="ap" data-v="none" data-cap="Phase 0: its rate sets responsiveness and conduction velocity">
+  <h2><i>1.4</i>Responsiveness and conductance</h2>
+  <div class="cards">
+    <div class="card"><small>Responsiveness</small><ul><li>Capacity of a cell to depolarize, associated with the number of Na⁺ channels in a ready state.</li><li>This in turn depends on resting membrane potential: the more negative the resting potential (RP), the faster the response.</li></ul></div>
+    <div class="card"><small>Conductance</small>Rate of spread of an impulse, or conduction velocity. Three major determinants:<ul><li><b>Rate of phase 0 depolarization:</b> as Vmax decreases, conduction velocity decreases and vice versa.</li><li><b>Threshold potential:</b> the less negative, the slower the conduction velocity.</li><li><b>Resting potential:</b> the more negative the RP, the faster the conduction.</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="ap" data-v="node" data-cap="Slow-response fibre: Ca²⁺-dependent upstroke and a rising phase 4 (schematic)">
+  <h2><i>1.5</i>Slow-response fibers (SA and AV nodes, specialized cells)</h2>
+  <ul>
+    <li data-fig="heart" data-v="pha3-nodes" data-cap="Slow-response fibres: the SA and AV nodes">No appreciable Na⁺ current during phase 0 in these cells because the Na channels are either absent or in an inactive form because of the existing voltage.</li>
+    <li>Depolarization depends on activation of Ca²⁺ channels (<b>ICa-L and ICa-T</b>).</li>
+    <li data-fig="ap" data-v="iv" data-cap="Class IV slows phase 0 (and phase 4) of the nodal AP"><b>Class IV</b> antiarrhythmic drugs can slow or block phase 0 in slow-response fibers.</li>
+    <li>During repolarization, the Ca²⁺ currents are opposed and overcome by the delayed rectifier K⁺ current. The relative magnitudes of these opposing currents determine the "shape" of the action potential.</li>
+    <li data-fig="ap" data-v="node" data-cap="Phase 4 rises spontaneously: the pacemaker potential">The major distinctive feature of slow fibers is their <b>spontaneous depolarization</b>, shown by the rising slope of phase 4 of the AP, referred to as the <b>pacemaker potential</b> or "pacemaker current". Although not completely understood, pacemaker potential is a composite of inward Na⁺ (<b>If</b>) and Ca²⁺ (<b>ICa-T</b>) currents and outward K⁺ currents (<b>IK</b>).</li>
+    <li data-fig="ap" data-v="ii" data-cap="Class II slows phase 4 (class IV does too)"><b>Class II and IV</b> antiarrhythmic drugs can slow phase 4 in pacemaker fibers.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="pha3-san" data-cap="The SA node normally sets the pace">
+  <h2><i>1.6</i>Automaticity</h2>
+  <ul>
+    <li>The ability to depolarize spontaneously confers automaticity on a tissue.</li>
+    <li>The <b>fastest phase 4 slope</b> will determine the pacemaker of the heart, which is normally the <b>SA node</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="ap" data-v="none" data-cap="AP phases and the ECG: QRS = 0–1, ST = 2, T = 3">
+  <h2><i>1.7</i>ECG and the action potential</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>ECG</th><th>AP phase</th></tr>
+    <tr><td>QRS complex</td><td>Phase 0 and 1</td></tr>
+    <tr><td>ST segment (plateau phase)</td><td>Phase 2</td></tr>
+    <tr><td>T wave (repolarization)</td><td>Phase 3</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="ap" data-v="none" data-cap="The orange bar: the effective refractory period, into late phase 3">
+  <h2><i>1.8</i>Refractoriness</h2>
+  <p>The inability to respond to a stimulus: property of all cardiac cells.</p>
+  <div class="cards">
+    <div class="card"><small>Effective refractory period (ERP)</small><ul><li>No stimulus, of any magnitude, can elicit a response.</li><li>Lasts into <b>late stage 3</b> of the AP because Na⁺ channels are effectively inactivated and not in the "ready" state.</li><li data-fig="ap" data-v="iii" data-cap="K⁺ channel block (class III): longer AP, longer ERP"><b>Blockers of K⁺ channels prolong the ERP.</b></li></ul></div>
+    <div class="card"><small>Relative refractory period (RRP)</small>A strong stimulus can elicit a response, but the timing will be out of sync with the rest of the heart and <b>arrhythmias may occur</b>.</div>
+  </div>
+  <ul>
+    <li>Ratio of ERP to the action potential duration (APD) is a measure of refractoriness.</li>
+    <li>Decreases in ERP favor the formation and propagation of premature impulses.</li>
+  </ul>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Na⁺ channels &amp; ANS regulation of heart rate</b><span>Activation · recovery · cAMP in nodal tissue</span></div></div>
+
+<section class="rs" data-fig="na" data-v="all">
+  <h2><i>2.1</i>Na⁺ channels: activation</h2>
+  <ul>
+    <li>This voltage-gated channel is responsible for the <b>fast Na current (INa)</b>. It exists in three conformations:
+      <ul><li data-fig="na" data-v="rest">Resting or ready state</li><li data-fig="na" data-v="open">Open or active state</li><li data-fig="na" data-v="inact">Inactivated or refractory state</li></ul></li>
+    <li>The channel has two gates: <b>M (activating)</b> and <b>h (inactivating)</b>, both of which are sensitive to voltage changes.</li>
+    <li data-fig="na" data-v="open">Inactivation of the h gate is slower; therefore, it stays open longer and the Na channel is active.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="na" data-v="rec">
+  <h2><i>2.2</i>Na⁺ channels: recovery</h2>
+  <ul>
+    <li>Rate of recovery of the Na channel is dependent on resting potential (RP).</li>
+    <li>Fastest rate of recovery occurs at normal RP, and recovery slows as membrane voltage increases.</li>
+    <li data-fig="heart" data-v="pha3-isch" data-cap="Ischemic tissue (pale): cells may be partly depolarized at rest">Rate of recovery is <b>slower in ischemic tissue</b> because cells may be partly depolarized at rest. This reduces the number of channels able to participate in the next depolarization, which leads to a <b>decrease in conduction rate in ischemic tissue</b>.</li>
+    <li data-fig="na" data-v="rec">Na channel blockers also slow the rate of recovery in such tissues.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="ans" data-v="all">
+  <h2><i>2.3</i>ANS regulation of heart rate</h2>
+  <ul>
+    <li data-fig="heart" data-v="pha3-nodes" data-cap="Nodal tissue, especially the SA node">Nodal tissue, especially that of the SA node, is heavily innervated by both <b>PANS and SANS</b> fibers activating <b>M2 and β1</b> receptors, respectively.</li>
+    <li>Phase 4 slope is <b>increased</b> by an increase in cAMP resulting from β1 receptor activation and <b>slowed</b> by a decrease in cAMP resulting from M2 receptor activation.</li>
+  </ul>
+  <div class="cards">
+    <div class="card" data-fig="ap" data-v="bup" data-cap="Increase in cAMP: faster upstroke, steeper phase 4, ↑ HR (schematic)"><small>Increase in cAMP</small><ul><li>Increase upstroke velocity in pacemakers (phase 0) by increase of Ca-L.</li><li>Shorten AP duration by increase of IK (phase 3).</li><li>Increase HR by increase of inward Na⁺ currents, thus increasing slope of phase 4.</li></ul></div>
+    <div class="card" data-fig="ap" data-v="bdn" data-cap="Decrease in cAMP: slower phase 4, ↓ HR (schematic)"><small>Decrease in cAMP</small><ul><li>Does the opposite plus produces a K⁺ outward current which slows the rate of diastolic depolarization (phase 4) and thus decreases HR.</li><li data-fig="ans" data-v="bb"><b>Beta blockers prevent cAMP formation</b>, with primary effects on SA and AV nodal tissues.</li></ul></div>
+  </div>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>The antiarrhythmic classes</b><span>Mechanism of each class · effects on ERP, APD and PR · class I subgroups</span></div></div>
+
+<section class="rs" data-fig="cls" data-v="all">
+  <h2><i>3.1</i>Antiarrhythmics: mechanism of action (slide figure)</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Class</th><th>Mechanism of action</th><th>Effect shown on the slide</th></tr>
+    <tr data-fig="cls" data-v="i"><td>Class I</td><td>Na channel blockers</td><td>Decreased slope of phase 0 depolarization</td></tr>
+    <tr data-fig="cls" data-v="ii"><td>Class II</td><td>Beta blockers</td><td>Decreased slope of phase 4 depolarization; prolonged repolarization at AV node; PR interval</td></tr>
+    <tr data-fig="cls" data-v="iii"><td>Class III</td><td>K channel blockers</td><td>Prolonged repolarization</td></tr>
+    <tr data-fig="cls" data-v="iv"><td>Class IV</td><td>Ca channel blockers</td><td>Slow rise of action potential; prolonged repolarization at AV node</td></tr>
+    <tr data-fig="cls" data-v="v"><td>Class V</td><td>Miscellaneous drugs</td><td>–</td></tr>
+  </table></div>
+  <p><b>ERP, AP duration and PR interval per class</b> (slide figure; where the slide's arrows did not come through, the direction is taken from the lecture's own text):</p>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Class</th><th>On the slide</th></tr>
+    <tr data-fig="ap" data-v="ia"><td>IA</td><td>ERP ↑ · AP duration ↑</td></tr>
+    <tr data-fig="ap" data-v="ib"><td>IB</td><td>ERP · AP duration ↓</td></tr>
+    <tr data-fig="ap" data-v="ic"><td>IC</td><td>Normal ERP · normal AP duration</td></tr>
+    <tr data-fig="ap" data-v="iii"><td>III</td><td>ERP ↑ · AP duration ↑ · prolonged repolarization</td></tr>
+    <tr data-fig="ap" data-v="iv"><td>IV</td><td>PR interval · ERP · slow rise of action potential · prolonged repolarization at AV node</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="cls" data-v="i">
+  <h2><i>3.2</i>Class I antiarrhythmic drugs: the three subgroups</h2>
+  <div class="cards">
+    <div class="card" data-fig="cls" data-v="ia"><small>Ia</small><ul><li>Block Na channels.</li><li>Block K channels causing prolongation of APD and delay repolarization.</li></ul><b>Quinidine · Procainamide · Disopyramide</b></div>
+    <div class="card" data-fig="cls" data-v="ib"><small>Ib</small><ul><li>Block Na channels.</li><li>Opens K channels so shorten APD and rapid repolarization.</li></ul><b>Lidocaine · Mexiletine · Phenytoin</b></div>
+    <div class="card" data-fig="cls" data-v="ic"><small>Ic</small><ul><li>Block Na channels.</li><li>No effect on K channels.</li></ul><b>Flecainide · Propafenone</b></div>
+  </div>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Class I: Na⁺ channel blockers</b><span>IA: quinidine, procainamide · IB: lidocaine, mexiletine · IC: flecainide</span></div></div>
+
+<section class="rs" data-fig="ap" data-v="ia" data-cap="Class IA: slower phase 0, longer AP and ERP (schematic)">
+  <h2><i>4.1</i>Class IA antiarrhythmics</h2>
+  <ul>
+    <li data-fig="na" data-v="ia" data-cap="Class IA blocks the channel preferentially in the open state">Block fast Na⁺ channels (↓ INa) preferentially in the <b>open or activated state</b>: "state-dependent" blockade.</li>
+    <li>↑ action potential duration (<b>APD</b>) and effective refractory period (<b>ERP</b>).</li>
+    <li>Also blocks <b>K⁺ channel</b> (prolongs repolarization).</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="ap" data-v="ia">
+  <h2><i>4.2</i>Quinidine</h2>
+  <ul>
+    <li>In addition to the above, causes <b>muscarinic receptor blockade</b>, which can ↑ HR and AV conduction.</li>
+    <li>May also cause <b>vasodilation via alpha block</b> with possible reflex tachycardia.</li>
+    <li data-fig="heart" data-v="pha3-af" data-cap="Atrial fibrillation: rapid, irregular beating of the atria">Orally effective, wide clinical use in many arrhythmias; in <b>atrial fibrillation</b>, need initial digitalization to slow AV conduction.</li>
+  </ul>
+  <div class="cards">
+    <div class="card"><small>Adverse effects</small><ul><li><b>Cinchonism</b> (GI, tinnitus, ocular dysfunction, CNS excitation)</li><li>Hypotension</li><li>Prolongation of QRS and ↑ QT interval associated with syncope (<b>torsades</b>)</li></ul></div>
+    <div class="card"><small>Drug interactions</small><ul><li>Hyperkalemia enhances effects and vice versa.</li><li>Displaces <b>digoxin</b> from tissue binding sites, enhancing toxicity.</li><li>Quinidine is a weak base, and <b>antacids</b> increase its absorption, thus greatly increasing its toxicity.</li></ul></div>
+  </div>
+  <div class="nb" data-fig="heart" data-v="pha3-af" data-cap="Atrial fibrillation: rapid, irregular beating of the atria"><b>Atrial fibrillation</b> is an abnormal heart rhythm characterized by the rapid and irregular beating of the atrial chambers of the heart.</div>
+</section>
+
+<section class="rs" data-fig="ap" data-v="ia">
+  <h2><i>4.3</i>Procainamide</h2>
+  <ul>
+    <li>Less muscarinic receptor block.</li>
+    <li>Metabolized via <b>N-acetyltransferase</b> (genotypic variation) to N-acetyl procainamide (<b>NAPA</b>), an active metabolite.</li>
+  </ul>
+  <div class="card"><small>Adverse effects</small><ul><li><b>Systemic lupus erythematosus (SLE)–like syndrome</b> (30% incidence), more likely with slow acetylators</li><li>Hematotoxicity (thrombocytopenia, agranulocytosis)</li><li>CV effects (torsades)</li></ul></div>
+</section>
+
+<section class="rs" data-fig="ap" data-v="ib" data-cap="Class IB: shorter AP (schematic)">
+  <h2><i>4.4</i>Class IB antiarrhythmics</h2>
+  <ul>
+    <li>Block fast Na⁺ channels (↓ INa).</li>
+    <li data-fig="na" data-v="ib" data-cap="Class IB blocks inactivated channels">Block <b>inactivated channels</b>: preference for tissues partly depolarized (slow conduction in hypoxic and ischemic tissues).</li>
+    <li data-fig="heart" data-v="pha3-isch" data-cap="Partly depolarized, ischemic tissue: where class IB prefers to act">This results in an increased threshold for excitation and less excitability of hypoxic heart muscle.</li>
+    <li data-fig="ap" data-v="ib">↓ APD, due to block of the slow Na⁺ "window" currents, but this increases diastole and extends the time for recovery.</li>
+  </ul>
+  <p data-fig="heart" data-v="pha3-vent" data-cap="Emergency ventricular arrhythmia"><b>Drugs and uses:</b> emergency ventricular arrhythmia.</p>
+  <div class="cards">
+    <div class="card"><small>Lidocaine</small><b>Uses:</b><ul><li>Post-MI</li><li>Open-heart surgery</li><li>Digoxin toxicity</li></ul><b>Side effects:</b> CNS toxicity (seizures); <b>least cardiotoxic</b> of conventional antiarrhythmics.<br><b>IV use</b> because of first-pass metabolism.</div>
+    <div class="card"><small>Mexiletine</small><ul><li>Same uses as lidocaine</li><li><b>Oral</b> formulations</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="ap" data-v="ic" data-cap="Class IC: the slowest phase 0, APD unchanged (schematic)">
+  <h2><i>4.5</i>Class IC antiarrhythmics</h2>
+  <ul>
+    <li data-fig="heart" data-v="pha3-ic" data-cap="Class IC: especially His–Purkinje tissue">Block fast Na⁺ channels (↓ INa), especially <b>His–Purkinje tissue</b>.</li>
+    <li>No effect on APD.</li>
+    <li>No ANS effects.</li>
+  </ul>
+  <div class="card"><small>Drug: flecainide</small>Limited use because of <b>proarrhythmogenic effects</b>, leading to ↑ in sudden death post-MI and when used prophylactically in VT.</div>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Classes II, III, IV &amp; unclassified drugs</b><span>β blockers · amiodarone, sotalol · verapamil, diltiazem · adenosine, magnesium</span></div></div>
+
+<section class="rs" data-fig="ap" data-v="ii" data-cap="Class II: slower phase 4 in the nodal AP (schematic)">
+  <h2><i>5.1</i>Class II: beta blockers</h2>
+  <ul>
+    <li data-fig="ans" data-v="bb" data-cap="β blockers prevent β-receptor activation and cAMP formation">Prevent β-receptor activation, which would normally ↑ cAMP.</li>
+    <li data-fig="heart" data-v="pha3-nodal" data-cap="↓ SA and AV nodal activity">↓ SA and AV nodal activity.</li>
+    <li data-fig="ap" data-v="ii">↓ Slope of phase 4 (diastolic currents) of AP in pacemakers.</li>
+  </ul>
+  <div class="cards">
+    <div class="card"><small>Drugs</small>Propranolol (nonselective) and the cardioselective drugs: <b>acebutolol</b> and <b>esmolol</b>.</div>
+    <div class="card" data-fig="heart" data-v="pha3-sv" data-cap="Supraventricular tachyarrhythmias"><small>Uses</small><ul><li>Prophylaxis post-MI and in supraventricular tachyarrhythmias (SVTs)</li><li><b>Esmolol (IV)</b> is used in acute SVTs.</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="ap" data-v="iii" data-cap="Class III: slower phase 3, longer AP and ERP (schematic)">
+  <h2><i>5.2</i>Class III: K⁺ channel blockers</h2>
+  <ul>
+    <li>↓ IK (delayed rectifier current) slowing phase 3 (repolarization) of AP.</li>
+    <li data-fig="heart" data-v="pha3-fast" data-cap="Especially Purkinje and ventricular fibres">↑ APD and ERP, especially in <b>Purkinje and ventricular fibers</b>.</li>
+  </ul>
+  <div class="cards">
+    <div class="card"><small>Amiodarone</small><ul><li>Mimics classes I, II, III and IV</li><li>Increase APD and ERP in <b>all cardiac tissues</b></li><li>Uses: <b>any arrhythmias</b></li><li>t½ <b>&gt; 80 days</b></li><li>Binds extensively to tissues (large Vd and multiple effects)</li></ul></div>
+    <div class="card"><small>Amiodarone · side effects</small><ul><li>Pulmonary fibrosis</li><li>Blue pigmentation of the skin ("smurf skin")</li><li>Phototoxicity</li><li>Corneal deposits</li><li>Hepatic necrosis</li><li>Thyroid dysfunction</li></ul></div>
+    <div class="card" data-fig="heart" data-v="pha3-vent" data-cap="Life-threatening ventricular arrhythmia"><small>Sotalol</small><ul><li>↓ IK, slowing phase III</li><li>Non-selective beta blocker: β1 blockade, leading to ↓ HR, ↓ AV conduction</li><li>Use: <b>life-threatening ventricular arrhythmia</b></li><li>Side effects: <b>torsades</b></li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="ap" data-v="iv" data-cap="Class IV: slower phase 0 and phase 4 of the nodal AP (schematic)">
+  <h2><i>5.3</i>Class IV: Ca²⁺ channel blockers</h2>
+  <ul>
+    <li>Block slow cardiac Ca²⁺ channels.</li>
+    <li>↓ phase 0, ↓ phase 4.</li>
+    <li data-fig="heart" data-v="pha3-nodal" data-cap="↓ SA and ↓ AV nodal activity">↓ SA, ↓ AV nodal activity.</li>
+  </ul>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="pha3-sv" data-cap="Supraventricular tachycardias"><small>Drugs: verapamil and diltiazem</small>Prototype Ca²⁺-channel blockers.<br><b>Uses:</b> supraventricular tachycardias.</div>
+    <div class="card"><small>Side effects</small>Constipation (verapamil), dizziness, flushing, hypotension, <b>AV block</b>.</div>
+    <div class="card"><small>Drug interaction</small><ul><li>Additive AV block with <b>β-blockers, digoxin</b></li><li>Verapamil displaces <b>digoxin</b> from tissue-binding sites</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="ap" data-v="ado" data-cap="Adenosine: ↓ cAMP, ↓ SA and AV nodal activity (schematic)">
+  <h2><i>5.4</i>Unclassified</h2>
+  <div class="cards">
+    <div class="card"><small>Adenosine</small><ul>
+      <li data-fig="ans" data-v="ado" data-cap="Adenosine: Gi-coupled decrease in cAMP">Activates adenosine receptors: causes <b>Gi-coupled decrease in cAMP</b></li>
+      <li data-fig="heart" data-v="pha3-nodal" data-cap="↓ SA and AV nodal activity">↓ SA and AV nodal activity</li>
+      <li data-fig="heart" data-v="pha3-sv" data-cap="Paroxysmal supraventricular tachycardias and AV nodal arrhythmias">Uses: <b>DOC for paroxysmal supraventricular tachycardias</b> and AV nodal arrhythmias</li>
+      <li>Administered <b>IV</b>: t½ <b>&lt; 10 seconds</b></li>
+      <li>Side effects: flushing, sedation, dyspnea</li>
+      <li>Adenosine is antagonized by methylxanthines (<b>theophylline and caffeine</b>)</li></ul></div>
+    <div class="card"><small>Magnesium</small>Use: <b>torsades</b>.</div>
+  </div>
+</section>
+
+<div class="part" id="p6"><div class="n">06</div><div><small>PART 06</small><b>Clinical correlates</b><span>Long QT and torsades · atrial fibrillation · potassium</span></div></div>
+
+<section class="rs" data-fig="ap" data-v="iii" data-cap="Prolonged repolarization (here class III): longer AP">
+  <h2><i>6.1</i>Long QT syndrome and torsades</h2>
+  <p data-fig="heart" data-v="pha3-vent" data-cap="Increased risk of ventricular arrhythmias"><b>Long QT syndrome:</b> a familial condition associated with increased risk of <b>ventricular arrhythmias</b>; may result from mutation in the gene encoding cardiac potassium channels.</p>
+  <p data-fig="ap" data-v="ia" data-cap="Class IA (and class III) lengthen the AP">Class IA and class III antiarrhythmic drugs may increase the risk of torsades in such patients.</p>
+  <div class="cards">
+    <div class="card"><small>Treatment of torsade</small><ol><li>Correct hypokalemia.</li><li>Correct hypomagnesemia.</li><li>Discontinue drugs that prolong the QT interval.</li></ol></div>
+    <div class="card"><small>Drugs causing torsades include</small><ul><li>Potassium-channel blockers (class IA and class III)</li><li>Antipsychotics (thioridazine)</li><li>Tricyclic antidepressants</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="pha3-af" data-cap="Atrial fibrillation: rapid, irregular beating of the atria">
+  <h2><i>6.2</i>Atrial fibrillation</h2>
+  <ul>
+    <li>Atrial fibrillation is an abnormal heart rhythm characterized by the rapid and irregular beating of the atrial chambers of the heart.</li>
+    <li>Atrial fibrillation is the <b>most common arrhythmia</b>.</li>
+  </ul>
+  <p>The primary goals for treatment are:</p>
+  <ol>
+    <li>Ventricular <b>rate control</b> with beta blockers, CCBs, or digoxin.</li>
+    <li><b>Anticoagulation</b>.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="heart" data-v="cond" data-cap="The conduction system">
+  <h2><i>6.3</i>Potassium</h2>
+  <p>Both <b>hyperkalemia and hypokalemia</b> are arrhythmogenic.</p>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

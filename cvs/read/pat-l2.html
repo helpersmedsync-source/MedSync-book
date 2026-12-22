@@ -4020,7 +4020,7 @@ return {Lp, Rp, J, H0, ST, NAME, deform, build, CS};
 IX.heart3d = el => {
   const {V3, mix, cl, ease, cyc} = Live, {Lp, Rp, J, H0, ST, NAME} = H3D;
   /* a page can add its own views in a JSON script with class "states" inside the figure: {"name":{p,c,l,jet,h,rate}} */
-  const own = el.querySelector('script.states'); if (own){ try { Object.assign(ST, JSON.parse(own.textContent)); } catch (e){ console.warn('heart states', e); } }
+  const own = el.querySelector('script.states'); if (own){ try { Object.assign(ST, JSON.parse(own.textContent.replace(/([\[,:\s-])\.(\d)/g, '$10.$2'))); } catch (e){ console.warn('heart states', e); } }
   const cv = el.querySelector('canvas'), lay = el.querySelector('.lay'), svg = el.querySelector('.ln'), tp = el.querySelector('.tip'), hint = el.querySelector('.h3hint');
   const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
   let stage = null, B, K, M, cur = el.dataset.start || 'n', S = {...H0}, cam = null, usr = {y:0, p:0}, drag = null, beat = 0, last = 0, T = 0, hi = 0, hiA = 0, hiT = 0, labs = [], slow = 0, fast = 0, vis = true, maxS = 1;

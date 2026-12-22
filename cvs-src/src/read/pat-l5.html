@@ -1,0 +1,528 @@
+<!-- Pathology L5 · Cardiomyopathy, vasculitis, aneurysms, veins and vascular tumours
+     Source: "L5 CVS.pdf" (Medicine 2025 › Semester 3 › CVS › Pathology › Lectures), cover title "L5 pathology of CVS", Associate Prof. Marwa Mosaad.
+     Reading-book format: the figs block holds the figures, the main block the text. See cvs-src/reader/reader.js. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"p5-dcm":{"p":{"lvd":1,"rvd":1,"la":.8},"c":[[0,.10,0],1.45,.08,.08],"l":[["Dilated left ventricle",[.55,-.35,-.05],[.30,-.40]],["Dilated right ventricle",[-.56,-.36,0],[-.30,-.40]],["Dilated left atrium",[.66,.50,-.1],[.32,.32]]]},
+"p5-dcm-thr":{"p":{"lvd":1,"rvd":1,"la":1,"thr":1},"c":[[.40,.25,0],1.05,.20,.12],"l":[["Mural thrombus (shown in the left atrium)",[.66,.50,.02],[.30,.34]],["Dilated left ventricle",[.55,-.35,-.05],[.30,-.38]]]},
+"p5-dcm-arr":{"p":{"lvd":1,"rvd":1,"la":.8,"af":1},"rate":.8,"c":[[0,.10,0],1.45,.08,.08],"l":[["Arrhythmia (shown as fibrillating atria)",[.66,.50,-.1],[.30,.34]],["Dilated ventricles",[.55,-.35,-.05],[.30,-.40]]]},
+"p5-hcm":{"p":{"lvh":1},"c":[[.12,-.12,0],1.20,.25,.10],"l":[["Ventricular septum",[-.01,-.24,-.04],[-.34,-.30]],["Thick left ventricular muscle",[.58,-.30,-.04],[.30,-.38]]]},
+"p5-hcm-ot":{"p":{"lvh":1},"c":[[.10,.02,0],.80,.25,.12],"l":[["Outflow tract below the aortic valve",[.10,-.06,-.02],[-.34,-.30]],["Aortic valve",[.121,.10,.018],[.30,.34]],["Hypertrophied septum",[-.01,-.24,-.04],[-.30,-.40]]]},
+"p5-rcm":{"p":{},"c":[[0,.10,0],1.40,.10,.08],"l":[["Ventricles not enlarged",[.55,-.35,-.05],[.30,-.40]],["Cavities not dilated",[-.30,-.35,-.1],[-.32,-.40]]]},
+"p5-emf":{"p":{},"h":2,"c":[[.30,-.25,0],.95,.25,.10],"l":[["Papillary muscles and chordae tendineae",[.20,-.46,-.06],[-.32,-.34]],["Endocardium and underlying myocardium",[.55,-.35,-.05],[.30,-.36]]]},
+"p5-tak":{"p":{},"h":5,"c":[[.15,.65,-.05],1.45,.15,.06],"l":[["Aortic arch",[.20,1.10,-.10],[.34,.30]],["Arch vessels",[.13,1.31,-.09],[-.30,.38]],["Pulmonary artery (50% of patients)",[.07,.46,.31],[-.30,-.30]]]},
+"p5-syph":{"p":{},"h":5,"c":[[.15,.65,-.05],1.45,.15,.06],"l":[["Ascending part of the arch",[0,.60,.10],[-.34,.30]],["Transverse part of the arch",[.20,1.10,-.10],[.34,.32]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-cmp" data-cap="Cardiomyopathy: three types, and the function each one affects">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 190">
+      <rect x="110" y="6" width="140" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 10px Poppins,sans-serif;fill:#fff">Cardiomyopathy</text>
+      <text class="lbl s" x="180" y="44" text-anchor="middle">Chronic myocardial dysfunction of uncertain cause</text>
+      <path d="M180 48V54M60 54H300M60 54V60M180 54V60M300 54V60M60 120V128M180 120V128M300 120V128" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="dil all"><rect x="8" y="60" width="104" height="60" rx="8"/></g>
+      <g class="zn" data-on="hyp all"><rect x="128" y="60" width="104" height="60" rx="8"/></g>
+      <g class="zn" data-on="res all"><rect x="248" y="60" width="104" height="60" rx="8"/></g>
+      <g class="zn" data-on="sys dil"><rect x="8" y="128" width="104" height="46" rx="8"/></g>
+      <g class="zn" data-on="dia hyp res"><rect x="128" y="128" width="224" height="46" rx="8"/></g>
+      <text class="lbl" x="60" y="78" text-anchor="middle">Dilated</text><text class="lbl s" x="60" y="92" text-anchor="middle">most common</text><text class="lbl s" x="60" y="104" text-anchor="middle">all 4 chambers dilated</text>
+      <text class="lbl" x="180" y="78" text-anchor="middle">Hypertrophic</text><text class="lbl s" x="180" y="92" text-anchor="middle">asymmetrical, most in</text><text class="lbl s" x="180" y="104" text-anchor="middle">the ventricular septum</text>
+      <text class="lbl" x="300" y="78" text-anchor="middle">Restrictive</text><text class="lbl s" x="300" y="92" text-anchor="middle">uncommon · obliterative</text><text class="lbl s" x="300" y="104" text-anchor="middle">ventricles not enlarged</text>
+      <text class="lbl" x="60" y="146" text-anchor="middle">Systolic function</text><text class="lbl s" x="60" y="160" text-anchor="middle">contractility destroyed</text>
+      <text class="lbl" x="240" y="146" text-anchor="middle">Diastolic function</text><text class="lbl s" x="240" y="160" text-anchor="middle">decreased compliance</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Three types</button><button class="chip sm" data-v="dil">Dilated</button><button class="chip sm" data-v="hyp">Hypertrophic</button><button class="chip sm" data-v="res">Restrictive</button><button class="chip sm" data-v="sys">Systolic</button><button class="chip sm" data-v="dia">Diastolic</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-vas" data-cap="Vasculitis: causes and effects">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 214">
+      <rect x="100" y="6" width="160" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 10px Poppins,sans-serif;fill:#fff">Vasculitis (angiitis)</text>
+      <text class="lbl s" x="180" y="44" text-anchor="middle">Inflammation of vessel walls</text>
+      <text class="lbl" x="8" y="58">Causes</text>
+      <g class="zn" data-on="imm all"><rect x="8" y="64" width="104" height="44" rx="8"/></g>
+      <g class="zn" data-on="inf all"><rect x="128" y="64" width="104" height="44" rx="8"/></g>
+      <g class="zn" data-on="phy all"><rect x="248" y="64" width="104" height="44" rx="8"/></g>
+      <g class="zn" data-on="ind"><rect x="8" y="114" width="344" height="34" rx="8"/></g>
+      <text class="lbl" x="60" y="82" text-anchor="middle">1 Immune-mediated</text><text class="lbl s" x="60" y="96" text-anchor="middle">inflammation</text>
+      <text class="lbl" x="180" y="82" text-anchor="middle">2 Infectious</text><text class="lbl s" x="180" y="94" text-anchor="middle">direct invasion of</text><text class="lbl s" x="180" y="104" text-anchor="middle">vascular walls</text>
+      <text class="lbl" x="300" y="82" text-anchor="middle">3 Physical, chemical</text><text class="lbl s" x="300" y="94" text-anchor="middle">irradiation, mechanical</text><text class="lbl s" x="300" y="104" text-anchor="middle">trauma, toxins</text>
+      <text class="lbl s" x="180" y="128" text-anchor="middle">Infection can also act indirectly: immune complexes or cross-reactivity</text>
+      <text class="lbl s" x="180" y="140" text-anchor="middle">Immunosuppression: right for immune vasculitis, could exacerbate infectious</text>
+      <text class="lbl" x="8" y="166">Effects</text>
+      <g class="zn" data-on="eff all"><rect x="8" y="172" width="170" height="36" rx="8"/></g>
+      <g class="zn" data-on="eff all"><rect x="184" y="172" width="168" height="36" rx="8"/></g>
+      <text class="lbl" x="93" y="187" text-anchor="middle">1 Ischaemic changes, infarction</text><text class="lbl s" x="93" y="200" text-anchor="middle">in acute and chronic inflammation</text>
+      <text class="lbl" x="268" y="187" text-anchor="middle">2 Rupture of the artery</text><text class="lbl s" x="268" y="200" text-anchor="middle">secondary haemorrhage</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="imm">Immune</button><button class="chip sm" data-v="inf">Infection</button><button class="chip sm" data-v="ind">Why it matters</button><button class="chip sm" data-v="phy">Physical, chemical</button><button class="chip sm" data-v="eff">Effects</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-vsize" data-cap="Vasculitis grouped by the size of the vessels involved">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 262">
+      <rect x="100" y="4" width="160" height="24" rx="7" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Vasculitis by vessel size</text>
+      <g class="zn" data-on="lg all"><rect x="8" y="34" width="104" height="40" rx="8"/></g>
+      <g class="zn" data-on="md all"><rect x="128" y="34" width="104" height="40" rx="8"/></g>
+      <g class="zn" data-on="sm all"><rect x="248" y="34" width="104" height="40" rx="8"/></g>
+      <path d="M60 74V80M180 74V80M300 74V80M60 120V126M180 120V126M300 120V126M300 166V172" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="lg gca all"><rect x="8" y="80" width="104" height="40" rx="8"/></g>
+      <g class="zn" data-on="lg tak all"><rect x="8" y="126" width="104" height="40" rx="8"/></g>
+      <g class="zn" data-on="md pan all"><rect x="128" y="80" width="104" height="40" rx="8"/></g>
+      <g class="zn" data-on="md kaw all"><rect x="128" y="126" width="104" height="40" rx="8"/></g>
+      <g class="zn" data-on="sm gpa all"><rect x="248" y="80" width="104" height="40" rx="8"/></g>
+      <g class="zn" data-on="sm egpa all"><rect x="248" y="126" width="104" height="40" rx="8"/></g>
+      <g class="zn" data-on="sm mpa all"><rect x="248" y="172" width="104" height="40" rx="8"/></g>
+      <g class="zn" data-on="oth tao"><rect x="8" y="222" width="170" height="34" rx="8"/></g>
+      <g class="zn" data-on="oth ray"><rect x="184" y="222" width="168" height="34" rx="8"/></g>
+      <text class="lbl" x="60" y="48" text-anchor="middle">Large vessel</text><text class="lbl s" x="60" y="60" text-anchor="middle">aorta, large branches</text><text class="lbl s" x="60" y="70" text-anchor="middle">= granulomatous</text>
+      <text class="lbl" x="180" y="48" text-anchor="middle">Medium vessel</text><text class="lbl s" x="180" y="60" text-anchor="middle">main visceral arteries</text><text class="lbl s" x="180" y="70" text-anchor="middle">and their branches</text>
+      <text class="lbl" x="300" y="48" text-anchor="middle">Small vessel</text><text class="lbl s" x="300" y="60" text-anchor="middle">arteries, arterioles,</text><text class="lbl s" x="300" y="70" text-anchor="middle">venules, capillaries</text>
+      <text class="lbl" x="60" y="95" text-anchor="middle">Giant cell arteritis</text><text class="lbl s" x="60" y="108" text-anchor="middle">temporal artery · > 50</text>
+      <text class="lbl" x="60" y="141" text-anchor="middle">Takayasu arteritis</text><text class="lbl s" x="60" y="154" text-anchor="middle">aortic arch · &lt; 50</text>
+      <text class="lbl" x="180" y="95" text-anchor="middle">Polyarteritis nodosa</text><text class="lbl s" x="180" y="107" text-anchor="middle">immune complex</text><text class="lbl s" x="180" y="116" text-anchor="middle">spares pulmonary vessels</text>
+      <text class="lbl" x="180" y="141" text-anchor="middle">Kawasaki disease</text><text class="lbl s" x="180" y="153" text-anchor="middle">children</text><text class="lbl s" x="180" y="162" text-anchor="middle">coronaries</text>
+      <text class="lbl" x="300" y="95" text-anchor="middle">GPA (Wegener)</text><text class="lbl s" x="300" y="108" text-anchor="middle">PR3-ANCAs</text>
+      <text class="lbl" x="300" y="141" text-anchor="middle">EGPA (Churg-Strauss)</text><text class="lbl s" x="300" y="153" text-anchor="middle">P-ANCAs</text><text class="lbl s" x="300" y="162" text-anchor="middle">asthma · eosinophils</text>
+      <text class="lbl" x="300" y="187" text-anchor="middle">Micro. polyangiitis</text><text class="lbl s" x="300" y="199" text-anchor="middle">ANCAs</text><text class="lbl s" x="300" y="208" text-anchor="middle">no granulomas</text>
+      <text class="lbl" x="93" y="236" text-anchor="middle">Thromboangiitis obliterans</text><text class="lbl s" x="93" y="249" text-anchor="middle">small, medium arteries · smokers</text>
+      <text class="lbl" x="268" y="236" text-anchor="middle">Raynaud phenomenon</text><text class="lbl s" x="268" y="249" text-anchor="middle">cold or emotional stress</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">By size</button><button class="chip sm" data-v="lg">Large</button><button class="chip sm" data-v="gca">GCA</button><button class="chip sm" data-v="tak">Takayasu</button><button class="chip sm" data-v="md">Medium</button><button class="chip sm" data-v="pan">PAN</button><button class="chip sm" data-v="kaw">Kawasaki</button><button class="chip sm" data-v="sm">Small</button><button class="chip sm" data-v="gpa">GPA</button><button class="chip sm" data-v="egpa">EGPA</button><button class="chip sm" data-v="mpa">MPA</button><button class="chip sm" data-v="oth">Others</button><button class="chip sm" data-v="tao">Buerger</button><button class="chip sm" data-v="ray">Raynaud</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-wall" data-cap="Layers of an artery wall (schematic, not to scale)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 214">
+      <rect x="90" y="4" width="180" height="24" rx="7" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Artery wall (schematic layers)</text>
+      <rect x="10" y="36" width="230" height="26" rx="6" fill="#f6e1e1"/>
+      <g class="zn" data-on="all pan dis"><rect x="10" y="66" width="230" height="20" rx="5"/></g>
+      <g class="zn" data-on="all gca pan dis"><rect x="10" y="88" width="230" height="14" rx="4"/></g>
+      <g class="zn" data-on="all gca tak pan dis"><rect x="10" y="104" width="230" height="24" rx="5"/></g>
+      <g class="zn" data-on="all tak pan"><rect x="10" y="136" width="230" height="24" rx="5"/></g>
+      <g class="zn" data-on="all pan"><rect x="10" y="162" width="230" height="26" rx="5"/></g>
+      <rect x="10" y="129" width="230" height="6" rx="2" fill="#c0392b" data-for="dis"/>
+      <rect x="10" y="36" width="230" height="12" rx="5" fill="#cdb89c" data-for="tak"/>
+      <text class="lbl" x="20" y="53">Lumen</text>
+      <text class="lbl" x="20" y="79">Intima</text>
+      <text class="lbl s" x="20" y="98">Internal elastic lamina</text>
+      <text class="lbl" x="20" y="119">Inner media</text>
+      <text class="lbl" x="20" y="151">Outer media</text>
+      <text class="lbl" x="20" y="178">Adventitia</text><text class="lbl s" x="80" y="178">with the vasa vasorum</text>
+      <text class="lbl s" x="246" y="84" data-for="gca">Granulomatous</text><text class="lbl s" x="246" y="95" data-for="gca">inflammation:</text><text class="lbl s" x="246" y="106" data-for="gca">lymphocytes,</text><text class="lbl s" x="246" y="117" data-for="gca">macrophages, giant</text><text class="lbl s" x="246" y="128" data-for="gca">cells in the inner</text><text class="lbl s" x="246" y="139" data-for="gca">media · fragmented</text><text class="lbl s" x="246" y="150" data-for="gca">internal elastic lamina</text>
+      <text class="lbl s" x="246" y="100" data-for="tak">Granulomatous</text><text class="lbl s" x="246" y="111" data-for="tak">inflammation of</text><text class="lbl s" x="246" y="122" data-for="tak">the media and</text><text class="lbl s" x="246" y="133" data-for="tak">fibrosis</text><text class="lbl s" x="246" y="48" data-for="tak">→ narrow lumen</text>
+      <text class="lbl s" x="246" y="100" data-for="pan">Transmural</text><text class="lbl s" x="246" y="111" data-for="pan">necrotizing</text><text class="lbl s" x="246" y="122" data-for="pan">inflammation:</text><text class="lbl s" x="246" y="133" data-for="pan">PNL, mononuclear</text><text class="lbl s" x="246" y="144" data-for="pan">cells, fibrinoid</text><text class="lbl s" x="246" y="155" data-for="pan">necrosis</text><text class="lbl s" x="246" y="48" data-for="pan">often luminal thrombosis</text>
+      <text class="lbl s" x="246" y="88" data-for="dis">Inner layer:</text><text class="lbl s" x="246" y="99" data-for="dis">intima and part</text><text class="lbl s" x="246" y="110" data-for="dis">of the media</text>
+      <text class="lbl s" x="246" y="134" data-for="dis">← blood in the media</text>
+      <text class="lbl s" x="246" y="160" data-for="dis">Outer layer:</text><text class="lbl s" x="246" y="171" data-for="dis">part of the media</text><text class="lbl s" x="246" y="182" data-for="dis">and adventitia</text>
+      <text class="lbl s" x="180" y="206" text-anchor="middle">Schematic bands, not to scale</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Layers</button><button class="chip sm" data-v="gca">Giant cell arteritis</button><button class="chip sm" data-v="tak">Takayasu</button><button class="chip sm" data-v="pan">PAN</button><button class="chip sm" data-v="dis">Dissection</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-aneu" data-cap="Aneurysm: an abnormal permanent localized dilatation of an artery, vein or heart">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 262">
+      <rect x="130" y="4" width="100" height="24" rx="7" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Aneurysm</text>
+      <g class="zn" data-on="tr all"><rect x="8" y="34" width="210" height="22" rx="7"/></g>
+      <g class="zn" data-on="fa all"><rect x="226" y="34" width="126" height="22" rx="7"/></g>
+      <text class="lbl" x="113" y="49" text-anchor="middle">A · True aneurysm</text><text class="lbl" x="289" y="49" text-anchor="middle">B · False aneurysm</text>
+      <g class="zn" data-on="tr ber all"><rect x="8" y="62" width="210" height="32" rx="7"/></g>
+      <g class="zn" data-on="tr ath all"><rect x="8" y="98" width="210" height="32" rx="7"/></g>
+      <g class="zn" data-on="tr syp all"><rect x="8" y="134" width="210" height="32" rx="7"/></g>
+      <g class="zn" data-on="tr myc all"><rect x="8" y="170" width="210" height="32" rx="7"/></g>
+      <g class="zn" data-on="tr mic all"><rect x="8" y="206" width="210" height="32" rx="7"/></g>
+      <g class="zn" data-on="fa hae all"><rect x="226" y="62" width="126" height="48" rx="8"/></g>
+      <g class="zn" data-on="fa avf all"><rect x="226" y="116" width="126" height="48" rx="8"/></g>
+      <g class="zn" data-on="dis"><rect x="226" y="176" width="126" height="62" rx="8"/></g>
+      <text class="lbl" x="18" y="75">1 Congenital (berry)</text><text class="lbl s" x="18" y="87">circle of Willis · fatal intracerebral haemorrhage</text>
+      <text class="lbl" x="18" y="111">2 Atheromatous · commonest, old people</text><text class="lbl s" x="18" y="123">fusiform · abdominal aorta and common iliacs</text>
+      <text class="lbl" x="18" y="147">3 Syphilitic</text><text class="lbl s" x="18" y="159">saccular · ascending and transverse arch</text>
+      <text class="lbl" x="18" y="183">4 Mycotic</text><text class="lbl s" x="18" y="195">bacterial or fungal infection (SBE)</text>
+      <text class="lbl" x="18" y="219">5 Microaneurysms</text><text class="lbl s" x="18" y="231">hypertension and diabetes</text>
+      <text class="lbl" x="289" y="77" text-anchor="middle">1 Pulsating haematoma</text><text class="lbl s" x="289" y="90" text-anchor="middle">small traumatic perforation</text><text class="lbl s" x="289" y="101" text-anchor="middle">wall: compressed muscle, fascia</text>
+      <text class="lbl" x="289" y="131" text-anchor="middle">2 Arteriovenous fistula</text><text class="lbl s" x="289" y="144" text-anchor="middle">artery joined directly to vein</text><text class="lbl s" x="289" y="155" text-anchor="middle">bypassing the capillaries</text>
+      <text class="lbl" x="289" y="192" text-anchor="middle">Aortic dissection</text><text class="lbl s" x="289" y="205" text-anchor="middle">blood enters the diseased</text><text class="lbl s" x="289" y="216" text-anchor="middle">media and separates the</text><text class="lbl s" x="289" y="227" text-anchor="middle">wall into 2 layers</text>
+      <text class="lbl s" x="180" y="254" text-anchor="middle">False aneurysm: wall of connective tissue that is not part of a vessel wall</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All types</button><button class="chip sm" data-v="tr">True</button><button class="chip sm" data-v="ber">Berry</button><button class="chip sm" data-v="ath">Atheromatous</button><button class="chip sm" data-v="syp">Syphilitic</button><button class="chip sm" data-v="myc">Mycotic</button><button class="chip sm" data-v="mic">Micro</button><button class="chip sm" data-v="fa">False</button><button class="chip sm" data-v="hae">Haematoma</button><button class="chip sm" data-v="avf">AV fistula</button><button class="chip sm" data-v="dis">Dissection</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-var" data-cap="Varicose veins: sites, causes and complications">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 196">
+      <rect x="110" y="6" width="140" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 10px Poppins,sans-serif;fill:#fff">Varicose veins</text>
+      <text class="lbl s" x="180" y="44" text-anchor="middle">Dilated, elongated and tortuous veins · more in females</text>
+      <text class="lbl" x="63" y="62" text-anchor="middle">Sites</text><text class="lbl" x="180" y="62" text-anchor="middle">Causes</text><text class="lbl" x="297" y="62" text-anchor="middle">Complications</text>
+      <g class="zn" data-on="site all"><rect x="8" y="70" width="110" height="40" rx="8"/></g>
+      <g class="zn" data-on="site all"><rect x="8" y="116" width="110" height="48" rx="8"/></g>
+      <g class="zn" data-on="cause all"><rect x="125" y="70" width="110" height="40" rx="8"/></g>
+      <g class="zn" data-on="cause all"><rect x="125" y="116" width="110" height="48" rx="8"/></g>
+      <g class="zn" data-on="comp all"><rect x="242" y="70" width="110" height="112" rx="8"/></g>
+      <text class="lbl" x="63" y="86" text-anchor="middle">Systemic veins</text><text class="lbl s" x="63" y="99" text-anchor="middle">usually the leg veins</text>
+      <text class="lbl" x="63" y="132" text-anchor="middle">Portal veins</text><text class="lbl s" x="63" y="145" text-anchor="middle">sites of porto-systemic</text><text class="lbl s" x="63" y="155" text-anchor="middle">anastomosis</text>
+      <text class="lbl" x="180" y="86" text-anchor="middle">Deficient support</text><text class="lbl s" x="180" y="99" text-anchor="middle">of the venous wall (age)</text>
+      <text class="lbl" x="180" y="132" text-anchor="middle">High pressure in lumen</text><text class="lbl s" x="180" y="145" text-anchor="middle">prolonged standing,</text><text class="lbl s" x="180" y="155" text-anchor="middle">portal hypertension</text>
+      <text class="lbl s" x="252" y="86">1 Oedema</text><text class="lbl s" x="252" y="99">2 Thrombosis</text><text class="lbl s" x="252" y="112">3 Embolism</text><text class="lbl s" x="252" y="125">4 Haemorrhage</text><text class="lbl s" x="252" y="138">5 Infection</text><text class="lbl s" x="262" y="148">(thrombophlebitis)</text><text class="lbl s" x="252" y="161">6 Trophic skin changes</text><text class="lbl s" x="262" y="171">(varicose ulcers)</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="site">Sites</button><button class="chip sm" data-v="cause">Causes</button><button class="chip sm" data-v="comp">Complications</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-tum" data-cap="Tumours of blood vessels">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 256">
+      <rect x="100" y="4" width="160" height="24" rx="7" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Tumours of blood vessels</text>
+      <g class="zn" data-on="ben all"><rect x="8" y="34" width="170" height="22" rx="7"/></g>
+      <g class="zn" data-on="mal all"><rect x="184" y="34" width="168" height="22" rx="7"/></g>
+      <text class="lbl" x="93" y="49" text-anchor="middle">Benign</text><text class="lbl" x="268" y="49" text-anchor="middle">Malignant</text>
+      <g class="zn" data-on="ben hae all"><rect x="8" y="60" width="170" height="30" rx="7"/></g>
+      <g class="zn" data-on="ben glo all"><rect x="8" y="94" width="170" height="44" rx="8"/></g>
+      <g class="zn" data-on="mal ang all"><rect x="184" y="60" width="168" height="44" rx="8"/></g>
+      <g class="zn" data-on="mal ks all ksm"><rect x="184" y="108" width="168" height="30" rx="7"/></g>
+      <text class="lbl" x="93" y="73" text-anchor="middle">Capillary and cavernous</text><text class="lbl s" x="93" y="84" text-anchor="middle">haemangiomas</text>
+      <text class="lbl" x="93" y="108" text-anchor="middle">Glomus tumour (glomangioma)</text><text class="lbl s" x="93" y="120" text-anchor="middle">benign, painful · from glomus bodies</text><text class="lbl s" x="93" y="131" text-anchor="middle">usually under the fingernails</text>
+      <text class="lbl" x="268" y="74" text-anchor="middle">Angiosarcoma</text><text class="lbl s" x="268" y="86" text-anchor="middle">skin, soft tissue, breast, liver</text><text class="lbl s" x="268" y="97" text-anchor="middle">liver: arsenic, Thorotrast, PVC</text>
+      <text class="lbl" x="268" y="121" text-anchor="middle">Kaposi sarcoma</text><text class="lbl s" x="268" y="132" text-anchor="middle">human herpesvirus-8</text>
+      <text class="lbl" x="180" y="154" text-anchor="middle">Four forms of Kaposi sarcoma</text>
+      <g class="zn" data-on="ks cl"><rect x="8" y="160" width="83" height="62" rx="7"/></g>
+      <g class="zn" data-on="ks en"><rect x="95" y="160" width="83" height="62" rx="7"/></g>
+      <g class="zn" data-on="ks aids"><rect x="182" y="160" width="83" height="62" rx="7"/></g>
+      <g class="zn" data-on="ks tx"><rect x="269" y="160" width="83" height="62" rx="7"/></g>
+      <text class="lbl" x="49" y="174" text-anchor="middle">Classic</text><text class="lbl s" x="49" y="186" text-anchor="middle">older European,</text><text class="lbl s" x="49" y="196" text-anchor="middle">Mediterranean men</text><text class="lbl s" x="49" y="206" text-anchor="middle">skin, distal lower</text><text class="lbl s" x="49" y="216" text-anchor="middle">extremities</text>
+      <text class="lbl" x="136" y="174" text-anchor="middle">Endemic African</text><text class="lbl s" x="136" y="186" text-anchor="middle">younger persons</text><text class="lbl s" x="136" y="196" text-anchor="middle">frequently</text><text class="lbl s" x="136" y="206" text-anchor="middle">lymph nodes</text>
+      <text class="lbl" x="223" y="174" text-anchor="middle">AIDS-associated</text><text class="lbl s" x="223" y="186" text-anchor="middle">now the most</text><text class="lbl s" x="223" y="196" text-anchor="middle">common tumour in</text><text class="lbl s" x="223" y="206" text-anchor="middle">central Africa</text>
+      <text class="lbl" x="310" y="174" text-anchor="middle">Transplant</text><text class="lbl s" x="310" y="186" text-anchor="middle">nodes, mucosa,</text><text class="lbl s" x="310" y="196" text-anchor="middle">viscera · regress</text><text class="lbl s" x="310" y="206" text-anchor="middle">with less immuno-</text><text class="lbl s" x="310" y="216" text-anchor="middle">suppression</text>
+      <text class="lbl s" x="180" y="238" text-anchor="middle" data-for="ksm">Gross: multiple red-purple patches, plaques or nodules</text>
+      <text class="lbl s" x="180" y="250" text-anchor="middle" data-for="ksm">Microscopic: spindle endothelial cells, slit-like spaces, extravasated RBCs</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="ben">Benign</button><button class="chip sm" data-v="hae">Haemangiomas</button><button class="chip sm" data-v="glo">Glomus</button><button class="chip sm" data-v="mal">Malignant</button><button class="chip sm" data-v="ang">Angiosarcoma</button><button class="chip sm" data-v="ks">Kaposi</button><button class="chip sm" data-v="cl">Classic</button><button class="chip sm" data-v="en">Endemic</button><button class="chip sm" data-v="aids">AIDS</button><button class="chip sm" data-v="tx">Transplant</button><button class="chip sm" data-v="ksm">KS pathology</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PATHOLOGY · LECTURE 5</small>
+  <h1>Cardiomyopathy, vasculitis, aneurysms, veins and vascular tumours</h1>
+  <p>L5 pathology of CVS · Associate Prof. Marwa Mosaad · Department of Pathology BUC/ASU</p>
+  <ul class="toc"><li><a href="#p1">1 Cardiomyopathy</a></li><li><a href="#p2">2 Vasculitis</a></li><li><a href="#p3">3 Buerger's disease and Raynaud phenomenon</a></li><li><a href="#p4">4 Aneurysm and aortic dissection</a></li><li><a href="#p5">5 Diseases of veins</a></li><li><a href="#p6">6 Tumours of blood vessels</a></li><li><a href="#p7">7 Master comparison</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Cardiomyopathy</b><span>Definition · dilated · hypertrophic · restrictive</span></div></div>
+
+<section class="rs" data-fig="cmp" data-v="all">
+  <h2><i>1.1</i>Cardiomyopathy: definition and types</h2>
+  <p><b>Chronic myocardial dysfunction of uncertain cause.</b></p>
+  <p><b>Types</b></p>
+  <ol>
+    <li data-fig="cmp" data-v="hyp">Hypertrophic cardiomyopathy</li>
+    <li data-fig="cmp" data-v="dil">Dilated cardiomyopathy</li>
+    <li data-fig="cmp" data-v="res">Restrictive cardiomyopathy</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p5-dcm" data-cap="Dilated cardiomyopathy: the chambers are dilated">
+  <h2><i>1.2</i>Dilated cardiomyopathy</h2>
+  <p>The <b>most common form</b>; it is <b>cardiac enlargement with dilatation of all 4 chambers</b>, resulting in <b>progressive congestive heart failure</b> (typical mode of presentation).</p>
+  <p><b>Causes</b></p>
+  <ul>
+    <li><b>Genetic</b> in <b>20–50%</b></li>
+    <li><b>Alcohol</b></li>
+    <li><b>Medications</b> (Adriamycin [<b>doxorubicin</b>]), <b>cocaine</b></li>
+    <li><b>Viral myocarditis</b> (<b>Coxsackievirus B</b> and enteroviruses), <b>parasitic infections</b> (<b>Chagas disease</b>)</li>
+    <li><b>Iron overload</b> or <b>pregnancy</b></li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="cmp" data-v="sys">
+  <h2><i>1.3</i>Dilated cardiomyopathy: pathology and outcome</h2>
+  <ul>
+    <li>In cases of all types, the underlying etiology leads to <b>destruction of myocardial contractility</b>, which affects <b>systolic function</b>.</li>
+    <li data-fig="heart" data-v="p5-dcm" data-cap="Dilated chambers with poor contraction">Echocardiogram typically shows <b>decreased ejection fraction</b>.</li>
+    <li data-fig="heart" data-v="p5-dcm" data-cap="Gross: eccentric hypertrophy, the chambers are dilated">There is <b>myocyte hypertrophy with interstitial fibrosis</b> on microscopy, and <b>eccentric hypertrophy</b> seen on gross examination.</li>
+    <li data-fig="heart" data-v="p5-dcm-thr" data-cap="Complication: mural thrombus (the model places it in the left atrium)">Complications include:
+      <ul><li data-fig="heart" data-v="p5-dcm-thr" data-cap="Complication: mural thrombus (the model places it in the left atrium)"><b>mural thrombi</b></li><li data-fig="heart" data-v="p5-dcm-arr" data-cap="Complication: cardiac arrhythmia (the model shows fibrillating atria)"><b>cardiac arrhythmias</b></li></ul></li>
+    <li data-fig="heart" data-v="p5-dcm" data-cap="Dilated cardiomyopathy">Prognosis is <b>poor</b>, with <b>5-year survival of 25%</b>.</li>
+    <li>Treatment is <b>heart transplantation</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p5-hcm" data-cap="Hypertrophic cardiomyopathy: asymmetrical hypertrophy of the heart muscle">
+  <h2><i>1.4</i>Hypertrophic cardiomyopathy</h2>
+  <p>Also called <b>asymmetrical septal hypertrophy</b>, and <b>idiopathic hypertrophic subaortic stenosis [IHSS]</b>.</p>
+  <ul>
+    <li>It is a <b>common cause of sudden cardiac death in young athletes</b>.</li>
+    <li data-fig="cmp" data-v="dia">The condition is an <b>asymmetrical hypertrophy</b> of cardiac muscle that causes <b>decreased compliance</b> affecting <b>diastolic function</b>.</li>
+  </ul>
+  <p><b>Causes</b></p>
+  <ul><li><b>Autosomal dominant</b> disorder (<b>&gt;50%</b> of cases) or <b>idiopathic</b>.</li></ul>
+  <p>The muscle hypertrophy is due to the <b>increased synthesis of actin and myosin</b>.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p5-hcm-ot" data-cap="The thick septum can obstruct the ventricular outflow tract below the aortic valve">
+  <h2><i>1.5</i>Hypertrophic cardiomyopathy: pathology</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="p5-hcm-ot"><small>Gross</small>Hypertrophic cardiomyopathy is <b>most prominent in the ventricular septum</b>, where it can <b>obstruct the ventricular outflow tract</b>.</div>
+    <div class="card" data-fig="heart" data-v="p5-hcm"><small>Microscopic</small>The cardiac muscle fibers are <b>hypertrophied and in disarray</b>.</div>
+  </div>
+  <div class="nb" data-fig="heart" data-v="p5-hcm-ot" data-cap="The outflow tract below the aortic valve"><b>NB:</b> this can potentially lead to <b>death during severe exercise</b> when the <b>cardiac outflow tract collapses</b>, preventing blood from exiting the heart.</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p5-rcm" data-cap="Restrictive cardiomyopathy: the ventricles are not enlarged and the cavities are not dilated">
+  <h2><i>1.6</i>Restrictive (obliterative) cardiomyopathy</h2>
+  <ul>
+    <li>The <b>uncommon form</b>; it is caused by diseases which produce <b>restriction of cardiac filling during diastole</b>.</li>
+    <li><b>Causes:</b> <b>amyloidosis</b>, <b>sarcoidosis</b>, <b>endomyocardial fibroelastosis</b>, and <b>Loeffler endomyocarditis</b>.</li>
+    <li data-fig="cmp" data-v="dia">In all of these diseases, <b>increased deposition of material</b> leads to <b>decreased compliance</b>, affecting <b>diastolic function</b>.</li>
+    <li>On gross examination, the <b>ventricles are not enlarged</b> and the <b>cavities are not dilated</b>. Microscopy will <b>reflect the underlying cause</b>.</li>
+    <li data-fig="heart" data-v="p5-emf" data-cap="Endomyocardial fibroelastosis: fibrosis of the endocardium, the myocardium under it, the papillary muscles and chordae">Microscopically: <b>fibrosis of endocardium and immediate underlying myocardium</b> as well as <b>papillary muscles &amp; chordae tendineae</b> (<b>endomyocardial fibroelastosis</b>).</li>
+  </ul>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Vasculitis</b><span>Causes and effects · large, medium and small vessel vasculitis</span></div></div>
+
+<section class="rs" data-fig="vas" data-v="all">
+  <h2><i>2.1</i>Inflammatory diseases of arteries</h2>
+  <p><b>Vasculitis or angiitis:</b> <b>inflammation of vessel walls</b>.</p>
+  <p><b>Causes of vasculitis</b></p>
+  <ol>
+    <li data-fig="vas" data-v="imm"><b>Immune-mediated</b> inflammation.</li>
+    <li data-fig="vas" data-v="inf"><b>Direct invasion of vascular walls by infectious pathogens.</b>
+      <ul>
+        <li data-fig="vas" data-v="ind">Infections can also <b>indirectly</b> induce a noninfectious vasculitis, by generating <b>immune complexes</b> or triggering <b>cross-reactivity</b>.</li>
+        <li data-fig="vas" data-v="ind">It is critical to <b>distinguish between infectious and immunologic mechanisms</b>, because <b>immunosuppressive therapy</b> is appropriate for immune-mediated vasculitis but <b>could exacerbate infectious vasculitis</b>.</li>
+      </ul></li>
+    <li data-fig="vas" data-v="phy"><b>Physical and chemical injury</b>, such as <b>irradiation</b>, <b>mechanical trauma</b>, and <b>toxins</b> can cause vasculitis.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="vas" data-v="eff">
+  <h2><i>2.2</i>Effects of vasculitis</h2>
+  <ol>
+    <li><b>Ischaemic changes and infarction</b> may occur in both acute and chronic inflammation.</li>
+    <li><b>Rupture</b> of the artery leading to <b>secondary haemorrhage</b>.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="vsize" data-v="gca">
+  <h2><i>2.3</i>Large vessel vasculitis: giant cell arteritis</h2>
+  <p data-fig="vsize" data-v="lg"><b>Large vessel vasculitis</b> (aorta and large branches to extremities, head and neck) <b>= granulomatous disease</b>.</p>
+  <ul>
+    <li>Frequently involves the <b>temporal artery</b>, in patients <b>older than 50</b>.</li>
+    <li data-fig="wall" data-v="gca">There is <b>granulomatous inflammation</b> (<b>lymphocytes, macrophages, giant cells</b>) within the <b>inner media / fragmented internal elastic lamina</b>.</li>
+    <li><b>Facial pain or headache</b> (most intense along the course of the <b>superficial temporal artery</b>) (<b>painful to palpation</b>) + <b>ocular symptoms (blindness)</b>.</li>
+  </ul>
+  <p data-fig="wall" data-v="gca">The microscopy slide labels the <b>remaining lumen</b>, the <b>internal elastic lamina</b>, <b>giant cells</b> and <b>lymphocytes</b>.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="p5-tak" data-cap="Takayasu arteritis: the aortic arch and arch vessels; pulmonary arteries in 50%">
+  <h2><i>2.4</i>Takayasu arteritis (autoimmune)</h2>
+  <ul>
+    <li>It classically affects the <b>aortic arch and arch vessels</b>, in patients <b>younger than 50</b>.</li>
+    <li><b>Pulmonary arteries</b> are involved in <b>50%</b> of patients, and <b>renal and coronary arteries</b> also can be affected.</li>
+    <li data-fig="wall" data-v="tak">It is characterized by <b>granulomatous inflammation of media &amp; fibrosis</b> → <b>narrow lumen</b>.</li>
+  </ul>
+  <div class="nb" data-fig="vsize" data-v="tak"><b>Symptoms:</b> pulse / blood pressure – leg ischaemia – pulmonary hypertension – renal hypertension – myocardial infarction.</div>
+</section>
+
+<section class="rs" data-fig="vsize" data-v="pan">
+  <h2><i>2.5</i>Medium vessel vasculitis: polyarteritis nodosa (immune complex mediated)</h2>
+  <p data-fig="vsize" data-v="md"><b>Medium vessel vasculitis</b>: main visceral arteries and their branches. The slide marks polyarteritis nodosa with <b>HBV</b>.</p>
+  <ul>
+    <li>It involves <b>renal &amp; visceral arteries</b>, <b>sparing pulmonary vessels</b>.</li>
+    <li>May be <b>heart, liver, GIT</b>.</li>
+    <li data-fig="wall" data-v="pan">It is characterized by <b>transmural necrotizing inflammation</b> (= <b>PNL + mononuclear cells + fibrinoid necrosis</b>), often with <b>luminal thrombosis</b>.</li>
+  </ul>
+  <div class="nb"><b>Symptoms:</b> <b>hypertension</b>, <b>abdominal pain &amp; bloody stool</b>.</div>
+</section>
+
+<section class="rs" data-fig="vsize" data-v="kaw">
+  <h2><i>2.6</i>Kawasaki disease (anti-endothelial cell antibodies)</h2>
+  <ul>
+    <li>In <b>children</b>.</li>
+    <li>Arteritis with <b>muco-cutaneous lymph node syndrome</b>.</li>
+    <li>It may affect the <b>coronaries</b> with <b>aneurysm and/or thrombus formation</b>.</li>
+    <li data-fig="wall" data-v="pan" data-cap="Microscopically Kawasaki disease is like PAN, with less fibrinoid necrosis">Microscopically: <b>as PAN but fibrinoid necrosis is less</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="vsize" data-v="gpa">
+  <h2><i>2.7</i>Small vessel vasculitis: granulomatosis with polyangiitis</h2>
+  <p data-fig="vsize" data-v="sm"><b>Small vessel vasculitis</b>: arteries, arterioles, venules, capillaries.</p>
+  <p><b>Granulomatosis with polyangiitis</b> (<b>Wegener granulomatosis</b>) (<b>PR3-ANCAs</b>) is characterized by a specific <b>triad</b> of findings:</p>
+  <ul>
+    <li><b>Granulomas</b> of the <b>lung and/or the upper respiratory tract</b>.</li>
+    <li><b>Necrotizing vasculitis</b> of small to medium-sized vessels, most prominently in the <b>lungs and upper respiratory tract</b>.</li>
+    <li><b>Glomerulonephritis</b>.</li>
+  </ul>
+  <p>The gross picture shows a <b>nodular cavitary lesion</b> in the lung.</p>
+</section>
+
+<section class="rs" data-fig="vsize" data-v="egpa">
+  <h2><i>2.8</i>Eosinophilic granulomatosis with polyangiitis</h2>
+  <p><b>Churg-Strauss syndrome</b> (<b>P-ANCAs</b>) is a <b>small vessel necrotizing vasculitis</b> classically associated with:</p>
+  <ul>
+    <li><b>A</b>sthma</li>
+    <li>Allergic rhinitis, lung infiltrates</li>
+    <li>Peripheral <b>E</b>osinophilia</li>
+    <li>Extravascular <b>G</b>ranulomas</li>
+    <li>Striking infiltration of vessels and perivascular tissues by <b>eosinophils</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="vsize" data-v="mpa">
+  <h2><i>2.9</i>Microscopic polyangiitis (ANCAs)</h2>
+  <ul>
+    <li>It is a <b>necrotizing vasculitis</b> that generally affects <b>capillaries, small arterioles and venules</b>.</li>
+    <li><b>Necrotizing glomerulonephritis</b> (seen in <b>90%</b> of patients) and <b>pulmonary capillaritis</b> are common.</li>
+    <li><b>Granulomatous inflammation is absent.</b></li>
+    <li><b>Haemoptysis</b>, <b>haematuria</b>.</li>
+  </ul>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Buerger's disease and Raynaud phenomenon</b><span>Thromboangiitis obliterans · primary and secondary Raynaud</span></div></div>
+
+<section class="rs" data-fig="vsize" data-v="tao">
+  <h2><i>3.1</i>Thromboangiitis obliterans (Buerger's disease)</h2>
+  <p>It is a <b>segmental inflammatory condition of small and medium sized arteries with thrombosis</b>, predominantly of the <b>upper and lower limbs</b>.</p>
+  <p><b>Aetiology:</b> unknown, but it is common in <b>heavy tobacco smokers</b>.</p>
+  <p><b>Clinical features and effects</b></p>
+  <ol>
+    <li><b>Cold sensitivity</b> in the hands; pain in the instep of the foot induced by exercise (<b>instep claudication</b>); pain may occur <b>at rest</b> due to <b>neural involvement</b>.</li>
+    <li><b>Trophic skin ulcers.</b></li>
+    <li><b>Gangrene</b> of the limb is the end result.</li>
+  </ol>
+  <div class="nb"><b>From the slide pictures:</b> peripheral artery inflammatory disease of <b>young men who smoke cigarettes</b>. Pathologists look for (1) <b>inflamed / scarred neurovascular bundles</b> and (2) <b>neutrophils adjacent to epithelioid giant cells deep inside thrombi</b>.</div>
+</section>
+
+<section class="rs" data-fig="vsize" data-v="ray">
+  <h2><i>3.2</i>Raynaud phenomenon</h2>
+  <p>A condition resulting in <b>paroxysmal pallor or cyanosis</b> of the <b>fingers and/or toes</b>, infrequently the nose, ear lobes, or lips, when a person is exposed to <b>cold or emotional stress</b>.</p>
+  <div class="cards">
+    <div class="card"><small>Primary Raynaud phenomenon</small>Results from an <b>exaggerated vasoconstriction of digital arteries and arterioles</b>.</div>
+    <div class="card"><small>Secondary Raynaud phenomenon</small>Refers to <b>vascular insufficiency of the extremities</b> due to <b>arterial disease</b>, as in <b>SLE</b>, <b>scleroderma</b>, <b>Buerger's disease</b>, or even <b>atherosclerosis</b>.</div>
+  </div>
+  <p>The slide picture shows three stages: (1) the fingers can become <b>white</b> due to the lack of blood flow; (2) they may turn <b>blue</b> as the blood vessels dilate to keep the blood in the tissues; (3) finally they may turn <b>red</b> as the blood begins to return.</p>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Aneurysm and aortic dissection</b><span>Definition · true aneurysms · false aneurysms · aortic dissection</span></div></div>
+
+<section class="rs" data-fig="aneu" data-v="all">
+  <h2><i>4.1</i>Aneurysm: definition</h2>
+  <p>Aneurysm is an <b>abnormal permanent localized dilatation</b> of an <b>artery, vein or heart</b>.</p>
+</section>
+
+<section class="rs" data-fig="aneu" data-v="tr">
+  <h2><i>4.2</i>Types of true aneurysm</h2>
+  <div class="cards">
+    <div class="card" data-fig="aneu" data-v="ber"><small>1 · Congenital aneurysm (berry aneurysm)</small>Occurs mainly in the arteries of the <b>circle of Willis</b> in the base of the brain.<br><b>Effects:</b> if they rupture, they can cause <b>fatal intracerebral haemorrhage</b>.</div>
+    <div class="card" data-fig="aneu" data-v="ath"><small>2 · Atheromatous aneurysm</small>It is the <b>commonest type</b> and occurs mainly in <b>old people</b>. It is of the <b>fusiform</b> type and affects mainly the <b>abdominal aorta and common iliac arteries</b>.<br><b>Effects:</b> (a) pressure on the surrounding organs; (b) rupture leading to fatal haemorrhage; (c) thrombosis and embolism.</div>
+    <div class="card" data-fig="heart" data-v="p5-syph" data-cap="Syphilitic aneurysm: the ascending and transverse parts of the arch of the thoracic aorta"><small>3 · Syphilitic aneurysm</small>It is usually <b>saccular</b> in shape. It occurs mainly in the <b>ascending and transverse parts of the arch</b> of the thoracic aorta.<br><b>Effects:</b> (a) pressure on the <b>trachea and oesophagus</b>; (b) <b>erosion of the sternum</b> by pressure necrosis with the production of <b>pulsatile subcutaneous swelling</b>; (c) rupture with fatal haemorrhage; (d) thrombosis and embolism.</div>
+    <div class="card" data-fig="aneu" data-v="myc"><small>4 · Mycotic aneurysm</small>Due to <b>bacterial or fungal infection</b> (<b>SBE</b>).</div>
+    <div class="card" data-fig="aneu" data-v="mic"><small>5 · Microaneurysms</small>Commonly seen in <b>hypertension</b> and <b>diabetes</b>.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="aneu" data-v="fa">
+  <h2><i>4.3</i>False aneurysm</h2>
+  <p>Its wall is formed by <b>connective tissue which is not part of a vessel wall</b>.</p>
+  <div class="cards">
+    <div class="card" data-fig="aneu" data-v="hae"><small>1 · Pulsating haematoma</small>Results from a <b>small perforation in the wall of an artery due to trauma</b>. The walls of the haematoma are formed by the <b>compressed adjacent tissue</b>, e.g. muscle and fascia.</div>
+    <div class="card" data-fig="aneu" data-v="avf"><small>2 · Arteriovenous fistula</small>An <b>abnormal direct connection between arteries and veins</b> that <b>bypasses the intervening capillaries</b>.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="wall" data-v="dis">
+  <h2><i>4.4</i>Aortic dissection</h2>
+  <p>It occurs when the <b>blood passes into the diseased media</b>, where it <b>separates the wall</b> into an <b>inner layer</b> (intima and part of media) and an <b>outer layer</b> (part of the media and adventitia).</p>
+  <p data-fig="aneu" data-v="dis"><b>Causes</b></p>
+  <ol>
+    <li data-fig="wall" data-v="dis"><b>Myxomatous degeneration of the media</b> due to <b>genetic factors</b>, with <b>rupture of unsupported vasa vasora</b> (intramural haemorrhage).</li>
+    <li data-fig="wall" data-v="dis"><b>Hypoxic medial damage</b> consequent to <b>narrowing of vasa vasorum by hypertensive changes</b>.</li>
+  </ol>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Diseases of veins</b><span>Varicose veins: sites, causes, complications</span></div></div>
+
+<section class="rs" data-fig="var" data-v="all">
+  <h2><i>5.1</i>Varicose veins</h2>
+  <p>They are <b>dilated, elongated and tortuous</b> veins. It occurs <b>more in females</b>.</p>
+  <div class="cards">
+    <div class="card" data-fig="var" data-v="site"><small>Sites</small>(a) In <b>systemic veins</b>: usually in the <b>leg veins</b>.<br>(b) In <b>portal veins</b>: sites of <b>porto-systemic anastomosis</b>.</div>
+    <div class="card" data-fig="var" data-v="cause"><small>Causes</small>1. <b>Deficient support</b> of the venous wall (<b>age</b>).<br>2. <b>High pressure within the lumen</b> (e.g. <b>prolonged standing</b>, <b>portal hypertension</b>).</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="var" data-v="comp">
+  <h2><i>5.2</i>Complications of varicose veins</h2>
+  <ol>
+    <li>Oedema</li>
+    <li>Thrombosis</li>
+    <li>Embolism</li>
+    <li>Haemorrhage</li>
+    <li>Infection, i.e. <b>thrombophlebitis</b></li>
+    <li><b>Trophic skin changes</b> (as <b>varicose ulcers</b>)</li>
+  </ol>
+</section>
+
+<div class="part" id="p6"><div class="n">06</div><div><small>PART 06</small><b>Tumours of blood vessels</b><span>Haemangiomas · glomus tumour · angiosarcoma · Kaposi sarcoma</span></div></div>
+
+<section class="rs" data-fig="tum" data-v="ben">
+  <h2><i>6.1</i>Benign tumours</h2>
+  <ul>
+    <li data-fig="tum" data-v="hae"><b>Capillary &amp; cavernous haemangiomas</b></li>
+    <li data-fig="tum" data-v="glo"><b>Glomus tumour (glomangioma):</b> a <b>benign, painful</b> tumour arising from <b>glomus bodies</b> (involved in <b>thermoregulation</b>). They usually occur <b>under the fingernails</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="tum" data-v="ang">
+  <h2><i>6.2</i>Malignant tumours: angiosarcoma</h2>
+  <p><b>Angiosarcoma</b> most often occurs in the <b>skin, soft tissue, breast, and liver</b>. <b>Hepatic angiosarcomas</b> are associated with <b>arsenical pesticides</b>, <b>Thorotrast</b> and <b>polyvinyl chloride</b>.</p>
+</section>
+
+<section class="rs" data-fig="tum" data-v="ks">
+  <h2><i>6.3</i>Kaposi sarcoma (KS)</h2>
+  <p>It is caused by <b>Kaposi sarcoma herpesvirus</b> (<b>human herpesvirus-8</b>). <b>Four forms</b> of KS are recognized:</p>
+  <div class="cards">
+    <div class="card" data-fig="tum" data-v="cl"><small>Classic KS</small>Of <b>European and Mediterranean older men</b>. It manifests as <b>skin lesions</b>, usually on the <b>distal lower extremities</b>.</div>
+    <div class="card" data-fig="tum" data-v="en"><small>Endemic African KS</small>Occurs in <b>younger persons</b> and frequently involves <b>lymph nodes</b>.</div>
+    <div class="card" data-fig="tum" data-v="aids"><small>AIDS-associated KS</small>Is now the <b>most common tumour in central Africa</b>.</div>
+    <div class="card" data-fig="tum" data-v="tx"><small>Transplantation-associated KS</small>Occurs in patients on <b>immunosuppression for organ transplant</b>. It involves <b>lymph nodes, mucosa, and viscera</b>. Lesions often <b>regress with reduction of immunosuppression</b>.</div>
+  </div>
+  <div class="nb" data-fig="tum" data-v="ks"><b>NB:</b> after the AIDS-associated paragraph, the slide adds: "A severe form, with <b>prominent lymph node and visceral involvement</b>. It occurs in <b>prepubertal children</b>."</div>
+  <div class="cards">
+    <div class="card" data-fig="tum" data-v="ksm"><small>Gross</small>Cutaneous lesions appear as <b>multiple red-purple patches, plaques or nodules</b> that may disseminate.</div>
+    <div class="card" data-fig="tum" data-v="ksm"><small>Microscopic</small><b>Spindle shaped endothelial cells</b> with <b>slit-like vascular spaces</b> and <b>extravasated RBCs</b>.</div>
+  </div>
+</section>
+
+<div class="part" id="p7"><div class="n">07</div><div><small>PART 07</small><b>Master comparison</b><span>The three cardiomyopathies side by side</span></div></div>
+
+<section class="rs" data-fig="cmp" data-v="all">
+  <h2><i>7.1</i>The three cardiomyopathies</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th></th><th>Dilated</th><th>Hypertrophic</th><th>Restrictive</th></tr>
+    <tr><td><b>Frequency</b></td><td>Most common form</td><td>Common cause of sudden cardiac death in young athletes</td><td>Uncommon form</td></tr>
+    <tr data-fig="cmp" data-v="sys"><td><b>Function affected</b></td><td>Systolic (destruction of contractility)</td><td>Diastolic (decreased compliance)</td><td>Diastolic (decreased compliance)</td></tr>
+    <tr><td><b>Causes</b></td><td>Genetic 20–50%, alcohol, doxorubicin, cocaine, viral myocarditis, Chagas disease, iron overload, pregnancy</td><td>Autosomal dominant (&gt;50%) or idiopathic</td><td>Amyloidosis, sarcoidosis, endomyocardial fibroelastosis, Loeffler endomyocarditis</td></tr>
+    <tr data-fig="heart" data-v="p5-dcm"><td><b>Gross</b></td><td>Dilatation of all 4 chambers; eccentric hypertrophy</td><td>Asymmetrical, most prominent in the ventricular septum; may obstruct the outflow tract</td><td>Ventricles not enlarged; cavities not dilated</td></tr>
+    <tr><td><b>Microscopic</b></td><td>Myocyte hypertrophy with interstitial fibrosis</td><td>Hypertrophied fibres in disarray</td><td>Reflects the underlying cause</td></tr>
+    <tr><td><b>Outcome</b></td><td>Congestive heart failure; mural thrombi, arrhythmias; 5-year survival 25%; heart transplantation</td><td>Death during severe exercise when the outflow tract collapses</td><td>—</td></tr>
+  </table></div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

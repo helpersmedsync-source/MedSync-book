@@ -1,0 +1,664 @@
+<!-- Microbiology L2 · Myocarditis and pericarditis. Source: "myocarditis and Pericarditis.pdf" (Medicine 2025 › Semester 3 › CVS › Microbiology › Lectures), Dr. Amany M. Tawfeik. Reading-book format. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"myo": {"p":{}, "c":[[.0,-.15,0],1.25,.08,.08], "l":[["Heart muscle (left ventricle)",[.55,-.35,-.05],[.30,-.36]],["Heart muscle (right ventricle)",[-.56,-.36,0],[-.30,-.36]]]},
+"myo-blood": {"p":{}, "c":[[.05,.25,0],1.40,.10,.12], "l":[["Pathogen arrives in the blood",[0,.50,.10],[-.36,.36]],["Heart muscle",[.55,-.35,-.05],[.32,-.36]]]},
+"myo-hf": {"p":{"lvd":.7,"rvd":.4}, "c":[[.0,-.10,0],1.35,.10,.08], "l":[["Cardiac dysfunction",[.55,-.35,-.05],[.30,-.34]],["leading to heart failure",[-.56,-.36,0],[-.30,-.40]]]},
+"myo-arr": {"p":{"cond":1}, "rate":.75, "c":[[-.02,-.05,0],1.30,-.18,.06], "l":[["Myocarditis: arrhythmia",[-.36,.62,.03],[-.32,.32]],["Conduction system",[-.05,.02,.03],[.32,.30]]]},
+"hhv-dcm": {"p":{"lvd":1,"rvd":.8}, "c":[[.0,-.12,0],1.38,.10,.08], "l":[["Dilated cardiomyopathy",[.55,-.35,-.05],[.30,-.36]]]},
+"hhv-tach": {"p":{"cond":1}, "rate":.48, "c":[[-.02,-.05,0],1.30,-.18,.06], "l":[["SA node: sinus tachycardia",[-.36,.62,.03],[-.32,.32]]]},
+"hhv-lv": {"p":{"lvd":.6}, "h":2, "c":[[.20,-.20,0],1.20,.20,.10], "l":[["\"Idiopathic\" left ventricle dysfunction",[.55,-.35,-.05],[.26,-.38]]]},
+"ivdu": {"p":{}, "h":11, "c":[[-.30,.02,0],.80,-.30,.24], "l":[["Tricuspid valve: often in IV drug users",[-.40,.035,-.03],[-.26,.34]]]},
+"cm": {"p":{"lvd":1,"rvd":1}, "c":[[.0,-.12,0],1.40,.10,.08], "l":[["Thinned and weakened walls",[.55,-.35,-.05],[.28,-.38]],["Dilated chambers",[-.30,-.35,-.1],[-.32,-.36]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-org" data-cap="Organisms and the heart: the figure on the lecture's slide">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 272">
+      <rect x="64.55" y="4" width="230.9" height="24" rx="8" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Organisms that infect the heart and blood</text>
+      <g class="zn" data-on="shock all"><rect x="6" y="36" width="348" height="48" rx="8"/></g>
+      <text class="lbl" x="180" y="51.5" text-anchor="middle">Septic shock</text>
+      <text class="lbl s" x="180" y="63.5" text-anchor="middle">E. coli · K. pneumoniae · Enterobacter · P. mirabilis · P. aeruginosa</text>
+      <text class="lbl s" x="180" y="74.5" text-anchor="middle">B. fragilis · S. aureus · S. pyogenes · S. agalactiae (neonatal)</text>
+      <g class="zn" data-on="rhd all"><rect x="6" y="92" width="120" height="40" rx="8"/></g>
+      <text class="lbl" x="66" y="109" text-anchor="middle">Rheumatic heart disease</text>
+      <text class="lbl s" x="66" y="121" text-anchor="middle">S. pyogenes</text>
+      <g class="zn" data-on="myo all"><rect x="134" y="92" width="220" height="70" rx="8"/></g>
+      <text class="lbl" x="244" y="107.5" text-anchor="middle">Myocarditis</text>
+      <text class="lbl s" x="244" y="119.5" text-anchor="middle">Viral: Coxsackievirus type B</text>
+      <text class="lbl s" x="244" y="130.5" text-anchor="middle">Protozoan: T. cruzi</text>
+      <text class="lbl s" x="244" y="141.5" text-anchor="middle">Bacterial: S. aureus &amp; E. faecalis (complication</text>
+      <text class="lbl s" x="244" y="152.5" text-anchor="middle">of endocarditis) · C. diphtheriae · B. burgdorferi</text>
+      <g class="zn" data-on="endo all"><rect x="6" y="170" width="348" height="98" rx="8"/></g>
+      <text class="lbl" x="180" y="180.5" text-anchor="middle">Endocarditis</text>
+      <g class="zn" data-on="nat endo all"><rect x="10" y="188" width="108" height="76" rx="8"/></g>
+      <text class="lbl" x="64" y="206.5" text-anchor="middle">Native valve</text>
+      <text class="lbl s" x="64" y="218.5" text-anchor="middle">Viridans strept.</text>
+      <text class="lbl s" x="64" y="229.5" text-anchor="middle">S. bovis · S. pyogenes</text>
+      <text class="lbl s" x="64" y="240.5" text-anchor="middle">E. faecalis · S. aureus</text>
+      <text class="lbl s" x="64" y="251.5" text-anchor="middle">S. epidermidis</text>
+      <g class="zn" data-on="ivdu endo all"><rect x="124" y="188" width="112" height="76" rx="8"/></g>
+      <text class="lbl" x="180" y="201" text-anchor="middle">IV drug users</text>
+      <text class="lbl s" x="180" y="213" text-anchor="middle">(often tricuspid)</text>
+      <text class="lbl s" x="180" y="224" text-anchor="middle">S. aureus · streptococci</text>
+      <text class="lbl s" x="180" y="235" text-anchor="middle">E. faecalis</text>
+      <text class="lbl s" x="180" y="246" text-anchor="middle">P. aeruginosa</text>
+      <text class="lbl s" x="180" y="257" text-anchor="middle">fungal: C. albicans</text>
+      <g class="zn" data-on="pro endo all"><rect x="242" y="188" width="108" height="76" rx="8"/></g>
+      <text class="lbl" x="296" y="201" text-anchor="middle">Prosthetic valve</text>
+      <text class="lbl s" x="296" y="213" text-anchor="middle">acute: S. epidermidis,</text>
+      <text class="lbl s" x="296" y="224" text-anchor="middle">S. aureus,</text>
+      <text class="lbl s" x="296" y="235" text-anchor="middle">Gram− bacilli,</text>
+      <text class="lbl s" x="296" y="246" text-anchor="middle">C. albicans</text>
+      <text class="lbl s" x="296" y="257" text-anchor="middle">subacute: streptococci</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="shock">Septic shock</button><button class="chip sm" data-v="rhd">Rheumatic</button><button class="chip sm" data-v="myo">Myocarditis</button><button class="chip sm" data-v="endo">Endocarditis</button><button class="chip sm" data-v="nat">Native valve</button><button class="chip sm" data-v="ivdu">IV drug users</button><button class="chip sm" data-v="pro">Prosthetic</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-myo" data-cap="Myocarditis: causes, pathogenesis and course">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 262">
+      <rect x="52.3" y="4" width="255.4" height="24" rx="8" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Myocarditis = inflammation of the heart muscle</text>
+      <g class="zn" data-on="bac all"><rect x="6" y="36" width="84" height="78" rx="8"/></g>
+      <text class="lbl" x="48" y="44.5" text-anchor="middle">Bacterial</text>
+      <text class="lbl s" x="48" y="56.5" text-anchor="middle">Staph. · Strept.</text>
+      <text class="lbl s" x="48" y="67.5" text-anchor="middle">C. diphtheriae</text>
+      <text class="lbl s" x="48" y="78.5" text-anchor="middle">B. burgdorferi</text>
+      <text class="lbl s" x="48" y="89.5" text-anchor="middle">M. tuberculosis</text>
+      <text class="lbl s" x="48" y="100.5" text-anchor="middle">Mycoplasma</text>
+      <text class="lbl s" x="48" y="111.5" text-anchor="middle">T. pallidum</text>
+      <g class="zn" data-on="vir all"><rect x="94" y="36" width="84" height="78" rx="8"/></g>
+      <text class="lbl" x="136" y="55.5" text-anchor="middle">Viral</text>
+      <text class="lbl s" x="136" y="67.5" text-anchor="middle">Coxsackie B</text>
+      <text class="lbl s" x="136" y="78.5" text-anchor="middle">(most common)</text>
+      <text class="lbl s" x="136" y="89.5" text-anchor="middle">CMV · EBV · B19</text>
+      <text class="lbl s" x="136" y="100.5" text-anchor="middle">HHV-6 · influenza</text>
+      <g class="zn" data-on="oth all"><rect x="182" y="36" width="84" height="78" rx="8"/></g>
+      <text class="lbl" x="224" y="61" text-anchor="middle">Other pathogens</text>
+      <text class="lbl s" x="224" y="73" text-anchor="middle">bacteria · fungi</text>
+      <text class="lbl s" x="224" y="84" text-anchor="middle">protozoa</text>
+      <text class="lbl s" x="224" y="95" text-anchor="middle">helminths</text>
+      <g class="zn" data-on="non all"><rect x="270" y="36" width="84" height="78" rx="8"/></g>
+      <text class="lbl" x="312" y="50" text-anchor="middle">Non-infectious</text>
+      <text class="lbl s" x="312" y="62" text-anchor="middle">autoimmune:</text>
+      <text class="lbl s" x="312" y="73" text-anchor="middle">SLE · Wegener's</text>
+      <text class="lbl s" x="312" y="84" text-anchor="middle">granulomatosis</text>
+      <text class="lbl s" x="312" y="95" text-anchor="middle">giant cell</text>
+      <text class="lbl s" x="312" y="106" text-anchor="middle">arteritis</text>
+      <path d="M48 114V122M136 114V122M224 114V122M312 114V122M48 122H312M180 122V130" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="path"><rect x="30" y="128" width="300" height="40" rx="8"/></g>
+      <text class="lbl" x="180" y="139.5" text-anchor="middle">Pathogenesis</text>
+      <text class="lbl s" x="180" y="151.5" text-anchor="middle">hematogenous spread (most common) · direct</text>
+      <text class="lbl s" x="180" y="162.5" text-anchor="middle">spread from adjacent structures</text>
+      <path d="M180 166V174" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="hf path"><rect x="60" y="174" width="240" height="26" rx="8"/></g>
+      <text class="lbl s" x="180" y="189.5" text-anchor="middle">Cardiac dysfunction → heart failure</text>
+      <g class="zn" data-on="clin"><rect x="6" y="210" width="170" height="46" rx="8"/></g>
+      <text class="lbl" x="91" y="224.5" text-anchor="middle">Clinical manifestations</text>
+      <text class="lbl s" x="91" y="236.5" text-anchor="middle">heart failure · systemic infection</text>
+      <text class="lbl s" x="91" y="247.5" text-anchor="middle">(fever) · with pericarditis: chest pain</text>
+      <g class="zn" data-on="tx"><rect x="184" y="210" width="170" height="46" rx="8"/></g>
+      <text class="lbl" x="269" y="224.5" text-anchor="middle">Treatment</text>
+      <text class="lbl s" x="269" y="236.5" text-anchor="middle">treat the cause if possible</text>
+      <text class="lbl s" x="269" y="247.5" text-anchor="middle">supportive care (most often)</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Causes</button><button class="chip sm" data-v="bac">Bacterial</button><button class="chip sm" data-v="vir">Viral</button><button class="chip sm" data-v="oth">Other</button><button class="chip sm" data-v="non">Non-infectious</button><button class="chip sm" data-v="path">Pathogenesis</button><button class="chip sm" data-v="hf">Heart failure</button><button class="chip sm" data-v="clin">Clinical</button><button class="chip sm" data-v="tx">Treatment</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-mdx" data-cap="Diagnosing myocarditis">
+  <div class="ix" data-ix="hl" data-start="dx">
+    <svg class="map" viewBox="0 0 360 250">
+      <rect x="105" y="4" width="150" height="24" rx="8" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Diagnosis of myocarditis</text>
+      <g class="zn" data-on="bx dx"><rect x="6" y="36" width="348" height="30" rx="8"/></g>
+      <text class="lbl" x="180" y="48" text-anchor="middle">Definitive: cardiac muscle biopsy</text>
+      <text class="lbl s" x="180" y="60" text-anchor="middle">myocardial inflammation and necrosis</text>
+      <g class="zn" data-on="most dx"><rect x="6" y="74" width="348" height="30" rx="8"/></g>
+      <text class="lbl" x="180" y="86" text-anchor="middle">Most cases</text>
+      <text class="lbl s" x="180" y="98" text-anchor="middle">heart failure · cardiac dysfunction on echocardiogram · elevated cardiac enzymes</text>
+      <g class="zn" data-on="trop dx"><rect x="6" y="112" width="170" height="56" rx="8"/></g>
+      <text class="lbl" x="91" y="126" text-anchor="middle">Troponin</text>
+      <text class="lbl s" x="91" y="138" text-anchor="middle">may be elevated · higher levels</text>
+      <text class="lbl s" x="91" y="149" text-anchor="middle">→ more myonecrosis</text>
+      <text class="lbl s" x="91" y="160" text-anchor="middle">negative does not rule it out</text>
+      <g class="zn" data-on="mri dx"><rect x="184" y="112" width="170" height="56" rx="8"/></g>
+      <text class="lbl" x="269" y="126" text-anchor="middle">Contrast MRI / nuclear</text>
+      <text class="lbl s" x="269" y="138" text-anchor="middle">extent of inflammation</text>
+      <text class="lbl s" x="269" y="149" text-anchor="middle">and cellular edema</text>
+      <text class="lbl s" x="269" y="160" text-anchor="middle">may still be non-specific</text>
+      <g class="zn" data-on="tit dx"><rect x="6" y="176" width="170" height="68" rx="8"/></g>
+      <text class="lbl" x="91" y="190.5" text-anchor="middle">Viral antibody titres</text>
+      <text class="lbl s" x="91" y="202.5" text-anchor="middle">Coxsackie B · HIV · CMV · EBV</text>
+      <text class="lbl s" x="91" y="213.5" text-anchor="middle">hepatitis · influenza</text>
+      <text class="lbl s" x="91" y="224.5" text-anchor="middle">4-fold rise in the acute phase</text>
+      <text class="lbl s" x="91" y="235.5" text-anchor="middle">then gradual fall</text>
+      <g class="zn" data-on="cbc dx"><rect x="184" y="176" width="170" height="68" rx="8"/></g>
+      <text class="lbl" x="269" y="196" text-anchor="middle">CBC · ESR · CRP</text>
+      <text class="lbl s" x="269" y="208" text-anchor="middle">white count, ESR, CRP</text>
+      <text class="lbl s" x="269" y="219" text-anchor="middle">may be elevated</text>
+      <text class="lbl s" x="269" y="230" text-anchor="middle">not diagnostic in any way</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="dx">All tests</button><button class="chip sm" data-v="bx">Biopsy</button><button class="chip sm" data-v="most">Most cases</button><button class="chip sm" data-v="trop">Troponin</button><button class="chip sm" data-v="mri">MRI</button><button class="chip sm" data-v="tit">Titres</button><button class="chip sm" data-v="cbc">CBC, ESR, CRP</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-peri" data-cap="Pericarditis: causes, routes, course and management">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 262">
+      <rect x="52.3" y="4" width="255.4" height="24" rx="8" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Pericarditis = inflammation of the pericardium</text>
+      <g class="zn" data-on="cause all"><rect x="6" y="34" width="348" height="20" rx="8"/></g>
+      <text class="lbl s" x="180" y="46.5" text-anchor="middle">due to: infection · autoimmune diseases · trauma · malignancy</text>
+      <g class="zn" data-on="pv all"><rect x="6" y="60" width="84" height="62" rx="8"/></g>
+      <text class="lbl" x="48" y="77" text-anchor="middle">Viral</text>
+      <text class="lbl s" x="48" y="89" text-anchor="middle">Coxsackie virus</text>
+      <text class="lbl s" x="48" y="100" text-anchor="middle">echovirus</text>
+      <text class="lbl s" x="48" y="111" text-anchor="middle">(most common)</text>
+      <g class="zn" data-on="pb all"><rect x="94" y="60" width="84" height="62" rx="8"/></g>
+      <text class="lbl" x="136" y="77" text-anchor="middle">Bacteria</text>
+      <text class="lbl s" x="136" y="89" text-anchor="middle">Staph. aureus</text>
+      <text class="lbl s" x="136" y="100" text-anchor="middle">Strept. pneumoniae</text>
+      <text class="lbl s" x="136" y="111" text-anchor="middle">(most common)</text>
+      <g class="zn" data-on="ptb all"><rect x="182" y="60" width="84" height="62" rx="8"/></g>
+      <text class="lbl" x="224" y="77" text-anchor="middle">M. tuberculosis</text>
+      <text class="lbl s" x="224" y="89" text-anchor="middle">one of the most</text>
+      <text class="lbl s" x="224" y="100" text-anchor="middle">common infectious</text>
+      <text class="lbl s" x="224" y="111" text-anchor="middle">causes worldwide</text>
+      <g class="zn" data-on="pf all"><rect x="270" y="60" width="84" height="62" rx="8"/></g>
+      <text class="lbl" x="312" y="71.5" text-anchor="middle">Fungi</text>
+      <text class="lbl s" x="312" y="83.5" text-anchor="middle">H. capsulatum</text>
+      <text class="lbl s" x="312" y="94.5" text-anchor="middle">C. immitis</text>
+      <text class="lbl s" x="312" y="105.5" text-anchor="middle">(like TB</text>
+      <text class="lbl s" x="312" y="116.5" text-anchor="middle">pericarditis)</text>
+      <g class="zn" data-on="route"><rect x="6" y="128" width="348" height="36" rx="8"/></g>
+      <text class="lbl" x="180" y="137.5" text-anchor="middle">Pathogens reach the pericardium by</text>
+      <text class="lbl s" x="180" y="149.5" text-anchor="middle">hematogenous · direct spread from adjacent</text>
+      <text class="lbl s" x="180" y="160.5" text-anchor="middle">intrathoracic structures · rarely from myocardium</text>
+      <path d="M180 164V168" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="eff route"><rect x="70" y="168" width="220" height="22" rx="8"/></g>
+      <text class="lbl s" x="180" y="181.5" text-anchor="middle">Inflammation → pericardial effusion</text>
+      <g class="zn" data-on="pcl"><rect x="6" y="198" width="84" height="58" rx="8"/></g>
+      <text class="lbl" x="48" y="207.5" text-anchor="middle">Clinical</text>
+      <text class="lbl s" x="48" y="219.5" text-anchor="middle">chest pain</text>
+      <text class="lbl s" x="48" y="230.5" text-anchor="middle">(most common)</text>
+      <text class="lbl s" x="48" y="241.5" text-anchor="middle">worse on</text>
+      <text class="lbl s" x="48" y="252.5" text-anchor="middle">inspiration, cough</text>
+      <g class="zn" data-on="pdx"><rect x="94" y="198" width="84" height="58" rx="8"/></g>
+      <text class="lbl" x="136" y="207.5" text-anchor="middle">Diagnosis</text>
+      <text class="lbl s" x="136" y="219.5" text-anchor="middle">culture of fluid</text>
+      <text class="lbl s" x="136" y="230.5" text-anchor="middle">or tissue</text>
+      <text class="lbl s" x="136" y="241.5" text-anchor="middle">viruses rarely</text>
+      <text class="lbl s" x="136" y="252.5" text-anchor="middle">isolated</text>
+      <g class="zn" data-on="ptx"><rect x="182" y="198" width="84" height="58" rx="8"/></g>
+      <text class="lbl" x="224" y="207.5" text-anchor="middle">Treatment</text>
+      <text class="lbl s" x="224" y="219.5" text-anchor="middle">by pathogen</text>
+      <text class="lbl s" x="224" y="230.5" text-anchor="middle">viral: supportive</text>
+      <text class="lbl s" x="224" y="241.5" text-anchor="middle">bacterial, TB,</text>
+      <text class="lbl s" x="224" y="252.5" text-anchor="middle">fungal: drugs</text>
+      <g class="zn" data-on="ppx"><rect x="270" y="198" width="84" height="58" rx="8"/></g>
+      <text class="lbl" x="312" y="207.5" text-anchor="middle">Prevention</text>
+      <text class="lbl s" x="312" y="219.5" text-anchor="middle">immunization vs</text>
+      <text class="lbl s" x="312" y="230.5" text-anchor="middle">Strept. pneumoniae</text>
+      <text class="lbl s" x="312" y="241.5" text-anchor="middle">treat early or</text>
+      <text class="lbl s" x="312" y="252.5" text-anchor="middle">latent TB</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Causes</button><button class="chip sm" data-v="pv">Viral</button><button class="chip sm" data-v="pb">Bacterial</button><button class="chip sm" data-v="ptb">TB</button><button class="chip sm" data-v="pf">Fungi</button><button class="chip sm" data-v="route">Routes</button><button class="chip sm" data-v="eff">Effusion</button><button class="chip sm" data-v="pcl">Clinical</button><button class="chip sm" data-v="pdx">Diagnosis</button><button class="chip sm" data-v="ptx">Treatment</button><button class="chip sm" data-v="ppx">Prevention</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-vir" data-cap="Coxsackie B (Picornaviridae) and parvovirus B19 (Parvoviridae)">
+  <div class="ix" data-ix="hl" data-start="cox">
+    <svg class="map" viewBox="0 0 360 262">
+      <rect x="91.5" y="4" width="177" height="24" rx="8" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Coxsackie B and parvovirus B19</text>
+      <g class="zn" data-on="cox"><rect x="6" y="34" width="170" height="222" rx="8"/></g>
+      <text class="lbl" x="91" y="46.5" text-anchor="middle">Coxsackie B · Picornaviridae</text>
+      <g class="zn" data-on="ctr cox"><rect x="12" y="56" width="158" height="28" rx="8"/></g>
+      <text class="lbl" x="91" y="67" text-anchor="middle">Transmission</text>
+      <text class="lbl s" x="91" y="79" text-anchor="middle">fecal-oral · often asymptomatic</text>
+      <g class="zn" data-on="cdis cox"><rect x="12" y="88" width="158" height="72" rx="8"/></g>
+      <text class="lbl" x="91" y="104.5" text-anchor="middle">Diseases</text>
+      <text class="lbl s" x="91" y="116.5" text-anchor="middle">Bornholm disease (devil's grip)</text>
+      <text class="lbl s" x="91" y="127.5" text-anchor="middle">aseptic meningitis</text>
+      <text class="lbl s" x="91" y="138.5" text-anchor="middle">severe disease of newborns</text>
+      <text class="lbl s" x="91" y="149.5" text-anchor="middle">myocarditis (arrhythmia)</text>
+      <g class="zn" data-on="cdx cox"><rect x="12" y="164" width="158" height="40" rx="8"/></g>
+      <text class="lbl" x="91" y="175.5" text-anchor="middle">Diagnosis</text>
+      <text class="lbl s" x="91" y="187.5" text-anchor="middle">virus isolation: throat, stool, CSF</text>
+      <text class="lbl s" x="91" y="198.5" text-anchor="middle">CPE in cell culture</text>
+      <g class="zn" data-on="ctx cox"><rect x="12" y="208" width="158" height="42" rx="8"/></g>
+      <text class="lbl" x="91" y="220.5" text-anchor="middle">Treatment / prevention</text>
+      <text class="lbl s" x="91" y="232.5" text-anchor="middle">no specific</text>
+      <text class="lbl s" x="91" y="243.5" text-anchor="middle">hand washing</text>
+      <g class="zn" data-on="b19"><rect x="184" y="34" width="170" height="222" rx="8"/></g>
+      <text class="lbl" x="269" y="46.5" text-anchor="middle">Parvovirus B19 · Parvoviridae</text>
+      <g class="zn" data-on="bvir b19"><rect x="190" y="56" width="158" height="28" rx="8"/></g>
+      <text class="lbl" x="269" y="67" text-anchor="middle">ssDNA, linear, naked</text>
+      <text class="lbl s" x="269" y="79" text-anchor="middle">respiratory · fomites · vertical</text>
+      <g class="zn" data-on="bpath b19"><rect x="190" y="88" width="158" height="40" rx="8"/></g>
+      <text class="lbl" x="269" y="99.5" text-anchor="middle">Pathogenesis</text>
+      <text class="lbl s" x="269" y="111.5" text-anchor="middle">lyses immature erythroid cells</text>
+      <text class="lbl s" x="269" y="122.5" text-anchor="middle">sickle-cell → aplastic crisis</text>
+      <g class="zn" data-on="bfif b19"><rect x="190" y="132" width="158" height="40" rx="8"/></g>
+      <text class="lbl" x="269" y="143.5" text-anchor="middle">Child / adult</text>
+      <text class="lbl s" x="269" y="155.5" text-anchor="middle">fifth disease (slapped cheek)</text>
+      <text class="lbl s" x="269" y="166.5" text-anchor="middle">myocarditis</text>
+      <g class="zn" data-on="bfet b19"><rect x="190" y="176" width="158" height="40" rx="8"/></g>
+      <text class="lbl" x="269" y="187.5" text-anchor="middle">Pregnancy → fetus</text>
+      <text class="lbl s" x="269" y="199.5" text-anchor="middle">severe anemia · heart failure</text>
+      <text class="lbl s" x="269" y="210.5" text-anchor="middle">hydrops fetalis · abortion</text>
+      <g class="zn" data-on="bdx b19"><rect x="190" y="220" width="158" height="30" rx="8"/></g>
+      <text class="lbl" x="269" y="232" text-anchor="middle">Diagnosis · treatment</text>
+      <text class="lbl s" x="269" y="244" text-anchor="middle">serology, molecular · supportive</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="cox">Coxsackie B</button><button class="chip sm" data-v="ctr">Transmission</button><button class="chip sm" data-v="cdis">Diseases</button><button class="chip sm" data-v="cdx">Diagnosis</button><button class="chip sm" data-v="ctx">Treatment</button><button class="chip sm" data-v="b19">B19</button><button class="chip sm" data-v="bvir">Virus</button><button class="chip sm" data-v="bpath">Pathogenesis</button><button class="chip sm" data-v="bfif">Fifth disease</button><button class="chip sm" data-v="bfet">Fetus</button><button class="chip sm" data-v="bdx">B19 diagnosis</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-herp" data-cap="Herpesviridae: EBV, CMV and HHV-6">
+  <div class="ix" data-ix="hl" data-start="fam">
+    <svg class="map" viewBox="0 0 360 262">
+      <rect x="105" y="4" width="150" height="24" rx="8" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Herpesviridae</text>
+      <g class="zn" data-on="fam"><rect x="6" y="34" width="348" height="44" rx="8"/></g>
+      <text class="lbl" x="180" y="47.5" text-anchor="middle">Large dsDNA · enveloped (nuclear membrane) · icosahedral</text>
+      <text class="lbl s" x="180" y="59.5" text-anchor="middle">intranuclear inclusion bodies · latency · reservoir: humans</text>
+      <text class="lbl s" x="180" y="70.5" text-anchor="middle">transmission: saliva, sexual, parenteral, in utero</text>
+      <g class="zn" data-on="ebv"><rect x="6" y="86" width="112" height="170" rx="8"/></g>
+      <text class="lbl" x="62" y="99.5" text-anchor="middle">EBV</text>
+      <g class="zn" data-on="ebp ebv"><rect x="10" y="108" width="104" height="40" rx="8"/></g>
+      <text class="lbl s" x="62" y="119.5" text-anchor="middle">epithelium, lymphoid</text>
+      <text class="lbl s" x="62" y="130.5" text-anchor="middle">→ latent B cells</text>
+      <text class="lbl s" x="62" y="141.5" text-anchor="middle">→ Downey cells (70%)</text>
+      <g class="zn" data-on="ebd ebv"><rect x="10" y="152" width="104" height="44" rx="8"/></g>
+      <text class="lbl s" x="62" y="160" text-anchor="middle">infectious mono</text>
+      <text class="lbl s" x="62" y="171" text-anchor="middle">lymphoproliferative</text>
+      <text class="lbl s" x="62" y="182" text-anchor="middle">oral leukoplakia</text>
+      <text class="lbl s" x="62" y="193" text-anchor="middle">malignancies</text>
+      <g class="zn" data-on="ebx ebv"><rect x="10" y="200" width="104" height="50" rx="8"/></g>
+      <text class="lbl" x="62" y="211" text-anchor="middle">Lab diagnosis of IM</text>
+      <text class="lbl s" x="62" y="223" text-anchor="middle">blood picture</text>
+      <text class="lbl s" x="62" y="234" text-anchor="middle">antigen: DNA, PCR</text>
+      <text class="lbl s" x="62" y="245" text-anchor="middle">heterophile Ab</text>
+      <g class="zn" data-on="cmv"><rect x="124" y="86" width="112" height="170" rx="8"/></g>
+      <text class="lbl" x="180" y="99.5" text-anchor="middle">CMV</text>
+      <g class="zn" data-on="cmp cmv"><rect x="128" y="108" width="104" height="40" rx="8"/></g>
+      <text class="lbl s" x="180" y="119.5" text-anchor="middle">salivary epithelium</text>
+      <text class="lbl s" x="180" y="130.5" text-anchor="middle">persists: fibroblasts,</text>
+      <text class="lbl s" x="180" y="141.5" text-anchor="middle">latent: mononuclear</text>
+      <g class="zn" data-on="cmd cmv"><rect x="128" y="152" width="104" height="44" rx="8"/></g>
+      <text class="lbl s" x="180" y="160" text-anchor="middle">heterophile-negative</text>
+      <text class="lbl s" x="180" y="171" text-anchor="middle">mononucleosis</text>
+      <text class="lbl s" x="180" y="182" text-anchor="middle">pneumonitis → systemic</text>
+      <text class="lbl s" x="180" y="193" text-anchor="middle">(immunocompromised)</text>
+      <g class="zn" data-on="cmx cmv"><rect x="128" y="200" width="104" height="50" rx="8"/></g>
+      <text class="lbl" x="180" y="211" text-anchor="middle">Diagnosis</text>
+      <text class="lbl s" x="180" y="223" text-anchor="middle">owl-eye inclusions</text>
+      <text class="lbl s" x="180" y="234" text-anchor="middle">(biopsy, urine)</text>
+      <text class="lbl s" x="180" y="245" text-anchor="middle">serology, DNA, culture</text>
+      <g class="zn" data-on="hhv"><rect x="242" y="86" width="112" height="170" rx="8"/></g>
+      <text class="lbl" x="298" y="99.5" text-anchor="middle">HHV-6</text>
+      <g class="zn" data-on="hhp hhv"><rect x="246" y="108" width="104" height="40" rx="8"/></g>
+      <text class="lbl s" x="298" y="125" text-anchor="middle">respiratory droplets</text>
+      <text class="lbl s" x="298" y="136" text-anchor="middle">replicates in PBMCs</text>
+      <g class="zn" data-on="hhd hhv"><rect x="246" y="152" width="104" height="44" rx="8"/></g>
+      <text class="lbl s" x="298" y="165.5" text-anchor="middle">roseola (infant):</text>
+      <text class="lbl s" x="298" y="176.5" text-anchor="middle">fever 3–5 days</text>
+      <text class="lbl s" x="298" y="187.5" text-anchor="middle">→ lacy body rash</text>
+      <g class="zn" data-on="hhc hhv"><rect x="246" y="200" width="104" height="50" rx="8"/></g>
+      <text class="lbl" x="298" y="211" text-anchor="middle">Cardiac</text>
+      <text class="lbl s" x="298" y="223" text-anchor="middle">myocarditis · DCM</text>
+      <text class="lbl s" x="298" y="234" text-anchor="middle">sinus tachycardia</text>
+      <text class="lbl s" x="298" y="245" text-anchor="middle">LV dysfunction</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="fam">Family</button><button class="chip sm" data-v="ebv">EBV</button><button class="chip sm" data-v="ebp">EBV pathogenesis</button><button class="chip sm" data-v="ebd">EBV diseases</button><button class="chip sm" data-v="ebx">IM diagnosis</button><button class="chip sm" data-v="cmv">CMV</button><button class="chip sm" data-v="cmp">CMV pathogenesis</button><button class="chip sm" data-v="cmd">CMV disease</button><button class="chip sm" data-v="cmx">CMV diagnosis</button><button class="chip sm" data-v="hhv">HHV-6</button><button class="chip sm" data-v="hhp">HHV-6 spread</button><button class="chip sm" data-v="hhd">Roseola</button><button class="chip sm" data-v="hhc">Cardiac</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-fun" data-cap="Fungal infections of the cardiovascular system">
+  <div class="ix" data-ix="hl" data-start="cls">
+    <svg class="map" viewBox="0 0 360 262">
+      <rect x="96.4" y="4" width="167.2" height="24" rx="8" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Fungal infections of the CVS</text>
+      <g class="zn" data-on="cls"><rect x="6" y="34" width="348" height="30" rx="8"/></g>
+      <text class="lbl" x="180" y="46" text-anchor="middle">Most common: Candida and Aspergillus</text>
+      <text class="lbl s" x="180" y="58" text-anchor="middle">other: Cryptococcus neoformans · Coccidioides immitis · Histoplasma capsulatum</text>
+      <g class="zn" data-on="cls"><rect x="6" y="72" width="84" height="44" rx="8"/></g>
+      <text class="lbl" x="48" y="91" text-anchor="middle">Yeast</text>
+      <text class="lbl s" x="48" y="103" text-anchor="middle">Cryptococcus</text>
+      <g class="zn" data-on="cls cand"><rect x="94" y="72" width="84" height="44" rx="8"/></g>
+      <text class="lbl" x="136" y="91" text-anchor="middle">Yeast-like</text>
+      <text class="lbl s" x="136" y="103" text-anchor="middle">Candida albicans</text>
+      <g class="zn" data-on="cls asp"><rect x="182" y="72" width="84" height="44" rx="8"/></g>
+      <text class="lbl" x="224" y="91" text-anchor="middle">Mold</text>
+      <text class="lbl s" x="224" y="103" text-anchor="middle">Aspergillus</text>
+      <g class="zn" data-on="cls"><rect x="270" y="72" width="84" height="44" rx="8"/></g>
+      <text class="lbl" x="312" y="85.5" text-anchor="middle">Dimorphic</text>
+      <text class="lbl s" x="312" y="97.5" text-anchor="middle">Histoplasma</text>
+      <text class="lbl s" x="312" y="108.5" text-anchor="middle">Coccidioides</text>
+      <g class="zn" data-on="cand"><rect x="6" y="124" width="170" height="132" rx="8"/></g>
+      <text class="lbl" x="91" y="148.5" text-anchor="middle">Candida albicans</text>
+      <text class="lbl s" x="91" y="160.5" text-anchor="middle">normal flora of mucous membranes</text>
+      <text class="lbl s" x="91" y="171.5" text-anchor="middle">germ tubes at 37 C in serum</text>
+      <text class="lbl s" x="91" y="182.5" text-anchor="middle">pseudohyphae in tissue</text>
+      <text class="lbl s" x="91" y="193.5" text-anchor="middle">septicemia: immunocompromised,</text>
+      <text class="lbl s" x="91" y="204.5" text-anchor="middle">cancer, intravenous patients</text>
+      <text class="lbl s" x="91" y="215.5" text-anchor="middle">endocarditis: IV drug abusers</text>
+      <text class="lbl s" x="91" y="226.5" text-anchor="middle">KOH · culture, germ tubes</text>
+      <text class="lbl s" x="91" y="237.5" text-anchor="middle">amphotericin B or fluconazole</text>
+      <g class="zn" data-on="asp"><rect x="184" y="124" width="170" height="132" rx="8"/></g>
+      <text class="lbl" x="269" y="154" text-anchor="middle">Aspergillus (filamentous)</text>
+      <text class="lbl s" x="269" y="166" text-anchor="middle">inhalation of spores (conidia)</text>
+      <text class="lbl s" x="269" y="177" text-anchor="middle">or conidia invade skin, wounds</text>
+      <text class="lbl s" x="269" y="188" text-anchor="middle"></text>
+      <text class="lbl s" x="269" y="199" text-anchor="middle">A. Localized infections</text>
+      <text class="lbl s" x="269" y="210" text-anchor="middle">B. Systemic aspergillosis:</text>
+      <text class="lbl s" x="269" y="221" text-anchor="middle">1 pulmonary</text>
+      <text class="lbl s" x="269" y="232" text-anchor="middle">2 invasive</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="cls">Classification</button><button class="chip sm" data-v="cand">Candida</button><button class="chip sm" data-v="asp">Aspergillus</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-ath" data-cap="Infectious agents in atherosclerosis and causes of dilated cardiomyopathy">
+  <div class="ix" data-ix="hl" data-start="ath">
+    <svg class="map" viewBox="0 0 360 220">
+      <rect x="54.75" y="4" width="250.5" height="24" rx="8" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Infection, atherosclerosis and cardiomyopathy</text>
+      <g class="zn" data-on="ath"><rect x="6" y="36" width="348" height="74" rx="8"/></g>
+      <text class="lbl" x="180" y="59" text-anchor="middle">Infectious agents implicated in atherosclerosis</text>
+      <text class="lbl s" x="180" y="71" text-anchor="middle">Coxsackie B viruses · cytomegalovirus · herpes simplex type 1</text>
+      <text class="lbl s" x="180" y="82" text-anchor="middle">adenovirus · HIV · influenza</text>
+      <text class="lbl s" x="180" y="93" text-anchor="middle">hepatitis A virus · Epstein–Barr virus</text>
+      <g class="zn" data-on="cm"><rect x="6" y="118" width="348" height="96" rx="8"/></g>
+      <text class="lbl" x="180" y="146.5" text-anchor="middle">Cardiomyopathy</text>
+      <text class="lbl s" x="180" y="158.5" text-anchor="middle">progressive impairment of the structure and function</text>
+      <text class="lbl s" x="180" y="169.5" text-anchor="middle">of the muscular walls of the heart chambers</text>
+      <text class="lbl s" x="180" y="180.5" text-anchor="middle">Most common causes of dilated cardiomyopathy:</text>
+      <text class="lbl s" x="180" y="191.5" text-anchor="middle">Coxsackie B (most common viral cause) · HIV · herpes virus type 6</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="ath">Atherosclerosis</button><button class="chip sm" data-v="cm">Cardiomyopathy</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>MICROBIOLOGY · LECTURE 2</small>
+  <h1>Myocarditis and pericarditis</h1>
+  <p>Dr. Amany M. Tawfeik · Medical Microbiology &amp; Immunology department</p>
+  <ul class="toc"><li><a href="#p1">1 Myocarditis</a></li><li><a href="#p2">2 Pericarditis</a></li><li><a href="#p3">3 Coxsackie B and parvovirus B19</a></li><li><a href="#p4">4 Herpesviridae: EBV, CMV, HHV-6</a></li><li><a href="#p5">5 Fungal infections of the cardiovascular system</a></li><li><a href="#p6">6 Atherosclerosis and cardiomyopathy</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Myocarditis</b><span>Definition · causative organisms · pathogenesis · clinical picture · diagnosis · treatment</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="myo" data-cap="Myocarditis: inflammation of the heart muscle">
+  <h2><i>1.1</i>Definition</h2>
+  <p><b>Myocarditis:</b> it is inflammation of the <b>heart muscle</b>.</p>
+  <p>The etiology is thought to be caused by a variety of <b>infectious</b> and <b>non-infectious</b> causes.</p>
+</section>
+
+<section class="rs" data-fig="org" data-v="all">
+  <h2><i>1.2</i>Organisms and the heart (figure on the slide)</h2>
+  <p>The slide shows which organisms infect each part of the heart and the blood:</p>
+  <div class="cards">
+    <div class="card" data-fig="org" data-v="shock"><small>Septic shock</small><i>E. coli</i>, <i>K. pneumoniae</i>, <i>Enterobacter</i>, <i>P. mirabilis</i>, <i>P. aeruginosa</i>, <i>B. fragilis</i>, <i>S. aureus</i>, <i>S. pyogenes</i>, <i>S. agalactiae</i> (neonatal)</div>
+    <div class="card" data-fig="heart" data-v="veg" data-cap="Rheumatic heart disease (S. pyogenes): vegetations on the valves"><small>Rheumatic heart disease</small><i>S. pyogenes</i></div>
+    <div class="card" data-fig="org" data-v="myo"><small>Myocarditis</small>Coxsackievirus type B (viral) · <i>T. cruzi</i> (protozoan) · <i>S. aureus</i> and <i>E. faecalis</i> (complication of endocarditis), <i>C. diphtheriae</i>, <i>B. burgdorferi</i> (bacterial)</div>
+  </div>
+  <p data-fig="heart" data-v="ive" data-cap="Endocarditis: vegetations on the valves"><b>Endocarditis</b></p>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Native valve</th><th>IV drug users (often tricuspid)</th><th>Prosthetic valve</th></tr>
+    <tr data-fig="org" data-v="nat"><td>Viridans streptococci · <i>S. bovis</i> · <i>S. pyogenes</i> · <i>E. faecalis</i> · <i>S. aureus</i> · <i>S. epidermidis</i></td>
+      <td data-fig="heart" data-v="ivdu" data-cap="IV drug users: endocarditis often on the tricuspid valve">Bacterial: <i>S. aureus</i>, streptococci, <i>E. faecalis</i>, <i>P. aeruginosa</i> · Fungal: <i>C. albicans</i></td>
+      <td data-fig="org" data-v="pro">Acute: <i>S. epidermidis</i>, <i>S. aureus</i>, Gram− bacilli, <i>C. albicans</i> · Subacute: streptococci</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="myo" data-v="all" data-cap="Causative organisms of myocarditis">
+  <h2><i>1.3</i>Causative organisms</h2>
+  <div class="cards">
+    <div class="card" data-fig="myo" data-v="bac"><small>Bacterial myocarditis</small><ul><li><b>Staphylococcus, streptococcus</b>: cause myocarditis and may also cause pericarditis</li><li><i>Corynebacterium diphtheriae</i></li><li><i>Borrelia burgdorferi</i> for Lyme disease</li><li><i>Mycobacterium tuberculosis</i></li><li><i>Mycoplasma</i></li><li><i>Treponema pallidum</i> (syphilis)</li></ul></div>
+    <div class="card" data-fig="myo" data-v="vir"><small>Viral pathogens</small><ul><li><b>Enteroviruses including Coxsackie B viruses are the most common cause.</b></li><li>Cytomegalovirus, Epstein–Barr virus, parvovirus B19, herpes virus 6 and influenza have been implicated.</li></ul></div>
+    <div class="card" data-fig="myo" data-v="oth"><small>Other pathogens</small>That have been implicated include various <b>bacteria, fungi, protozoa and helminths</b>.</div>
+    <div class="card" data-fig="myo" data-v="non"><small>Non-infectious causes</small>Include <b>autoimmune disorders</b> such as systemic lupus erythematosus (SLE), Wegener's granulomatosis and giant cell arteritis.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="myo-blood" data-cap="Most commonly the pathogen reaches the heart muscle through the blood">
+  <h2><i>1.4</i>Pathogenesis</h2>
+  <ul class="chain">
+    <li>It occurs most commonly following <b>hematogenous spread</b> of virus or other pathogen to the heart muscle, although <b>direct spread from adjacent structures</b> can occur.</li>
+    <li data-fig="heart" data-v="myo-hf" data-cap="Cardiac dysfunction leading to heart failure">It may result in <b>cardiac dysfunction</b> leading to <b>heart failure</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="myo" data-v="clin">
+  <h2><i>1.5</i>Clinical manifestations</h2>
+  <ul>
+    <li data-fig="heart" data-v="myo-hf">Patients with myocarditis present with <b>signs and symptoms of heart failure</b>.</li>
+    <li data-fig="myo" data-v="clin">Patients may have signs and symptoms of a <b>systemic infection</b> as well (fever, constitutional symptoms).</li>
+    <li>Those with associated <b>pericarditis</b> often have <b>chest pain</b>.</li>
+  </ul>
+  <div class="nb"><b>Symptoms and signs of myocarditis (slide picture):</b> chest pain · joint pain · fatigue.</div>
+</section>
+
+<section class="rs" data-fig="mdx" data-v="dx">
+  <h2><i>1.6</i>Diagnosis</h2>
+  <ul>
+    <li data-fig="mdx" data-v="bx">A <b>definitive diagnosis</b> requires <b>cardiac muscle biopsy</b> revealing myocardial inflammation and necrosis.</li>
+    <li data-fig="mdx" data-v="most">Most cases are diagnosed in a patient presenting with <b>heart failure</b>, <b>cardiac dysfunction on echocardiogram</b> and <b>elevated cardiac enzymes</b>.</li>
+    <li data-fig="mdx" data-v="trop">Cardiac markers, such as <b>troponin</b>, may be elevated, but during which course of the disease process is mostly unknown. Higher levels of troponin likely correlate with more myocardial damage as it is indicative of <b>myonecrosis</b>, but <b>negative values do not rule out the diagnosis</b>.</li>
+    <li data-fig="mdx" data-v="mri"><b>Contrast MRI or nuclear studies</b> can show the extent of inflammation and cellular edema, although this may still be non-specific.</li>
+    <li data-fig="mdx" data-v="tit"><b>Viral antibody titers</b> should also be ordered and should include Coxsackie virus group B, HIV, CMV, Epstein-Barr virus, hepatitis and influenza viruses. Titers will typically <b>increase by four-fold during the acute phase</b> with gradual fall with the progression of the disease process.</li>
+    <li data-fig="mdx" data-v="cbc">Other tests that should be ordered include complete blood count (CBC), erythrocyte sedimentation rate (ESR) and C-reactive protein (CRP). The white count, ESR and CRP may be elevated but are <b>not diagnostic in any way</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="myo" data-v="tx">
+  <h2><i>1.7</i>Treatment</h2>
+  <p>Treatment of the <b>cause</b> of myocarditis if possible, and <b>supportive care</b> is most often given.</p>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Pericarditis</b><span>Definition · causative organisms · pathogenesis · clinical picture · diagnosis · treatment · prevention</span></div></div>
+
+<section class="rs" data-fig="peri" data-v="all">
+  <h2><i>2.1</i>Definition and causative organisms</h2>
+  <p><b>Pericarditis</b> is inflammation of the <b>pericardium</b>, which can be due to <b>infection, autoimmune diseases, trauma or malignancy</b>.</p>
+  <div class="cards">
+    <div class="card" data-fig="peri" data-v="pv"><small>Viral infections</small><b>Coxsackie virus</b> and <b>echovirus</b> are most common.</div>
+    <div class="card" data-fig="peri" data-v="pb"><small>Bacteria</small><i>Staph. aureus</i> and <i>Strept. pneumoniae</i> are most common.</div>
+    <div class="card" data-fig="peri" data-v="ptb"><small>Mycobacterium tuberculosis</small>One of the most common infectious causes of pericarditis <b>worldwide</b>.</div>
+    <div class="card" data-fig="peri" data-v="pf"><small>Fungi</small>Such as <i>Histoplasma capsulatum</i> and <i>Coccidioides immitis</i> can cause pericarditis, which clinically presents similarly to <b>tuberculosis pericarditis</b>.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="peri" data-v="route">
+  <h2><i>2.2</i>Pathogenesis</h2>
+  <p>Pathogens reach the pericardium by either:</p>
+  <ul>
+    <li><b>Hematogenous spread</b> through the blood, or <b>direct spread from adjacent intrathoracic structures</b>, or, rarely,</li>
+    <li><b>Directly from infected myocardium.</b></li>
+  </ul>
+  <ul class="chain"><li data-fig="peri" data-v="eff">Inflammation of the pericardium</li><li data-fig="peri" data-v="eff">→ can result in the formation of <b>pericardial effusion</b>.</li></ul>
+</section>
+
+<section class="rs" data-fig="peri" data-v="pcl">
+  <h2><i>2.3</i>Clinical manifestations</h2>
+  <p><b>Chest pain</b> is the most common manifestation of pericarditis. Pain often <b>worsens with inspiration or coughing</b>.</p>
+</section>
+
+<section class="rs" data-fig="peri" data-v="pdx">
+  <h2><i>2.4</i>Diagnosis, treatment and prevention</h2>
+  <div class="cards">
+    <div class="card" data-fig="peri" data-v="pdx"><small>Diagnosis</small><ul><li><b>Culture of pericardial fluid or pericardial tissue</b> may reveal causative bacteria.</li><li>Viruses are <b>rarely isolated</b>.</li></ul></div>
+    <div class="card" data-fig="peri" data-v="ptx"><small>Treatment</small><ul><li>It is <b>dependent on the pathogen</b>.</li><li>Most viral etiologies are treated with <b>symptomatic management and supportive care</b>.</li><li>Bacterial, mycobacterial and fungal infections will require <b>directed antimicrobial therapy</b>.</li></ul></div>
+    <div class="card" data-fig="peri" data-v="ppx"><small>Prevention</small><ul><li><b>Immunization against <i>Strept. pneumoniae</i></b> may be effective.</li><li>Treatment of early or latent stages of infections (e.g. <b>tuberculosis</b>) may prevent development of pericarditis in some cases.</li></ul></div>
+  </div>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Coxsackie B and parvovirus B19</b><span>Picornaviridae · Parvoviridae</span></div></div>
+
+<section class="rs" data-fig="vir" data-v="cox">
+  <h2><i>3.1</i>Picornaviridae: Coxsackie B</h2>
+  <p><b>Viruses of medical importance:</b> Coxsackie B</p>
+  <div class="cards">
+    <div class="card" data-fig="vir" data-v="ctr"><small>Transmission</small>Fecal-oral</div>
+    <div class="card" data-fig="vir" data-v="ctr"><small>Pathogenesis</small>Fecal-oral spread with potential for <b>dissemination to other organs</b>; often <b>asymptomatic with viral shedding</b>.</div>
+    <div class="card" data-fig="vir" data-v="cdis"><small>Diseases</small><ul><li><b>Bornholm disease</b> (devil's grip): sudden sharp pain on one side of the chest</li><li>Aseptic meningitis</li><li>Severe systemic disease of newborns</li><li data-fig="heart" data-v="myo-arr" data-cap="Coxsackie B myocarditis (arrhythmia)"><b>Myocarditis (arrhythmia)</b></li></ul></div>
+    <div class="card" data-fig="vir" data-v="cdx"><small>Diagnosis</small>Virus isolation from <b>throat, stool or CSF</b>.</div>
+    <div class="card" data-fig="vir" data-v="ctx"><small>Treatment / prevention</small>No specific / <b>hand washing</b></div>
+  </div>
+  <div class="nb" data-fig="vir" data-v="cdx"><b>Slide picture:</b> fixed cell culture slide showing <b>CPE of enterovirus</b>, e.g. coxsackie and polio (<b>cell rounding and shrinking, nuclear pyknosis and cell destruction</b>).</div>
+</section>
+
+<section class="rs" data-fig="vir" data-v="b19">
+  <h2><i>3.2</i>Parvoviridae: B19</h2>
+  <div class="cards">
+    <div class="card" data-fig="vir" data-v="bvir"><small>Virus characteristics</small><b>ssDNA</b> virus, linear, <b>naked</b>, icosahedral. Virus of medical importance: <b>B19</b>.</div>
+    <div class="card" data-fig="vir" data-v="bvir"><small>Reservoir · transmission</small>Reservoir: <b>human respiratory tract</b>. Transmission: respiratory route, fomites, vertical transmission.</div>
+    <div class="card" data-fig="vir" data-v="bpath"><small>Pathogenesis</small>B19 infects <b>immature (cycling) erythroid progenitor cells</b>, causing cell lysis; the resulting anemia is only clinically significant in patients with <b>sickle-cell anemia</b>, and may result in <b>aplastic crisis</b>.</div>
+  </div>
+  <p><b>Diseases</b></p>
+  <div class="cards">
+    <div class="card" data-fig="vir" data-v="bfif"><small>Children / adults (school-aged child)</small><ul><li><b>Fifth disease, erythema infectiosum, slapped cheek fever:</b> 7−10 day incubation; nonspecific "flu-like" symptoms followed by raised, indurated facial rash; rash and arthralgias (mostly adults) are due to <b>immune complexes</b> in skin and joints</li><li data-fig="heart" data-v="myo" data-cap="B19 can cause myocarditis"><b>Myocarditis</b></li></ul></div>
+    <div class="card" data-fig="vir" data-v="bfet"><small>Pregnant woman with flu-like symptoms → fetus</small><ul><li>Severe anemia</li><li>Congestive heart failure</li><li>Hydrops fetalis</li><li>Spontaneous abortion</li></ul></div>
+  </div>
+  <p data-fig="vir" data-v="bdx"><b>Diagnosis:</b> serology and molecular analysis. <b>Treatment:</b> supportive care.</p>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Herpesviridae</b><span>Family features · EBV · CMV · HHV-6</span></div></div>
+
+<section class="rs" data-fig="herp" data-v="fam">
+  <h2><i>4.1</i>Herpesviridae</h2>
+  <div class="cards">
+    <div class="card"><small>Virus characteristics</small><ul><li>Large <b>dsDNA</b>, <b>enveloped</b>, icosahedral</li><li>Derives envelope from <b>nuclear membrane</b></li><li><b>Intranuclear inclusion bodies</b></li><li>Establishes <b>latency</b></li></ul></div>
+    <div class="card"><small>Viruses of medical importance</small><ul><li data-fig="herp" data-v="ebv">Epstein-Barr virus (EBV)</li><li data-fig="herp" data-v="cmv">Cytomegalovirus (CMV)</li><li data-fig="herp" data-v="hhv">Human herpesvirus 6 (HHV-6)</li></ul></div>
+  </div>
+  <p><b>Reservoir:</b> humans. <b>Transmission:</b> saliva, sexual, parenteral, in utero.</p>
+</section>
+
+<section class="rs" data-fig="herp" data-v="ebv">
+  <h2><i>4.2</i>Epstein-Barr virus (EBV)</h2>
+  <p><b>Pathogenesis</b></p>
+  <ul class="chain">
+    <li data-fig="herp" data-v="ebp">Virus infects <b>nasopharyngeal epithelial cells, salivary and lymphoid tissues</b></li>
+    <li data-fig="herp" data-v="ebp">→ <b>latent infection of B cells</b></li>
+    <li data-fig="herp" data-v="ebp">→ results in production of <b>atypical reactive T cells (Downey cells)</b>, which may constitute <b>up to 70% of WBC count</b></li>
+  </ul>
+  <ul><li data-fig="herp" data-v="ebp"><b>Heterophile antibodies</b> are produced (due to B cell mitogenesis).</li></ul>
+  <p><b>Diseases</b></p>
+  <ul data-fig="herp" data-v="ebd">
+    <li><b>Infectious mononucleosis</b> or glandular fever, "kissing disease": fatigue, fever, sore throat, lymphadenopathy, splenomegaly; latency in B cells.</li>
+    <li><b>Lymphoproliferative disease:</b> occurs in immunocompromised patients; T cells can't control B-cell growth.</li>
+    <li><b>Hairy oral leukoplakia:</b> hyperproliferation of lingual epithelial cells; occurs in AIDS patients.</li>
+  </ul>
+  <p data-fig="herp" data-v="ebd"><b>Malignancies</b></p>
+  <ul data-fig="herp" data-v="ebd">
+    <li><b>Burkitt lymphoma:</b> cancer of the maxilla, mandible, abdomen; Africa; malaria cofactor; AIDS patients.</li>
+    <li><b>Nasopharyngeal carcinoma:</b> Asia (most common cancer in southern China); tumor cells of epithelial origin.</li>
+    <li><b>Hodgkin and non-Hodgkin lymphoma.</b></li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="herp" data-v="ebx">
+  <h2><i>4.3</i>Laboratory diagnosis of infectious mononucleosis (IM)</h2>
+  <ul>
+    <li><b>Blood picture:</b> increased leucocytic count (25,000/cm), absolute lymphocytosis, monocytosis and atypical lymphocytes.</li>
+    <li><b>Detection of EBV antigen</b> in patients' materials, i.e. peripheral lymphocytes, saliva, throat washings or lymphoid tissues, by <b>DNA hybridization and PCR</b> tests.</li>
+    <li><b>Detection of heterophile antibodies</b> by <b>Paul Bunnell test</b> or <b>monospot test</b>.</li>
+  </ul>
+  <div class="nb">B-cells transformed by EBV produce antibodies which <b>agglutinate sheep red blood cells</b> (heterophile antibodies). This is the basis of the <b>Paul Bunnell test (tube agglutination)</b> or the <b>monospot test (slide agglutination)</b>.</div>
+</section>
+
+<section class="rs" data-fig="herp" data-v="cmv">
+  <h2><i>4.4</i>Cytomegalovirus (CMV)</h2>
+  <p data-fig="herp" data-v="cmp"><b>Pathogenesis:</b> CMV infects <b>salivary gland epithelial cells</b> and establishes a persistent infection in fibroblasts, epithelial cells and macrophages; <b>latency in mononuclear cells</b>.</p>
+  <div class="cards">
+    <div class="card" data-fig="herp" data-v="cmd"><small>Disease</small><ul><li><b>Mononucleosis</b> (children and adults): <b>heterophile-negative</b> mononucleosis</li><li>Immunocompromised patients</li><li><b>Interstitial pneumonitis</b> to severe systemic infection (due to reactivation in transplanted organ or AIDS patient)</li></ul></div>
+    <div class="card" data-fig="herp" data-v="cmx"><small>Diagnosis</small><ul><li><b>Owl-eye inclusion</b> ("sight-o-megalo-virus") in biopsy material and urine</li><li>Basophilic intranuclear inclusions</li><li>Serology, DNA detection, virus culture</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="herp" data-v="hhv">
+  <h2><i>4.5</i>Human herpesvirus 6 (HHV-6)</h2>
+  <div class="cards">
+    <div class="card" data-fig="herp" data-v="hhp"><small>Reservoir · transmission</small>Reservoir: humans. Transmission: <b>respiratory droplets</b>.</div>
+    <div class="card" data-fig="herp" data-v="hhp"><small>Pathogenesis</small>Replicates in <b>peripheral blood mononuclear cells</b>.</div>
+    <div class="card" data-fig="herp" data-v="hhd"><small>Disease</small><b>Roseola</b> (infant): fever for <b>3−5 days</b> followed by <b>lacy body rash</b>.</div>
+  </div>
+  <p data-fig="herp" data-v="hhc">Infection has been reported to cause <b>cardiac complications</b> in both the immunocompromised and the immunocompetent, including:</p>
+  <ul>
+    <li data-fig="heart" data-v="myo" data-cap="HHV-6: myocarditis">Myocarditis</li>
+    <li data-fig="heart" data-v="hhv-dcm" data-cap="HHV-6: dilated cardiomyopathy">Dilated cardiomyopathy</li>
+    <li data-fig="heart" data-v="hhv-tach" data-cap="HHV-6: sinus tachycardia (fast impulses from the SA node)">Sinus tachycardia</li>
+    <li data-fig="heart" data-v="hhv-lv" data-cap="HHV-6: &quot;idiopathic&quot; left ventricle dysfunction">"Idiopathic" left ventricle dysfunction</li>
+  </ul>
+  <p data-fig="herp" data-v="hhc"><b>Diagnosis:</b> clinical. <b>Treatment:</b> symptomatic.</p>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Fungal infections of the cardiovascular system</b><span>Classification · Candida · Aspergillus</span></div></div>
+
+<section class="rs" data-fig="fun" data-v="cls">
+  <h2><i>5.1</i>Fungi of the cardiovascular system</h2>
+  <ul>
+    <li><b>A. The most common fungi:</b> <i>Candida</i> and <i>Aspergillus</i>.</li>
+    <li><b>Other fungi:</b> <i>Cryptococcus neoformans</i>, <i>Coccidioides immitis</i> and <i>Histoplasma capsulatum</i>.</li>
+  </ul>
+  <p>The same slide adds: <b>B. Non-infectious causes</b> include autoimmune disorders.</p>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Yeast</th><th>Yeast like</th><th>Mold</th><th>Dimorphic fungi</th></tr>
+    <tr><td><i>Cryptococcus</i></td><td data-fig="fun" data-v="cand"><i>Candida albicans</i></td><td data-fig="fun" data-v="asp"><i>Aspergillus</i></td><td><i>Histoplasma capsulatum</i> · <i>Coccidioides immitis</i></td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="fun" data-v="cand">
+  <h2><i>5.2</i>Opportunistic fungi: <i>Candida albicans</i> (and other species of <i>Candida</i>)</h2>
+  <ul>
+    <li><b>Yeast like</b>, endogenous to our mucous membrane normal flora.</li>
+    <li><i>C. albicans</i> yeasts form <b>germ tubes at 37 °C in serum</b> and <b>pseudohyphae</b> when it invades tissues (nonpathogenic <i>Candida</i> do not).</li>
+  </ul>
+  <p><b>Diseases / predisposing conditions</b></p>
+  <ul>
+    <li><b>Septicemia</b> (with endophthalmitis and macronodular skin lesions) / immunocompromised, cancer and intravenous patients.</li>
+    <li data-fig="heart" data-v="ive" data-cap="Candida endocarditis: vegetations on the valves"><b>Endocarditis</b> (with transient septicemias) / <b>intravenous drug abusers</b>.</li>
+  </ul>
+  <p data-fig="fun" data-v="cand"><b>Diagnosis</b> is made with <b>KOH</b> (pseudohyphae, budding yeasts) and septicemia (culture, lab identification: biochemical tests / formation of germ tubes). <b>Treatment</b> is <b>amphotericin B or fluconazole</b> for disseminated disease.</p>
+</section>
+
+<section class="rs" data-fig="fun" data-v="asp">
+  <h2><i>5.3</i>Opportunistic fungi: filamentous fungi (aspergillosis)</h2>
+  <p>Infection occurs by <b>inhalation of the spores (conidia)</b>, or conidia colonize and then invade skin or wounds.</p>
+  <p>It causes the following clinical conditions:</p>
+  <ol type="A">
+    <li><b>Localized infections</b></li>
+    <li><b>Systemic aspergillosis</b><ol><li>Pulmonary aspergillosis</li><li>Invasive aspergillosis</li></ol></li>
+  </ol>
+</section>
+
+<div class="part" id="p6"><div class="n">06</div><div><small>PART 06</small><b>Atherosclerosis and cardiomyopathy</b><span>Infectious agents in atherosclerosis · causes of dilated cardiomyopathy</span></div></div>
+
+<section class="rs" data-fig="ath" data-v="ath">
+  <h2><i>6.1</i>Infectious agents implicated in atherosclerosis</h2>
+  <ul>
+    <li>Coxsackie B viruses</li><li>Cytomegalovirus</li><li>Herpes simplex type 1 virus</li><li>Adenovirus</li><li>Human immunodeficiency virus (HIV)</li><li>Influenza</li><li>Hepatitis A virus</li><li>Epstein–Barr virus</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="cm" data-cap="Dilated cardiomyopathy: thinned, weakened walls (the slide's picture compares it with a normal heart)">
+  <h2><i>6.2</i>Cardiomyopathy</h2>
+  <p data-fig="ath" data-v="cm"><b>Cardiomyopathy</b> refers to <b>progressive impairment of the structure and function of the muscular walls</b> of the heart chambers.</p>
+  <p>Most common causes of <b>dilated cardiomyopathy</b> are:</p>
+  <ul>
+    <li data-fig="heart" data-v="cm"><b>Coxsackie B virus</b> is the most common cause of viral cardiomyopathy</li>
+    <li>HIV</li>
+    <li>Herpes virus type 6</li>
+  </ul>
+  <p data-fig="heart" data-v="n" data-cap="A normal heart, for comparison">The slide's picture compares a <b>cardiomyopathic</b> heart (thinned and weakened walls) with a <b>normal</b> one.</p>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

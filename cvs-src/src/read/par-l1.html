@@ -1,0 +1,426 @@
+<!-- Parasitology L1 · Parasites affecting the cardiovascular system (Trypanosoma cruzi, Chagas disease). Source: "CVS parasites final -Quality.pdf" (Medicine 2025 › Semester 3 › CVS), Dr. Ghada Abdel Rahman Saad. Reading-book format (see cvs-src/AUTHORING_READER.md). -->
+<div id="figs">
+<div class="fig" id="f-forms" data-cap="Morphological forms of Trypanosoma cruzi">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 196">
+      <rect x="95" y="6" width="170" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Forms of Trypanosoma cruzi</text>
+      <g class="zn" data-on="vert all"><rect x="6" y="40" width="170" height="16" rx="6"/></g>
+      <g class="zn" data-on="inv all"><rect x="184" y="40" width="170" height="16" rx="6"/></g>
+      <g class="zn" data-on="try vert all"><rect x="6" y="62" width="82" height="128" rx="8"/></g>
+      <g class="zn" data-on="ama vert all"><rect x="94" y="62" width="82" height="128" rx="8"/></g>
+      <g class="zn" data-on="epi inv all"><rect x="184" y="62" width="82" height="128" rx="8"/></g>
+      <g class="zn" data-on="meta inv all"><rect x="272" y="62" width="82" height="128" rx="8"/></g>
+      <text class="lbl s" x="91" y="51" text-anchor="middle">Vertebrate host (man, animals)</text>
+      <text class="lbl s" x="269" y="51" text-anchor="middle">Invertebrate host (winged bug)</text>
+      <text class="lbl" x="47" y="78" text-anchor="middle">Trypomastigote</text>
+      <text class="lbl s" x="47" y="94" text-anchor="middle">C or U-shaped</text><text class="lbl s" x="47" y="104" text-anchor="middle">one form</text><text class="lbl s" x="47" y="114" text-anchor="middle">(monomorphic)</text>
+      <text class="lbl s" x="47" y="130" text-anchor="middle">extracellular:</text><text class="lbl s" x="47" y="140" text-anchor="middle">blood, tissue fluids</text>
+      <text class="lbl" x="47" y="160" text-anchor="middle">Diagnostic</text><text class="lbl s" x="47" y="171" text-anchor="middle">in blood film</text>
+      <text class="lbl" x="135" y="78" text-anchor="middle">Amastigote</text>
+      <text class="lbl s" x="135" y="94" text-anchor="middle">round or oval, 2–6 µm</text><text class="lbl s" x="135" y="104" text-anchor="middle">no free flagellum</text>
+      <text class="lbl s" x="135" y="120" text-anchor="middle">intracellular: heart,</text><text class="lbl s" x="135" y="130" text-anchor="middle">skeletal ms, brain,</text><text class="lbl s" x="135" y="140" text-anchor="middle">nerve ganglia, GIT</text>
+      <text class="lbl" x="135" y="160" text-anchor="middle">Diagnostic</text><text class="lbl s" x="135" y="171" text-anchor="middle">in tissue biopsy</text>
+      <text class="lbl" x="225" y="78" text-anchor="middle">Epimastigote</text>
+      <text class="lbl s" x="225" y="94" text-anchor="middle">in the bug's midgut</text><text class="lbl s" x="225" y="104" text-anchor="middle">multiplies and</text><text class="lbl s" x="225" y="114" text-anchor="middle">differentiates</text>
+      <text class="lbl" x="225" y="160" text-anchor="middle">Develops on</text><text class="lbl s" x="225" y="171" text-anchor="middle">NNN culture</text>
+      <text class="lbl" x="313" y="78" text-anchor="middle">Metacyclic</text><text class="lbl" x="313" y="89" text-anchor="middle">trypomastigote</text>
+      <text class="lbl s" x="313" y="104" text-anchor="middle">in the hindgut</text><text class="lbl s" x="313" y="114" text-anchor="middle">leaves with feces</text>
+      <text class="lbl" x="313" y="160" text-anchor="middle">Infective stage</text><text class="lbl s" x="313" y="171" text-anchor="middle">to humans</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All forms</button><button class="chip sm" data-v="vert">In man</button><button class="chip sm" data-v="inv">In the bug</button></div>
+    <div class="chips"><button class="chip sm" data-v="try">Trypomastigote</button><button class="chip sm" data-v="ama">Amastigote</button><button class="chip sm" data-v="epi">Epimastigote</button><button class="chip sm" data-v="meta">Metacyclic</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-cycle" data-cap="Life cycle of T. cruzi, live · tap a station or press Next">
+  <div class="ix" data-ix="cvs_misc_cruzi">
+    <div class="cap"><span>Live · tap a station or press Next</span><em data-k="n"></em></div>
+    <canvas class="plot" style="aspect-ratio:1/.78;background:#fbf7ef;cursor:pointer"></canvas>
+    <div class="row" style="justify-content:center"><button class="btn gh" data-a="prev">← Back</button><button class="btn" data-a="next">Next stage →</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">[
+["The bug feeds","bug feces near the bite","Infected winged bug releases <b>metacyclic trypomastigotes</b> (infective stage) in its feces near the site of the bite wound while taking its blood meal.","feces","h","inf"],
+["Entry into man","bite wound · conjunctiva","Trypomastigotes enter the host through the wound or through intact mucosal membranes such as the conjunctiva.","entry","h",""],
+["Into the cells","amastigotes in cells","Inside the host, the trypomastigotes invade cells where they differentiate into intracellular <b>amastigotes</b>.","amas","h","dx"],
+["Multiply and leave","asexual reproduction","Amastigotes undergo asexual reproduction, differentiate into trypomastigotes and are released into the circulation.","burst","h",""],
+["In the blood","trypomastigote in blood","Trypomastigotes infect cells from a variety of tissues and transform into amastigotes in new infection sites. Bloodstream trypomastigotes <b>do not replicate</b>.","tryp","h","dx"],
+["The bug's blood meal","bug ingests them","Trypomastigotes are ingested by the bug while it takes its blood meal from an infected host.","meal","b",""],
+["Midgut","epimastigotes multiply","The ingested trypomastigotes transform into <b>epimastigotes</b> in the vector's midgut, where they multiply and differentiate.","epi","b",""],
+["Hindgut","metacyclic forms","They differentiate into infective <b>metacyclic trypomastigotes</b> in the hindgut (posterior station development) and leave the insect with the feces.","meta","b","inf"]
+]</script>
+  </div>
+</div>
+
+<div class="fig" id="f-lc" data-cap="Life cycle of T. cruzi: man and the winged bug">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 262">
+      <defs><marker id="pr1" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#5b6375"/></marker></defs>
+      <rect x="100" y="6" width="160" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Life cycle of T. cruzi</text>
+      <text class="lbl" x="95" y="48" text-anchor="middle">Man · definitive host</text>
+      <text class="lbl" x="274" y="48" text-anchor="middle">Winged bug · vector</text>
+      <g class="zn" data-on="h1 man all"><rect x="8" y="56" width="174" height="30" rx="8"/></g>
+      <g class="zn" data-on="h2 man all"><rect x="8" y="94" width="174" height="30" rx="8"/></g>
+      <g class="zn" data-on="h3 man all"><rect x="8" y="132" width="174" height="30" rx="8"/></g>
+      <g class="zn" data-on="h4 man all"><rect x="8" y="170" width="174" height="30" rx="8"/></g>
+      <g class="zn" data-on="h5 man all"><rect x="8" y="208" width="174" height="30" rx="8"/></g>
+      <g class="zn" data-on="b4 bug all"><rect x="198" y="56" width="154" height="30" rx="8"/></g>
+      <g class="zn" data-on="b3 bug all"><rect x="198" y="106" width="154" height="30" rx="8"/></g>
+      <g class="zn" data-on="b2 bug all"><rect x="198" y="157" width="154" height="30" rx="8"/></g>
+      <g class="zn" data-on="b1 bug all"><rect x="198" y="208" width="154" height="30" rx="8"/></g>
+      <path d="M95 86V93M95 124V131M95 162V169M95 200V207M275 208V188M275 157V137M275 106V87" stroke="#5b6375" stroke-width="1.1" fill="none" marker-end="url(#pr1)"/>
+      <path d="M198 71H184" stroke="#5b6375" stroke-width="1.3" fill="none" marker-end="url(#pr1)"/>
+      <path d="M182 223H196" stroke="#5b6375" stroke-width="1.3" fill="none" marker-end="url(#pr1)"/>
+      <text class="lbl s" x="190" y="66" text-anchor="middle">feces</text>
+      <text class="lbl s" x="190" y="248" text-anchor="middle">blood meal</text>
+      <text class="lbl" x="95" y="69" text-anchor="middle">1 Metacyclic trypomastigotes</text><text class="lbl s" x="95" y="80" text-anchor="middle">enter via bite wound or conjunctiva</text>
+      <text class="lbl" x="95" y="107" text-anchor="middle">2 Invade cells</text><text class="lbl s" x="95" y="118" text-anchor="middle">→ intracellular amastigotes</text>
+      <text class="lbl" x="95" y="145" text-anchor="middle">3 Amastigotes multiply (asexual)</text><text class="lbl s" x="95" y="156" text-anchor="middle">→ trypomastigotes → circulation</text>
+      <text class="lbl" x="95" y="183" text-anchor="middle">4 Infect cells of many tissues</text><text class="lbl s" x="95" y="194" text-anchor="middle">→ amastigotes at new sites</text>
+      <text class="lbl" x="95" y="221" text-anchor="middle">5 Blood trypomastigotes</text><text class="lbl s" x="95" y="232" text-anchor="middle">do not replicate</text>
+      <text class="lbl" x="275" y="69" text-anchor="middle">4 Hindgut: metacyclic</text><text class="lbl s" x="275" y="80" text-anchor="middle">trypomastigotes → feces</text>
+      <text class="lbl" x="275" y="119" text-anchor="middle">3 Multiply, differentiate</text><text class="lbl s" x="275" y="130" text-anchor="middle">in the midgut</text>
+      <text class="lbl" x="275" y="170" text-anchor="middle">2 Midgut</text><text class="lbl s" x="275" y="181" text-anchor="middle">→ epimastigotes</text>
+      <text class="lbl" x="275" y="221" text-anchor="middle">1 Bug ingests</text><text class="lbl s" x="275" y="232" text-anchor="middle">trypomastigotes (blood meal)</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Whole cycle</button><button class="chip sm" data-v="man">In man</button><button class="chip sm" data-v="bug">In the bug</button></div>
+    <div class="chips"><button class="chip sm" data-v="h1">Man 1</button><button class="chip sm" data-v="h2">2</button><button class="chip sm" data-v="h3">3</button><button class="chip sm" data-v="h4">4</button><button class="chip sm" data-v="h5">5</button><button class="chip sm" data-v="b1">Bug 1</button><button class="chip sm" data-v="b2">2</button><button class="chip sm" data-v="b3">3</button><button class="chip sm" data-v="b4">4</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-dis" data-cap="American trypanosomiasis (Chagas disease)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 238">
+      <defs><marker id="pr2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#5b6375"/></marker></defs>
+      <rect x="70" y="6" width="220" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Chagas disease (American trypanosomiasis)</text>
+      <g class="zn" data-on="mode all"><rect x="6" y="40" width="348" height="42" rx="8"/></g>
+      <g class="zn" data-on="acute all"><rect x="6" y="94" width="170" height="70" rx="8"/></g>
+      <g class="zn" data-on="chr all"><rect x="184" y="94" width="170" height="70" rx="8"/></g>
+      <g class="zn" data-on="heart chr all"><rect x="6" y="182" width="170" height="50" rx="8"/></g>
+      <g class="zn" data-on="git chr all"><rect x="184" y="182" width="170" height="50" rx="8"/></g>
+      <path d="M180 82V92M269 164V172H91V180M269 172V180" stroke="#5b6375" stroke-width="1.1" fill="none"/>
+      <text class="lbl" x="180" y="54" text-anchor="middle">Mode of infection · infective stage: metacyclic trypomastigote</text>
+      <text class="lbl s" x="180" y="66" text-anchor="middle">1 Contamination of bite wound by bug feces · 2 Blood transfusion</text>
+      <text class="lbl s" x="180" y="76" text-anchor="middle">3 Congenital · 4 Organ transplantation · IP 10–30 days</text>
+      <text class="lbl" x="91" y="108" text-anchor="middle">Acute stage · children</text>
+      <text class="lbl s" x="91" y="121" text-anchor="middle">fever, headache, malaise</text><text class="lbl s" x="91" y="131" text-anchor="middle">lymphadenopathy · mild HSM</text>
+      <text class="lbl s" x="91" y="141" text-anchor="middle">chagoma (&lt;50%) · Romana's sign</text><text class="lbl s" x="91" y="151" text-anchor="middle">rarely myocarditis or</text><text class="lbl s" x="91" y="160" text-anchor="middle">meningoencephalitis</text>
+      <text class="lbl" x="269" y="108" text-anchor="middle">Chronic stage · adults</text>
+      <text class="lbl s" x="269" y="121" text-anchor="middle">60–80%: asymptomatic, 10–30 yrs</text><text class="lbl s" x="269" y="131" text-anchor="middle">seropositive, no parasitemia</text>
+      <text class="lbl s" x="269" y="141" text-anchor="middle">parasites hidden: heart, digestive</text><text class="lbl s" x="269" y="151" text-anchor="middle">20–40%: life-threatening</text><text class="lbl s" x="269" y="160" text-anchor="middle">complications</text>
+      <text class="lbl" x="91" y="197" text-anchor="middle">Heart</text>
+      <text class="lbl s" x="91" y="210" text-anchor="middle">Dilated cardiomyopathy (10–30%)</text><text class="lbl s" x="91" y="221" text-anchor="middle">arrhythmia · conduction defects · CHF</text>
+      <text class="lbl" x="269" y="197" text-anchor="middle">GIT</text>
+      <text class="lbl s" x="269" y="210" text-anchor="middle">megaoesophagus · megacolon</text><text class="lbl s" x="269" y="221" text-anchor="middle">dysphagia · weight loss</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Whole disease</button><button class="chip sm" data-v="mode">Infection</button><button class="chip sm" data-v="acute">Acute</button><button class="chip sm" data-v="chr">Chronic</button><button class="chip sm" data-v="heart">Heart</button><button class="chip sm" data-v="git">GIT</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"par-musc":{"p":{},"c":[[.05,-.05,0],1.36,.16,.10],"l":[["Cardiac muscle: amastigotes inside the cells",[.55,-.35,-.05],[.26,-.34]],["Right ventricular muscle",[-.56,-.36,0],[-.30,-.40]]]},
+"par-myo":{"p":{},"rate":.8,"c":[[.05,-.05,0],1.36,.16,.10],"l":[["Acute stage, rarely: severe myocarditis",[.55,-.35,-.05],[.26,-.36]]]},
+"par-dcm":{"p":{"lvd":1,"rvd":.8},"c":[[.0,-.05,0],1.42,.08,.08],"l":[["Dilated left ventricle",[.55,-.35,-.05],[.30,-.36]],["Dilated right ventricle",[-.56,-.36,0],[-.30,-.40]]]},
+"par-cond":{"p":{"lvd":1,"rvd":.8,"cond":1},"rate":2.2,"c":[[-.02,-.05,0],1.34,-.18,.06],"l":[["Arrhythmia · conduction defects",[-.11,.10,.03],[-.30,.34]],["Dilated ventricles",[.55,-.35,-.05],[.30,-.36]]]},
+"par-chf":{"p":{"lvd":1,"rvd":.8},"rate":.85,"c":[[.0,-.05,0],1.42,.08,.08],"l":[["Congestive heart failure",[.55,-.35,-.05],[.30,-.36]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-dx" data-cap="Diagnosis of Chagas disease">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 214">
+      <rect x="100" y="6" width="160" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Diagnosis</text>
+      <g class="zn" data-on="cl all"><rect x="6" y="40" width="96" height="168" rx="8"/></g>
+      <rect x="108" y="40" width="156" height="168" rx="8" fill="#f6f7fb" stroke="#c9d1df"/>
+      <g class="zn" data-on="dir lab all"><rect x="112" y="58" width="148" height="100" rx="6"/></g>
+      <g class="zn" data-on="xeno dir lab all"><rect x="116" y="133" width="140" height="20" rx="5"/></g>
+      <g class="zn" data-on="ind lab all"><rect x="112" y="164" width="148" height="40" rx="6"/></g>
+      <g class="zn" data-on="img all"><rect x="270" y="40" width="84" height="168" rx="8"/></g>
+      <text class="lbl" x="54" y="56" text-anchor="middle">A · Clinical</text>
+      <text class="lbl s" x="54" y="74" text-anchor="middle">living in or visited</text><text class="lbl s" x="54" y="84" text-anchor="middle">an endemic area</text>
+      <text class="lbl s" x="54" y="98" text-anchor="middle">painless insect bite</text>
+      <text class="lbl s" x="54" y="112" text-anchor="middle">clinical signs</text><text class="lbl s" x="54" y="122" text-anchor="middle">and symptoms</text>
+      <text class="lbl" x="186" y="52" text-anchor="middle">B · Laboratory</text>
+      <text class="lbl" x="186" y="70" text-anchor="middle">I · Direct</text>
+      <text class="lbl s" x="186" y="83" text-anchor="middle">1 Giemsa blood film → trypomastigote</text>
+      <text class="lbl s" x="186" y="95" text-anchor="middle">2 Biopsy, aspirate → amastigote</text>
+      <text class="lbl s" x="186" y="107" text-anchor="middle">3 NNN culture → epimastigote</text>
+      <text class="lbl s" x="186" y="119" text-anchor="middle">4 Animal inoculation</text>
+      <text class="lbl s" x="186" y="146" text-anchor="middle">5 Xenodiagnosis (chronic, low level)</text>
+      <text class="lbl" x="186" y="179" text-anchor="middle">II · Indirect (immunodiagnosis)</text>
+      <text class="lbl s" x="186" y="193" text-anchor="middle">ELISA · IHAT · IFA</text>
+      <text class="lbl" x="312" y="56" text-anchor="middle">C · Imaging</text>
+      <text class="lbl s" x="312" y="74" text-anchor="middle">Chest X-ray</text><text class="lbl s" x="312" y="88" text-anchor="middle">Echocardiogram</text><text class="lbl s" x="312" y="102" text-anchor="middle">ECG</text>
+      <text class="lbl s" x="312" y="116" text-anchor="middle">Barium enema</text><text class="lbl s" x="312" y="126" text-anchor="middle">(megacolon)</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All methods</button><button class="chip sm" data-v="cl">Clinical</button><button class="chip sm" data-v="lab">Laboratory</button><button class="chip sm" data-v="img">Imaging</button></div>
+    <div class="chips"><button class="chip sm" data-v="dir">Direct</button><button class="chip sm" data-v="xeno">Xenodiagnosis</button><button class="chip sm" data-v="ind">Indirect</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-rx" data-cap="Treatment, prevention and control">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 214">
+      <rect x="90" y="6" width="180" height="26" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Treatment · prevention</text>
+      <g class="zn" data-on="rx all"><rect x="6" y="40" width="170" height="80" rx="8"/></g>
+      <g class="zn" data-on="nochr all"><rect x="184" y="40" width="170" height="80" rx="8"/></g>
+      <g class="zn" data-on="end all"><rect x="6" y="128" width="170" height="80" rx="8"/></g>
+      <g class="zn" data-on="non all"><rect x="184" y="128" width="170" height="80" rx="8"/></g>
+      <text class="lbl" x="91" y="56" text-anchor="middle">Treat: acute, congenital,</text><text class="lbl" x="91" y="67" text-anchor="middle">immunosuppressed</text>
+      <text class="lbl s" x="91" y="84" text-anchor="middle">Benznidazole · Nifurtimox</text>
+      <text class="lbl s" x="91" y="98" text-anchor="middle">almost 100% effective if given</text><text class="lbl s" x="91" y="108" text-anchor="middle">soon after infection</text>
+      <text class="lbl" x="269" y="56" text-anchor="middle">Chronic phase</text>
+      <text class="lbl s" x="269" y="72" text-anchor="middle">no medications: drugs kill only</text><text class="lbl s" x="269" y="82" text-anchor="middle">extracellular trypanosomes</text>
+      <text class="lbl s" x="269" y="98" text-anchor="middle">symptomatic treatment of</text><text class="lbl s" x="269" y="108" text-anchor="middle">the organ affected</text>
+      <text class="lbl" x="91" y="144" text-anchor="middle">Endemic area</text>
+      <text class="lbl s" x="91" y="160" text-anchor="middle">1 Vector control</text><text class="lbl s" x="91" y="172" text-anchor="middle">2 Personal measures: bed nets</text><text class="lbl s" x="91" y="184" text-anchor="middle">3 Screening of blood donors</text>
+      <text class="lbl" x="269" y="144" text-anchor="middle">Non-endemic areas</text>
+      <text class="lbl s" x="269" y="160" text-anchor="middle">1 Screening of blood donors</text><text class="lbl s" x="269" y="172" text-anchor="middle">2 Testing organ, tissue, cell donors</text><text class="lbl s" x="269" y="184" text-anchor="middle">3 Screening newborns and children</text><text class="lbl s" x="269" y="194" text-anchor="middle">of infected mothers</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="rx">Who to treat</button><button class="chip sm" data-v="nochr">Chronic phase</button><button class="chip sm" data-v="end">Endemic</button><button class="chip sm" data-v="non">Non-endemic</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PARASITOLOGY · LECTURE 1</small>
+  <h1>Parasites affecting the cardiovascular system</h1>
+  <p>Dr. Ghada Abdel Rahman Saad · Professor of Medical Parasitology, Faculty of Medicine, Badr University</p>
+  <ul class="toc"><li><a href="#p1">1 Trypanosoma cruzi</a></li><li><a href="#p2">2 Life cycle</a></li><li><a href="#p3">3 Chagas disease: pathogenesis &amp; clinical picture</a></li><li><a href="#p4">4 Diagnosis, treatment, prevention</a></li><li><a href="#p5">5 To summarize</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Trypanosoma cruzi</b><span>Monomorphic trypanosomes · hosts · habitat · morphology</span></div></div>
+
+<section class="rs" data-fig="forms" data-v="all">
+  <h2><i>1.1</i>Trypanosoma cruzi: monomorphic trypanosomes</h2>
+  <p>It is a <b>protozoan haemoflagellate</b>.</p>
+  <div class="card" data-fig="lc" data-v="bug" data-cap="The vector: the winged bug"><small>Slide figure</small>The winged bug (<i>Triatoma megista</i>).</div>
+</section>
+
+<section class="rs" data-fig="lc" data-v="all" data-cap="Man is the definitive host; the winged bug is the vector">
+  <h2><i>1.2</i>Hosts and habitat</h2>
+  <div class="cards">
+    <div class="card" data-fig="lc" data-v="man" data-cap="Man: the definitive host"><small>DH</small>Man</div>
+    <div class="card"><small>RH</small>Dogs · cats · rodents · mice</div>
+    <div class="card" data-fig="lc" data-v="bug" data-cap="The vector: winged bug (Triatoma megista)"><small>Vector</small>Winged bug (<i>Triatoma megista</i>)</div>
+    <div class="card" data-fig="forms" data-v="vert" data-cap="Intracellular (amastigote) and in blood and tissue fluids (trypomastigote)"><small>Habitat</small>Intracellular and in blood and tissue fluids.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="forms" data-v="all">
+  <h2><i>1.3</i>Morphology</h2>
+  <p>The parasite has <b>three morphological forms</b>.</p>
+  <p data-fig="forms" data-v="vert"><b>In the vertebrate host (man, animals):</b></p>
+  <div class="cards">
+    <div class="card" data-fig="forms" data-v="try" data-cap="Trypomastigote: in blood"><small>1 · Trypomastigote form</small>C or U-shaped, one form (<b>monomorphic</b>), found <b>extracellularly in blood and tissue fluids</b>.</div>
+    <div class="card" data-fig="forms" data-v="ama" data-cap="Amastigote: inside cells"><small>2 · Amastigote form</small>Round or oval (<b>2–6 µm</b>), devoid of free flagellum, found <b>intracellularly</b> mainly in cardiac and skeletal muscles, brain, nerve ganglia and cells of GIT.</div>
+  </div>
+  <p data-fig="heart" data-v="par-musc" data-cap="Amastigotes are found inside cardiac muscle cells">Amastigote (slide figure, inside cells): found intracellularly in <b>heart</b> and skeletal muscles, brain, nerve ganglia and cells of GIT.</p>
+  <p data-fig="forms" data-v="epi" data-cap="Epimastigote: in the bug's midgut"><b>Inside the invertebrate host (winged bug):</b> the epimastigote (midgut) and the infective metacyclic trypomastigote (hindgut); see the life cycle.</p>
+  <div class="nb" data-fig="forms" data-v="vert"><b>NB:</b> The parasite exists in <b>two morphological forms in vertebrate hosts</b>: amastigote (inside cells) and trypomastigote (in blood).</div>
+</section>
+
+<section class="rs" data-fig="forms" data-v="vert">
+  <h2><i>1.4</i>The lecture's questions on morphology</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Question</th><th>Answer (from the lecture)</th></tr>
+    <tr data-fig="forms" data-v="vert"><td>List the morphological forms of T. cruzi in the vertebrate host.</td><td>Trypomastigote form and amastigote form.</td></tr>
+    <tr data-fig="forms" data-v="try"><td>Where is the trypomastigote form found in the human body?</td><td>In blood and tissue fluids.</td></tr>
+    <tr data-fig="forms" data-v="ama"><td>Which morphological form is intracellular?</td><td>Amastigote form.</td></tr>
+    <tr data-fig="heart" data-v="par-musc" data-cap="Cardiac muscle: the first of the four sites"><td>List 4 sites where amastigotes are commonly found.</td><td>Cardiac muscle · skeletal muscle · nerve ganglia · GIT muscles.</td></tr>
+  </table></div>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Life cycle</b><span>Inside man · inside the winged bug · contaminative transmission</span></div></div>
+
+<section class="rs" data-fig="cycle">
+  <h2><i>2.1</i>An indirect life cycle</h2>
+  <p>The life cycle includes both a <b>vertebrate</b> and an <b>invertebrate</b> host (<b>indirect life cycle</b>). Follow the parasite on the live figure: tap a station or press Next.</p>
+</section>
+
+<section class="rs" data-fig="lc" data-v="man">
+  <h2><i>2.2</i>Inside the human body (vertebrate)</h2>
+  <ol class="chain">
+    <li data-fig="lc" data-v="h1" data-cap="1 · Metacyclic trypomastigotes enter through the bite wound or the conjunctiva">Infected winged bug releases <b>metacyclic trypomastigotes (infective stage)</b> in its <b>feces</b> near the site of the bite wound of the host while taking its blood meal. Trypomastigotes enter the host through the <b>wound</b> or through <b>intact mucosal membranes such as conjunctiva</b>.</li>
+    <li data-fig="lc" data-v="h2" data-cap="2 · They invade cells and become amastigotes">Inside the host, the trypomastigotes <b>invade cells</b> where they differentiate into <b>intracellular amastigotes</b>.</li>
+    <li data-fig="lc" data-v="h3" data-cap="3 · Amastigotes multiply asexually and leave as trypomastigotes">Amastigotes undergo <b>asexual reproduction</b> and differentiate into trypomastigotes and then are <b>released into the circulation</b>.</li>
+    <li data-fig="lc" data-v="h4" data-cap="4 · Trypomastigotes infect cells at new sites">Trypomastigotes infect cells from a variety of tissues and transform into intracellular amastigotes in <b>new infection sites</b>.</li>
+    <li data-fig="lc" data-v="h5" data-cap="5 · Bloodstream trypomastigotes do not replicate">The bloodstream trypomastigotes <b>do not replicate</b>. Replication resumes only when the parasite enters another cell or is ingested by another vector.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="lc" data-v="bug">
+  <h2><i>2.3</i>Inside the invertebrate host (winged bug)</h2>
+  <ol class="chain">
+    <li data-fig="lc" data-v="b1" data-cap="1 · The bug ingests trypomastigotes with its blood meal">Trypomastigotes are <b>ingested by the bug</b> while it takes its blood meal from an infected host.</li>
+    <li data-fig="lc" data-v="b2" data-cap="2 · In the midgut they become epimastigotes">The ingested trypomastigotes transform into <b>epimastigotes</b> in the vector's <b>midgut</b>.</li>
+    <li data-fig="lc" data-v="b3" data-cap="3 · They multiply and differentiate in the midgut">The parasite <b>multiplies and differentiates in the midgut</b> and finally differentiates into infective <b>metacyclic trypomastigotes in the hindgut</b> (<b>posterior station development</b>).</li>
+    <li data-fig="lc" data-v="b4" data-cap="4 · Metacyclic trypomastigotes leave with the feces">Metacyclic trypomastigotes <b>leave the insect with feces</b> and infect a new host through the skin or mucous membranes or by lesions made by the vector bite (<b>Stercoraria</b>), i.e. <b>contaminative transmission</b> of monomorphic trypanosomes.</li>
+  </ol>
+  <div class="cards">
+    <div class="card" data-fig="forms" data-v="meta" data-cap="Metacyclic trypomastigote: the infective stage, in the bug's feces"><small>Contaminative (stercorarian) transmission</small>The infective forms leave with the bug's feces.</div>
+    <div class="card" data-fig="lc" data-v="bug"><small>Cyclopropagative transmission</small>Named in the lecture for this cycle in the bug.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="forms" data-v="meta">
+  <h2><i>2.4</i>The lecture's cases on the life cycle</h2>
+  <div class="cards">
+    <div class="card" data-fig="forms" data-v="meta" data-cap="The infective stage: metacyclic trypomastigote"><small>Case 1</small>A 9-year-old boy from a rural area in Brazil develops fever and Romana's sign after being bitten by a winged bug. Infection occurred when parasite-containing feces contaminated the bite wound.<br><b>Which stage is infective to humans?</b> Metacyclic trypomastigote.</div>
+    <div class="card" data-fig="forms" data-v="epi" data-cap="Multiplying forms in the bug's midgut: epimastigotes"><small>Case 2</small>A laboratory worker examines the midgut of an infected triatomine bug and detects multiplying forms of the parasite.<br><b>Which form is most likely present inside the bug?</b> Epimastigote.</div>
+    <div class="card" data-fig="forms" data-v="try" data-cap="Motile C-shaped parasites in blood: trypomastigotes"><small>Case 3</small>A patient with acute Chagas disease has motile C-shaped parasites in a peripheral blood smear.<br><b>Which form is seen in blood?</b> Trypomastigote form.</div>
+  </div>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>American trypanosomiasis (Chagas disease)</b><span>Etiology · mode of infection · acute and chronic stages · complications</span></div></div>
+
+<section class="rs" data-fig="dis" data-v="mode">
+  <h2><i>3.1</i>Etiology, epidemiology and mode of infection</h2>
+  <div class="cards">
+    <div class="card"><small>Etiology</small><i>Trypanosoma cruzi</i></div>
+    <div class="card"><small>Epidemiology</small>Chagas disease is a <b>zoonosis</b> occurring throughout <b>Latin America</b>, South and Central American countries.</div>
+  </div>
+  <p><b>Mode of infection:</b></p>
+  <ol>
+    <li data-fig="lc" data-v="b4" data-cap="Bug feces contaminate the bite wound">Contamination of bite wound by bug feces containing metacyclic trypomastigote.</li>
+    <li>Blood transfusion.</li>
+    <li>Congenital.</li>
+    <li>Organ transplantation.</li>
+  </ol>
+  <div class="nb" data-fig="forms" data-v="meta" data-cap="Infective stage: metacyclic trypomastigote"><b>Infective stage:</b> metacyclic trypomastigotes.</div>
+</section>
+
+<section class="rs" data-fig="dis" data-v="all">
+  <h2><i>3.2</i>Pathogenesis and clinical picture</h2>
+  <ul>
+    <li><b>IP:</b> 10–30 days.</li>
+    <li>The disease has <b>2 forms</b>: <b data-fig="dis" data-v="acute">acute in children</b> and <b data-fig="dis" data-v="chr">chronic form in adults</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="dis" data-v="acute">
+  <h2><i>3.3</i>Acute stage</h2>
+  <p>Occurs <b>immediately after infection</b>. Clinically:</p>
+  <ol>
+    <li>There may be fever, headache, malaise.</li>
+    <li>Lymphadenopathy.</li>
+    <li>Mild hepatosplenomegaly.</li>
+    <li><b>Chagoma:</b> in less than 50%. Upon introduction into human, the parasite invades s.c. tissue at the site of infection causing an <b>acute inflammatory swelling</b>.</li>
+    <li data-fig="lc" data-v="h1" data-cap="Entry through the conjunctiva"><b>Romana's sign:</b> a purplish swelling of the lids of one eye when parasites enter through the conjunctiva and cause <b>unilateral edema of eyelid and conjunctiva</b>.</li>
+    <li data-fig="heart" data-v="par-myo" data-cap="Rarely, acute infection results in severe myocarditis">Rarely, acute infection may result in <b>severe myocarditis</b> or <b>meningoencephalitis</b>.</li>
+  </ol>
+  <p>Slide figures: chagoma; Romana's sign.</p>
+</section>
+
+<section class="rs" data-fig="dis" data-v="chr">
+  <h2><i>3.4</i>Chronic stage</h2>
+  <ul>
+    <li>Most infected people (<b>60–80%</b>) enter a prolonged <b>asymptomatic form</b> of disease (<b>10–30 years latency</b>), i.e. completely free of cardiac, gastrointestinal and neurological symptoms.</li>
+    <li data-fig="heart" data-v="par-musc" data-cap="In the chronic stage the parasites are hidden, mainly in the heart and digestive system">Those people are <b>seropositive with no detectable parasitemia</b> as parasites are hidden (<b>mainly in heart and digestive system</b>).</li>
+    <li>An estimated <b>20–40%</b> of infected people will develop debilitating and life-threatening medical complications over the course of their lives.</li>
+  </ul>
+  <div class="nb">The clinical manifestations of Chagas disease are due to <b>cell death in the target tissues</b>, which induces an inflammatory response, cellular lesions and <b>fibrosis of the muscle fibers and nerve cells</b>, leading to <b>mega-intestine</b> and <b>heart aneurysm</b>.</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="par-dcm" data-cap="Dilated cardiomyopathy: both ventricles dilated">
+  <h2><i>3.5</i>The most serious complications</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="par-dcm" data-cap="Dilated cardiomyopathy, in 10–30% of cases"><small>1 · Heart</small><b>Dilated cardiomyopathy</b> occurs in <b>10–30%</b> of cases, with:
+      <ul>
+        <li data-fig="heart" data-v="par-cond" data-cap="Arrhythmia and conduction defects: the conduction system">Arrhythmia</li>
+        <li data-fig="heart" data-v="par-cond" data-cap="Arrhythmia and conduction defects: the conduction system">Conduction defects</li>
+        <li data-fig="heart" data-v="par-chf" data-cap="Congestive heart failure">Congestive heart failure</li>
+      </ul></div>
+    <div class="card" data-fig="dis" data-v="git"><small>2 · GIT</small>Damage of GIT and disturbance of peristalsis lead to dilatation with <b>megaoesophagus</b>, <b>megacolon</b>, dysphagia, weight loss.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="dis" data-v="chr">
+  <h2><i>3.6</i>Interpret</h2>
+  <p><b>Chronic Chagas disease may be presented by cardiomyopathy. Chronic Chagas disease may be presented by megacolon.</b></p>
+  <ul class="chain">
+    <li>In the chronic phase, <i>T. cruzi</i> produces inflammatory response, cellular destruction and fibrosis of muscles and nerves that control tone of hollow organs like heart, esophagus, colon.</li>
+    <li data-fig="heart" data-v="par-dcm" data-cap="Cardiomyopathy">Thus, it can lead to <b>cardiac myopathy</b></li>
+    <li data-fig="dis" data-v="git">and <b>megaesophagus</b> and <b>megacolon</b>.</li>
+  </ul>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Diagnosis, treatment, prevention</b><span>Clinical · laboratory · imaging · drugs · control</span></div></div>
+
+<section class="rs" data-fig="dx" data-v="cl">
+  <h2><i>4.1</i>A · Clinical diagnosis</h2>
+  <ol>
+    <li>Patient living in or visited an endemic area and suffering from <b>painless insect bite</b>.</li>
+    <li>Clinical signs and symptoms.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="dx" data-v="dir">
+  <h2><i>4.2</i>B · Laboratory diagnosis: I · Direct methods</h2>
+  <ol>
+    <li data-fig="forms" data-v="try" data-cap="Diagnostic stage in blood film: trypomastigote">Microscopic examination of <b>Giemsa-stained thin and thick blood film</b> smears. Diagnostic stage is <b>trypomastigote</b> form in blood film.</li>
+    <li data-fig="forms" data-v="ama" data-cap="Diagnostic stage in tissue: amastigote">Histological examination of <b>biopsy</b> from tissues e.g. liver or spleen, <b>aspirates</b> from chagoma, enlarged L.N.; diagnostic stage is <b>amastigote</b> form.</li>
+    <li data-fig="forms" data-v="epi" data-cap="NNN culture: epimastigote form">Culture: inoculation on <b>NNN media</b> detects <b>epimastigote</b> form.</li>
+    <li>Animal inoculation.</li>
+    <li data-fig="dx" data-v="xeno" data-cap="Xenodiagnosis: for low-level parasites in chronic infection"><b>Xenodiagnosis:</b> a highly efficient method to demonstrate low level of parasites in blood in <b>chronic infections</b>.
+      <ul class="chain"><li>A laboratory-bred winged bug is <b>starved for 2 weeks</b></li><li>then fed on suspected patients' blood for <b>3 consecutive days</b></li><li><b>30 days later</b>, feces and gut are examined.</li></ul></li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="dx" data-v="ind">
+  <h2><i>4.3</i>II · Indirect methods and C · imaging</h2>
+  <div class="cards">
+    <div class="card" data-fig="dx" data-v="ind"><small>II · Indirect methods (immunodiagnosis)</small>Serological tests including <b>ELISA · IHAT · IFA</b>.</div>
+    <div class="card" data-fig="dx" data-v="img"><small>C · Imaging techniques</small><ul><li>Chest X-ray</li><li>Echocardiogram</li><li>ECG</li><li>Barium enema showing megacolon</li></ul></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="dx" data-v="lab">
+  <h2><i>4.4</i>The lecture's questions on diagnosis</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Question</th><th>Answer (from the lecture)</th></tr>
+    <tr data-fig="forms" data-v="epi"><td>A laboratory technician inoculates a specimen on NNN culture medium. Which form of T. cruzi is expected to develop?</td><td>Epimastigote form.</td></tr>
+    <tr data-fig="dx" data-v="dir"><td>A clinician suspects acute Chagas disease in a febrile child. Which laboratory method directly demonstrates the parasite in blood?</td><td>Giemsa-stained thin and thick blood film smears.</td></tr>
+    <tr data-fig="dx" data-v="img"><td>List two imaging techniques used in diagnosis of Chagas disease.</td><td>ECG and echocardiography.</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="rx" data-v="rx">
+  <h2><i>4.5</i>Treatment</h2>
+  <ul>
+    <li>Treatment is recommended for all people diagnosed with an <b>acute infection</b>, <b>congenital infection</b> and for those with <b>suppressed immune system</b>.</li>
+    <li data-fig="rx" data-v="nochr"><b>No medications</b> are given to patients with the <b>chronic phase</b>, as these drugs kill only the <b>extracellular</b> trypanosomes but not the intracellular forms.</li>
+    <li data-fig="rx" data-v="nochr">Chronic phase patients are usually treated using <b>symptomatic treatment</b> directed to the organ affected.</li>
+    <li>The two drugs used for treatment of Chagas disease are <b>Benznidazole</b> and <b>Nifurtimox</b>. They are <b>almost 100% effective</b> in curing the disease if given soon after infection at the onset of the acute phase.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="rx" data-v="end">
+  <h2><i>4.6</i>Prevention and control</h2>
+  <div class="cards">
+    <div class="card" data-fig="rx" data-v="end"><small>A · Endemic area</small><ol><li><b>Vector control:</b><ul><li>House improvement to prevent vector infestation.</li><li>Spraying houses and surrounding areas with insecticides.</li><li>Mechanical elimination of the vector.</li></ul></li><li>Personal preventive measures as bed nets.</li><li>Screening of blood donors.</li></ol></div>
+    <div class="card" data-fig="rx" data-v="non"><small>B · Non-endemic areas</small><ol><li>Screening of blood donors.</li><li>Testing of organ, tissue or cell donors.</li><li>Mother to baby: screening of newborns and other children of infected mothers to provide early diagnosis and treatment.</li></ol></div>
+  </div>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>To summarize</b><span>The lecture's own summary of Trypanosoma cruzi (Chagas disease)</span></div></div>
+
+<section class="rs" data-fig="forms" data-v="all">
+  <h2><i>5.1</i>Trypanosoma cruzi (Chagas disease)</h2>
+  <div class="scroll"><table class="rt2">
+    <tr data-fig="forms" data-v="all"><td>Parasite</td><td>Protozoan haemoflagellate causing American trypanosomiasis (Chagas disease). Vector: winged bug (<i>Triatoma megista</i>). Infective stage to humans: metacyclic trypomastigote. Diagnostic stage in blood: trypomastigote. Intracellular, tissue form: amastigote.</td></tr>
+    <tr data-fig="lc" data-v="all"><td>Life cycle</td><td>Transmission occurs by contamination of bite wound with infected bug feces (stercorarian transmission). Parasite multiplies intracellularly as amastigotes.</td></tr>
+    <tr data-fig="dis" data-v="acute"><td>Acute stage</td><td>Fever, malaise, lymphadenopathy. Chagoma. Romana's sign. Rarely myocarditis or meningoencephalitis.</td></tr>
+    <tr data-fig="heart" data-v="par-dcm" data-cap="Chronic stage: dilated cardiomyopathy"><td>Chronic stage</td><td>Long latent asymptomatic period. Dilated cardiomyopathy. Megaesophagus and megacolon.</td></tr>
+    <tr data-fig="dx" data-v="all"><td>Diagnosis</td><td>Giemsa-stained blood film → trypomastigotes. Tissue biopsy → amastigotes. Serology: ELISA, IFA, IHAT. Xenodiagnosis in chronic cases. ECG and imaging for complications.</td></tr>
+  </table></div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

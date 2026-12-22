@@ -1,0 +1,646 @@
+<!-- Physiology L5 · Arterial blood pressure. Source: "CVS Med-5 ABP.pdf" (Medicine 2025 › Semester 3 › CVS › Physiology › Lectures), Dr. Sahar Greish. Reading-book format (see cvs-src/AUTHORING_READER.md). -->
+<div id="figs">
+<div class="fig" id="f-abp" data-cap="The arterial pressure wave · slide the pressures; tap 120 / 80 for the lecture's values">
+  <div class="ix" data-ix="cvs_phyb_abp" data-mode="wave">
+    <div class="cap"><span>Live · slide the pressures</span><em>wave shape schematic</em></div>
+    <canvas class="plot" data-k="cv"></canvas>
+    <div class="sl"><span>Systolic</span><span data-k="spv">120 mmHg</span></div>
+    <input type="range" min="90" max="200" value="120" data-k="sp" aria-label="Systolic pressure">
+    <div class="sl"><span>Diastolic</span><span data-k="dpv">80 mmHg</span></div>
+    <input type="range" min="50" max="130" value="80" data-k="dp" aria-label="Diastolic pressure">
+    <div class="read" style="grid-template-columns:repeat(4,1fr)"><div><small>Systolic</small><b data-k="rsp">–</b></div><div><small>Diastolic</small><b data-k="rdp">–</b></div><div><small>Pulse</small><b data-k="pp">–</b></div><div><small>Mean</small><b data-k="map">–</b></div></div>
+    <div class="row" style="justify-content:flex-end;margin-top:.3em"><button class="btn gh" data-a="lec">120 / 80</button></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</div>
+
+<div class="fig" id="f-press" data-cap="Table 4.1 · Mean pressures in the cardiovascular system (bars to scale)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 246">
+      <rect x="70" y="6" width="220" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Pressures in the cardiovascular system</text>
+      <g class="zn" data-on="sys all"><rect x="4" y="42" width="352" height="104" rx="10"/></g>
+      <g class="zn" data-on="pul all"><rect x="4" y="152" width="352" height="88" rx="10"/></g>
+      <text class="lbl" x="14" y="58">Systemic</text><text class="lbl s" x="346" y="58" text-anchor="end">mean pressure, mmHg</text>
+      <text class="lbl s" x="14" y="74">Aorta</text><text class="lbl s" x="104" y="74">100</text><rect x="224" y="67" width="120" height="8" rx="3" fill="#f0a796"/>
+      <text class="lbl s" x="14" y="88">Large arteries</text><text class="lbl s" x="104" y="88">100 (sys 120; dia 80)</text><rect x="224" y="81" width="120" height="8" rx="3" fill="#f0a796"/>
+      <text class="lbl s" x="14" y="102">Arterioles</text><text class="lbl s" x="104" y="102">50</text><rect x="224" y="95" width="60" height="8" rx="3" fill="#f0a796"/>
+      <text class="lbl s" x="14" y="116">Capillaries</text><text class="lbl s" x="104" y="116">20</text><rect x="224" y="109" width="24" height="8" rx="3" fill="#f0a796"/>
+      <text class="lbl s" x="14" y="130">Vena cava</text><text class="lbl s" x="104" y="130">4</text><rect x="224" y="123" width="5" height="8" rx="2" fill="#9ab8dc"/>
+      <text class="lbl s" x="14" y="142">Right atrium</text><text class="lbl s" x="104" y="142">0–2</text><rect x="224" y="135" width="2" height="8" rx="1" fill="#9ab8dc"/>
+      <text class="lbl" x="14" y="168">Pulmonary</text>
+      <text class="lbl s" x="14" y="184">Pulmonary artery</text><text class="lbl s" x="104" y="184">15 (sys 25; dia 8)</text><rect x="224" y="177" width="18" height="8" rx="3" fill="#9ab8dc"/>
+      <text class="lbl s" x="14" y="198">Capillaries</text><text class="lbl s" x="104" y="198">10</text><rect x="224" y="191" width="12" height="8" rx="3" fill="#9ab8dc"/>
+      <text class="lbl s" x="14" y="212">Pulmonary vein</text><text class="lbl s" x="104" y="212">8</text><rect x="224" y="205" width="10" height="8" rx="3" fill="#f0a796"/>
+      <text class="lbl s" x="14" y="226">Left atrium</text><text class="lbl s" x="104" y="226">2–5</text><rect x="224" y="219" width="4" height="8" rx="2" fill="#f0a796"/>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Both circuits</button><button class="chip sm" data-v="sys">Systemic</button><button class="chip sm" data-v="pul">Pulmonary</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-fact" data-cap="Factors determining arterial blood pressure">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 180">
+      <rect x="8" y="10" width="344" height="30" rx="8" fill="#0b1f45"/><text x="180" y="30" text-anchor="middle" style="font:700 9px Poppins,sans-serif;fill:#fff">Blood Pressure = Cardiac Output × Peripheral Resistance</text>
+      <path d="M60 40V66M180 40V66M300 40V66" stroke="#9aa5b8" stroke-width="1.6" fill="none"/>
+      <path d="M56 61L60 66L64 61M176 61L180 66L184 61M296 61L300 66L304 61" stroke="#9aa5b8" stroke-width="1.6" fill="none"/>
+      <rect x="20" y="70" width="80" height="40" rx="8" fill="#eef1f7" stroke="#c9d1df"/>
+      <g class="zn" data-on="co all"><rect x="130" y="70" width="100" height="40" rx="8"/></g>
+      <g class="zn" data-on="pr all"><rect x="240" y="70" width="116" height="40" rx="8"/></g>
+      <text class="lbl" x="60" y="94" text-anchor="middle">(BP)</text>
+      <text class="lbl" x="180" y="87" text-anchor="middle">(CO)</text><text class="lbl s" x="180" y="101" text-anchor="middle">Flow</text>
+      <text class="lbl" x="298" y="87" text-anchor="middle">(PR)</text><text class="lbl s" x="298" y="101" text-anchor="middle">Diameter of arterioles</text>
+      <text class="lbl" x="40" y="136">BP depends on:</text>
+      <text class="lbl s" x="56" y="152">1. Cardiac output</text><text class="lbl s" x="56" y="166">2. Peripheral resistance</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Both</button><button class="chip sm" data-v="co">Cardiac output</button><button class="chip sm" data-v="pr">Peripheral resistance</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-mech" data-cap="Regulation of arterial blood pressure: three mechanisms">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 200">
+      <rect x="70" y="6" width="220" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Regulation of arterial blood pressure</text>
+      <g class="zn" data-on="fast all"><rect x="6" y="44" width="348" height="44" rx="10"/></g>
+      <g class="zn" data-on="mid all"><rect x="6" y="94" width="348" height="44" rx="10"/></g>
+      <g class="zn" data-on="slow all"><rect x="6" y="144" width="348" height="50" rx="10"/></g>
+      <path d="M188 66H204M188 116H204M188 169H204" stroke="#9aa5b8" stroke-width="1.6" fill="none"/><path d="M200 62L205 66L200 70M200 112L205 116L200 120M200 165L205 169L200 173" stroke="#9aa5b8" stroke-width="1.6" fill="none"/>
+      <text class="lbl" x="96" y="62" text-anchor="middle">1. Rapidly acting mechanism</text><text class="lbl s" x="96" y="76" text-anchor="middle">(seconds or minutes---hours)</text>
+      <text class="lbl" x="96" y="112" text-anchor="middle">2. Intermediately acting</text><text class="lbl s" x="96" y="126" text-anchor="middle">(minutes or few hours---few days)</text>
+      <text class="lbl" x="96" y="162" text-anchor="middle">3. Slowly acting mechanism</text><text class="lbl s" x="96" y="176" text-anchor="middle">(hours or few days---as long</text><text class="lbl s" x="96" y="187" text-anchor="middle">as it is required)</text>
+      <text class="lbl" x="278" y="70" text-anchor="middle">Nervous regulatory</text><text class="lbl" x="278" y="82" text-anchor="middle">mechanism</text>
+      <text class="lbl" x="278" y="114" text-anchor="middle">Capillary fluid shift</text><text class="lbl" x="278" y="126" text-anchor="middle">mechanism</text>
+      <text class="lbl" x="278" y="173" text-anchor="middle">Hormonal mechanism</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All three</button><button class="chip sm" data-v="fast">Rapid</button><button class="chip sm" data-v="mid">Intermediate</button><button class="chip sm" data-v="slow">Slow</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-vmc" data-cap="The vasomotor center: three areas">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 262">
+      <rect x="14" y="6" width="332" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Vasomotor center · medulla oblongata &amp; lower pons</text>
+      <rect x="8" y="42" width="104" height="22" rx="6" fill="#eef1f7" stroke="#c9d1df"/><rect x="128" y="42" width="104" height="22" rx="6" fill="#eef1f7" stroke="#c9d1df"/><rect x="248" y="42" width="104" height="22" rx="6" fill="#eef1f7" stroke="#c9d1df"/>
+      <text class="lbl s" x="60" y="57" text-anchor="middle">Baroreceptors</text><text class="lbl s" x="180" y="57" text-anchor="middle">Chemoreceptors</text><text class="lbl s" x="300" y="57" text-anchor="middle">Higher centers</text>
+      <path d="M60 64L120 78M180 64V78M300 64L240 78" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="sen all"><rect x="70" y="78" width="220" height="34" rx="8"/></g>
+      <text class="lbl" x="180" y="93" text-anchor="middle">iii. Sensory area</text><text class="lbl s" x="180" y="106" text-anchor="middle">nucleus tractus solitarius</text>
+      <path d="M140 112L92 126M220 112L268 126" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="acc all"><rect x="6" y="126" width="170" height="74" rx="10"/></g>
+      <g class="zn" data-on="dec all"><rect x="184" y="126" width="170" height="74" rx="10"/></g>
+      <text class="lbl" x="91" y="142" text-anchor="middle">i. Cardiac accelerator &amp;</text><text class="lbl" x="91" y="154" text-anchor="middle">vasoconstrictor center</text>
+      <text class="lbl s" x="91" y="168" text-anchor="middle">sympathetic → heart: ↑ SA firing,</text><text class="lbl s" x="91" y="179" text-anchor="middle">↑ AV conduction, ↑ contractility</text><text class="lbl s" x="91" y="190" text-anchor="middle">→ arterioles &amp; venules: VC</text>
+      <text class="lbl" x="269" y="148" text-anchor="middle">ii. Cardiac decelerator</text><text class="lbl" x="269" y="160" text-anchor="middle">center</text>
+      <text class="lbl s" x="269" y="176" text-anchor="middle">parasympathetic (vagus)</text><text class="lbl s" x="269" y="187" text-anchor="middle">→ SA node: ↓ heart rate</text>
+      <g class="zn" data-on="rec all"><rect x="6" y="208" width="348" height="48" rx="10"/></g>
+      <text class="lbl" x="90" y="230" text-anchor="middle">Pressor area</text><text class="lbl" x="270" y="230" text-anchor="middle">Depressor area</text>
+      <path d="M140 222H220M140 234H220" stroke="#9aa5b8" stroke-width="1.4" fill="none"/><path d="M215 218L221 222L215 226M145 230L139 234L145 238" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <text class="lbl s" x="180" y="250" text-anchor="middle">reciprocal innervation: stimulation of one inhibits the other</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="acc">Accelerator &amp; VC</button><button class="chip sm" data-v="dec">Decelerator</button><button class="chip sm" data-v="sen">Sensory area</button><button class="chip sm" data-v="rec">Reciprocal</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"l5-acc":{"p":{"cond":1},"rate":.8,"c":[[0,.12,0],1.36,.06,.10],"l":[["SA node: ↑ firing rate",[-.36,.62,.03],[-.30,.34]],["AV node: ↑ conduction velocity",[-.11,.10,.03],[-.30,-.36]],["↑ contractility",[.55,-.35,-.05],[.30,-.38]]]},
+"l5-sa":{"p":{"cond":1},"rate":1.9,"c":[[-.20,.35,0],1.10,-.15,.12],"l":[["SA node: vagus → ↓ heart rate",[-.36,.62,.03],[-.30,.34]]]},
+"l5-arch":{"p":{},"h":5,"c":[[.15,.60,0],1.75,.18,.10],"l":[["Wall of the aortic arch: baroreceptors → vagus n",[.20,1.10,-.10],[.22,.38]]]},
+"l5-vol":{"p":{"ven":.6},"c":[[0,.40,0],1.20,.05,.18],"l":[["Right atrial wall",[-.40,.40,-.1],[-.32,.30]],["Left atrial wall",[.66,.50,-.1],[.30,.34]],["↑ venous return",[-.43,.92,.02],[-.30,-.36]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-baro" data-cap="Regulation of blood pressure by the baroreceptor mechanism (the lecture's flowchart)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 262">
+      <rect x="70" y="6" width="220" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Baroreceptor mechanism</text>
+      <g class="zn" data-on="in all"><rect x="40" y="42" width="280" height="68" rx="10"/></g>
+      <text class="lbl" x="180" y="58" text-anchor="middle">Increase in blood pressure</text>
+      <text class="lbl s" x="180" y="72" text-anchor="middle">↓ stimulation</text>
+      <text class="lbl" x="180" y="86" text-anchor="middle">Baroreceptors</text>
+      <text class="lbl s" x="180" y="100" text-anchor="middle">carotid sinus → IX · aortic arch → X</text>
+      <path d="M180 110V124" stroke="#9aa5b8" stroke-width="1.4" fill="none"/><path d="M176 119L180 124L184 119" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <text class="lbl s" x="188" y="120">impulses via IX and X cranial nerves</text>
+      <g class="zn" data-on="nts all"><rect x="80" y="126" width="200" height="24" rx="8"/></g>
+      <text class="lbl" x="180" y="142" text-anchor="middle">Nucleus of tractus solitarius</text>
+      <path d="M140 150L92 164M220 150L268 164" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="vc all"><rect x="6" y="164" width="170" height="52" rx="10"/></g>
+      <g class="zn" data-on="dec all"><rect x="184" y="164" width="170" height="52" rx="10"/></g>
+      <text class="lbl s" x="91" y="181" text-anchor="middle">Inhibition of vasoconstrictor area</text><text class="lbl s" x="91" y="196" text-anchor="middle">↓ Decrease in vasomotor tone</text><text class="lbl s" x="91" y="210" text-anchor="middle">↓ Dilatation of blood vessels</text>
+      <text class="lbl s" x="269" y="176" text-anchor="middle">Stimulation of cardiac</text><text class="lbl s" x="269" y="186" text-anchor="middle">decelerator center</text><text class="lbl s" x="269" y="198" text-anchor="middle">↓ Increase in vagal tone</text><text class="lbl s" x="269" y="210" text-anchor="middle">↓ Bradycardia, ↓ cardiac output</text>
+      <path d="M91 216L150 232M269 216L210 232" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="out all"><rect x="110" y="232" width="140" height="24" rx="8"/></g>
+      <text class="lbl" x="180" y="248" text-anchor="middle">Normal blood pressure</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Whole loop</button><button class="chip sm" data-v="in">Receptors</button><button class="chip sm" data-v="nts">NTS</button><button class="chip sm" data-v="vc">Vessels</button><button class="chip sm" data-v="dec">Heart</button><button class="chip sm" data-v="out">Result</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-reflex" data-cap="Baroreceptor reflex · push the pressure up or down and watch it return">
+  <div class="ix" data-ix="cvs_phyb_abp" data-mode="baro">
+    <div class="cap"><span>Live · push the pressure up or down</span><em>pressure trace over 12 s; dashed line = mean 93 mmHg; dynamics schematic</em></div>
+    <canvas class="trace" data-k="tr" style="height:6.4em"></canvas>
+    <div class="row" style="justify-content:center;margin-top:.35em"><div class="seg" data-k="ev"><button class="on" data-v="rest">At rest</button><button data-v="rise">BP rises</button><button data-v="fall">BP falls</button></div></div>
+    <div class="read" style="grid-template-columns:repeat(4,1fr)"><div><small>Baroreceptors</small><b data-k="br">–</b></div><div><small>Decelerator (vagus)</small><b data-k="vg">–</b></div><div><small>Pressor (sympathetic)</small><b data-k="sy">–</b></div><div><small>Heart rate</small><b data-k="hr">–</b></div></div>
+    <div class="msg" data-k="msg"></div>
+  </div>
+</div>
+
+<div class="fig" id="f-chemo" data-cap="Chemoreceptor mechanism of action of the VMC">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 236">
+      <rect x="70" y="6" width="220" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Chemoreceptor mechanism</text>
+      <g class="zn" data-on="txt all"><rect x="6" y="42" width="170" height="188" rx="10"/></g>
+      <g class="zn" data-on="fig all"><rect x="184" y="42" width="170" height="188" rx="10"/></g>
+      <text class="lbl" x="91" y="58" text-anchor="middle">Function</text>
+      <text class="lbl s" x="91" y="76" text-anchor="middle">Blood pressure decreases</text>
+      <text class="lbl s" x="91" y="90" text-anchor="middle">↓</text>
+      <text class="lbl s" x="91" y="104" text-anchor="middle">↓ blood flow to chemoreceptors</text>
+      <text class="lbl s" x="91" y="118" text-anchor="middle">↓</text>
+      <text class="lbl s" x="91" y="132" text-anchor="middle">↓ O₂ content, excess CO₂ &amp; H⁺</text>
+      <text class="lbl s" x="91" y="146" text-anchor="middle">↓</text>
+      <text class="lbl s" x="91" y="160" text-anchor="middle">Chemoreceptors excited</text>
+      <text class="lbl s" x="91" y="174" text-anchor="middle">↓</text>
+      <text class="lbl s" x="91" y="188" text-anchor="middle">Stimulate vasoconstrictor center</text>
+      <text class="lbl s" x="91" y="202" text-anchor="middle">↓</text>
+      <text class="lbl s" x="91" y="216" text-anchor="middle">BP rises, blood flow increases</text>
+      <text class="lbl" x="269" y="58" text-anchor="middle">The lecture's figure</text>
+      <text class="lbl s" x="269" y="76" text-anchor="middle">pO₂ and pH ↓ · pCO₂ ↑</text>
+      <text class="lbl s" x="269" y="92" text-anchor="middle">↓</text>
+      <text class="lbl s" x="269" y="108" text-anchor="middle">Stimulation of vasomotor center</text>
+      <text class="lbl s" x="269" y="124" text-anchor="middle">↓</text>
+      <text class="lbl s" x="269" y="140" text-anchor="middle">CO ↑ · HR ↑ · vasoconstriction</text>
+      <text class="lbl s" x="269" y="156" text-anchor="middle">↓</text>
+      <text class="lbl s" x="269" y="172" text-anchor="middle">↑ BP (speeding return of blood</text>
+      <text class="lbl s" x="269" y="186" text-anchor="middle">to the heart and lungs)</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Both</button><button class="chip sm" data-v="txt">Function</button><button class="chip sm" data-v="fig">Figure</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-higher" data-cap="Higher centers">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 190">
+      <rect x="110" y="6" width="140" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">3. Higher centers</text>
+      <g class="zn" data-on="cx all"><rect x="6" y="42" width="170" height="142" rx="10"/></g>
+      <g class="zn" data-on="hy all"><rect x="184" y="42" width="170" height="142" rx="10"/></g>
+      <text class="lbl" x="91" y="60" text-anchor="middle">Cerebral cortex</text><text class="lbl s" x="91" y="73" text-anchor="middle">(limbic lobe &amp; premotor)</text>
+      <text class="lbl" x="91" y="96" text-anchor="middle">Emotions</text><text class="lbl s" x="91" y="109" text-anchor="middle">−/+ ABP</text>
+      <text class="lbl" x="91" y="136" text-anchor="middle">Exercise</text><text class="lbl s" x="91" y="149" text-anchor="middle">+ ABP before exercise</text>
+      <text class="lbl" x="269" y="60" text-anchor="middle">Hypothalamus</text>
+      <text class="lbl" x="269" y="96" text-anchor="middle">Emotions</text><text class="lbl s" x="269" y="109" text-anchor="middle">−/+ ABP</text>
+      <text class="lbl" x="269" y="132" text-anchor="middle">Body temperature</text><text class="lbl s" x="269" y="145" text-anchor="middle">hot environment</text><text class="lbl s" x="269" y="157" text-anchor="middle">VD of skin blood vessel</text><text class="lbl s" x="269" y="169" text-anchor="middle">− PR · − ABP</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Both</button><button class="chip sm" data-v="cx">Cerebral cortex</button><button class="chip sm" data-v="hy">Hypothalamus</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-shift" data-cap="Capillary fluid-shift mechanism">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 250">
+      <rect x="70" y="6" width="220" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">2. Capillary fluid-shift mechanism</text>
+      <g class="zn" data-on="res all"><rect x="40" y="40" width="280" height="36" rx="8"/></g>
+      <text class="lbl s" x="180" y="55" text-anchor="middle">Volume of tissue fluid is 4 times &gt; plasma volume</text><text class="lbl s" x="180" y="69" text-anchor="middle">→ acts as reservoir for the plasma</text>
+      <g class="zn" data-on="up all"><rect x="6" y="84" width="170" height="160" rx="10"/></g>
+      <g class="zn" data-on="down all"><rect x="184" y="84" width="170" height="160" rx="10"/></g>
+      <text class="lbl" x="91" y="102" text-anchor="middle">↑↑ ABP</text>
+      <text class="lbl s" x="91" y="120" text-anchor="middle">↑↑ Filtering force</text><text class="lbl s" x="91" y="132" text-anchor="middle">(hydrostatic pressure)</text>
+      <text class="lbl s" x="91" y="146" text-anchor="middle">↓↓ Absorbing force</text><text class="lbl s" x="91" y="158" text-anchor="middle">(osmotic pressure)</text>
+      <text class="lbl s" x="91" y="174" text-anchor="middle">↓</text><text class="lbl s" x="91" y="188" text-anchor="middle">↓↓ plasma volume · ↓↓ V.R</text>
+      <text class="lbl s" x="91" y="202" text-anchor="middle">↓</text><text class="lbl s" x="91" y="216" text-anchor="middle">↓↓ COP</text>
+      <text class="lbl" x="91" y="234" text-anchor="middle">↓↓ ABP</text>
+      <text class="lbl" x="269" y="102" text-anchor="middle">↓↓ ABP</text>
+      <text class="lbl s" x="269" y="120" text-anchor="middle">↓↓ Filtering force</text><text class="lbl s" x="269" y="132" text-anchor="middle">(hydrostatic pressure)</text>
+      <text class="lbl s" x="269" y="146" text-anchor="middle">↑↑ Absorbing force</text><text class="lbl s" x="269" y="158" text-anchor="middle">(osmotic pressure)</text>
+      <text class="lbl s" x="269" y="174" text-anchor="middle">↓</text><text class="lbl s" x="269" y="188" text-anchor="middle">↑ plasma volume · ↑↑ V.R</text>
+      <text class="lbl s" x="269" y="202" text-anchor="middle">↓</text><text class="lbl s" x="269" y="216" text-anchor="middle">↑↑ COP</text>
+      <text class="lbl" x="269" y="234" text-anchor="middle">↑↑ ABP</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Both</button><button class="chip sm" data-v="res">Reservoir</button><button class="chip sm" data-v="up">↑ ABP</button><button class="chip sm" data-v="down">↓ ABP</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-horm" data-cap="Hormonal mechanism (slowly acting mechanism)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 250">
+      <rect x="40" y="6" width="280" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Hormonal mechanism (slowly acting)</text>
+      <g class="zn" data-on="adh all"><rect x="4" y="42" width="114" height="202" rx="10"/></g>
+      <g class="zn" data-on="ras all"><rect x="123" y="42" width="114" height="202" rx="10"/></g>
+      <g class="zn" data-on="anp all"><rect x="242" y="42" width="114" height="202" rx="10"/></g>
+      <text class="lbl" x="61" y="60" text-anchor="middle">A · ADH</text><text class="lbl" x="180" y="60" text-anchor="middle">B · RAS</text><text class="lbl" x="299" y="60" text-anchor="middle">C · ANP</text>
+      <text class="lbl s" x="61" y="78" text-anchor="middle">↑ plasma volume</text><text class="lbl s" x="61" y="90" text-anchor="middle">→ ↑ VR</text>
+      <text class="lbl s" x="61" y="104" text-anchor="middle">volume receptors</text><text class="lbl s" x="61" y="115" text-anchor="middle">in atrial wall</text>
+      <text class="lbl s" x="61" y="129" text-anchor="middle">vagus → hypothalamus</text>
+      <text class="lbl s" x="61" y="143" text-anchor="middle">↓ ADH release</text>
+      <text class="lbl s" x="61" y="157" text-anchor="middle">↑ H₂O excretion</text><text class="lbl s" x="61" y="168" text-anchor="middle">in urine</text>
+      <text class="lbl s" x="61" y="182" text-anchor="middle">↓ plasma volume</text><text class="lbl s" x="61" y="193" text-anchor="middle">&amp; ↓ ABP</text>
+      <text class="lbl s" x="61" y="214" text-anchor="middle">↓ plasma volume:</text><text class="lbl s" x="61" y="225" text-anchor="middle">the reverse</text>
+      <text class="lbl s" x="180" y="78" text-anchor="middle">Drop in blood pressure</text>
+      <text class="lbl s" x="180" y="92" text-anchor="middle">kidney → renin</text>
+      <text class="lbl s" x="180" y="106" text-anchor="middle">angiotensinogen (liver)</text>
+      <text class="lbl s" x="180" y="120" text-anchor="middle">→ angiotensin I</text>
+      <text class="lbl s" x="180" y="134" text-anchor="middle">ACE (lungs)</text>
+      <text class="lbl s" x="180" y="148" text-anchor="middle">→ angiotensin II</text>
+      <text class="lbl s" x="180" y="164" text-anchor="middle">thirst · vasoconstriction</text><text class="lbl s" x="180" y="176" text-anchor="middle">· aldosterone</text>
+      <text class="lbl s" x="180" y="194" text-anchor="middle">Elevated blood</text><text class="lbl s" x="180" y="205" text-anchor="middle">pressure</text>
+      <text class="lbl s" x="299" y="78" text-anchor="middle">↑↑ Blood volume</text><text class="lbl s" x="299" y="90" text-anchor="middle">(↑ CVP) (VR)</text>
+      <text class="lbl s" x="299" y="106" text-anchor="middle">Stretch the</text><text class="lbl s" x="299" y="117" text-anchor="middle">atrial wall</text>
+      <text class="lbl s" x="299" y="133" text-anchor="middle">↑↑ Release of ANP</text>
+      <text class="lbl s" x="299" y="149" text-anchor="middle">↑↑ excretion of H₂O</text><text class="lbl s" x="299" y="160" text-anchor="middle">&amp; Na from the kidney</text>
+      <text class="lbl s" x="299" y="176" text-anchor="middle">↓↓ Blood volume</text><text class="lbl s" x="299" y="187" text-anchor="middle">to normal</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All three</button><button class="chip sm" data-v="adh">ADH</button><button class="chip sm" data-v="ras">RAS</button><button class="chip sm" data-v="anp">ANP</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-ras" data-cap="B · Renin–angiotensin mechanism (the lecture's figure)">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 274">
+      <rect x="70" y="6" width="220" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Renin–angiotensin mechanism</text>
+      <g class="zn" data-on="ren all"><rect x="6" y="42" width="92" height="74" rx="10"/></g>
+      <text class="lbl s" x="52" y="60" text-anchor="middle">Drop in blood</text><text class="lbl s" x="52" y="71" text-anchor="middle">pressure</text><text class="lbl s" x="52" y="86" text-anchor="middle">↓</text><text class="lbl" x="52" y="104" text-anchor="middle">Kidney</text>
+      <g class="zn" data-on="ang all"><rect x="120" y="42" width="120" height="134" rx="10"/></g>
+      <text class="lbl s" x="180" y="56" text-anchor="middle">Liver</text>
+      <text class="lbl" x="180" y="72" text-anchor="middle">Angiotensinogen</text><text class="lbl s" x="180" y="84" text-anchor="middle">(453 amino acids long)</text>
+      <text class="lbl" x="180" y="112" text-anchor="middle">Angiotensin I</text><text class="lbl s" x="180" y="124" text-anchor="middle">(10 amino acids long)</text>
+      <text class="lbl" x="180" y="154" text-anchor="middle">Angiotensin II</text><text class="lbl s" x="180" y="166" text-anchor="middle">(8 amino acids long)</text>
+      <path d="M180 88V100M180 128V142" stroke="#9aa5b8" stroke-width="1.4" fill="none"/><path d="M176 96L180 101L184 96M176 138L180 143L184 138" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <path d="M98 95H178" stroke="#9aa5b8" stroke-width="1.2" stroke-dasharray="3 2" fill="none"/><text class="lbl s" x="109" y="108" text-anchor="middle">Renin</text>
+      <g class="zn" data-on="ace all"><rect x="246" y="104" width="110" height="56" rx="10"/></g>
+      <text class="lbl" x="301" y="122" text-anchor="middle">Lungs</text><text class="lbl s" x="301" y="136" text-anchor="middle">Angiotensin-converting</text><text class="lbl s" x="301" y="147" text-anchor="middle">enzyme (ACE)</text>
+      <path d="M246 135H182" stroke="#9aa5b8" stroke-width="1.2" stroke-dasharray="3 2" fill="none"/>
+      <path d="M180 176V188M60 188H300M60 188V198M180 188V198M300 188V198" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="eff all"><rect x="6" y="198" width="348" height="42" rx="8"/></g>
+      <text class="lbl s" x="60" y="211" text-anchor="middle">Hypothalamus</text><text class="lbl s" x="60" y="222" text-anchor="middle">thirst and drinking</text>
+      <text class="lbl s" x="180" y="211" text-anchor="middle">Cardiovascular system</text><text class="lbl s" x="180" y="222" text-anchor="middle">vasoconstriction</text>
+      <text class="lbl s" x="300" y="211" text-anchor="middle">Adrenal cortex</text><text class="lbl s" x="300" y="222" text-anchor="middle">aldosterone → kidney</text><text class="lbl s" x="300" y="233" text-anchor="middle">sodium &amp; water retention</text>
+      <path d="M60 240L150 252M180 240V248M300 240L210 252" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="out all"><rect x="110" y="248" width="140" height="22" rx="8"/></g>
+      <text class="lbl" x="180" y="263" text-anchor="middle">Elevated blood pressure</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Whole chart</button><button class="chip sm" data-v="ren">Kidney · renin</button><button class="chip sm" data-v="ang">Angiotensins</button><button class="chip sm" data-v="ace">ACE</button><button class="chip sm" data-v="eff">Effects</button><button class="chip sm" data-v="out">Result</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-cls" data-cap="Table 14.8 · Blood pressure classification in adults">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 214">
+      <rect x="70" y="6" width="220" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Blood pressure classification in adults</text>
+      <text class="lbl s" x="14" y="50">Category</text><text class="lbl s" x="150" y="50" text-anchor="middle">Systolic</text><text class="lbl s" x="240" y="50" text-anchor="middle">Diastolic</text><text class="lbl s" x="346" y="50" text-anchor="end">mmHg</text>
+      <g class="zn" data-on="nrm all"><rect x="6" y="56" width="348" height="68" rx="10"/></g>
+      <g class="zn" data-on="htn all"><rect x="6" y="130" width="348" height="78" rx="10"/></g>
+      <text class="lbl s" x="14" y="74">Optimal</text><text class="lbl s" x="150" y="74" text-anchor="middle">&lt; 120</text><text class="lbl s" x="196" y="74" text-anchor="middle">and</text><text class="lbl s" x="240" y="74" text-anchor="middle">&lt; 80</text>
+      <text class="lbl s" x="14" y="94">Normal</text><text class="lbl s" x="150" y="94" text-anchor="middle">&lt; 130</text><text class="lbl s" x="196" y="94" text-anchor="middle">and</text><text class="lbl s" x="240" y="94" text-anchor="middle">&lt; 85</text>
+      <text class="lbl s" x="14" y="114">High normal</text><text class="lbl s" x="150" y="114" text-anchor="middle">130–139</text><text class="lbl s" x="196" y="114" text-anchor="middle">or</text><text class="lbl s" x="240" y="114" text-anchor="middle">85–89</text>
+      <text class="lbl" x="14" y="146">Hypertension</text>
+      <text class="lbl s" x="14" y="164">Stage 1 — mild</text><text class="lbl s" x="150" y="164" text-anchor="middle">140–159</text><text class="lbl s" x="196" y="164" text-anchor="middle">or</text><text class="lbl s" x="240" y="164" text-anchor="middle">90–99</text>
+      <text class="lbl s" x="14" y="182">Stage 2 — moderate</text><text class="lbl s" x="150" y="182" text-anchor="middle">160–179</text><text class="lbl s" x="196" y="182" text-anchor="middle">or</text><text class="lbl s" x="240" y="182" text-anchor="middle">100–109</text>
+      <text class="lbl s" x="14" y="200">Stage 3 — severe</text><text class="lbl s" x="150" y="200" text-anchor="middle">≥ 180</text><text class="lbl s" x="196" y="200" text-anchor="middle">or</text><text class="lbl s" x="240" y="200" text-anchor="middle">≥ 110</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="nrm">Optimal to high normal</button><button class="chip sm" data-v="htn">Hypertension stages</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-htn" data-cap="Hypertension: types and treatment">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 236">
+      <rect x="40" y="6" width="280" height="40" rx="8" fill="#0b1f45"/><text x="180" y="23" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Hypertension (adults)</text><text x="180" y="38" text-anchor="middle" style="font:600 8.5px Poppins,sans-serif;fill:#fff">systolic &gt; 140 and/or diastolic &gt; 90 mmHg</text>
+      <path d="M180 46V56M90 56H270M90 56V64M270 56V64" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="sec all"><rect x="6" y="64" width="168" height="54" rx="10"/></g>
+      <g class="zn" data-on="pri all"><rect x="186" y="64" width="168" height="54" rx="10"/></g>
+      <text class="lbl" x="90" y="82" text-anchor="middle">Secondary · 10%</text><text class="lbl s" x="90" y="96" text-anchor="middle">result of (secondary to)</text><text class="lbl s" x="90" y="107" text-anchor="middle">known disease processes</text>
+      <text class="lbl" x="270" y="82" text-anchor="middle">Primary (essential) · 90%</text><text class="lbl s" x="270" y="96" text-anchor="middle">complex and poorly</text><text class="lbl s" x="270" y="107" text-anchor="middle">understood processes</text>
+      <text class="lbl" x="180" y="138" text-anchor="middle">Treatment</text>
+      <g class="zn" data-on="life all"><rect x="6" y="146" width="348" height="30" rx="8"/></g>
+      <text class="lbl s" x="180" y="160" text-anchor="middle">Lifestyle modifications: cessation of smoking,</text><text class="lbl s" x="180" y="171" text-anchor="middle">weight reduction, reduction in sodium intake</text>
+      <text class="lbl s" x="180" y="188" text-anchor="middle">↓ if insufficient</text>
+      <g class="zn" data-on="drug all"><rect x="6" y="194" width="348" height="36" rx="8"/></g>
+      <text class="lbl s" x="180" y="208" text-anchor="middle">Drugs, most commonly: diuretics · β1 blockers (atenolol)</text><text class="lbl s" x="180" y="221" text-anchor="middle">ACE inhibitors, vasodilators in particular situations</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="sec">Secondary</button><button class="chip sm" data-v="pri">Primary</button><button class="chip sm" data-v="life">Lifestyle</button><button class="chip sm" data-v="drug">Drugs</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>PHYSIOLOGY · LECTURE 5</small>
+  <h1>Arterial blood pressure</h1>
+  <p>Dr. Sahar Greish · Professor of Physiology</p>
+  <ul class="toc"><li><a href="#p1">1 Definitions and normal values</a></li><li><a href="#p2">2 Regulation of arterial blood pressure</a></li><li><a href="#p3">3 Nervous regulation</a></li><li><a href="#p4">4 Capillary fluid-shift mechanism</a></li><li><a href="#p5">5 Hormonal mechanism</a></li><li><a href="#p6">6 Hypertension</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Definitions and normal values</b><span>Four terms · pressures in the cardiovascular system · factors determining ABP</span></div></div>
+
+<section class="rs" data-fig="abp" data-cap="The arterial pressure wave: the lateral pressure of blood on the arterial wall, beat by beat">
+  <h2><i>1.1</i>Arterial blood pressure</h2>
+  <p><b>Arterial blood pressure</b> is defined as the <b>lateral pressure</b> exerted by the column of blood on wall of arteries.</p>
+  <p>Arterial blood pressure is expressed in <b>four different terms</b>:</p>
+  <ol><li>Systolic blood pressure</li><li>Diastolic blood pressure</li><li>Pulse pressure</li><li>Mean arterial blood pressure</li></ol>
+</section>
+
+<section class="rs" data-fig="abp" data-cap="Systolic (SYS) is the top of the wave, diastolic (DIA) the bottom · tap 120 / 80">
+  <h2><i>1.2</i>Systolic and diastolic blood pressure</h2>
+  <div class="cards">
+    <div class="card"><small>1 · Systolic blood pressure</small>Systolic blood pressure (systolic pressure) is defined as the <b>maximum pressure</b> exerted in the arteries during <b>systole</b> of heart.<br>Normal systolic pressure: <b>120 mm Hg</b> (110 mm Hg to 140 mm Hg).</div>
+    <div class="card"><small>2 · Diastolic blood pressure</small>Diastolic blood pressure (diastolic pressure) is defined as the <b>minimum pressure</b> exerted in the arteries during <b>diastole</b> of heart.<br>Normal diastolic pressure: <b>80 mm Hg</b> (60 mm Hg to 90 mm Hg).</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="abp" data-cap="Pulse pressure (PP) = systolic − diastolic = 120 − 80 = 40 mmHg">
+  <h2><i>1.3</i>Pulse pressure</h2>
+  <ul>
+    <li>Pulse pressure is the <b>difference</b> between the systolic pressure and diastolic pressure.</li>
+    <li>Normal pulse pressure: <b>40 mm Hg</b> (120 – 80 = 40).</li>
+  </ul>
+  <div class="nb">If all other factors are equal, the magnitude of the pulse pressure reflects the volume of blood ejected from the left ventricle on a single beat, or the <b>stroke volume</b>.</div>
+</section>
+
+<section class="rs" data-fig="abp" data-cap="Mean (gold line) = diastolic + ⅓ pulse pressure = 80 + 13 = 93 mmHg">
+  <h2><i>1.4</i>Mean arterial blood pressure</h2>
+  <ul>
+    <li>Mean arterial blood pressure is the <b>average pressure</b> existing in the arteries.</li>
+    <li>Normal mean arterial pressure: <b>93 mm Hg</b> (80 + 13 = 93).</li>
+  </ul>
+  <div class="nb"><b>Mean arterial blood pressure = Diastolic pressure + ⅓ of pulse pressure</b></div>
+</section>
+
+<section class="rs" data-fig="press" data-v="all">
+  <h2><i>1.5</i>Pressures in the cardiovascular system (Table 4.1)</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Location</th><th>Mean pressure (mm Hg)</th></tr>
+    <tr data-fig="press" data-v="sys"><td colspan="2"><b>Systemic</b></td></tr>
+    <tr><td>Aorta</td><td>100</td></tr>
+    <tr><td>Large arteries</td><td>100 (systolic, 120; diastolic, 80)</td></tr>
+    <tr><td>Arterioles</td><td>50</td></tr>
+    <tr><td>Capillaries</td><td>20</td></tr>
+    <tr><td>Vena cava</td><td>4</td></tr>
+    <tr><td>Right atrium</td><td>0–2</td></tr>
+    <tr data-fig="press" data-v="pul"><td colspan="2"><b>Pulmonary</b></td></tr>
+    <tr><td>Pulmonary artery</td><td>15 (systolic, 25; diastolic, 8)</td></tr>
+    <tr><td>Capillaries</td><td>10</td></tr>
+    <tr><td>Pulmonary vein</td><td>8</td></tr>
+    <tr><td>Left atrium</td><td>2–5</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="fact" data-v="all">
+  <h2><i>1.6</i>Factors determining arterial blood pressure</h2>
+  <div class="nb"><b>Blood Pressure = Cardiac Output × Peripheral Resistance</b><br>(BP) = (CO) Flow × (PR) Diameter of arterioles</div>
+  <p><b>BP depends on:</b></p>
+  <ol>
+    <li data-fig="fact" data-v="co">Cardiac output.</li>
+    <li data-fig="fact" data-v="pr">Peripheral resistance.</li>
+  </ol>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Regulation of arterial blood pressure</b><span>Rapidly, intermediately and slowly acting mechanisms</span></div></div>
+
+<section class="rs" data-fig="mech" data-v="all">
+  <h2><i>2.1</i>Three mechanisms</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Mechanism</th><th>Time</th><th>Regulation</th></tr>
+    <tr data-fig="mech" data-v="fast"><td>1. Rapidly acting mechanism</td><td>Seconds or minutes---hours</td><td>Nervous regulatory mechanism</td></tr>
+    <tr data-fig="mech" data-v="mid"><td>2. Intermediately acting mechanism</td><td>Minutes or few hours---few days</td><td>Capillary fluid shift mechanism</td></tr>
+    <tr data-fig="mech" data-v="slow"><td>3. Slowly acting mechanism</td><td>Hours or few days---as long as it is required</td><td>Hormonal mechanism</td></tr>
+  </table></div>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Nervous regulation</b><span>Vasomotor center · baroreceptor, chemoreceptor and higher-center mechanisms</span></div></div>
+
+<section class="rs" data-fig="vmc" data-v="all">
+  <h2><i>3.1</i>Vasomotor center</h2>
+  <ul>
+    <li>Vasomotor center is <b>bilaterally</b> situated in the <b>reticular formation of medulla oblongata</b> and the <b>lower part of the pons</b>.</li>
+    <li>Vasomotor center consists of <b>three areas</b>:
+      <ol type="i">
+        <li data-fig="vmc" data-v="acc">The cardiac accelerator center and vasoconstrictor center</li>
+        <li data-fig="vmc" data-v="dec">The cardiac decelerator center</li>
+        <li data-fig="vmc" data-v="sen">Sensory area</li>
+      </ol>
+    </li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="vmc" data-v="acc">
+  <h2><i>3.2</i>i. The cardiac accelerator center and vasoconstrictor center</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="l5-acc" data-cap="Sympathetic effects on the heart: ↑ SA node firing, ↑ AV conduction velocity, ↑ contractility"><small>Cardiac accelerator center</small>Acts through the <b>sympathetic nervous system</b> and synapse in the spinal cord, in sympathetic ganglia, and finally in the heart.<br>In the heart, the effects of this activity are:<ul><li>an increased <b>firing rate of the SA node</b> (to increase heart rate)</li><li>increased <b>conduction velocity through the AV node</b></li><li>increased <b>contractility</b>.</li></ul></div>
+    <div class="card" data-fig="vmc" data-v="acc"><small>Vasoconstrictor center</small>Acts through the <b>sympathetic nervous system</b> and synapse in the spinal cord, then in sympathetic ganglia, and finally on the target organs, producing <b>vasoconstriction in the arterioles and venules</b>.</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="l5-sa" data-cap="Vagal fibers from the decelerator center synapse on the SA node and slow the heart">
+  <h2><i>3.3</i>ii. The cardiac decelerator center</h2>
+  <p>Efferent fibers from the cardiac decelerator center are part of the <b>parasympathetic nervous system</b>: they travel in the <b>vagus nerve</b> and synapse on the <b>SA node</b> to <b>decrease heart rate</b>.</p>
+</section>
+
+<section class="rs" data-fig="vmc" data-v="rec">
+  <h2><i>3.4</i>Reciprocal relation of pressor area &amp; depressor area</h2>
+  <p>There is <b>reciprocal innervation</b> between the pressor and the depressor areas, i.e. stimulation of the pressor area leads to inhibition of the depressor area and vice versa.</p>
+</section>
+
+<section class="rs" data-fig="vmc" data-v="sen">
+  <h2><i>3.5</i>iii. Sensory area</h2>
+  <ul>
+    <li>Sensory area is in the <b>nucleus of tractus solitarius</b>, which is situated in <b>posterolateral part of medulla and pons</b>.</li>
+    <li>The nucleus tractus solitarius then directs changes in the activity of several cardiovascular centers: increases or decreases in outflow from the sympathetic and parasympathetic nervous systems.</li>
+    <li>This area depends upon the impulses it receives from other structures such as <b>baroreceptors, chemoreceptors, higher centers</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="baro" data-v="in">
+  <h2><i>3.6</i>1. Baroreceptor mechanism of VMC</h2>
+  <ul>
+    <li>Baroreceptors are the receptors which give response to <b>change in blood pressure</b>.</li>
+    <li>Baroreceptors are <b>stretch receptors</b> stimulated by <b>increase in BP</b>.</li>
+    <li data-fig="heart" data-v="l5-arch" data-cap="The wall of the aortic arch holds baroreceptors; their impulses travel in the vagus nerve">Baroreceptors are situated in the <b>carotid sinus</b> and <b>wall of the aortic arch</b> and send impulses through <b>glossopharyngeal n &amp; vagus n</b> respectively.</li>
+  </ul>
+  <div class="nb" data-fig="baro" data-v="in"><b>The lecture's figure</b> labels: glossopharyngeal nerve, Hering's nerve, external carotid artery, internal carotid artery, carotid body, carotid sinus, common carotid artery, vagus nerve, aortic baroreceptors.</div>
+</section>
+
+<section class="rs" data-fig="baro" data-v="all">
+  <h2><i>3.7</i>Regulation of blood pressure by baroreceptor mechanism</h2>
+  <ul class="chain">
+    <li data-fig="baro" data-v="in">Increase in blood pressure → stimulation → baroreceptors</li>
+    <li data-fig="baro" data-v="nts">Impulses via IX and X cranial nerves → nucleus of tractus solitarius</li>
+    <li data-fig="baro" data-v="vc">Inhibition of vasoconstrictor area → decrease in vasomotor tone → dilatation of blood vessels</li>
+    <li data-fig="baro" data-v="dec">Stimulation of cardiac decelerator center → increase in vagal tone → bradycardia and reduction in cardiac output</li>
+    <li data-fig="baro" data-v="out">Normal blood pressure</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="reflex" data-v="fall" data-cap="An imposed fall in pressure: less stretch, less afferent activity, more sympathetic and less parasympathetic drive">
+  <h2><i>3.8</i>Imposed decrease in arterial blood pressure: input, processing, output</h2>
+  <div class="cards">
+    <div class="card"><small>Input</small><ul class="chain"><li>Imposed decrease in arterial blood pressure</li><li>Sensed by arterial baroreceptors as decreased stretch</li><li>Decreased baroreceptor afferent nerve activity</li></ul></div>
+    <div class="card"><small>Processing</small>Signal processed by medullary cardiovascular control pathways.</div>
+    <div class="card"><small>Output</small><b>Increased sympathetic activity:</b><ul><li>Increased heart rate</li><li>Increased force of heart contraction</li><li>Arteriolar vasoconstriction</li></ul><b>Decreased parasympathetic activity:</b><ul><li>Increased heart rate</li></ul>→ <b>Increased arterial blood pressure</b></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="reflex" data-v="rise" data-cap="Blood pressure increases: the reflex brings it back down">
+  <h2><i>3.9</i>Baroreceptor reflex</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th></th><th>Blood pressure increases</th><th>Blood pressure decreases</th></tr>
+    <tr data-fig="reflex" data-v="rise" data-cap="Blood pressure increases: the reflex brings it back down"><td>1</td><td><b>Increased</b> baroreceptor activity</td><td><b>Decreased</b> baroreceptor activity</td></tr>
+    <tr><td>2</td><td><b>Increase</b> in number of afferent impulses toward the cardiovascular centre</td><td><b>Decrease</b> in number of afferent impulses toward the cardiovascular centre</td></tr>
+    <tr data-fig="reflex" data-v="fall" data-cap="Blood pressure decreases: the reflex brings it back up"><td>3</td><td><b>Increased</b> PSNS activity, <b>decreased</b> SNS activity</td><td><b>Increased</b> SNS activity, <b>decreased</b> PSNS activity</td></tr>
+    <tr><td>4</td><td><b>Decrease</b> in cardiac output and <b>vasodilation</b> to <b>reduce</b> blood pressure</td><td><b>Increase</b> in cardiac output and <b>vasoconstriction</b> to <b>increase</b> blood pressure</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="chemo" data-v="txt">
+  <h2><i>3.10</i>2. Chemoreceptor mechanism of action of VMC</h2>
+  <p>Chemoreceptors are the receptors giving response to <b>change in chemical constituents of blood</b>. <b>Peripheral chemoreceptors</b> influence the vasomotor center.</p>
+  <p><b>Function</b></p>
+  <ol>
+    <li>Peripheral chemoreceptors are sensitive to <b>lack of oxygen</b>, <b>excess of carbon dioxide</b> and <b>hydrogen ion</b> concentration in blood.</li>
+    <li>Whenever blood pressure decreases, blood flow to chemoreceptors decreases, resulting in decreased oxygen content and excess of carbon dioxide and hydrogen ion.</li>
+    <li>These factors excite the chemoreceptors, which send impulses to stimulate <b>vasoconstrictor center</b>. Blood pressure rises and blood flow increases.</li>
+    <li>Chemoreceptors play a major role in maintaining <b>respiration rather than blood pressure</b>.</li>
+  </ol>
+  <div class="nb" data-fig="chemo" data-v="fig"><b>The lecture's figure:</b> pO₂ and pH ↓, pCO₂ ↑ → stimulation of vasomotor center → CO ↑, HR ↑, vasoconstriction → ↑ BP (speeding return of blood to the heart and lungs).</div>
+</section>
+
+<section class="rs" data-fig="higher" data-v="all">
+  <h2><i>3.11</i>3. Higher centers</h2>
+  <div class="cards">
+    <div class="card" data-fig="higher" data-v="cx"><small>Cerebral cortex (limbic lobe &amp; premotor)</small><ul><li><b>Emotions:</b> −/+ ABP</li><li><b>Exercise:</b> + ABP before exercise</li></ul></div>
+    <div class="card" data-fig="higher" data-v="hy"><small>Hypothalamus</small><ul><li><b>Emotions:</b> −/+ ABP</li><li><b>Body temperature:</b> hot environment → VD of skin blood vessel → − PR → − ABP</li></ul></div>
+  </div>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Capillary fluid-shift mechanism</b><span>The intermediately acting mechanism</span></div></div>
+
+<section class="rs" data-fig="shift" data-v="res">
+  <h2><i>4.1</i>2. Capillary fluid-shift mechanism</h2>
+  <p>Volume of tissue fluid is <b>4 times</b> &gt; plasma volume → it acts as <b>reservoir</b> for the plasma.</p>
+  <div class="cards">
+    <div class="card" data-fig="shift" data-v="up"><small>↑↑ ABP</small><ul class="chain"><li>↑↑ Filtering force (hydrostatic pressure), ↓↓ absorbing force (osmotic pressure)</li><li>↓↓ Plasma volume, ↓↓ V.R</li><li>↓↓ COP</li><li>↓↓ ABP</li></ul></div>
+    <div class="card" data-fig="shift" data-v="down"><small>↓↓ ABP</small><ul class="chain"><li>↓↓ Filtering force (hydrostatic pressure), ↑↑ absorbing force (osmotic pressure)</li><li>↑ Plasma volume, ↑↑ V.R</li><li>↑↑ COP</li><li>↑↑ ABP</li></ul></div>
+  </div>
+  <div class="nb" data-fig="shift" data-v="all"><b>The lecture's figure</b> (intravascular space, interstitial space, cells): with ↑↑ ABP the intravascular space holds few particles and the arrows point from the interstitial space toward the cells; with ↓↓ ABP the intravascular space is crowded and the arrows point from the interstitial space into it.</div>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Hormonal mechanism</b><span>The slowly acting mechanism: ADH · RAS · ANP</span></div></div>
+
+<section class="rs" data-fig="horm" data-v="all">
+  <h2><i>5.1</i>Hormonal mechanism (slowly acting mechanism)</h2>
+  <ol type="A">
+    <li data-fig="horm" data-v="adh">ADH mechanism</li>
+    <li data-fig="horm" data-v="ras">Renin angiotensin system (RAS)</li>
+    <li data-fig="horm" data-v="anp">Atrial natriuretic peptide (ANP)</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="horm" data-v="adh">
+  <h2><i>5.2</i>A · Anti-diuretic hormone (ADH)</h2>
+  <ul class="chain">
+    <li data-fig="heart" data-v="l5-vol" data-cap="Increased venous return stimulates the volume receptors in the atrial wall">When the plasma volume is increased → ↑ VR → stimulation of the <b>volume receptors in atrial wall</b>.</li>
+    <li data-fig="horm" data-v="adh">These receptors send impulses to the <b>hypothalamus</b> along the <b>vagus nerve</b> → ↓ release of the A.D.H secretion</li>
+    <li>↑ Excretion of H₂O in urine → reduction of the plasma volume &amp; ↓ A.B.P.</li>
+  </ul>
+  <div class="nb">On the other hand, when the plasma volume is decreased as in <b>vomiting, diarrhea, or blood loss as in hemorrhage</b>: the reverse occurs.</div>
+</section>
+
+<section class="rs" data-fig="ras" data-v="all">
+  <h2><i>5.3</i>B · Renin–angiotensin mechanism</h2>
+  <ul class="chain">
+    <li data-fig="ras" data-v="ren">Drop in blood pressure → kidney → <b>renin</b></li>
+    <li data-fig="ras" data-v="ang">Liver: <b>angiotensinogen</b> (453 amino acids long) → (renin) → <b>angiotensin I</b> (10 amino acids long)</li>
+    <li data-fig="ras" data-v="ace">Lungs: <b>angiotensin-converting enzyme (ACE)</b> → <b>angiotensin II</b> (8 amino acids long)</li>
+    <li data-fig="ras" data-v="eff">Hypothalamus → thirst and drinking · cardiovascular system → vasoconstriction · adrenal cortex → aldosterone → kidney → sodium and water retention</li>
+    <li data-fig="ras" data-v="out">Elevated blood pressure</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="horm" data-v="anp">
+  <h2><i>5.4</i>C · Atrial natriuretic peptide (ANP)</h2>
+  <ul class="chain">
+    <li>↑↑ Blood volume (↑ CVP) (VR)</li>
+    <li data-fig="heart" data-v="l5-vol" data-cap="More blood volume stretches the atrial wall, which releases ANP">Stretch the atrial wall</li>
+    <li data-fig="horm" data-v="anp">↑↑ Release of ANP</li>
+    <li>↑↑ Excretion of H₂O &amp; Na from the kidney</li>
+    <li>↓↓ Blood volume to normal</li>
+  </ul>
+  <div class="nb"><b>The lecture's figure:</b> ↑↑ blood volume (heart) → ↑↑ ANP release → ↑↑ Na &amp; H₂O excretion (kidney).</div>
+</section>
+
+<div class="part" id="p6"><div class="n">06</div><div><small>PART 06</small><b>Hypertension</b><span>Definition · classification · secondary hypertension · treatment</span></div></div>
+
+<section class="rs" data-fig="htn" data-v="all">
+  <h2><i>6.1</i>Hypertension</h2>
+  <ul>
+    <li>Hypertension in adults is defined by a <b>systolic pressure greater than 140 mmHg</b> and/or a <b>diastolic pressure greater than 90 mmHg</b>.</li>
+    <li data-fig="htn" data-v="sec">Hypertension that is a result of (secondary to) known disease processes is logically called <b>secondary hypertension (10%)</b>.</li>
+    <li data-fig="htn" data-v="pri">Hypertension that is the result of complex and poorly understood processes is not so logically called <b>primary, or essential, hypertension (90%)</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="cls" data-v="all">
+  <h2><i>6.2</i>Blood pressure classification in adults (Table 14.8)</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Category</th><th>Systolic mmHg</th><th></th><th>Diastolic mmHg</th><th>Recommended follow-up</th></tr>
+    <tr data-fig="cls" data-v="nrm"><td>Optimal</td><td>&lt; 120</td><td>and</td><td>&lt; 80</td><td>Recheck in 2 years</td></tr>
+    <tr><td>Normal</td><td>&lt; 130</td><td>and</td><td>&lt; 85</td><td>Recheck in 2 years</td></tr>
+    <tr><td>High normal</td><td>130–139</td><td>or</td><td>85–89</td><td>Recheck in 1 year</td></tr>
+    <tr data-fig="cls" data-v="htn"><td colspan="5"><b>Hypertension:</b></td></tr>
+    <tr><td>Stage 1 — mild</td><td>140–159</td><td>or</td><td>90–99</td><td>Confirm within 2 months</td></tr>
+    <tr><td>Stage 2 — moderate</td><td>160–179</td><td>or</td><td>100–109</td><td>Evaluate within 1 month</td></tr>
+    <tr><td>Stage 3 — severe</td><td>≥ 180</td><td>or</td><td>≥ 110</td><td>Evaluate immediately or within 1 week based on clinical situation</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="htn" data-v="sec">
+  <h2><i>6.3</i>Secondary hypertension: possible causes (Table 14.9)</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>System involved</th><th>Examples</th><th>Mechanisms</th></tr>
+    <tr><td rowspan="2">Kidneys</td><td>Kidney disease</td><td>Decreased urine formation</td></tr>
+    <tr><td>Renal artery disease</td><td>Secretion of vasoactive chemicals</td></tr>
+    <tr><td rowspan="2">Endocrine</td><td>Excess catecholamines (tumor of adrenal medulla)</td><td>Increased cardiac output and total peripheral resistance</td></tr>
+    <tr><td>Excess aldosterone (Conn's syndrome)</td><td>Excess salt and water retention by the kidneys</td></tr>
+    <tr><td rowspan="2">Nervous</td><td>Increased intracranial pressure</td><td>Activation of sympathoadrenal system</td></tr>
+    <tr><td>Damage to vasomotor center</td><td>Activation of sympathoadrenal system</td></tr>
+    <tr><td rowspan="2">Cardiovascular</td><td>Complete heart block; patent ductus arteriosus</td><td>Increased stroke volume</td></tr>
+    <tr><td>Arteriosclerosis of aorta; coarctation of aorta</td><td>Decreased distensibility of aorta</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="htn" data-v="life">
+  <h2><i>6.4</i>Treatment of hypertension</h2>
+  <ul>
+    <li><b>Lifestyle modifications:</b> cessation of smoking, weight reduction, and a reduction in sodium intake.</li>
+    <li data-fig="htn" data-v="drug">If lifestyle modifications are insufficient, various <b>drugs</b> may be prescribed.</li>
+    <li data-fig="htn" data-v="drug">Most commonly:
+      <ul>
+        <li><b>Diuretics</b> that increase urine volume, thus decreasing blood volume and pressure.</li>
+        <li><b>β1-adrenergic receptors blockers</b> (such as atenolol) lower blood pressure by decreasing the cardiac rate.</li>
+        <li><b>ACE inhibitors</b>, and various <b>vasodilators</b> may also be used in particular situations.</li>
+      </ul>
+    </li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="htn" data-v="drug">
+  <h2><i>6.5</i>Mechanisms of action of selected antihypertensive drugs (Table 14.10)</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Category of drugs</th><th>Examples</th><th>Mechanisms</th></tr>
+    <tr><td>Diuretics</td><td>Thiazide; furosemide</td><td>Increase volume of urine excreted, thus lowering blood volume</td></tr>
+    <tr><td rowspan="4">Sympathoadrenal system inhibitors</td><td>Clonidine; alpha-methyldopa</td><td>Act to decrease sympathoadrenal stimulation by bonding to α₂-adrenergic receptors in the brain</td></tr>
+    <tr><td>Guanethidine; reserpine</td><td>Deplete norepinephrine from sympathetic nerve endings</td></tr>
+    <tr><td>Atenolol</td><td>Blocks beta-adrenergic receptors, decreasing cardiac output and/or renin secretion</td></tr>
+    <tr><td>Phentolamine</td><td>Blocks alpha-adrenergic receptors, decreasing sympathetic vasoconstriction</td></tr>
+    <tr><td>Direct vasodilators</td><td>Hydralazine; minoxidil sodium nitroprusside</td><td>Cause vasodilation by acting directly on vascular smooth muscle</td></tr>
+    <tr><td>Calcium channel blockers</td><td>Verapamil; diltiazem</td><td>Inhibit diffusion of Ca²⁺ into vascular smooth muscle cells, causing vasodilation and reduced peripheral resistance</td></tr>
+    <tr data-fig="ras" data-v="ace" data-cap="ACE inhibitors act at the conversion of angiotensin I into angiotensin II"><td>Angiotensin-converting enzyme (ACE) inhibitors</td><td>Captopril; enalapril</td><td>Inhibit the conversion of angiotensin I into angiotensin II</td></tr>
+    <tr><td>Angiotensin II–receptor antagonists</td><td>Losartan</td><td>Blocks the binding of angiotensin II to its receptor</td></tr>
+  </table></div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

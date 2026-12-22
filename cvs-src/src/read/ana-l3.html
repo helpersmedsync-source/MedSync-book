@@ -1,0 +1,519 @@
+<!-- Anatomy L3 · Main vessels in the body. Source: "L3 Main vessels in the body.pdf" (Medicine 2025 › Semester 3 › CVS › Anatomy › Lectures), cover title "Important Vessels in the body". Reading-book format, see cvs-src/reader/reader.js. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"a3-aorta": {"p":{}, "h":5, "c":[[.20,.35,-.1],1.75,.45,.08], "l":[["1 Ascending aorta",[0,.50,.10],[-.36,.20]],["2 Arch of aorta",[.20,1.10,-.10],[-.30,.36]],["3 Descending thoracic aorta",[.57,.30,-.42],[.32,-.30]]]},
+"a3-asc": {"p":{}, "h":5, "c":[[.08,.30,0],1.05,.15,.12], "l":[["Ascending aorta",[0,.50,.10],[-.34,.30]],["Aortic sinuses at its base (aortic valve)",[.121,.10,.018],[.30,-.10]],["Left ventricle",[.31,-.33,-.13],[.30,-.36]]]},
+"a3-arch": {"p":{}, "h":5, "c":[[.15,.95,-.05],1.10,.15,.02], "l":[["1 Brachiocephalic trunk",[-.09,1.30,-.04],[-.36,.30]],["2 Left common carotid",[.13,1.31,-.09],[.02,.42]],["3 Left subclavian",[.33,1.30,-.14],[.36,.28]],["Arch of aorta",[.20,1.10,-.10],[.34,-.20]]]},
+"a3-rb": {"p":{}, "c":[[-.25,.05,0],1.60,-.35,.06], "l":[["Superior vena cava",[-.43,.92,.02],[-.34,.30]],["Right atrium",[-.62,.40,-.12],[-.34,.04]],["Inferior vena cava (sometimes)",[-.42,-.92,-.25],[-.30,-.30]]]},
+"a3-lb": {"p":{}, "c":[[.15,.25,0],1.55,.35,.08], "l":[["Aortic knuckle (aortic arch)",[.40,1.05,-.15],[.34,.30]],["Pulmonary trunk",[.07,.46,.31],[-.34,.30]],["Left auricle",[.66,.50,-.1],[.36,.04]],["Left ventricle and apex",[.16,-.74,-.02],[.30,-.30]]]},
+"a3-svc": {"p":{}, "h":8, "c":[[-.35,.55,0],1.15,-.30,.10], "l":[["Superior vena cava",[-.43,.92,.02],[-.34,.30]],["Drains into the right atrium",[-.40,.40,-.1],[-.34,-.30]]]},
+"a3-ivc": {"p":{}, "h":9, "c":[[-.30,-.30,-.1],1.40,-.40,.02], "l":[["Inferior vena cava: lower body",[-.42,-.92,-.25],[-.32,-.30]],["Right atrium",[-.40,.40,-.1],[-.34,.30]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-aorta" data-cap="The aorta: its 4 parts and the branches of the ascending aorta and the arch">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 250">
+      <rect x="110" y="4" width="140" height="24" rx="7" fill="#0b1f45"/><text x="180" y="20" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Aorta: 4 parts</text>
+      <path d="M70 28V40M70 70V86M70 116V132M70 162V178" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <path d="M130 55H150M130 101H140M140 99V167M140 99H150M140 135H150M140 167H150M245 99H250M250 87V109M250 87H255M250 109H255M245 135H255M245 167H255" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="asc all"><rect x="10" y="40" width="120" height="30" rx="8"/></g>
+      <g class="zn" data-on="arch all lmk"><rect x="10" y="86" width="120" height="30" rx="8"/></g>
+      <g class="zn" data-on="desc all"><rect x="10" y="132" width="120" height="30" rx="8"/></g>
+      <g class="zn" data-on="abd all aaa"><rect x="10" y="178" width="120" height="30" rx="8"/></g>
+      <g class="zn" data-on="asc cor"><rect x="150" y="40" width="200" height="30" rx="8"/></g>
+      <g class="zn" data-on="arch bct lmk"><rect x="150" y="84" width="95" height="30" rx="8"/></g>
+      <g class="zn" data-on="bct cca"><rect x="255" y="78" width="95" height="18" rx="6"/></g>
+      <g class="zn" data-on="bct sca"><rect x="255" y="100" width="95" height="18" rx="6"/></g>
+      <g class="zn" data-on="arch cca lmk"><rect x="150" y="122" width="95" height="26" rx="8"/></g>
+      <g class="zn" data-on="cca"><rect x="255" y="122" width="95" height="26" rx="8"/></g>
+      <g class="zn" data-on="arch sca lmk"><rect x="150" y="154" width="95" height="26" rx="8"/></g>
+      <g class="zn" data-on="sca"><rect x="255" y="154" width="95" height="26" rx="8"/></g>
+      <text class="lbl" x="70" y="53" text-anchor="middle">1 Ascending aorta</text><text class="lbl s" x="70" y="64" text-anchor="middle">from the left ventricle</text>
+      <text class="lbl" x="70" y="99" text-anchor="middle">2 Arch of aorta</text><text class="lbl s" x="70" y="110" text-anchor="middle">behind lower manubrium</text>
+      <text class="lbl" x="70" y="145" text-anchor="middle">3 Descending thoracic</text><text class="lbl s" x="70" y="156" text-anchor="middle">aorta</text>
+      <text class="lbl" x="70" y="191" text-anchor="middle">4 Abdominal aorta</text><text class="lbl s" x="70" y="202" text-anchor="middle">→ common iliac arteries</text>
+      <text class="lbl" x="250" y="53" text-anchor="middle">Right and left coronary arteries</text><text class="lbl s" x="250" y="64" text-anchor="middle">from the aortic sinuses · supply the heart</text>
+      <text class="lbl" x="197" y="97" text-anchor="middle">Brachiocephalic</text><text class="lbl s" x="197" y="108" text-anchor="middle">trunk</text>
+      <text class="lbl s" x="302" y="90" text-anchor="middle">Rt common carotid</text>
+      <text class="lbl s" x="302" y="112" text-anchor="middle">Rt subclavian</text>
+      <text class="lbl" x="197" y="138" text-anchor="middle">Lt common carotid</text>
+      <text class="lbl" x="302" y="133" text-anchor="middle">Internal + external</text><text class="lbl s" x="302" y="143" text-anchor="middle">carotid · disc C3–C4</text>
+      <text class="lbl" x="197" y="170" text-anchor="middle">Lt subclavian</text>
+      <text class="lbl" x="302" y="165" text-anchor="middle">Axillary artery</text><text class="lbl s" x="302" y="175" text-anchor="middle">at lateral border of 1st rib</text>
+      <text class="lbl s" x="180" y="232" text-anchor="middle" data-for="arch">Begins and ends at the plane of the sternal angle</text>
+      <text class="lbl s" x="180" y="244" text-anchor="middle" data-for="arch">Lies just inferior to the left brachiocephalic vein</text>
+      <text class="lbl s" x="180" y="232" text-anchor="middle" data-for="lmk">Radiological landmark: the origins of the 3 branches</text>
+      <text class="lbl s" x="180" y="244" text-anchor="middle" data-for="lmk">lie directly posterior to the left brachiocephalic vein</text>
+      <text class="lbl s" x="180" y="232" text-anchor="middle" data-for="desc">Descending thoracic and abdominal aorta:</text>
+      <text class="lbl s" x="180" y="244" text-anchor="middle" data-for="desc">refer to previous sections</text>
+      <text class="lbl s" x="180" y="232" text-anchor="middle" data-for="aaa">Commonest abdominal aneurysm: between the renal arteries</text>
+      <text class="lbl s" x="180" y="244" text-anchor="middle" data-for="aaa">and the bifurcation · commonest plaque: at the bifurcation</text>
+      <text class="lbl s" x="180" y="232" text-anchor="middle" data-for="cca">Left from the aortic arch · right from the brachiocephalic trunk</text>
+      <text class="lbl s" x="180" y="232" text-anchor="middle" data-for="sca">Left from the aortic arch · right from the brachiocephalic trunk</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">4 parts</button><button class="chip sm" data-v="asc">Ascending</button><button class="chip sm" data-v="cor">Coronary</button><button class="chip sm" data-v="arch">Arch</button><button class="chip sm" data-v="lmk">Landmark</button><button class="chip sm" data-v="bct">Brachiocephalic</button><button class="chip sm" data-v="cca">Carotid</button><button class="chip sm" data-v="sca">Subclavian</button><button class="chip sm" data-v="desc">Descending</button><button class="chip sm" data-v="aaa">Aneurysm</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-ul" data-cap="Arteries of the upper limb, from the subclavian artery to the palmar arches">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 300">
+      <rect x="100" y="4" width="160" height="22" rx="7" fill="#0b1f45"/><text x="180" y="19" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Arteries of the upper limb</text>
+      <path d="M90 82V90M90 140V148M90 198V202M47 202H132M47 202V206M132 202V206M170 57H182M170 115H182M170 173H182M90 234V242" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="sca all"><rect x="10" y="32" width="160" height="50" rx="8"/></g>
+      <g class="zn" data-on="sca vit all"><rect x="182" y="32" width="168" height="50" rx="8"/></g>
+      <g class="zn" data-on="ax all"><rect x="10" y="90" width="160" height="50" rx="8"/></g>
+      <g class="zn" data-on="ax all"><rect x="182" y="90" width="168" height="50" rx="8"/></g>
+      <g class="zn" data-on="br all vol"><rect x="10" y="148" width="160" height="50" rx="8"/></g>
+      <g class="zn" data-on="br all"><rect x="182" y="148" width="168" height="50" rx="8"/></g>
+      <g class="zn" data-on="fa all"><rect x="10" y="206" width="75" height="28" rx="7"/></g>
+      <g class="zn" data-on="fa all"><rect x="95" y="206" width="75" height="28" rx="7"/></g>
+      <g class="zn" data-on="col"><rect x="182" y="206" width="168" height="28" rx="7"/></g>
+      <g class="zn" data-on="arch col all"><rect x="10" y="242" width="165" height="36" rx="8"/></g>
+      <g class="zn" data-on="arch col all"><rect x="185" y="242" width="165" height="36" rx="8"/></g>
+      <text class="lbl" x="90" y="46" text-anchor="middle">Subclavian artery</text><text class="lbl s" x="90" y="59" text-anchor="middle">Rt: brachiocephalic trunk · Lt: arch</text><text class="lbl s" x="90" y="71" text-anchor="middle">3 parts by scalenus anterior</text>
+      <text class="lbl" x="266" y="44" text-anchor="middle">Branches: VIT C and D</text><text class="lbl s" x="266" y="56" text-anchor="middle">Vertebral · Internal thoracic</text><text class="lbl s" x="266" y="67" text-anchor="middle">Thyrocervical trunk</text><text class="lbl s" x="266" y="78" text-anchor="middle">Costocervical trunk · Dorsal scapular</text>
+      <text class="lbl" x="90" y="104" text-anchor="middle">Axillary artery</text><text class="lbl s" x="90" y="117" text-anchor="middle">1st rib → post. edge of teres major</text><text class="lbl s" x="90" y="129" text-anchor="middle">3 parts by pectoralis minor</text>
+      <text class="lbl" x="266" y="102" text-anchor="middle">3 major branches</text><text class="lbl s" x="266" y="114" text-anchor="middle">Lateral thoracic · mammary gland</text><text class="lbl s" x="266" y="125" text-anchor="middle">Subscapular · collateral to shoulder</text><text class="lbl s" x="266" y="136" text-anchor="middle">Ant. + post. circumflex humeral</text>
+      <text class="lbl" x="90" y="162" text-anchor="middle">Brachial artery</text><text class="lbl s" x="90" y="175" text-anchor="middle">from lower border of teres major</text><text class="lbl s" x="90" y="187" text-anchor="middle">ends at neck of radius</text>
+      <text class="lbl" x="266" y="160" text-anchor="middle">Main branches</text><text class="lbl s" x="266" y="172" text-anchor="middle">Profunda brachii</text><text class="lbl s" x="266" y="183" text-anchor="middle">Superior ulnar collateral</text><text class="lbl s" x="266" y="194" text-anchor="middle">Inferior ulnar collateral</text>
+      <text class="lbl" x="47" y="218" text-anchor="middle">Radial</text><text class="lbl s" x="47" y="229" text-anchor="middle">lateral hand</text>
+      <text class="lbl" x="132" y="218" text-anchor="middle">Ulnar</text><text class="lbl s" x="132" y="229" text-anchor="middle">medial hand</text>
+      <text class="lbl" x="266" y="218" text-anchor="middle">Collateral: shoulder</text><text class="lbl s" x="266" y="229" text-anchor="middle">subscapular + suprascapular</text>
+      <text class="lbl" x="92" y="257" text-anchor="middle">Superficial palmar arch</text><text class="lbl s" x="92" y="270" text-anchor="middle">ulnar a. + superficial br. of radial a.</text>
+      <text class="lbl" x="267" y="257" text-anchor="middle">Deep palmar arch</text><text class="lbl s" x="267" y="270" text-anchor="middle">radial a. + deep br. of ulnar a.</text>
+      <text class="lbl s" x="180" y="292" text-anchor="middle" data-for="sca">Continues as the axillary artery at the lateral border of the 1st rib</text>
+      <text class="lbl s" x="180" y="292" text-anchor="middle" data-for="col">Collateral circulation: shoulder and hand (palmar arches)</text>
+      <text class="lbl s" x="180" y="292" text-anchor="middle" data-for="vol">Complete occlusion → forearm muscle necrosis → Volkmann's contracture</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Whole limb</button><button class="chip sm" data-v="sca">Subclavian</button><button class="chip sm" data-v="vit">VIT C and D</button><button class="chip sm" data-v="ax">Axillary</button><button class="chip sm" data-v="br">Brachial</button><button class="chip sm" data-v="fa">Radial + ulnar</button><button class="chip sm" data-v="arch">Palmar arches</button><button class="chip sm" data-v="col">Collaterals</button><button class="chip sm" data-v="vol">Volkmann</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-ll" data-cap="Arteries of the lower limb">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 300">
+      <rect x="100" y="4" width="160" height="22" rx="7" fill="#0b1f45"/><text x="180" y="19" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Arteries of the lower limb</text>
+      <path d="M90 60V70M170 95H182M90 120V130M90 166V172M65 172H295M65 172V178M180 172V178M295 172V178M65 226V238M180 226V238" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="fem all"><rect x="10" y="32" width="160" height="28" rx="7"/></g>
+      <g class="zn" data-on="obt all"><rect x="182" y="32" width="168" height="28" rx="7"/></g>
+      <g class="zn" data-on="fem all"><rect x="10" y="70" width="160" height="50" rx="8"/></g>
+      <g class="zn" data-on="pf all avn"><rect x="182" y="70" width="168" height="50" rx="8"/></g>
+      <g class="zn" data-on="pop all ane"><rect x="10" y="130" width="160" height="36" rx="8"/></g>
+      <g class="zn" data-on="ane"><rect x="182" y="130" width="168" height="36" rx="8"/></g>
+      <g class="zn" data-on="leg at all cs"><rect x="10" y="178" width="110" height="48" rx="8"/></g>
+      <g class="zn" data-on="leg pt all cs"><rect x="125" y="178" width="110" height="48" rx="8"/></g>
+      <g class="zn" data-on="leg all"><rect x="240" y="178" width="110" height="48" rx="8"/></g>
+      <g class="zn" data-on="at dp all"><rect x="10" y="238" width="110" height="40" rx="8"/></g>
+      <g class="zn" data-on="pt pl all"><rect x="125" y="238" width="225" height="40" rx="8"/></g>
+      <text class="lbl" x="90" y="45" text-anchor="middle">External iliac artery</text><text class="lbl s" x="90" y="55" text-anchor="middle">lower trunk and lower extremities</text>
+      <text class="lbl" x="266" y="45" text-anchor="middle">Obturator artery</text><text class="lbl s" x="266" y="55" text-anchor="middle">medial compartment of thigh</text>
+      <text class="lbl" x="90" y="91" text-anchor="middle">Femoral artery</text><text class="lbl s" x="90" y="104" text-anchor="middle">thigh</text>
+      <text class="lbl" x="266" y="82" text-anchor="middle">Profunda femoris artery</text><text class="lbl s" x="266" y="94" text-anchor="middle">Medial circumflex femoral · head of femur</text><text class="lbl s" x="266" y="105" text-anchor="middle">Lateral circumflex femoral</text><text class="lbl s" x="266" y="116" text-anchor="middle">Perforating · posterior compartment</text>
+      <text class="lbl" x="90" y="145" text-anchor="middle">Popliteal artery</text><text class="lbl s" x="90" y="157" text-anchor="middle">knee joint</text>
+      <text class="lbl" x="266" y="145" text-anchor="middle">Popliteal aneurysm</text><text class="lbl s" x="266" y="157" text-anchor="middle">compresses the tibial nerve</text>
+      <text class="lbl" x="65" y="192" text-anchor="middle">Anterior tibial</text><text class="lbl s" x="65" y="205" text-anchor="middle">with deep fibular n.</text><text class="lbl s" x="65" y="217" text-anchor="middle">anterior compartment</text>
+      <text class="lbl" x="180" y="192" text-anchor="middle">Posterior tibial</text><text class="lbl s" x="180" y="205" text-anchor="middle">with tibial n.</text><text class="lbl s" x="180" y="217" text-anchor="middle">behind medial malleolus</text>
+      <text class="lbl" x="295" y="192" text-anchor="middle">Fibular</text><text class="lbl s" x="295" y="205" text-anchor="middle">lateral compartment</text><text class="lbl s" x="295" y="217" text-anchor="middle">of leg</text>
+      <text class="lbl" x="65" y="253" text-anchor="middle">Dorsalis pedis</text><text class="lbl s" x="65" y="265" text-anchor="middle">pulse on dorsum of foot</text>
+      <text class="lbl" x="237" y="253" text-anchor="middle">Plantar arterial arch</text><text class="lbl s" x="237" y="265" text-anchor="middle">lateral plantar + medial plantar arteries</text>
+      <text class="lbl s" x="180" y="292" text-anchor="middle" data-for="avn">Femoral neck fracture → avascular necrosis of the head of the femur</text>
+      <text class="lbl s" x="180" y="292" text-anchor="middle" data-for="cs">Tibial shaft fracture → anterior or posterior compartment syndrome</text>
+      <text class="lbl s" x="180" y="292" text-anchor="middle" data-for="dp">Lateral to the extensor hallucis longus tendon</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">Whole limb</button><button class="chip sm" data-v="obt">Obturator</button><button class="chip sm" data-v="fem">Femoral</button><button class="chip sm" data-v="pf">Profunda</button><button class="chip sm" data-v="avn">Femoral head</button><button class="chip sm" data-v="pop">Popliteal</button><button class="chip sm" data-v="leg">Leg</button><button class="chip sm" data-v="at">Ant. tibial</button><button class="chip sm" data-v="pt">Post. tibial</button><button class="chip sm" data-v="dp">Dorsalis pedis</button><button class="chip sm" data-v="pl">Plantar arch</button><button class="chip sm" data-v="cs">Compartment</button><button class="chip sm" data-v="ane">Aneurysm</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-pulse" data-cap="The nine major pulse points, named after the arteries over which they are felt">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 214">
+      <rect x="100" y="4" width="160" height="22" rx="7" fill="#0b1f45"/><text x="180" y="19" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Nine major pulse points</text>
+      <text class="lbl" x="60" y="44" text-anchor="middle">Head and neck</text><text class="lbl" x="180" y="44" text-anchor="middle">Upper limb</text><text class="lbl" x="300" y="44" text-anchor="middle">Lower limb</text>
+      <g class="zn" data-on="hn all tmp"><rect x="8" y="52" width="104" height="44" rx="8"/></g>
+      <g class="zn" data-on="hn all car"><rect x="8" y="102" width="104" height="44" rx="8"/></g>
+      <g class="zn" data-on="hn all fac"><rect x="8" y="152" width="104" height="44" rx="8"/></g>
+      <g class="zn" data-on="ul all axi"><rect x="128" y="52" width="104" height="44" rx="8"/></g>
+      <g class="zn" data-on="ul all bra"><rect x="128" y="102" width="104" height="44" rx="8"/></g>
+      <g class="zn" data-on="ul all rad"><rect x="128" y="152" width="104" height="44" rx="8"/></g>
+      <g class="zn" data-on="ll all fem"><rect x="248" y="52" width="104" height="44" rx="8"/></g>
+      <g class="zn" data-on="ll all pop"><rect x="248" y="102" width="104" height="44" rx="8"/></g>
+      <g class="zn" data-on="ll all dp"><rect x="248" y="152" width="104" height="44" rx="8"/></g>
+      <text class="lbl" x="60" y="67" text-anchor="middle">1 Superficial temporal</text><text class="lbl s" x="60" y="80" text-anchor="middle">in front of the ear</text>
+      <text class="lbl" x="60" y="117" text-anchor="middle">2 Common carotid</text><text class="lbl s" x="60" y="130" text-anchor="middle">front edge of</text><text class="lbl s" x="60" y="140" text-anchor="middle">sternocleidomastoid</text>
+      <text class="lbl" x="60" y="167" text-anchor="middle">3 Facial</text><text class="lbl s" x="60" y="180" text-anchor="middle">lower margin of mandible</text><text class="lbl s" x="60" y="190" text-anchor="middle">below corner of mouth</text>
+      <text class="lbl" x="180" y="67" text-anchor="middle">1 Axillary</text><text class="lbl s" x="180" y="80" text-anchor="middle">in the axilla</text>
+      <text class="lbl" x="180" y="117" text-anchor="middle">2 Brachial</text><text class="lbl s" x="180" y="130" text-anchor="middle">bend of the elbow</text><text class="lbl s" x="180" y="140" text-anchor="middle">medial margin of biceps</text>
+      <text class="lbl" x="180" y="167" text-anchor="middle">3 Radial</text><text class="lbl s" x="180" y="180" text-anchor="middle">at the wrist</text><text class="lbl s" x="180" y="190" text-anchor="middle">most frequently monitored</text>
+      <text class="lbl" x="300" y="67" text-anchor="middle">1 Femoral</text><text class="lbl s" x="300" y="80" text-anchor="middle">in the groin</text>
+      <text class="lbl" x="300" y="117" text-anchor="middle">2 Popliteal</text><text class="lbl s" x="300" y="130" text-anchor="middle">behind and just</text><text class="lbl s" x="300" y="140" text-anchor="middle">proximal to the knee</text>
+      <text class="lbl" x="300" y="167" text-anchor="middle">3 Dorsalis pedis</text><text class="lbl s" x="300" y="180" text-anchor="middle">front of the foot</text><text class="lbl s" x="300" y="190" text-anchor="middle">just below the ankle</text>
+      <text class="lbl s" x="180" y="208" text-anchor="middle">3 points on each side of the head and neck · 3 in the upper limb · 3 in the lower limb</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All nine</button><button class="chip sm" data-v="hn">Head and neck</button><button class="chip sm" data-v="ul">Upper limb</button><button class="chip sm" data-v="ll">Lower limb</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-veins" data-cap="Main veins: the brachiocephalic veins and venae cavae, and the superficial veins of the limbs">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 300">
+      <rect x="120" y="4" width="120" height="22" rx="7" fill="#0b1f45"/><text x="180" y="19" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Main veins</text>
+      <text class="lbl" x="62" y="42" text-anchor="middle">Thorax</text><text class="lbl" x="180" y="42" text-anchor="middle">Upper limb (superficial)</text><text class="lbl" x="298" y="42" text-anchor="middle">Lower limb (superficial)</text>
+      <path d="M35 126V136M93 126V136M62 176V186M62 224V234M132 160H126M126 70H132M180 92V96M180 138V142M180 178V188M126 70V208H132M298 96V142M298 178V188M250 70H240V208H250" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="th bcv all"><rect x="8" y="50" width="54" height="76" rx="7"/></g>
+      <g class="zn" data-on="th bcv all"><rect x="66" y="50" width="54" height="76" rx="7"/></g>
+      <g class="zn" data-on="th svc all"><rect x="8" y="136" width="112" height="40" rx="8"/></g>
+      <g class="zn" data-on="th svc ivc all"><rect x="8" y="186" width="112" height="38" rx="8"/></g>
+      <g class="zn" data-on="th ivc all"><rect x="8" y="234" width="112" height="22" rx="7"/></g>
+      <g class="zn" data-on="ul ceph all"><rect x="132" y="50" width="96" height="42" rx="8"/></g>
+      <g class="zn" data-on="ul mc all"><rect x="132" y="96" width="96" height="42" rx="8"/></g>
+      <g class="zn" data-on="ul bas all"><rect x="132" y="142" width="96" height="36" rx="8"/></g>
+      <g class="zn" data-on="ul ceph bas all"><rect x="132" y="188" width="96" height="40" rx="8"/></g>
+      <g class="zn" data-on="ll gsv all"><rect x="250" y="50" width="96" height="46" rx="8"/></g>
+      <g class="zn" data-on="ll ssv all"><rect x="250" y="100" width="96" height="42" rx="8"/></g>
+      <g class="zn" data-on="ll ssv all"><rect x="250" y="146" width="96" height="32" rx="8"/></g>
+      <g class="zn" data-on="ll gsv ssv all"><rect x="250" y="188" width="96" height="40" rx="8"/></g>
+      <g class="zn" data-on="cvc"><rect x="8" y="262" width="344" height="30" rx="8"/></g>
+      <text class="lbl" x="35" y="64" text-anchor="middle">Right</text><text class="lbl s" x="35" y="78" text-anchor="middle">brachio-</text><text class="lbl s" x="35" y="89" text-anchor="middle">cephalic</text><text class="lbl s" x="35" y="100" text-anchor="middle">descends</text><text class="lbl s" x="35" y="111" text-anchor="middle">almost</text><text class="lbl s" x="35" y="122" text-anchor="middle">vertically</text>
+      <text class="lbl" x="93" y="64" text-anchor="middle">Left</text><text class="lbl s" x="93" y="78" text-anchor="middle">brachio-</text><text class="lbl s" x="93" y="89" text-anchor="middle">cephalic</text><text class="lbl s" x="93" y="100" text-anchor="middle">oblique, behind</text><text class="lbl s" x="93" y="111" text-anchor="middle">the thymic</text><text class="lbl s" x="93" y="122" text-anchor="middle">remnants</text>
+      
+      <text class="lbl" x="64" y="151" text-anchor="middle">Superior vena cava</text><text class="lbl s" x="64" y="163" text-anchor="middle">formed behind Rt 1st</text><text class="lbl s" x="64" y="172" text-anchor="middle">costal cartilage</text>
+      <text class="lbl" x="64" y="200" text-anchor="middle">Right atrium</text><text class="lbl s" x="64" y="211" text-anchor="middle">SVC drains in deep to</text><text class="lbl s" x="64" y="220" text-anchor="middle">Rt 3rd costal cartilage</text>
+      <text class="lbl" x="64" y="249" text-anchor="middle">Inferior vena cava</text>
+      <text class="lbl" x="180" y="66" text-anchor="middle">Cephalic</text><text class="lbl s" x="180" y="78" text-anchor="middle">lateral arm · pierces</text><text class="lbl s" x="180" y="88" text-anchor="middle">deltopectoral fascia</text>
+      <text class="lbl" x="180" y="112" text-anchor="middle">Median cubital</text><text class="lbl s" x="180" y="124" text-anchor="middle">venipuncture</text><text class="lbl s" x="180" y="134" text-anchor="middle">IV cannula</text>
+      <text class="lbl" x="180" y="157" text-anchor="middle">Basilic</text><text class="lbl s" x="180" y="170" text-anchor="middle">medial arm</text>
+      <text class="lbl" x="180" y="202" text-anchor="middle">Axillary vein</text><text class="lbl s" x="180" y="213" text-anchor="middle">at lower border</text><text class="lbl s" x="180" y="222" text-anchor="middle">of teres major</text>
+      <text class="lbl" x="298" y="66" text-anchor="middle">Great saphenous</text><text class="lbl s" x="298" y="78" text-anchor="middle">medial side of leg,</text><text class="lbl s" x="298" y="89" text-anchor="middle">knee and thigh</text>
+      <text class="lbl" x="298" y="116" text-anchor="middle">Small saphenous</text><text class="lbl s" x="298" y="129" text-anchor="middle">posterior surface of leg</text>
+      <text class="lbl" x="298" y="160" text-anchor="middle">Popliteal vein</text><text class="lbl s" x="298" y="172" text-anchor="middle">posterior to the knee</text>
+      <text class="lbl" x="298" y="202" text-anchor="middle">Femoral vein</text><text class="lbl s" x="298" y="213" text-anchor="middle">just inferior to the</text><text class="lbl s" x="298" y="222" text-anchor="middle">inguinal ligament</text>
+      <text class="lbl" x="180" y="276" text-anchor="middle">Central venous catheter</text><text class="lbl s" x="180" y="287" text-anchor="middle">subclavian vein (shoulder) · jugular vein (neck) · femoral vein (groin)</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="th">Thorax</button><button class="chip sm" data-v="bcv">Brachiocephalic</button><button class="chip sm" data-v="svc">SVC</button><button class="chip sm" data-v="ul">Upper limb</button><button class="chip sm" data-v="ceph">Cephalic</button><button class="chip sm" data-v="mc">Median cubital</button><button class="chip sm" data-v="bas">Basilic</button><button class="chip sm" data-v="ll">Lower limb</button><button class="chip sm" data-v="gsv">Great saphenous</button><button class="chip sm" data-v="ssv">Small saphenous</button><button class="chip sm" data-v="cvc">Central line</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>ANATOMY · LECTURE 3</small>
+  <h1>Main vessels in the body</h1>
+  <p>Important Vessels in the body · Faculty of Medicine, CVS Module</p>
+  <ul class="toc"><li><a href="#p1">1 Major systemic arteries</a></li><li><a href="#p2">2 The aorta</a></li><li><a href="#p3">3 Arteries of the neck and upper limb</a></li><li><a href="#p4">4 Arteries of the lower limb</a></li><li><a href="#p5">5 Pulse points</a></li><li><a href="#p6">6 Main veins</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>Major systemic arteries</b><span>The arteries and the tissues they supply, region by region</span></div></div>
+
+<section class="rs" data-fig="aorta" data-v="all" data-cap="All the systemic arteries come from the aorta">
+  <h2><i>1.1</i>Major systemic arteries and the tissues they supply</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Artery</th><th>Tissues supplied</th></tr>
+    <tr data-fig="aorta" data-v="cca" data-cap="Head and neck: the carotid arteries"><td colspan="2"><b>Head and neck</b></td></tr>
+    <tr><td>Occipital</td><td>Posterior head and neck</td></tr>
+    <tr><td>Facial</td><td>Mouth, pharynx, and face</td></tr>
+    <tr><td>Internal carotid</td><td>Anterior brain and meninges</td></tr>
+    <tr><td>External carotid</td><td>Superficial neck, face, eyes, and larynx</td></tr>
+    <tr><td>Common carotid</td><td>Head and neck</td></tr>
+    <tr data-fig="ul" data-v="vit" data-cap="The vertebral artery is a branch of the subclavian artery"><td>Vertebral</td><td>Brain and meninges</td></tr>
+    <tr data-fig="aorta" data-v="arch" data-cap="Thorax: the arch of the aorta and its branches"><td colspan="2"><b>Thorax</b></td></tr>
+    <tr><td>Left subclavian</td><td>Left upper extremity</td></tr>
+    <tr><td>Brachiocephalic</td><td>Head and arm</td></tr>
+    <tr><td>Arch of aorta</td><td>Branches to head, neck, and upper extremities</td></tr>
+    <tr data-fig="heart" data-v="a3-asc" data-cap="The coronary arteries arise from the aortic sinuses at the base of the ascending aorta (not modelled)"><td>Coronary</td><td>Heart muscle</td></tr>
+    <tr data-fig="aorta" data-v="desc" data-cap="Abdomen: branches of the abdominal aorta"><td colspan="2"><b>Abdomen</b></td></tr>
+    <tr><td>Celiac</td><td>Stomach, spleen, and liver</td></tr>
+    <tr><td>Splenic</td><td>Spleen</td></tr>
+    <tr><td>Renal</td><td>Kidneys</td></tr>
+    <tr><td>Superior mesenteric</td><td>Small intestine; upper half of the large intestine</td></tr>
+    <tr><td>Inferior mesenteric</td><td>Lower half of the large intestine</td></tr>
+    <tr data-fig="ul" data-v="all" data-cap="Upper extremity: axillary, brachial, radial and ulnar arteries"><td colspan="2"><b>Upper extremity</b></td></tr>
+    <tr data-fig="ul" data-v="ax"><td>Axillary</td><td>Axilla (armpit)</td></tr>
+    <tr data-fig="ul" data-v="br"><td>Brachial</td><td>Arm</td></tr>
+    <tr data-fig="ul" data-v="fa"><td>Radial</td><td>Lateral side of the hand</td></tr>
+    <tr data-fig="ul" data-v="fa"><td>Ulnar</td><td>Medial side of the hand</td></tr>
+    <tr data-fig="ll" data-v="all" data-cap="Lower extremity"><td colspan="2"><b>Lower extremity</b></td></tr>
+    <tr><td>Internal iliac</td><td>Pelvic viscera, genitalia, and rectum</td></tr>
+    <tr data-fig="ll" data-v="fem"><td>External iliac</td><td>Lower trunk and lower extremities</td></tr>
+    <tr data-fig="ll" data-v="pf"><td>Deep femoral</td><td>Deep thigh muscles</td></tr>
+    <tr data-fig="ll" data-v="fem"><td>Femoral</td><td>Thigh</td></tr>
+    <tr data-fig="ll" data-v="pop"><td>Popliteal</td><td>Knee and leg</td></tr>
+    <tr data-fig="ll" data-v="leg"><td>Anterior tibial and posterior tibial</td><td>Leg</td></tr>
+  </table></div>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>The aorta</b><span>Four parts · ascending aorta · arch and its branches · heart shadow · abdominal aorta</span></div></div>
+
+<section class="rs" data-fig="heart" data-v="a3-aorta" data-cap="The aorta leaving the left ventricle: ascending part, arch and descending thoracic part (lit)">
+  <h2><i>2.1</i>The aorta</h2>
+  <ul>
+    <li>The <b>largest artery</b> in the body.</li>
+    <li>Carries <b>oxygenated blood</b> to all parts of the body.</li>
+    <li data-fig="aorta" data-v="all">Is divided into <b>4 parts</b>:
+      <ol><li><b>Ascending aorta</b></li><li><b>Arch of aorta</b></li><li><b>Descending thoracic aorta</b></li><li><b>Abdominal aorta</b></li></ol></li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="a3-asc" data-cap="Ascending aorta: from the left ventricle, with the aortic sinuses at its base (the coronary arteries are not modelled)">
+  <h2><i>2.2</i>Ascending aorta</h2>
+  <ul>
+    <li><b>Originates</b> from the <b>left ventricle</b>.</li>
+    <li data-fig="heart" data-v="a3-aorta" data-cap="The ascending aorta continues as the arch of the aorta">Continues as the <b>arch of aorta</b>.</li>
+    <li>Has <b>three dilatations at its base</b>, called <b>aortic sinuses</b>.</li>
+  </ul>
+  <div class="card" data-fig="aorta" data-v="cor"><small>Branches</small><b>Right &amp; left coronary arteries</b> (supplying the heart), arise from the <b>aortic sinuses</b>.</div>
+</section>
+
+<section class="rs" data-fig="heart" data-v="a3-arch" data-cap="Arch of aorta and its 3 branches (numbered as on the slide)">
+  <h2><i>2.3</i>Arch of aorta</h2>
+  <ul>
+    <li>Continuation of the <b>ascending aorta</b>.</li>
+    <li>Leads to the <b>descending aorta</b>.</li>
+    <li>Located <b>behind the lower part of manubrium sterni</b> and on the <b>left side of trachea</b>.</li>
+  </ul>
+  <div class="card" data-fig="aorta" data-v="arch"><small>Branches</small>
+    <ol><li data-fig="aorta" data-v="bct"><b>Brachiocephalic trunk</b></li><li data-fig="aorta" data-v="cca"><b>Left common carotid artery</b></li><li data-fig="aorta" data-v="sca"><b>Left subclavian artery</b></li></ol></div>
+  <p data-fig="aorta" data-v="arch">The aortic arch <b>begins and ends at the plane of the sternal angle</b> and is located <b>just inferior to the left brachiocephalic vein</b>.</p>
+  <div class="nb" data-fig="aorta" data-v="lmk"><b>Radiological landmark:</b> as a very important radiological landmark, the <b>origins of the 3 branches</b> of the aortic arch (brachiocephalic, left common carotid, and left subclavian) are <b>directly posterior to the left brachiocephalic vein</b>.</div>
+  <p data-fig="heart" data-v="a3-arch" data-cap="The arch as on the slide figure">The slide figure of the arch also labels the <b>right subclavian</b> and <b>right pulmonary arteries</b>, the <b>pulmonary trunk</b> and <b>left pulmonary artery</b>, the <b>ligamentum arteriosum</b>, the <b>right and left recurrent laryngeal nerves</b>, the <b>trachea</b> and the <b>oesophagus</b>.</p>
+</section>
+
+<section class="rs" data-fig="heart" data-v="a3-rb" data-cap="Right border of the heart shadow: SVC, right atrium and sometimes the IVC (the brachiocephalic vein above is not modelled)">
+  <h2><i>2.4</i>Heart shadow</h2>
+  <div class="cards">
+    <div class="card" data-fig="heart" data-v="a3-rb" data-cap="Right border, from above downward: right brachiocephalic vein (not modelled), SVC, right atrium, sometimes the IVC"><small>The right border (from above downward)</small><b>Right brachiocephalic vein</b>, <b>superior vena cava</b>, <b>right atrium</b>, and <b>sometimes</b> the <b>inferior vena cava</b>.</div>
+    <div class="card" data-fig="heart" data-v="a3-lb" data-cap="Left border: aortic knuckle, pulmonary trunk, left auricle, left ventricle and apex"><small>The left border</small>The <b>aortic knuckle</b>, a prominence caused by the <b>aortic arch</b>; the <b>left margin of the pulmonary trunk</b>, the <b>left auricle</b>, the <b>left ventricle</b> and <b>apex</b> of the heart.</div>
+  </div>
+  <p data-fig="heart" data-v="a3-lb">The X-ray on the slide also marks the <b>right</b> and <b>left pulmonary arteries</b>.</p>
+</section>
+
+<section class="rs" data-fig="aorta" data-v="desc">
+  <h2><i>2.5</i>Descending thoracic aorta and abdominal aorta</h2>
+  <p>Refer to previous sections.</p>
+  <div class="nb" data-fig="aorta" data-v="aaa"><b>Clinical correlate:</b>
+    <ul>
+      <li>The <b>most common site for an abdominal aneurysm</b> is in the area <b>between the renal arteries and the bifurcation</b> of the abdominal aorta.</li>
+      <li>Signs include <b>decreased circulation to the lower limbs</b> and <b>pain radiating down the back of the lower limbs</b>.</li>
+      <li>The <b>most common site of atherosclerotic plaque</b> is at the <b>bifurcation of the abdominal aorta</b>.</li>
+    </ul></div>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Arteries of the neck and upper limb</b><span>Common carotid · subclavian · axillary · brachial · radial and ulnar · collaterals</span></div></div>
+
+<section class="rs" data-fig="aorta" data-v="cca" data-cap="Common carotid arteries: left from the arch, right from the brachiocephalic trunk">
+  <h2><i>3.1</i>Common carotid artery</h2>
+  <ul>
+    <li><b>Origin:</b>
+      <ul><li><b>Left</b> from <b>aortic arch</b>.</li><li data-fig="aorta" data-v="bct"><b>Right</b> from <b>brachiocephalic trunk</b>.</li></ul></li>
+    <li>Each common carotid divides into two branches: <b>internal carotid</b> and <b>external carotid</b> (at the level of the <b>disc between C3 &amp; C4</b>).</li>
+  </ul>
+  <p>The slide figure shows the internal carotid giving the <b>ophthalmic</b>, <b>anterior cerebral</b> and <b>middle cerebral</b> arteries, and the <b>vertebral</b> arteries joining to form the <b>basilar</b>, with the <b>posterior cerebral</b> and <b>posterior communicating</b> arteries.</p>
+</section>
+
+<section class="rs" data-fig="ul" data-v="sca">
+  <h2><i>3.2</i>Subclavian artery</h2>
+  <ul>
+    <li data-fig="aorta" data-v="sca" data-cap="Subclavian arteries: left from the arch, right from the brachiocephalic trunk"><b>Origin:</b> <b>left</b> from <b>arch of aorta</b>; <b>right</b> from <b>brachiocephalic trunk</b>.</li>
+    <li>Course divided into <b>3 parts</b> by the <b>scalenus anterior</b> muscle.</li>
+    <li>It continues, at the <b>lateral border of first rib</b>, as the <b>axillary artery</b>: artery of the upper limb.</li>
+    <li>Apart from supplying blood to the upper limbs (through its continuation, the axillary artery), it also sends branches to the <b>neck and brain</b>.</li>
+  </ul>
+  <div class="card" data-fig="ul" data-v="vit"><small>Branches (VIT C and D)</small>
+    <ul>
+      <li><b>Vertebral artery</b>: supplies <b>brain &amp; spinal cord</b></li>
+      <li><b>Internal thoracic artery</b>: supplies <b>thoracic wall</b></li>
+      <li><b>Thyrocervical trunk</b></li>
+      <li><b>Costocervical trunk</b></li>
+      <li><b>Dorsal scapular artery</b></li>
+    </ul></div>
+  <p data-fig="ul" data-v="vit">The slide figure also labels the <b>inferior thyroid</b>, <b>ascending cervical</b>, <b>transverse cervical</b>, <b>suprascapular</b>, <b>deep cervical</b> and <b>supreme intercostal</b> arteries.</p>
+</section>
+
+<section class="rs" data-fig="ul" data-v="ax">
+  <h2><i>3.3</i>Axillary artery</h2>
+  <ul>
+    <li>From the <b>first rib</b> to the <b>posterior edge of the teres major</b> muscle.</li>
+    <li>Course divided into <b>3 parts</b> by the <b>pectoralis minor</b> muscle.</li>
+  </ul>
+  <div class="card"><small>Three major branches</small>
+    <ul>
+      <li><b>Lateral thoracic artery:</b> supplies <b>mammary gland</b>; runs with <b>long thoracic nerve</b>.</li>
+      <li data-fig="ul" data-v="col"><b>Subscapular artery:</b> collateral to shoulder with <b>suprascapular branch of subclavian artery</b>.</li>
+      <li><b>Circumflex humeral arteries</b> (anterior and posterior).</li>
+    </ul></div>
+</section>
+
+<section class="rs" data-fig="ul" data-v="br">
+  <h2><i>3.4</i>Brachial artery</h2>
+  <ul>
+    <li>It is the <b>continuation of the axillary artery</b> at the <b>lower border of teres major</b>.</li>
+    <li data-fig="ul" data-v="fa">It ends at the level of the <b>neck of the radius</b> by dividing into <b>radial &amp; ulnar arteries</b>.</li>
+  </ul>
+  <div class="card"><small>Main branches</small>
+    <ul><li><b>Profunda brachii</b> artery</li><li><b>Superior ulnar collateral</b> artery</li><li><b>Inferior ulnar collateral</b> artery</li></ul></div>
+</section>
+
+<section class="rs" data-fig="ul" data-v="arch">
+  <h2><i>3.5</i>Ulnar and radial arteries and palmar arches</h2>
+  <p data-fig="ul" data-v="fa">The slide figure shows the <b>brachial artery</b> dividing into the <b>radial</b> and <b>ulnar</b> arteries; the ulnar gives the <b>common interosseous</b> artery, which divides into the <b>anterior</b> and <b>posterior interosseous</b> arteries.</p>
+  <div class="cards">
+    <div class="card"><small>Superficial palmar arch</small>Formed by the <b>ulnar artery</b> &amp; the <b>superficial branch of the radial artery</b> (SBRA).</div>
+    <div class="card"><small>Deep palmar arch</small>Formed by the <b>radial artery</b> &amp; the <b>deep branch of the ulnar artery</b> (DBUA).</div>
+  </div>
+  <p>The hand figure also labels the <b>common digital</b>, <b>proper digital</b>, <b>palmar metacarpal</b>, <b>radialis indicis</b> and <b>princeps pollicis</b> arteries.</p>
+</section>
+
+<section class="rs" data-fig="ul" data-v="col">
+  <h2><i>3.6</i>Collateral circulation in the upper limb</h2>
+  <ul>
+    <li><b>Shoulder:</b> subscapular branch of axillary and suprascapular branch of subclavian arteries.</li>
+    <li data-fig="ul" data-v="arch"><b>Hand:</b> superficial and deep palmar arches.</li>
+  </ul>
+  <div class="nb" data-fig="ul" data-v="vol"><b>Clinical correlate: occlusion or laceration of the brachial artery.</b> The arm has relatively <b>good anastomotic supply</b>. However, if the artery is <b>completely occluded (or severed)</b>, the resulting ischaemia can cause <b>necrosis of forearm muscles</b>. Muscle fibres are <b>replaced by scar tissue and shorten</b> considerably; this can cause a characteristic <b>flexion deformity</b>, called <b>Volkmann's ischaemic contracture</b>.</div>
+</section>
+
+<div class="part" id="p4"><div class="n">04</div><div><small>PART 04</small><b>Arteries of the lower limb</b><span>Arterial supply and major anastomoses · clinical correlates</span></div></div>
+
+<section class="rs" data-fig="ll" data-v="all">
+  <h2><i>4.1</i>Arterial supply to the lower limb</h2>
+  <ul>
+    <li data-fig="ll" data-v="obt">The <b>obturator artery</b> supplies the <b>medial compartment of the thigh</b>.</li>
+    <li data-fig="ll" data-v="fem"><b>External iliac artery</b></li>
+    <li data-fig="ll" data-v="pf"><b>Femoral artery:</b>
+      <ul>
+        <li>Profunda femoris artery</li>
+        <li data-fig="ll" data-v="avn">Medial circumflex femoral artery: supplies <b>head of femur</b> (avascular necrosis)</li>
+        <li>Lateral circumflex femoral artery</li>
+        <li>Perforating arteries: supply <b>posterior compartment of thigh</b></li>
+      </ul></li>
+    <li data-fig="ll" data-v="pop"><b>Popliteal artery:</b> supplies <b>knee joint</b>.</li>
+    <li data-fig="ll" data-v="at"><b>Anterior tibial artery:</b> courses with <b>deep fibular nerve</b> in <b>anterior compartment</b> of leg.
+      <ul><li data-fig="ll" data-v="dp"><b>Dorsalis pedis artery:</b> pulse on <b>dorsum of foot lateral to extensor hallucis longus tendon</b>; used to note quality of blood supply to foot.</li></ul></li>
+    <li data-fig="ll" data-v="pt"><b>Posterior tibial artery:</b> courses with <b>tibial nerve</b> in <b>posterior compartment</b> of leg and passes <b>posterior to the medial malleolus</b>.</li>
+    <li data-fig="ll" data-v="leg"><b>Fibular artery:</b> supplies <b>lateral compartment</b> of leg.</li>
+    <li data-fig="ll" data-v="pl"><b>Plantar arterial arch:</b> lateral plantar artery, medial plantar artery.</li>
+  </ul>
+  <p data-fig="ll" data-v="leg">The slide figures also show the <b>superior and inferior gluteal</b> arteries, the <b>adductor hiatus</b>, the <b>tibioperoneal trunk</b> (between the popliteal artery and the posterior tibial and fibular (peroneal) arteries), and on the foot the <b>lateral tarsal</b>, <b>arcuate</b> and <b>deep plantar</b> arteries.</p>
+</section>
+
+<section class="rs" data-fig="ll" data-v="avn">
+  <h2><i>4.2</i>Clinical correlates</h2>
+  <div class="cards">
+    <div class="card" data-fig="ll" data-v="avn"><small>Head of the femur</small>Most of the blood supply to the head of the femur (arising mostly from the <b>medial femoral circumflex artery</b>) <b>ascends along the neck of the femur</b>. <b>Fracture of the femoral neck</b> can compromise this blood supply and lead to <b>avascular necrosis of the head of the femur</b>.</div>
+    <div class="card" data-fig="ll" data-v="cs"><small>Tibial shaft fractures</small>Can cause lacerations of the <b>anterior or posterior tibial arteries</b>, producing either <b>anterior or posterior compartment syndromes</b>.</div>
+  </div>
+  <div class="nb" data-fig="ll" data-v="cs"><b>Compartment syndrome:</b> increased pressure within a muscle compartment. It is most often due to <b>injury</b>, such as fracture that causes <b>bleeding in a muscle</b>, which then causes increased pressure in the muscle. This pressure increase causes <b>nerve damage</b> due to <b>decreased blood supply</b>.</div>
+</section>
+
+<section class="rs" data-fig="ll" data-v="ane">
+  <h2><i>4.3</i>Clinical correlate: popliteal aneurysm</h2>
+  <ul>
+    <li>An <b>aneurysm</b> is a dilation of an artery which is <b>greater than 50% of the normal diameter</b>.</li>
+    <li>The <b>popliteal fascia</b> (the roof of the popliteal fossa) is <b>tough and non-extensible</b>, and so an aneurysm of the popliteal artery has consequences for the other contents of the popliteal fossa.</li>
+    <li>The <b>tibial nerve</b> is particularly susceptible to compression from the popliteal artery. The major features of tibial nerve compression are:
+      <ul><li>Weakened or absent <b>plantarflexion</b></li><li><b>Paraesthesia</b> of the foot and posterolateral leg</li></ul></li>
+    <li data-fig="ll" data-v="pop">An aneurysm of the popliteal artery can be detected by an <b>obvious palpable pulsation</b> in the popliteal fossa. An <b>arterial bruit</b> may be heard on auscultation.</li>
+  </ul>
+</section>
+
+<div class="part" id="p5"><div class="n">05</div><div><small>PART 05</small><b>Pulse points</b><span>Head and neck · upper limb · lower limb</span></div></div>
+
+<section class="rs" data-fig="pulse" data-v="all">
+  <h2><i>5.1</i>The nine major pulse points</h2>
+  <p>The nine major <b>"pulse points"</b> are <b>named after the arteries</b> over which they are felt.</p>
+  <div class="cards">
+    <div class="card" data-fig="pulse" data-v="hn"><small>Head and neck (3 on each side)</small>
+      <ol><li>Over the <b>superficial temporal artery</b> in front of the ear.</li><li>The <b>common carotid artery</b> in the neck along the front edge of the <b>sternocleidomastoid</b> muscle.</li><li>Over the <b>facial artery</b> at the lower margin of the mandible at a point below the corner of the mouth.</li></ol></div>
+    <div class="card" data-fig="pulse" data-v="ul"><small>Upper limb (3 points)</small>
+      <ol><li>In the axilla over the <b>axillary artery</b>.</li><li>Over the <b>brachial artery</b> at the bend of the elbow along the inner or medial margin of the <b>biceps brachii</b> muscle.</li><li>At the <b>radial artery</b> at the wrist. The so-called <b>radial pulse</b> is the <b>most frequently monitored</b> and easily accessible pulse in the body.</li></ol></div>
+    <div class="card" data-fig="pulse" data-v="ll"><small>Lower extremity (3 locations)</small>
+      <ol><li>Over the <b>femoral artery</b> in the groin.</li><li>At the <b>popliteal artery</b> behind and just proximal to the knee.</li><li>At the <b>dorsalis pedis artery</b> on the front surface of the foot, just below the bend of the ankle joint.</li></ol></div>
+  </div>
+</section>
+
+<div class="part" id="p6"><div class="n">06</div><div><small>PART 06</small><b>Main veins</b><span>Major systemic veins · brachiocephalic veins and SVC · central venous line · superficial veins of the limbs</span></div></div>
+
+<section class="rs" data-fig="veins" data-v="all">
+  <h2><i>6.1</i>Major systemic veins and the tissues they drain</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Vein</th><th>Tissues drained</th></tr>
+    <tr data-fig="veins" data-v="cvc" data-cap="The jugular vein is one of the veins used for central venous catheters"><td colspan="2"><b>Head and neck</b></td></tr>
+    <tr><td>Superior sagittal sinus</td><td>Brain</td></tr>
+    <tr><td>Facial and anterior facial</td><td>Anterior and superficial face</td></tr>
+    <tr><td>External jugular</td><td>Superficial tissues of the head and neck</td></tr>
+    <tr><td>Internal jugular</td><td>Sinuses of the brain</td></tr>
+    <tr data-fig="veins" data-v="th" data-cap="Thorax: brachiocephalic veins, venae cavae and the right atrium"><td colspan="2"><b>Thorax</b></td></tr>
+    <tr data-fig="veins" data-v="bcv"><td>Brachiocephalic</td><td>Head, neck, and upper extremities</td></tr>
+    <tr data-fig="veins" data-v="cvc"><td>Subclavian</td><td>Upper extremities</td></tr>
+    <tr data-fig="heart" data-v="a3-svc" data-cap="Superior vena cava draining into the right atrium (lit)"><td>Superior vena cava</td><td>Head, neck, and upper extremities</td></tr>
+    <tr data-fig="heart" data-v="a3-asc" data-cap="Heart (the coronary vessels are not modelled)"><td>Right and left coronary</td><td>Heart</td></tr>
+    <tr data-fig="heart" data-v="a3-ivc" data-cap="Inferior vena cava: drains the lower body (lit)"><td>Inferior vena cava</td><td>Lower body</td></tr>
+    <tr data-fig="veins" data-v="all" data-cap="Abdominal veins are not drawn in this figure"><td colspan="2"><b>Abdomen</b></td></tr>
+    <tr><td>Hepatic</td><td>Liver</td></tr>
+    <tr><td>Long thoracic</td><td>Abdominal and thoracic muscles</td></tr>
+    <tr><td>Hepatic portal</td><td>Intestines and nearby internal organs</td></tr>
+    <tr><td>Splenic</td><td>Spleen</td></tr>
+    <tr><td>Superior mesenteric</td><td>Small intestine and most of the colon</td></tr>
+    <tr><td>Inferior mesenteric</td><td>Descending colon and rectum</td></tr>
+    <tr data-fig="veins" data-v="ul" data-cap="Upper extremity veins"><td colspan="2"><b>Upper extremity</b></td></tr>
+    <tr data-fig="veins" data-v="ceph"><td>Cephalic</td><td>Lateral arm</td></tr>
+    <tr data-fig="veins" data-v="ul"><td>Axillary</td><td>Axilla and arm</td></tr>
+    <tr data-fig="veins" data-v="bas"><td>Basilic</td><td>Medial arm</td></tr>
+    <tr data-fig="veins" data-v="mc"><td>Median cubital</td><td>Cephalic vein (to basilic vein)</td></tr>
+    <tr><td>Radial</td><td>Lateral forearm</td></tr>
+    <tr><td>Ulnar</td><td>Medial forearm</td></tr>
+    <tr data-fig="veins" data-v="ll" data-cap="Lower extremity veins"><td colspan="2"><b>Lower extremity</b></td></tr>
+    <tr><td>External iliac</td><td>Lower limb</td></tr>
+    <tr><td>Internal iliac</td><td>Pelvic viscera</td></tr>
+    <tr data-fig="veins" data-v="ll"><td>Femoral</td><td>Thigh</td></tr>
+    <tr data-fig="veins" data-v="gsv"><td>Great saphenous</td><td>Lower extremity</td></tr>
+    <tr data-fig="veins" data-v="ssv"><td>Small saphenous</td><td>Foot</td></tr>
+    <tr data-fig="veins" data-v="ssv"><td>Popliteal</td><td>Leg</td></tr>
+    <tr><td>Fibular (peroneal)</td><td>Foot</td></tr>
+    <tr><td>Anterior tibial</td><td>Deep anterior leg and dorsal foot</td></tr>
+    <tr><td>Posterior tibial</td><td>Deep posterior leg and plantar aspect</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="veins" data-v="th">
+  <h2><i>6.2</i>Brachiocephalic veins and superior vena cava</h2>
+  <ul>
+    <li data-fig="veins" data-v="bcv"><b>Right and left brachiocephalic veins:</b> the <b>right</b> vein descends <b>almost vertically</b> and the <b>left</b> vein <b>obliquely crosses the superior mediastinum</b> posterior to the <b>thymic remnants</b>.</li>
+    <li data-fig="veins" data-v="svc">The 2 veins join to form the <b>superior vena cava</b> posterior to the <b>right first costal cartilage</b>.</li>
+    <li data-fig="heart" data-v="a3-svc" data-cap="The superior vena cava descends into the right atrium">The superior vena cava <b>descends</b> and drains into the <b>right atrium</b> deep to the <b>right third costal cartilage</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="veins" data-v="cvc">
+  <h2><i>6.3</i>Central venous line or catheter</h2>
+  <p>A central venous catheter is a <b>special IV line</b> that is inserted into a <b>large vein</b> in the body. Several veins are used for central venous catheters, including those located in the <b>shoulder (subclavian vein)</b>, <b>neck (jugular vein)</b>, and <b>groin (femoral vein)</b>.</p>
+</section>
+
+<section class="rs" data-fig="veins" data-v="ul">
+  <h2><i>6.4</i>Superficial veins of the upper limb</h2>
+  <ul>
+    <li data-fig="veins" data-v="ceph"><b>Cephalic vein:</b> lateral side of the arm; drains in the <b>axillary vein</b> by <b>piercing the deltopectoral fascia</b> (infraclavicular fossa).</li>
+    <li data-fig="veins" data-v="bas"><b>Basilic vein</b> (written "Basilar vein" on the slide): medial side of the arm; at the <b>lower border of teres major</b> it joins the <b>venae comitantes of the brachial artery</b> to form the <b>axillary vein</b>.</li>
+    <li data-fig="veins" data-v="mc">The <b>median cubital vein</b> is a superficial vein of the upper limb. It is clinically relevant as it is routinely used for <b>venipuncture</b> (taking blood) and as a site for an <b>intravenous cannula</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="veins" data-v="ll">
+  <h2><i>6.5</i>Superficial veins of the lower limb</h2>
+  <p>The superficial veins form <b>2 major channels</b>:</p>
+  <div class="cards">
+    <div class="card" data-fig="veins" data-v="gsv"><small>Greater saphenous vein</small>Ascends up the <b>medial side</b> of the leg, knee, thigh to connect with the <b>femoral vein just inferior to the inguinal ligament</b>.</div>
+    <div class="card" data-fig="veins" data-v="ssv"><small>Small saphenous vein</small>Ascends up the <b>posterior surface</b> of the leg, and then joins the <b>popliteal vein posterior to the knee</b>; proximal to the knee, the popliteal vein becomes the <b>femoral vein</b>.</div>
+  </div>
+  <p data-fig="veins" data-v="gsv">The slide figures also label the <b>saphenous opening</b>, the <b>superficial circumflex</b>, <b>superficial epigastric</b> and <b>superficial external pudendal</b> veins, the <b>perforating veins</b>, the <b>dorsal venous arch</b> and the <b>medial marginal vein</b>.</p>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>

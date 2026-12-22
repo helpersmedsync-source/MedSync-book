@@ -1,0 +1,319 @@
+<!-- Histology L2 · Veins and capillaries
+     Source: "lecture 2 - updated amira.pdf" (Medicine 2025 › Semester 3 › CVS › Histology › Lectures), Dr. Amira Fahmy, Head of Histology Department, BUC.
+     Reading-book format: the figs block holds the figures, the main block the text. See cvs-src/reader/reader.js. -->
+<div id="figs">
+<div class="fig" id="f-heart" data-cap="The heart beating · drag to turn it, tap a part to name it">
+  <div class="h3d" data-ix="heart3d" data-start="n" data-model="heart.bin">
+    <canvas></canvas><div class="lay"></div><svg class="ln"></svg><div class="tip"></div>
+    <div class="wait">Loading the 3D heart…</div><div class="err">This browser can't show the 3D heart. The text has everything you need.</div>
+    <div class="h3hint">Drag to turn · tap a part to name it</div>
+    <script type="application/json" class="states">{
+"his2-anp": {"p":{}, "c":[[0,.40,0],1.20,.05,.18], "l":[["Right atrium",[-.40,.40,-.1],[-.32,.30]],["Left atrium",[.66,.50,-.1],[.30,.34]]]},
+"his2-ivc": {"p":{}, "h":9, "c":[[-.30,-.30,0],1.60,-.40,.05], "l":[["Inferior vena cava",[-.42,-.92,-.25],[.30,-.30]],["Right atrium",[-.40,.40,-.1],[-.32,.30]]]}
+}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-tree" data-cap="Types of blood vessels (the lecture's figure): veins on the left, arteries on the right, capillaries between">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 210">
+      <rect x="130" y="6" width="100" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 10px Poppins,sans-serif;fill:#fff">Heart</text>
+      <path d="M130 20H96V44M230 20H264V44" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      
+      <g class="zn" data-on="vein all"><rect x="6" y="44" width="170" height="108" rx="10"/></g>
+      <g class="zn" data-on="art all"><rect x="184" y="44" width="170" height="108" rx="10"/></g>
+      <text class="lbl" x="91" y="62" text-anchor="middle">Veins</text><text class="lbl" x="269" y="62" text-anchor="middle">Arteries</text>
+      <text class="lbl s" x="91" y="82" text-anchor="middle">Large vein</text>
+      <text class="lbl s" x="91" y="110" text-anchor="middle">Medium sized vein</text>
+      <text class="lbl s" x="91" y="138" text-anchor="middle">Venule</text>
+      <text class="lbl s" x="269" y="82" text-anchor="middle">Elastic artery</text>
+      <text class="lbl s" x="269" y="110" text-anchor="middle">Muscular artery</text>
+      <text class="lbl s" x="269" y="138" text-anchor="middle">Arteriole</text>
+      <path d="M269 152V164M91 164V152M91 164H269" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="cap all"><rect x="60" y="170" width="240" height="34" rx="10"/></g>
+      <text class="lbl" x="180" y="184" text-anchor="middle">Capillaries</text><text class="lbl s" x="180" y="197" text-anchor="middle">continuous capillary · fenestrated capillary</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="vein">Veins</button><button class="chip sm" data-v="art">Arteries</button><button class="chip sm" data-v="cap">Capillaries</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-vein" data-cap="Section through a vessel · pick a vessel, then a layer">
+  <div class="ix" data-ix="cvs_misc_vessel" data-start="vein">
+    <canvas class="plot" style="aspect-ratio:1/.62;background:#fbf7f2;cursor:pointer"></canvas>
+    <div class="chips"><button class="chip sm" data-g="v" data-v="muscular">Medium artery</button><button class="chip sm" data-g="v" data-v="vein">Medium vein</button><button class="chip sm" data-g="v" data-v="ivc">Inferior vena cava</button></div>
+    <div class="chips"><button class="chip sm" data-g="l" data-v="int">Intima</button><button class="chip sm" data-g="l" data-v="iel">IEL</button><button class="chip sm" data-g="l" data-v="med">Media</button><button class="chip sm" data-g="l" data-v="eel">EEL</button><button class="chip sm" data-g="l" data-v="adv">Adventitia</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-var" data-cap="Clinical application: varicose veins">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 200">
+      <rect x="90" y="6" width="180" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Varicose veins</text>
+      <g class="zn" data-on="def all"><rect x="40" y="42" width="280" height="34" rx="8"/></g>
+      <text class="lbl s" x="180" y="57" text-anchor="middle">Abnormally tortuous dilated veins</text><text class="lbl s" x="180" y="69" text-anchor="middle">usually of the leg</text>
+      <path d="M180 76V86M90 86H270M90 86V94M270 86V94" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="cause all"><rect x="6" y="94" width="168" height="54" rx="10"/></g>
+      <g class="zn" data-on="who all"><rect x="186" y="94" width="168" height="54" rx="10"/></g>
+      <text class="lbl" x="90" y="111" text-anchor="middle">Caused by</text><text class="lbl s" x="90" y="125" text-anchor="middle">decline in muscle tone</text><text class="lbl s" x="90" y="138" text-anchor="middle">valve incompetence</text>
+      <text class="lbl" x="270" y="111" text-anchor="middle">Generally occur in</text><text class="lbl s" x="270" y="125" text-anchor="middle">older people</text><text class="lbl s" x="270" y="138" text-anchor="middle">(pregnant women)</text>
+      <g class="zn" data-on="tx all"><rect x="6" y="156" width="348" height="38" rx="10"/></g>
+      <text class="lbl" x="180" y="172" text-anchor="middle">Treatment</text><text class="lbl s" x="180" y="186" text-anchor="middle">supporting the dilated veins (support stockings) · removal in severe cases</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="def">Definition</button><button class="chip sm" data-v="cause">Causes</button><button class="chip sm" data-v="who">Who</button><button class="chip sm" data-v="tx">Treatment</button></div>
+  </div>
+</div>
+
+<div class="fig" id="f-cap" data-cap="Section through a capillary · pick a type, then a part of the wall">
+  <div class="ix" data-ix="cvs_misc_vessel" data-start="cont">
+    <canvas class="plot" style="aspect-ratio:1/.62;background:#fbf7f2;cursor:pointer"></canvas>
+    <div class="chips"><button class="chip sm" data-g="v" data-v="cont">Continuous</button><button class="chip sm" data-g="v" data-v="fend">Fenestrated with diaphragm</button><button class="chip sm" data-g="v" data-v="fen">Fenestrated, no diaphragm</button><button class="chip sm" data-g="v" data-v="sin">Sinusoid</button></div>
+    <div class="chips"><button class="chip sm" data-g="l" data-v="endo">Endothelium</button><button class="chip sm" data-g="l" data-v="bl">Basal lamina</button><button class="chip sm" data-g="l" data-v="peri">Pericyte</button><button class="chip sm" data-g="l" data-v="pore">Fenestrae</button><button class="chip sm" data-g="l" data-v="mac">Macrophages</button></div>
+    <div class="msg" data-k="msg"></div>
+    <script type="application/json">{}</script>
+  </div>
+</div>
+
+<div class="fig" id="f-types" data-cap="Types of blood capillaries and where they are found">
+  <div class="ix" data-ix="hl" data-start="all">
+    <svg class="map" viewBox="0 0 360 212">
+      <rect x="110" y="6" width="140" height="28" rx="8" fill="#0b1f45"/><text x="180" y="24" text-anchor="middle" style="font:700 9.5px Poppins,sans-serif;fill:#fff">Blood capillaries</text>
+      <path d="M180 34V44M60 44H300M60 44V52M180 44V52M300 44V52" stroke="#9aa5b8" stroke-width="1.4" fill="none"/>
+      <g class="zn" data-on="cont all"><rect x="4" y="52" width="112" height="154" rx="10"/></g>
+      <g class="zn" data-on="fen all"><rect x="124" y="52" width="112" height="154" rx="10"/></g>
+      <g class="zn" data-on="sin all"><rect x="244" y="52" width="112" height="154" rx="10"/></g>
+      <g class="zn" data-on="fend"><rect x="128" y="112" width="104" height="44" rx="7"/></g>
+      <g class="zn" data-on="fenn"><rect x="128" y="160" width="104" height="40" rx="7"/></g>
+      <text class="lbl" x="60" y="70" text-anchor="middle">Continuous</text>
+      <text class="lbl s" x="60" y="88" text-anchor="middle">no fenestrae</text><text class="lbl s" x="60" y="100" text-anchor="middle">tight junctions</text><text class="lbl s" x="60" y="112" text-anchor="middle">continuous basal lamina</text><text class="lbl s" x="60" y="124" text-anchor="middle">pinocytotic vesicles</text>
+      <text class="lbl s" x="60" y="146" text-anchor="middle">brain · skin · muscles</text><text class="lbl s" x="60" y="158" text-anchor="middle">connective tissue</text><text class="lbl s" x="60" y="172" text-anchor="middle">share in blood barrier</text>
+      <text class="lbl" x="180" y="70" text-anchor="middle">Fenestrated</text>
+      <text class="lbl s" x="180" y="84" text-anchor="middle">fenestrae (pores)</text><text class="lbl s" x="180" y="95" text-anchor="middle">tight junctions</text><text class="lbl s" x="180" y="106" text-anchor="middle">continuous basal lamina</text>
+      <text class="lbl s" x="180" y="125" text-anchor="middle">A · with diaphragm</text><text class="lbl s" x="180" y="137" text-anchor="middle">intestine</text><text class="lbl s" x="180" y="148" text-anchor="middle">endocrine glands</text>
+      <text class="lbl s" x="180" y="176" text-anchor="middle">B · without diaphragm</text><text class="lbl s" x="180" y="189" text-anchor="middle">only renal glomeruli</text>
+      <text class="lbl" x="300" y="70" text-anchor="middle">Blood sinusoids</text>
+      <text class="lbl s" x="300" y="88" text-anchor="middle">large diameter, twisted</text><text class="lbl s" x="300" y="100" text-anchor="middle">more fenestrae</text><text class="lbl s" x="300" y="112" text-anchor="middle">larger clefts (gaps)</text><text class="lbl s" x="300" y="124" text-anchor="middle">discontinuous BM</text><text class="lbl s" x="300" y="136" text-anchor="middle">macrophages</text><text class="lbl s" x="300" y="147" text-anchor="middle">reticular fibers</text>
+      <text class="lbl s" x="300" y="166" text-anchor="middle">liver · spleen</text><text class="lbl s" x="300" y="178" text-anchor="middle">bone marrow</text>
+    </svg>
+    <div class="chips"><button class="chip sm" data-v="all">All</button><button class="chip sm" data-v="cont">Continuous</button><button class="chip sm" data-v="fen">Fenestrated</button><button class="chip sm" data-v="fend">With diaphragm</button><button class="chip sm" data-v="fenn">Without diaphragm</button><button class="chip sm" data-v="sin">Sinusoids</button></div>
+  </div>
+</div>
+</div>
+
+<main>
+<div class="cover">
+  <small>HISTOLOGY · LECTURE 2</small>
+  <h1>Veins and capillaries</h1>
+  <p>Dr. Amira Fahmy · Head of Histology Department, BUC</p>
+  <ul class="toc"><li><a href="#p1">1 The circulatory system</a></li><li><a href="#p2">2 Veins</a></li><li><a href="#p3">3 Capillaries</a></li></ul>
+</div>
+
+<div class="part" id="p1"><div class="n">01</div><div><small>PART 01</small><b>The circulatory system</b><span>Components · functions · types of blood vessels</span></div></div>
+
+<section class="rs" data-fig="tree" data-v="all">
+  <h2><i>1.1</i>Components of circulatory system</h2>
+  <ul>
+    <li data-fig="heart" data-v="n" data-cap="The heart beating">Heart</li>
+    <li data-fig="tree" data-v="all">Blood vessels:
+      <ol type="a">
+        <li data-fig="tree" data-v="art">Arteries</li>
+        <li data-fig="tree" data-v="cap">Capillaries</li>
+        <li data-fig="tree" data-v="vein">Veins</li>
+      </ol>
+    </li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="heart" data-v="n" data-cap="The heart beating">
+  <h2><i>1.2</i>Function of the circulatory system</h2>
+  <ol>
+    <li>Transports O<sub>2</sub> &amp; nutrients to tissues, carries CO<sub>2</sub> and waste products from the tissues.</li>
+    <li>Circulates hormones from the site of synthesis to their target cells.</li>
+    <li data-fig="heart" data-v="his2-anp" data-cap="The atria: the heart, mostly the atrium, produces ANP"><b>Secretory function:</b> the heart, <b>mostly the atrium</b>, produces <b>atrial natriuretic peptide hormone (ANP)</b>: increases secretion of sodium and water by the kidneys, inhibits renin release, and decreases blood pressure.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="tree" data-v="all">
+  <h2><i>1.3</i>Types of blood vessels (the lecture's figure)</h2>
+  <div class="cards">
+    <div class="card" data-fig="tree" data-v="vein"><small>Veins</small>Large vein · medium sized vein · venule</div>
+    <div class="card" data-fig="tree" data-v="art"><small>Arteries</small>Elastic artery · muscular artery · arteriole</div>
+    <div class="card" data-fig="tree" data-v="cap"><small>Capillaries</small>Continuous capillary · fenestrated capillary</div>
+  </div>
+</section>
+
+<div class="part" id="p2"><div class="n">02</div><div><small>PART 02</small><b>Veins</b><span>Medium sized veins · artery versus vein · inferior vena cava · varicose veins</span></div></div>
+
+<section class="rs" data-fig="tree" data-v="vein">
+  <h2><i>2.1</i>Types of veins</h2>
+  <ol>
+    <li>Large veins.</li>
+    <li>Medium sized veins.</li>
+    <li>Venules.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="vein" data-v="vein" data-cap="Medium-sized vein: thin wall, wide collapsed lumen">
+  <h2><i>2.2</i>Venous system: medium sized veins</h2>
+  <p>The venous system <b>carries blood from capillary to the heart</b>.</p>
+  <p><b>Medium sized veins:</b></p>
+  <ol>
+    <li data-fig="vein" data-v="vein" data-cap="Medium-sized vein: thin wall, large lumen">Walls are <b>thinner</b> &amp; lumens <b>larger</b> than those of corresponding arteries (veins can have large blood volume: <b>65%</b> of total blood supply is found in the veins at any time).</li>
+    <li data-fig="vein" data-v="iel" data-cap="Internal elastic lamina: absent in the vein"><b>Tunica intima:</b> NO IEL.</li>
+    <li data-fig="vein" data-v="med" data-cap="Tunica media of the vein (highlighted): thin, poor smooth muscle, no EEL"><b>Tunica media:</b> thin (poorly developed smooth muscle and no EEL).</li>
+    <li data-fig="vein" data-v="adv" data-cap="Tunica adventitia (highlighted): the thickest layer of the vein"><b>Tunica adventitia</b> is the <b>thickest</b> wall layer.</li>
+    <li data-fig="vein" data-v="int" data-cap="Tunica intima (highlighted): it folds into valves">Contain <b>valves</b> (folds of the <b>tunica intima</b> projecting into lumen), most abundant in the <b>veins of the limbs</b> (to oppose gravity).</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="vein" data-v="int" data-cap="Valves are folds of the tunica intima (highlighted)">
+  <h2><i>2.3</i>Medium sized veins: function and structure–function adaptation</h2>
+  <div class="cards">
+    <div class="card"><small>Function</small>Conduction of the blood <b>in one direction towards the heart</b>.</div>
+    <div class="card"><small>Structure–function adaptation</small><ol><li data-fig="vein" data-v="int" data-cap="Valves: folds of the tunica intima">They are provided with <b>valves</b> to maintain the direction of blood flow towards the heart.</li><li data-fig="vein" data-v="med" data-cap="The smooth muscle of the media (highlighted)"><b>Smooth muscles of their media</b> oppose action of gravity by pumping of blood up to the heart.</li></ol></div>
+  </div>
+</section>
+
+<section class="rs" data-fig="vein" data-v="vein" data-cap="Medium-sized vein: thin wall, wide irregular collapsed lumen, thin muscular media, thick adventitia">
+  <h2><i>2.4</i>Medium sized vein (the lecture's micrograph)</h2>
+  <p>Labels on the section:</p>
+  <ul>
+    <li>Thin wall</li>
+    <li>Wide irregular collapsed lumen</li>
+    <li>Thin muscular media</li>
+    <li data-fig="vein" data-v="adv" data-cap="Thick adventitia (highlighted)">Thick adventitia</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="vein" data-v="muscular" data-cap="Medium-sized artery: thick wall, narrow patent lumen · tap Medium vein to compare">
+  <h2><i>2.5</i>Medium sized artery &amp; vein</h2>
+  <div class="cards">
+    <div class="card" data-fig="vein" data-v="muscular" data-cap="Medium-sized artery: narrow patent lumen, thick wall"><small>Medium sized artery</small>Narrow patent lumen · thick wall</div>
+    <div class="card" data-fig="vein" data-v="vein" data-cap="Medium-sized vein: wide collapsed lumen, thin wall"><small>Medium sized vein</small>Wide collapsed lumen · thin wall</div>
+  </div>
+  <p><b>Compare between medium sized artery and vein</b></p>
+  <div class="scroll"><table class="rt2">
+    <tr><th></th><th>Artery</th><th>Vein</th></tr>
+    <tr><td>Wall</td><td>Thicker</td><td>Thinner</td></tr>
+    <tr><td>Lumen</td><td>Narrower</td><td>Wider</td></tr>
+    <tr data-fig="vein" data-v="int" data-cap="Tunica intima (highlighted): thicker in the artery, thinner in the vein"><td>Intima</td><td>Thicker</td><td>Thinner</td></tr>
+    <tr data-fig="vein" data-v="iel" data-cap="Internal elastic lamina: present in the artery, absent in the vein"><td>Int. elastic lamina</td><td>Present</td><td>Absent</td></tr>
+    <tr data-fig="vein" data-v="med" data-cap="Tunica media (highlighted): thicker in the artery"><td>Media</td><td>Thicker (elastic f. &amp; Sm muscles)</td><td>Thinner</td></tr>
+    <tr><td>Adventitia</td><td>Thinner</td><td>Thicker</td></tr>
+    <tr><td>Valves</td><td>Absent</td><td>Present</td></tr>
+  </table></div>
+</section>
+
+<section class="rs" data-fig="vein" data-v="ivc" data-cap="Inferior vena cava: longitudinal bundles of smooth muscle in the adventitia">
+  <h2><i>2.6</i>Large veins: inferior vena cava</h2>
+  <ul>
+    <li data-fig="vein" data-v="adv" data-cap="The adventitia (highlighted): longitudinal bundles of smooth muscle fibers">The <b>adventitia</b> is characterized by the presence of <b>longitudinal bundles of smooth muscle fibers</b>.</li>
+    <li data-fig="heart" data-v="his2-ivc" data-cap="The inferior vena cava brings blood up to the right atrium"><b>Function:</b> convey blood in one direction towards the heart.</li>
+  </ul>
+  <p><b>Structure–function adaptation:</b></p>
+  <ol>
+    <li data-fig="vein" data-v="ivc" data-cap="Inferior vena cava">They are provided with <b>valves</b>.</li>
+    <li>The <b>smooth muscles</b> (both the circular and the longitudinal) oppose the action of gravity by pumping of blood up to the heart.</li>
+  </ol>
+</section>
+
+<section class="rs" data-fig="var" data-v="all">
+  <h2><i>2.7</i>Clinical application: varicose veins</h2>
+  <ul>
+    <li data-fig="var" data-v="def">Varicose veins are <b>abnormally tortuous dilated veins</b>, usually of the leg.</li>
+    <li data-fig="var" data-v="cause">They are caused by a <b>decline in muscle tone</b>, and <b>valve incompetence</b>.</li>
+    <li data-fig="var" data-v="who">They generally occur in <b>older people</b> and (<b>pregnant women</b>).</li>
+    <li data-fig="var" data-v="tx">Varicose veins can be treated by supporting the dilated veins (<b>support stockings</b>) or <b>removal</b> in severe cases.</li>
+  </ul>
+</section>
+
+<div class="part" id="p3"><div class="n">03</div><div><small>PART 03</small><b>Capillaries</b><span>Structure · pericytes · continuous, fenestrated and sinusoids</span></div></div>
+
+<section class="rs" data-fig="cap" data-v="cont" data-cap="A capillary: a single layer of endothelium, its basement membrane and pericytes">
+  <h2><i>3.1</i>Capillaries</h2>
+  <ul>
+    <li><b>7–9 µm</b> in diameter.</li>
+    <li>Wall is <b>extremely thin</b> to allow exchange of substances between blood and tissue.</li>
+  </ul>
+  <p><b>Structure of a capillary:</b></p>
+  <ul>
+    <li data-fig="cap" data-v="endo" data-cap="Endothelium (highlighted): a single layer of flat cells">Single layer of <b>flat endothelial cell</b>.</li>
+    <li data-fig="cap" data-v="bl" data-cap="Basal lamina (highlighted)"><b>Basement membrane.</b></li>
+    <li data-fig="cap" data-v="peri" data-cap="Pericytes (highlighted)">Surrounded by <b>pericytes</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="cap" data-v="peri" data-cap="Pericytes (highlighted): branching cells around the capillary">
+  <h2><i>3.2</i>Pericyte</h2>
+  <ul>
+    <li>Partially surround the blood capillary (<b>support</b>).</li>
+    <li>They act as <b>stem cells</b> (can change to endothelial &amp; muscle cells during tissue injury).</li>
+    <li><b>Cytoplasm: actin and myosin.</b> Why? (Pericytes <b>replace tunica media</b>.)</li>
+    <li><b>Branching cells</b> enclosed within <b>basal lamina</b> of endothelial cells.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="types" data-v="all">
+  <h2><i>3.3</i>Types of blood capillaries (the lecture's figure)</h2>
+  <div class="cards">
+    <div class="card" data-fig="types" data-v="cont"><small>1</small>Continuous capillaries</div>
+    <div class="card" data-fig="types" data-v="fen"><small>2</small>Fenestrated capillaries</div>
+    <div class="card" data-fig="types" data-v="sin"><small>3</small>Blood sinusoids</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="cap" data-v="cont" data-cap="Continuous capillary: no fenestrae, tight junctions, pinocytotic vesicles">
+  <h2><i>3.4</i>Continuous capillaries</h2>
+  <ul>
+    <li data-fig="cap" data-v="pore" data-cap="Fenestrae: none in the continuous capillary">Continuous endothelial cells (<b>no fenestrae</b> in their wall).</li>
+    <li data-fig="cap" data-v="endo" data-cap="Endothelial cells joined by tight junctions"><b>Tight junction</b> in between endothelial cells.</li>
+    <li data-fig="cap" data-v="bl" data-cap="Continuous basal lamina (highlighted)"><b>Continuous basal lamina.</b></li>
+    <li data-fig="cap" data-v="endo" data-cap="Endothelial cytoplasm with pinocytotic vesicles">Cytoplasm contain <b>pinocytotic vesicles</b>.</li>
+    <li data-fig="types" data-v="cont">Present in <b>brain, skin, muscles, connective tissue</b> and share in <b>blood barrier</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="cap" data-v="fend" data-cap="Fenestrated capillary: the endothelial cells contain fenestrae (pores)">
+  <h2><i>3.5</i>Fenestrated capillaries</h2>
+  <ul>
+    <li data-fig="cap" data-v="pore" data-cap="Fenestrae (pores) in the endothelial cells">The endothelial cells contain <b>fenestrae (pores)</b>.</li>
+    <li><b>Tight junctions</b> between cells.</li>
+    <li data-fig="cap" data-v="bl" data-cap="Continuous basal lamina (highlighted)"><b>Continuous basal lamina.</b></li>
+    <li>For <b>more molecular exchange</b> between blood and tissue.</li>
+    <li data-fig="types" data-v="fen">Found wherever active capillary <b>absorption or filtrate</b> occurs (e.g., small intestines, endocrine glands &amp; kidneys).</li>
+  </ul>
+  <p><b>Types:</b></p>
+  <div class="cards">
+    <div class="card" data-fig="cap" data-v="fend" data-cap="Fenestrated capillary with diaphragm"><small>A · Fenestrated with diaphragm</small>In the <b>intestine</b> (absorption), <b>endocrine glands</b> (secretion).</div>
+    <div class="card" data-fig="cap" data-v="fen" data-cap="Fenestrated capillary without diaphragm"><small>B · Fenestrated without diaphragm</small><b>Only in the kidney</b> (renal glomeruli).</div>
+  </div>
+</section>
+
+<section class="rs" data-fig="cap" data-v="sin" data-cap="Blood sinusoid: wide, twisted, gaps in the wall, discontinuous basement membrane, macrophages">
+  <h2><i>3.6</i>Blood sinusoids</h2>
+  <ul>
+    <li>They have <b>large diameter</b>, <b>twisted course</b>.</li>
+    <li data-fig="cap" data-v="pore" data-cap="More fenestrae and larger gaps in the sinusoid wall">Their endothelial lining has <b>more fenestrae</b>.</li>
+    <li data-fig="cap" data-v="endo" data-cap="Wide clefts between the endothelial cells"><b>Larger intercellular clefts (gaps)</b> wide enough to allow large proteins and even blood cells to cross the capillary wall.</li>
+    <li data-fig="cap" data-v="bl" data-cap="Basement membrane: discontinuous in the sinusoid">Have <b>discontinuous basement membrane</b>.</li>
+    <li data-fig="cap" data-v="mac" data-cap="Macrophages beside the sinusoid (highlighted)">Associated <b>macrophages</b> and supported by <b>reticular fibers</b>.</li>
+    <li data-fig="types" data-v="sin">Found in <b>liver, spleen and bone marrow</b>.</li>
+  </ul>
+</section>
+
+<section class="rs" data-fig="types" data-v="all">
+  <h2><i>3.7</i>Compare between blood capillaries and sinusoids</h2>
+  <div class="scroll"><table class="rt2">
+    <tr><th>Blood capillaries</th><th>Blood sinusoids</th></tr>
+    <tr><td>Narrow lumen and uniform diameter</td><td>Wide lumen and irregular diameter</td></tr>
+    <tr data-fig="types" data-v="fen"><td>Fenestrated or continuous</td><td>Fenestrated</td></tr>
+    <tr><td>Pericytes</td><td>Pericytes</td></tr>
+    <tr data-fig="types" data-v="sin"><td>Continuous basal lamina</td><td>Discontinuous basal lamina</td></tr>
+    <tr><td>—</td><td>Macrophages</td></tr>
+    <tr><td>Everywhere</td><td>Present in bone marrow, liver and spleen</td></tr>
+  </table></div>
+</section>
+
+<div class="endp">End of the lecture · <a href="../">Back to the CVS library</a></div>
+</main>
