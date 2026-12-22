@@ -16,8 +16,8 @@
 <script>
 const MODS = [
   {id: 'msk', name: 'MSK', long: 'Musculoskeletal module', color: '#d64545', status: 'done', url: '../msk.html', text: '34 lecture books and 13 practical books, with labs on the real practical slides.'},
-  {id: 'res', name: 'RES', long: 'Respiratory module', color: '#2e86de', status: 'prog', url: '../res/', text: 'All 22 lectures as books, plus a question bank with timed tests, flashcards and search. Updates come with this year\'s lectures.'},
-  {id: 'cvs', name: 'CVS', long: 'Cardiovascular module', color: '#8a55e0', status: 'prog', url: '../cvs/', text: 'All 26 lectures as books, plus a question bank with timed tests, flashcards, mnemonics and search. Pamphlets and practical slides come next.'}
+  {id: 'res', name: 'RES', long: 'Respiratory module', color: '#2e86de', status: 'done', fixed: true, url: '../res/', text: 'All 22 lectures as books, plus a question bank with timed tests, flashcards and search. Updates come with this year\'s lectures.'},
+  {id: 'cvs', name: 'CVS', long: 'Cardiovascular module', color: '#8a55e0', status: 'prog', fixed: true, url: '../cvs/', text: 'All 26 lectures as books, plus a question bank with timed tests, flashcards, mnemonics and search. Pamphlets and practical slides come next.'}
 ];
 const LAB = {done: 'Finished', prog: 'In progress', soon: 'Coming soon'};
 function paint(cfg){
@@ -26,7 +26,7 @@ function paint(cfg){
   if (cfg && cfg.notice) document.querySelector('#notice .note').textContent = cfg.notice;
   let res = ''; try { const d = JSON.parse(localStorage.getItem('helpers.res.v1')); const n = d ? Object.values(d.books).filter(b => b.r && b.r.length).length : 0; if (n) res = `<p><b>${n}</b> book${n > 1 ? 's' : ''} opened on this device.</p>`; } catch (e){}
   document.getElementById('grid').innerHTML = MODS.map(x => {
-    const st = (m[x.id] && m[x.id].status) || x.status, url0 = (m[x.id] && m[x.id].url) || x.url, url = x.id === 'msk' && (url0 === '../' || url0 === '..') ? '../msk.html' : url0, open = st !== 'soon' && url;
+    const st = (!x.fixed && m[x.id] && m[x.id].status) || x.status, url0 = (m[x.id] && m[x.id].url) || x.url, url = x.id === 'msk' && (url0 === '../' || url0 === '..') ? '../msk.html' : url0, open = st !== 'soon' && url;
     return `<${open ? `a href="${url}"` : 'div'} class="card mod ${open ? '' : 'soon'}" style="--c:${x.color}"><span><span class="tag ${st}">${LAB[st]}</span></span><h2>${x.name}</h2><p><b>${x.long}.</b> ${x.text}</p>${x.id === 'res' && open ? res : ''}<span class="go">${open ? 'Open the books →' : 'Not open yet'}</span></${open ? 'a' : 'div'}>`;
   }).join('');
 }
