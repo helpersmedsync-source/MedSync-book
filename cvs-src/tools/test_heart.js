@@ -13,6 +13,7 @@ const dom = new JSDOM(html, {runScripts: 'dangerously', pretendToBeVisual: true,
       if (k === 'getShaderParameter') return true; if (k === 'getProgramParameter') return a[1] === K.ACTIVE_UNIFORMS ? 0 : true;
       if (k.startsWith('create')) return {id: ++id}; if (k === 'getUniformLocation') return {}; if (k === 'getExtension') return {}; if (k === 'checkFramebufferStatus') return 1;
       for (const x of a) if (typeof x === 'number' && !isFinite(x)) throw Error('non-finite arg to ' + k);
+      if ((k === 'bindVertexArray' || k === 'bindTexture' && a.length > 1 && a[1] === undefined) && a[a.length - 1] === undefined) throw Error(k + ' with nothing to bind');
       if (/^uniform/.test(k)) for (const x of a) if (x && x.length !== undefined) for (const y of x) if (!isFinite(y)) throw Error('non-finite uniform ' + k);
       return undefined; }; }});
     w.HTMLCanvasElement.prototype.getContext = function(t){ return t === 'webgl2' ? gl : c2d; };

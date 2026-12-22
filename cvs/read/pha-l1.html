@@ -4335,7 +4335,7 @@ IX.heart3d = el => {
       else { const url = el.dataset.model || 'heart.bin', r = await fetch(url);
         if (/\.txt$/.test(url)){ const t = atob((await r.text()).trim()); gz = new Uint8Array(t.length); for (let i = 0; i < t.length; i++) gz[i] = t.charCodeAt(i); }   /* base64 copy, for hosts that won't serve .bin */
         else gz = await r.arrayBuffer(); }
-      M = await Live.load(gz); stage = new Live.Stage(cv, M, [.984,.988,.992]);
+      stage = new Live.Stage(cv, await Live.load(gz), [.984,.988,.992]); M = stage.S;   /* the GPU meshes, not the raw model */
       B = new Live.Build(stage.D); K = stage.cells(NC + NJ);
       maxS = (devicePixelRatio || 1) >= 2 ? 1 : (devicePixelRatio || 1) > 1.3 ? 1.25 : 1.5; stage.scale = maxS;
       el.classList.add('ready'); setLabels(cur);
