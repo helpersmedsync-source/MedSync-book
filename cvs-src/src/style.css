@@ -5,3 +5,10 @@
 /* the lecturers' shelf: links, not books */
 a.bk{text-decoration:none}
 .xtra .xnote{margin:-4px 0 12px;color:#d9cfc0;font-size:.92em;max-width:70ch}
+/* each lecture: the reading book, with the flip-book as practice underneath */
+.bkw{display:flex;flex-direction:column}
+.bkw .bk{border-radius:6px 12px 0 0}
+.bkw .bk .bd{padding-right:12px}
+.bkw .bkp{border:0;border-radius:0 0 12px 6px;background:rgba(255,255,255,.12);color:#fff;font:600 12px var(--f-head);text-align:left;padding:8px 12px 8px 26px;cursor:pointer}
+.bkw .bkp:hover{background:rgba(255,255,255,.2)}
+.bk .tg i.rd{background:#0b1f45;color:#fff}
